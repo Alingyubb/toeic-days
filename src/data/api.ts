@@ -98,7 +98,7 @@ export function createStudyApi(db: SupabaseClient, userId: string): StudyApi {
       ),
     profile: async () => {
       const [row] = await readAll<Profile>((from, to) =>
-        db.from('profiles').select('display_name, daily_minutes, share_scores').eq('id', userId).order('id').range(from, to),
+        db.from('profiles').select('display_name, daily_minutes').eq('id', userId).order('id').range(from, to),
       )
       if (!row) throw new Error('找不到個人資料')
       return row

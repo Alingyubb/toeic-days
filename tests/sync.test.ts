@@ -63,7 +63,7 @@ function createApi() {
     completedDays: () => read(async () => (await as<{ day: number }>(A, 'select day from day_completions')).map((r) => r.day)),
     mistakes: () => read(() => as<Mistake>(A, 'select question_id, wrong_count, last_wrong_at, resolved from mistakes')),
     badges: () => read(() => as<{ badge: string; earned_at: string }>(A, 'select badge, earned_at from badges')),
-    profile: () => read(async () => (await as<Profile>(A, 'select display_name, daily_minutes, share_scores from profiles'))[0]!),
+    profile: () => read(async () => (await as<Profile>(A, 'select display_name, daily_minutes from profiles'))[0]!),
     goals: () => read(() => as<Goal>(A, 'select * from shared_goals')),
   }
   return { api, net }

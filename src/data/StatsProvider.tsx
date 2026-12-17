@@ -15,7 +15,7 @@ export interface Person {
   learned_words: number
   mastered_words: number
   study_minutes: number
-  /** 對方關閉成績共享，或還沒有作答時為 null */
+  /** 只有本人看得到；對方的一律為 null */
   accuracy: number | null
 }
 

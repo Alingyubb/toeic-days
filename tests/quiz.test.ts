@@ -8,7 +8,7 @@ import { pendingCompletion, dayProgress, remainingTasks, tasksFor } from '../src
 
 const emptyView: StudyView = {
   progress: new Map(), favorites: new Set(), custom: [], tasks: new Map(), completedDays: new Set(), mistakes: [],
-  badges: new Map(), profile: { display_name: '測試', daily_minutes: 90, share_scores: true }, goals: [],
+  badges: new Map(), profile: { display_name: '測試', daily_minutes: 90 }, goals: [],
 }
 let context: QuizContext
 let words: StudyWord[]

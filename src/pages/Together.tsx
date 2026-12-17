@@ -79,7 +79,6 @@ function Comparison({ people }: { people: Person[] }) {
     ['學過的單字', (p) => `${p.learned_words} 個`],
     ['已熟悉的單字', (p) => `${p.mastered_words} 個`],
     ['累計學習時間', (p) => duration(p.study_minutes)],
-    ['測驗正確率', (p) => (p.accuracy === null ? '未公開或還沒作答' : `${Math.round(Number(p.accuracy) * 100)}%`)],
   ]
   return (
     <section className="card p-5" aria-labelledby="compare">

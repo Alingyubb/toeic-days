@@ -99,7 +99,6 @@ function Partner({ partner, loaded }: { partner: Person | undefined; loaded: boo
             ['連續打卡', `${partner.streak} 天`],
             ['學過的單字', `${partner.learned_words} 個`],
             ['學習時間', duration(partner.study_minutes)],
-            ...(partner.accuracy === null ? [] : [['測驗正確率', `${Math.round(Number(partner.accuracy) * 100)}%`]]),
           ].map(([label, value]) => (
             <div key={label}><dt className="text-sm text-ink-2">{label}</dt><dd className="font-en text-xl font-semibold">{value}</dd></div>
           ))}

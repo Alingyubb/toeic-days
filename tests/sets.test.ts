@@ -28,7 +28,7 @@ const view: StudyView = {
   completedDays: new Set(),
   mistakes: [],
   badges: new Map(),
-  profile: { display_name: '測試', daily_minutes: 90, share_scores: true },
+  profile: { display_name: '測試', daily_minutes: 90 },
   goals: [],
 }
 

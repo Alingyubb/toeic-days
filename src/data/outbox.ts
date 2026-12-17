@@ -51,7 +51,6 @@ export interface QuizSubmission {
 export interface Profile {
   display_name: string
   daily_minutes: number
-  share_scores: boolean
 }
 
 export type GoalMetric = 'days' | 'words' | 'minutes' | 'checkins'

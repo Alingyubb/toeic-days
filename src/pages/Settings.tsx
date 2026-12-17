@@ -54,7 +54,7 @@ export function Settings() {
 
 function ProfileForm() {
   const { view, record } = useStudy()
-  const { display_name, daily_minutes, share_scores } = view.profile
+  const { display_name, daily_minutes } = view.profile
   const [message, setMessage] = useState<Message>(null)
   const submit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
@@ -62,22 +62,17 @@ function ProfileForm() {
     const patch = {
       display_name: String(form.get('display_name')).trim(),
       daily_minutes: Number(form.get('daily_minutes')),
-      share_scores: form.get('share_scores') === 'on',
     }
     if (record({ kind: 'profile', patch })) setMessage({ good: true, text: '已儲存。' })
   }
   return (
     // 從另一台裝置同步到新設定時，用 key 重建表單
-    <form key={`${display_name}|${daily_minutes}|${share_scores}`} className="card grid gap-4 p-5" onSubmit={submit}>
+    <form key={`${display_name}|${daily_minutes}`} className="card grid gap-4 p-5" onSubmit={submit}>
       <h2 className="text-xl font-bold">學習設定</h2>
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="grid gap-1"><span className="font-semibold">暱稱</span><input className="field" name="display_name" required maxLength={20} pattern=".*\S.*" defaultValue={display_name} /></label>
         <label className="grid gap-1"><span className="font-semibold">每日學習目標（分鐘）</span><input className="field" name="daily_minutes" type="number" inputMode="numeric" required min={15} max={240} step={5} defaultValue={daily_minutes} /></label>
       </div>
-      <label className="flex items-start gap-3">
-        <input type="checkbox" name="share_scores" className="mt-1.5 size-5 accent-brand" defaultChecked={share_scores} />
-        <span><span className="font-semibold">讓另一位看到我的測驗正確率</span><span className="block text-sm text-ink-2">關閉後，對方只會看到天數、打卡、單字數和學習時間。</span></span>
-      </label>
       <div className="flex items-center gap-3"><button className="btn btn-primary">儲存</button><Notice message={message} /></div>
     </form>
   )

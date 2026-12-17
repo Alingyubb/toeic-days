@@ -84,7 +84,7 @@ describe('API 與資料庫', () => {
     expect(view.days).toEqual([1])
     expect(view.mistakes).toMatchObject([{ question_id: 't42-l2-q1', wrong_count: 1, resolved: false }])
     expect(view.badges.map((x) => x.badge)).toEqual(['days-1'])
-    expect(await api.profile()).toEqual({ display_name: '小明', daily_minutes: 60, share_scores: true })
+    expect(await api.profile()).toEqual({ display_name: '小明', daily_minutes: 60 })
     expect(await snapshot(b, B)).toEqual({ progress: [], favorites: [], custom: [], tasks: [], days: [], mistakes: [], badges: [] })
   })
 

@@ -94,11 +94,14 @@ describe('雙人共享', () => {
     await expect(as(null, 'select * from get_shared_progress()')).rejects.toThrow('permission denied')
     await expect(as(null, `select * from get_shared_daily('2000-01-01')`)).rejects.toThrow('permission denied')
   })
-  it('關閉成績共享後，資料庫不再把正確率傳給對方', async () => {
-    expect(Number(await accuracyOfA(B))).toBe(0.5)
-    await as(A, 'update profiles set share_scores = false where id = auth.uid()')
-    expect(await accuracyOfA(B)).toBeNull()
-    expect(Number(await accuracyOfA(A))).toBe(0.5)
+  it('測驗正確率只有本人看得到，舊的共享設定也不能公開', async () => {
+    for (const shared of [true, false]) {
+      await as(A, 'update profiles set share_scores = $1 where id = auth.uid()', [shared])
+      expect(await accuracyOfA(B)).toBeNull()
+      expect(Number(await accuracyOfA(A))).toBe(0.5)
+    }
+    expect(await as(B, 'select * from accuracy_daily')).toEqual([])
+    expect(await as(B, 'select * from attempt_results')).toEqual([])
   })
   it('共同目標雙方可見，只有建立者能修改', async () => {
     await as(A, `insert into shared_goals (id, title, metric, target, starts_on, ends_on)
