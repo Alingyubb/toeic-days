@@ -27,7 +27,7 @@ export async function createMockServer(): Promise<Server> {
     const exp = Math.floor(Date.now() / 1000) + 86_400
     const sub = USERS[email]!
     return {
-      access_token: `${encode({ alg: 'none' })}.${encode({ sub, email, exp, role: 'authenticated' })}.local`,
+      access_token: `${encode({ alg: 'none' })}.${encode({ sub, email, exp, role: 'authenticated' })}.bG9jYWw`,
       token_type: 'bearer',
       expires_in: 86_400,
       expires_at: exp,
@@ -141,8 +141,12 @@ export async function createMockServer(): Promise<Server> {
 
     if (url.pathname === '/auth/v1/token') {
       const { email = '', password, refresh_token } = body as { email?: string; password?: string; refresh_token?: string }
-      const account = refresh_token ?? (password === PASSWORD ? email : '')
+      const account = refresh_token ?? (password === PASSWORD ? email.toLowerCase() : '')
       return USERS[account] ? reply(200, session(account)) : reply(400, { code: 'invalid_credentials', msg: 'Invalid login credentials' })
+    }
+    if (url.pathname === '/auth/v1/user') {
+      const email = Object.keys(USERS).find((key) => USERS[key] === userOf(request))
+      return email ? reply(200, session(email).user) : reply(401, { code: 'bad_jwt', msg: 'invalid token' })
     }
     if (url.pathname.startsWith('/auth/v1/')) return reply(204)
 

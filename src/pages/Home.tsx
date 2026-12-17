@@ -1,5 +1,4 @@
-import { Link } from 'react-router-dom'
-import { useAuth } from '@/auth/AuthProvider'
+import { PersonPicker } from '@/auth/PersonPicker'
 import { dayKind, PHASES, type DayKind } from '@/lib/curriculum'
 
 const KIND_STYLE: Record<DayKind, string> = {
@@ -18,18 +17,12 @@ const LEGEND: [DayKind, string][] = [
 ]
 
 export function Home() {
-  const signedIn = useAuth().status === 'signed-in'
   return (
     <main className="mx-auto grid max-w-5xl gap-12 px-5 py-8 sm:py-14">
-      <header className="flex items-center justify-between gap-4">
-        <span className="font-en text-lg font-semibold text-brand">TOEIC 60 Days</span>
-        <Link className="btn btn-quiet" to={signedIn ? '/today' : '/login'}>{signedIn ? '開始學習' : '登入'}</Link>
-      </header>
+      <header className="font-en text-lg font-semibold text-brand">TOEIC 60 Days</header>
       <section className="grid gap-5">
         <h1 className="max-w-2xl text-4xl font-bold sm:text-5xl">多益學習計畫</h1>
-        {!signedIn && (import.meta.env.MODE === 'mock'
-          ? <Link className="btn btn-primary justify-self-start" to="/login">使用測試帳號</Link>
-          : <Link className="btn btn-primary justify-self-start" to="/register">建立帳號</Link>)}
+        <PersonPicker />
       </section>
       <section className="grid gap-5" aria-labelledby="path">
         <h2 id="path" className="text-2xl font-bold">60 天的路線</h2>

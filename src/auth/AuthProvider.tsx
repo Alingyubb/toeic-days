@@ -1,6 +1,7 @@
 import type { Session } from '@supabase/supabase-js'
 import { createContext, use, useEffect, useState, type ReactNode } from 'react'
 import { supabase } from '@/lib/supabase'
+import { rememberSession } from './people'
 
 type AuthState = { status: 'loading' } | { status: 'signed-out' } | { status: 'signed-in'; session: Session }
 
@@ -13,6 +14,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (!supabase) return
     // 訂閱後會立刻收到 INITIAL_SESSION，不需要另外呼叫 getSession
     const { data } = supabase.auth.onAuthStateChange((_event, session) => {
+      if (session) rememberSession(session)
       setState(session ? { status: 'signed-in', session } : { status: 'signed-out' })
     })
     return () => data.subscription.unsubscribe()

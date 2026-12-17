@@ -3,7 +3,7 @@
   "short_name": "TOEIC 60",
   "description": "兩個人一起走完 60 天的多益學習計畫",
   "lang": "zh-Hant-TW",
-  "start_url": "./#/today",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f4f6fd",

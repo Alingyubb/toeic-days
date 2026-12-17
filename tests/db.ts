@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { PGlite } from '@electric-sql/pglite'
+import { pgcrypto } from '@electric-sql/pglite/contrib/pgcrypto'
 
 export const A = '00000000-0000-4000-8000-00000000000a'
 export const B = '00000000-0000-4000-8000-00000000000b'
@@ -8,11 +9,13 @@ const DIR = new URL('../supabase/migrations/', import.meta.url)
 
 /** 在記憶體中模擬 Supabase：只補上 migration 用到的角色、auth schema 和預設授權。 */
 export async function createDb() {
-  const db = new PGlite()
+  const db = new PGlite({ extensions: { pgcrypto } })
   await db.exec(`
     create role anon nologin; create role authenticated nologin;
     create schema auth;
-    create table auth.users (id uuid primary key, email text, raw_user_meta_data jsonb);
+    create table auth.users (id uuid primary key, email text, raw_user_meta_data jsonb, encrypted_password text);
+    create schema extensions;
+    create extension pgcrypto with schema extensions;
     create function auth.uid() returns uuid language sql stable
       as $$ select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid $$;
     grant usage on schema auth, public to anon, authenticated;
@@ -26,6 +29,7 @@ export async function createDb() {
     insert into private.allowed_emails values ('a@example.test'), ('b@example.test');
     insert into auth.users values
       ('${A}', 'a@example.test', '{"display_name":"甲"}'), ('${B}', 'B@example.test', '{"display_name":"乙"}');
+    update auth.users set encrypted_password = extensions.crypt('local-test-only', extensions.gen_salt('bf', 4));
   `)
 
   /** 以指定使用者的身分執行；null 代表未登入。 */

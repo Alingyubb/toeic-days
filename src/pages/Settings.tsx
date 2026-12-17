@@ -1,6 +1,8 @@
 import { useState, type ChangeEvent, type FormEvent } from 'react'
+import { Link } from 'react-router-dom'
 import { useAuth } from '@/auth/AuthProvider'
 import { authErrorMessage } from '@/auth/messages'
+import { signOutHere } from '@/auth/people'
 import { exportBackup, parseBackup, restoreBackup } from '@/data/backup'
 import { useStudy } from '@/data/StudyProvider'
 import { download } from '@/lib/download'
@@ -39,7 +41,11 @@ export function Settings() {
         <section className="card grid gap-3 p-5">
           <h2 className="text-xl font-bold">帳號</h2>
           <p className="text-ink-2">{auth.session.user.email}</p>
-          <button className="btn btn-quiet justify-self-start" onClick={() => supabase?.auth.signOut({ scope: 'local' })}>登出這台裝置</button>
+          <div className="flex flex-wrap gap-2">
+            <Link className="btn btn-primary" to="/">切換使用者</Link>
+            <button className="btn btn-quiet" onClick={() => signOutHere(auth.session.user.id)}>登出這台裝置</button>
+          </div>
+          <p className="text-sm text-ink-2">登出後，下次在這台裝置要重新輸入密碼。</p>
         </section>
       )}
     </div>

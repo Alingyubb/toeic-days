@@ -33,7 +33,7 @@ const Settings = page(() => import('@/pages/Settings'), 'Settings')
 function SignedInArea() {
   const auth = useAuth()
   if (auth.status === 'loading') return <Loading />
-  if (auth.status === 'signed-out') return <Navigate to="/login" replace />
+  if (auth.status === 'signed-out') return <Navigate to="/" replace />
   // 換帳號時用 key 重建，避免兩人的資料混在一起
   const userId = auth.session.user.id
   return (
