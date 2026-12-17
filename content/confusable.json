@@ -61,5 +61,14 @@
   ["w-during-prep","w-while-conj"],
   ["w-facility-n","w-building-n"],
   ["w-exchange-v","w-replace-v"],
-  ["w-return-v","w-refund-n"]
+  ["w-return-v","w-refund-n"],
+  ["w-meet-v","w-satisfy-v"],
+  ["w-occupation-n","w-job-n","w-career-n","w-position-n"],
+  ["w-prospective-adj","w-potential-adj","w-possible-adj","w-likely-adj"],
+  ["w-appeal-v","w-attract-v"],
+  ["w-entitle-v","w-qualified-adj","w-eligible-adj","w-qualification-n"],
+  ["w-certification-n","w-certificate-n","w-certify-v","w-license-n","w-qualification-n","w-proof-n"],
+  ["w-achievement-n","w-success-n"],
+  ["w-identify-v","w-verify-v"],
+  ["w-associate-v","w-partner-n","w-colleague-n","w-coworker-n","w-connection-n"]
 ]

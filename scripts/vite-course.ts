@@ -1,6 +1,6 @@
 import type { Plugin } from 'vite'
 import type { Course, LessonDay, TestInfo } from '../src/content/catalog.ts'
-import type { DayContent, ListeningSet, Part1Item, ReadingSet } from '../src/content/types.ts'
+import type { DayContent, ListeningSet, Part1Item, ReadingSet, Word } from '../src/content/types.ts'
 import type { AllContent } from '../src/content/validate.ts'
 import { loadContent } from './content-files.ts'
 
@@ -24,9 +24,10 @@ function countQuestions(sets: (ListeningSet | ReadingSet)[]): Record<number, num
   return counts
 }
 
-export function buildIndex({ days, tests = [], part1 = [], testPlan = [], myWords = [], finalReview = [], confusable = [] }: AllContent): Course {
+export function buildIndex({ days, tests = [], part1 = [], testPlan = [], myWords = [], books = [], finalReview = [], confusable = [] }: AllContent): Course {
   const avoid = new Map<string, Set<string>>()
   for (const group of confusable) for (const id of group) avoid.set(id, new Set([...(avoid.get(id) ?? []), ...group.filter((other) => other !== id)]))
+  const study = (word: Word, day: number | null) => ({ ...word, note: word.note ?? null, day, ...(avoid.has(word.id) && { avoid: [...avoid.get(word.id)!] }) })
   return {
     days: days
       .map((raw) => withPart1(raw, part1))
@@ -36,7 +37,7 @@ export function buildIndex({ days, tests = [], part1 = [], testPlan = [], myWord
         goal,
         grammar: grammar.title,
         counts: { grammar: grammar.questions.length, practice: practice.length, parts: countQuestions([...listening, ...reading]) },
-        words: words.map((word) => ({ ...word, note: word.note ?? null, day, ...(avoid.has(word.id) && { avoid: [...avoid.get(word.id)!] }) })),
+        words: words.map((word) => study(word, day)),
       })),
     tests: tests
       .map((raw) => withPart1(raw, part1))
@@ -48,6 +49,7 @@ export function buildIndex({ days, tests = [], part1 = [], testPlan = [], myWord
         counts: { grammar: 0, practice: practice.length, parts: countQuestions([...listening, ...reading]) },
       })),
     lists: myWords,
+    books: books.map(({ words, ...book }) => ({ ...book, words: words.map((word) => ({ ...study(word, null), book: book.title })) })),
     finalReview,
   }
 }

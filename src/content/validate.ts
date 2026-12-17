@@ -12,6 +12,8 @@ import {
   type TestPartFile,
   type TestPlan,
   type TestPlanPart,
+  type Word,
+  type WordBook,
   type WordGroup,
 } from './types.ts'
 
@@ -22,6 +24,7 @@ export interface AllContent {
   syllabus?: SyllabusDay[]
   testPlan?: TestPlan[]
   myWords?: WordGroup[]
+  books?: WordBook[]
   finalReview?: FinalReviewDay[]
   /** 近義字分組（單字 ID），同組的字不會同時出現在測驗選項 */
   confusable?: string[][]
@@ -206,11 +209,30 @@ export function validateTestPart(file: TestPartFile, plans: TestPlan[]): string[
 export const validateContent = (days: DayContent[]) => validateAll({ days })
 
 /** 檢查全部教材，回傳問題清單；空陣列代表通過。 */
-export function validateAll({ days, tests = [], part1 = [], syllabus = [], testPlan = [], myWords = [], finalReview = [], confusable = [] }: AllContent): string[] {
+export function validateAll({ days, tests = [], part1 = [], syllabus = [], testPlan = [], myWords = [], books = [], finalReview = [], confusable = [] }: AllContent): string[] {
   const check = createChecker()
   const { problems, claim, chinese } = check
-  const words = new Map<string, number>()
+  const words = new Map<string, string>()
   const patterns = new Map<string, string>()
+
+  const checkWord = (w: Word, at: string) => {
+    const here = `${at} ${w.word}`
+    claim(w.id, here)
+    const key = `${w.word.toLowerCase()}|${w.pos}`
+    if (words.has(key)) problems.push(`${here}：和 ${words.get(key)} 的單字重複`)
+    words.set(key, at)
+    if (!POS.test(w.pos)) problems.push(`${here}：詞性格式錯誤「${w.pos}」`)
+    if (!/^\/[^/]+\/$/.test(w.ipa)) problems.push(`${here}：音標格式錯誤`)
+    if (!(w.category in CATEGORIES)) problems.push(`${here}：未知的分類 ${w.category}`)
+    if (![1, 2, 3, 4, 5].includes(w.difficulty)) problems.push(`${here}：難易度應為 1～5`)
+    if (HINT.test(w.zh)) problems.push(`${here}：中文只寫意思，用法提示請移到 note`)
+    if (w.collocations.length === 0) problems.push(`${here}：缺少搭配詞`)
+    for (const text of [w.zh, w.example.zh, w.usage, ...w.collocations.map((c) => c.zh), ...(w.note === undefined ? [] : [w.note])]) chinese(text, here)
+    if (!exampleUsesWord(w.word, w.example.en)) problems.push(`${here}：例句沒有用到這個單字`)
+    const pattern = sentencePattern(w.word, w.example.en)
+    if (patterns.has(pattern)) problems.push(`${here}：例句和「${patterns.get(pattern)}」是同一個套版`)
+    patterns.set(pattern, w.word)
+  }
 
   for (const day of days) {
     const at = `Day ${day.day}`
@@ -248,24 +270,7 @@ export function validateAll({ days, tests = [], part1 = [], syllabus = [], testP
     const meanings = day.words.map((w) => w.zh)
     for (const zh of new Set(meanings)) if (meanings.filter((m) => m === zh).length > 1) problems.push(`${at}：有兩個單字的中文都是「${zh}」`)
 
-    for (const w of day.words) {
-      const here = `${at} ${w.word}`
-      claim(w.id, here)
-      const key = `${w.word.toLowerCase()}|${w.pos}`
-      if (words.has(key)) problems.push(`${here}：和 Day ${words.get(key)} 的單字重複`)
-      words.set(key, day.day)
-      if (!POS.test(w.pos)) problems.push(`${here}：詞性格式錯誤「${w.pos}」`)
-      if (!/^\/[^/]+\/$/.test(w.ipa)) problems.push(`${here}：音標格式錯誤`)
-      if (!(w.category in CATEGORIES)) problems.push(`${here}：未知的分類 ${w.category}`)
-      if (![1, 2, 3, 4, 5].includes(w.difficulty)) problems.push(`${here}：難易度應為 1～5`)
-      if (HINT.test(w.zh)) problems.push(`${here}：中文只寫意思，用法提示請移到 note`)
-      if (w.collocations.length === 0) problems.push(`${here}：缺少搭配詞`)
-      for (const text of [w.zh, w.example.zh, w.usage, ...w.collocations.map((c) => c.zh), ...(w.note === undefined ? [] : [w.note])]) chinese(text, here)
-      if (!exampleUsesWord(w.word, w.example.en)) problems.push(`${here}：例句沒有用到這個單字`)
-      const pattern = sentencePattern(w.word, w.example.en)
-      if (patterns.has(pattern)) problems.push(`${here}：例句和「${patterns.get(pattern)}」是同一個套版`)
-      patterns.set(pattern, w.word)
-    }
+    for (const w of day.words) checkWord(w, at)
 
     if (day.grammar.points.length === 0) problems.push(`${at}：沒有文法教學`)
     for (const p of day.grammar.points) {
@@ -306,8 +311,22 @@ export function validateAll({ days, tests = [], part1 = [], syllabus = [], testP
     for (const section of review.sections) for (const point of section.points) chinese(point, `${at} ${section.heading}`)
   }
 
-  const known = new Set([...days.flatMap((d) => d.words), ...syllabus.flatMap((d) => d.words ?? [])].map((w) => w.id))
+  for (const book of books) {
+    if (PLACEHOLDER.test(JSON.stringify(book))) problems.push(`${book.title}：含有待補內容`)
+    for (const w of book.words) checkWord(w, book.title)
+  }
+
+  const known = new Set([...days.flatMap((d) => d.words), ...books.flatMap((b) => b.words), ...syllabus.flatMap((d) => d.words ?? [])].map((w) => w.id))
   for (const group of myWords) for (const id of group.wordIds) if (!known.has(id)) problems.push(`使用者清單「${group.title}」：找不到單字 ${id}`)
+  for (const book of books) {
+    for (const section of book.sections) {
+      const at = `${book.title}「${section.title}」`
+      for (const id of section.wordIds) if (!known.has(id)) problems.push(`${at}：找不到單字 ${id}`)
+      if (new Set(section.wordIds).size !== section.wordIds.length) problems.push(`${at}：有重複的單字`)
+    }
+    const listed = new Set(book.sections.flatMap((s) => s.wordIds))
+    for (const w of book.words) if (!listed.has(w.id)) problems.push(`${book.title}：${w.word} 沒有排進任何一課`)
+  }
   for (const group of confusable) for (const id of group) if (!known.has(id)) problems.push(`近義字分組：找不到單字 ${id}`)
   return problems
 }

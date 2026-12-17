@@ -38,6 +38,7 @@ export const loadContent = (only: number[] = [], { drafts = true } = {}): Requir
   syllabus: read('syllabus.json'),
   testPlan: readOptional('test-plan.json', []),
   myWords: readOptional('my-words.json', []),
+  books: readOptional('books.json', []),
   days: readFolder(new URL('days/', ROOT), only, drafts ? DRAFTS : undefined),
   tests: readFolder(new URL('tests/', ROOT), only),
   part1: readOptional('part1.json', []),

@@ -1,5 +1,5 @@
 import type { CustomRow } from '@/data/outbox'
-import { CATEGORIES, type Bilingual, type Category, type DayContent, type FinalReviewDay, type TestContent, type WordGroup } from './types'
+import { CATEGORIES, type Bilingual, type Category, type DayContent, type FinalReviewDay, type TestContent, type WordBook, type WordGroup } from './types'
 
 /** 課程單字和自建單字共用的格式；自建單字可能缺少部分欄位 */
 export interface StudyWord {
@@ -15,6 +15,8 @@ export interface StudyWord {
   category: Category | null
   difficulty: number | null
   day: number | null
+  /** 不在 60 天課程、只出現在單字書的字，記錄書名 */
+  book?: string
   /** 意思太接近、不能同時出現在選項裡的單字 ID */
   avoid?: string[]
 }
@@ -50,6 +52,7 @@ export interface Course {
   tests: TestInfo[]
   /** 使用者自己的單字清單 */
   lists: WordGroup[]
+  books: (Omit<WordBook, 'words'> & { words: StudyWord[] })[]
   finalReview: FinalReviewDay[]
 }
 

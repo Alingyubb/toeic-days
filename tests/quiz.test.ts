@@ -14,7 +14,7 @@ let context: QuizContext
 let words: StudyWord[]
 beforeAll(async () => {
   const course = await loadCourse()
-  words = course.days.flatMap((d) => d.words)
+  words = [...course.days, ...course.books].flatMap((source) => source.words)
   context = { days: course.days, tests: course.tests, words, view: emptyView, today: '2026-12-20' }
 })
 const build = async (key: string, view = emptyView) => (await buildQuiz(key, { ...context, view }))!

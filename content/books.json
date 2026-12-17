@@ -1,0 +1,132 @@
+[
+  {
+    "id": "yellow",
+    "title": "黃本",
+    "sections": [
+      {
+        "no": 1,
+        "title": "Day 1　雇用",
+        "wordIds": [
+          "w-resume-n", "w-opening-n", "w-applicant-n", "w-requirement-n", "w-meet-v",
+          "w-qualified-adj", "w-candidate-n", "w-confidence-n", "w-highly-adv", "w-professional-adj",
+          "w-interview-n", "w-hire-v", "w-training-n", "w-reference-n", "w-position-n",
+          "w-achievement-n", "w-impressed-adj", "w-excellent-adj", "w-eligible-adj", "w-identify-v",
+          "w-associate-v", "w-condition-n", "w-employment-n", "w-lack-v", "w-managerial-adj",
+          "w-diligent-adj", "w-familiar-adj", "w-proficiency-n", "w-prospective-adj", "w-appeal-v",
+          "w-specialize-v", "w-apprehensive-adj", "w-consultant-n", "w-entitle-v", "w-degree-n",
+          "w-payroll-n", "w-recruit-v", "w-certification-n", "w-occupation-n", "w-wage-n"
+        ]
+      }
+    ],
+    "words": [
+      {
+        "id": "w-meet-v", "word": "meet", "pos": "v.", "ipa": "/miːt/", "zh": "達到、符合（要求）；見面",
+        "example": { "en": "This old heater does not meet the new safety rules, so we must replace it.", "zh": "這台舊暖氣不符合新的安全規定，所以我們必須換掉它。" },
+        "collocations": [{ "en": "meet a deadline", "zh": "趕上截止期限" }, { "en": "meet the standard", "zh": "達到標準" }, { "en": "meet demand", "zh": "滿足需求" }],
+        "usage": "徵才條件、產品規格和交期", "note": "受詞是要求、標準或期限時，意思是「達到」，不是「見面」。", "category": "jobs", "difficulty": 2
+      },
+      {
+        "id": "w-confidence-n", "word": "confidence", "pos": "n.", "ipa": "/ˈkɑːnfədəns/", "zh": "信心、自信",
+        "example": { "en": "After three practice talks, Amy spoke to the crowd with confidence.", "zh": "練習演講三次後，Amy 很有自信地對大家說話。" },
+        "collocations": [{ "en": "have confidence in", "zh": "對……有信心" }, { "en": "gain confidence", "zh": "建立信心" }, { "en": "customer confidence", "zh": "顧客的信任" }],
+        "usage": "推薦信、員工表現和市場信心", "note": "表示「對……的信心」時，後面接 in。", "category": "jobs", "difficulty": 3
+      },
+      {
+        "id": "w-highly-adv", "word": "highly", "pos": "adv.", "ipa": "/ˈhaɪli/", "zh": "高度地、非常",
+        "example": { "en": "My dentist is highly recommended, so it is hard to get a visit this month.", "zh": "我的牙醫很多人大力推薦，所以這個月很難約到診。" },
+        "collocations": [{ "en": "highly recommended", "zh": "大力推薦的" }, { "en": "highly skilled", "zh": "技術高超的" }, { "en": "highly competitive", "zh": "競爭激烈的" }],
+        "usage": "推薦信、徵才廣告和產品評價", "note": "表示程度，多放在形容詞或過去分詞前面；指位置很高時用 high。", "category": "business", "difficulty": 3
+      },
+      {
+        "id": "w-achievement-n", "word": "achievement", "pos": "n.", "ipa": "/əˈtʃiːvmənt/", "zh": "成就、成績",
+        "example": { "en": "Opening ten shops in one year was a great achievement for such a small team.", "zh": "一年內開十家店，對這麼小的團隊來說是很大的成就。" },
+        "collocations": [{ "en": "a great achievement", "zh": "重大的成就" }, { "en": "an achievement award", "zh": "成就獎" }, { "en": "career achievements", "zh": "職涯成就" }],
+        "usage": "頒獎典禮、履歷和員工介紹", "note": "achievement 指成就，achiever 指有成就的人，選項常一起出現。", "category": "jobs", "difficulty": 3
+      },
+      {
+        "id": "w-impressed-adj", "word": "impressed", "pos": "adj.", "ipa": "/ɪmˈprest/", "zh": "印象深刻的、感到佩服的",
+        "example": { "en": "Our guests were impressed with the clean rooms and the friendly service.", "zh": "客人對乾淨的房間和親切的服務印象深刻。" },
+        "collocations": [{ "en": "be impressed with", "zh": "對……印象深刻" }, { "en": "be impressed by", "zh": "對……感到佩服" }],
+        "usage": "顧客評論、面試後的回覆信", "note": "人覺得佩服用 impressed；讓人佩服的事物用 impressive。", "category": "business", "difficulty": 3
+      },
+      {
+        "id": "w-excellent-adj", "word": "excellent", "pos": "adj.", "ipa": "/ˈeksələnt/", "zh": "優秀的、極好的",
+        "example": { "en": "The soup was excellent, and I would gladly order it again.", "zh": "湯非常好喝，我很樂意再點一次。" },
+        "collocations": [{ "en": "excellent service", "zh": "極佳的服務" }, { "en": "an excellent choice", "zh": "絕佳的選擇" }, { "en": "in excellent condition", "zh": "狀況極佳" }],
+        "usage": "評論、廣告和推薦信", "category": "business", "difficulty": 2
+      },
+      {
+        "id": "w-identify-v", "word": "identify", "pos": "v.", "ipa": "/aɪˈdentəˌfaɪ/", "zh": "辨認、找出",
+        "example": { "en": "Put a red ribbon on your suitcase to identify it quickly at the airport.", "zh": "在行李箱綁上紅色緞帶，到機場就能很快認出來。" },
+        "collocations": [{ "en": "identify a problem", "zh": "找出問題" }, { "en": "identify the cause", "zh": "找出原因" }],
+        "usage": "安全檢查、問題分析和行李領取", "note": "名詞是 identification，常縮寫成 ID，指身分證件。", "category": "office", "difficulty": 3
+      },
+      {
+        "id": "w-associate-v", "word": "associate", "pos": "v. / n.", "ipa": "/əˈsoʊʃiˌeɪt/", "zh": "把……聯想在一起；工作夥伴",
+        "example": { "en": "Many people associate this blue logo with cheap flights.", "zh": "很多人看到這個藍色標誌，就會聯想到便宜的機票。" },
+        "collocations": [{ "en": "be associated with", "zh": "和……有關" }, { "en": "a sales associate", "zh": "門市銷售人員" }, { "en": "a business associate", "zh": "生意夥伴" }],
+        "usage": "品牌介紹、職稱和合作關係", "note": "介系詞固定用 with。當名詞時字尾念 /ət/，不念 /eɪt/。", "category": "business", "difficulty": 4
+      },
+      {
+        "id": "w-lack-v", "word": "lack", "pos": "v. / n.", "ipa": "/læk/", "zh": "缺乏、不足",
+        "example": { "en": "The village is beautiful, but it lacks good bus service.", "zh": "這個村子很美，但是缺乏方便的公車服務。" },
+        "collocations": [{ "en": "lack experience", "zh": "缺乏經驗" }, { "en": "a lack of time", "zh": "時間不足" }, { "en": "due to a lack of", "zh": "因為缺少……" }],
+        "usage": "說明計畫延誤或不錄取的原因", "note": "動詞直接接受詞；名詞要用 a lack of。", "category": "business", "difficulty": 3
+      },
+      {
+        "id": "w-managerial-adj", "word": "managerial", "pos": "adj.", "ipa": "/ˌmænəˈdʒɪriəl/", "zh": "管理的、經理的",
+        "example": { "en": "Tom has led a team for six years and wants a higher managerial role.", "zh": "Tom 帶團隊六年了，想擔任更高階的管理職務。" },
+        "collocations": [{ "en": "managerial experience", "zh": "管理經驗" }, { "en": "managerial skills", "zh": "管理能力" }, { "en": "a managerial position", "zh": "管理職位" }],
+        "usage": "徵才條件、升遷公告", "category": "jobs", "difficulty": 4
+      },
+      {
+        "id": "w-diligent-adj", "word": "diligent", "pos": "adj.", "ipa": "/ˈdɪlədʒənt/", "zh": "勤奮的、認真的",
+        "example": { "en": "Thanks to one diligent nurse, every patient record was checked twice.", "zh": "多虧一位認真的護理師，每份病歷都檢查了兩次。" },
+        "collocations": [{ "en": "a diligent worker", "zh": "勤奮的員工" }, { "en": "diligent research", "zh": "認真的研究" }],
+        "usage": "推薦信、員工表揚", "note": "副詞 diligently 常和 work 一起用。", "category": "jobs", "difficulty": 4
+      },
+      {
+        "id": "w-prospective-adj", "word": "prospective", "pos": "adj.", "ipa": "/prəˈspektɪv/", "zh": "未來可能成為的、潛在的",
+        "example": { "en": "We showed the apartment to two prospective buyers on Sunday.", "zh": "星期天我們帶兩位有意購買的人看了這間公寓。" },
+        "collocations": [{ "en": "a prospective client", "zh": "潛在客戶" }, { "en": "a prospective employer", "zh": "可能錄用自己的公司" }],
+        "usage": "看屋、招生、業務開發", "note": "後面多接人，例如買家、客戶、員工。", "category": "business", "difficulty": 4
+      },
+      {
+        "id": "w-appeal-v", "word": "appeal", "pos": "v. / n.", "ipa": "/əˈpiːl/", "zh": "有吸引力；呼籲、懇求",
+        "example": { "en": "Bright colors and simple rules make the game appeal to young children.", "zh": "鮮豔的顏色和簡單的規則，讓這款遊戲很吸引小朋友。" },
+        "collocations": [{ "en": "appeal to customers", "zh": "吸引顧客" }, { "en": "appeal for help", "zh": "呼籲大家幫忙" }, { "en": "wide appeal", "zh": "廣泛的吸引力" }],
+        "usage": "廣告、行銷企劃和募款公告", "note": "表示「吸引某人」時要加 to；attract 後面不用加。", "category": "business", "difficulty": 4
+      },
+      {
+        "id": "w-specialize-v", "word": "specialize", "pos": "v.", "ipa": "/ˈspeʃəˌlaɪz/", "zh": "專門從事、專攻",
+        "example": { "en": "That little shop specializes in repairing old watches.", "zh": "那家小店專門修理舊手錶。" },
+        "collocations": [{ "en": "specialize in", "zh": "專門從事……" }, { "en": "specialize in tax law", "zh": "專攻稅法" }],
+        "usage": "公司介紹、商家廣告", "note": "介系詞固定用 in。", "category": "business", "difficulty": 4
+      },
+      {
+        "id": "w-apprehensive-adj", "word": "apprehensive", "pos": "adj.", "ipa": "/ˌæprɪˈhensɪv/", "zh": "擔心的、憂慮的",
+        "example": { "en": "Ken had never driven in snow, so he was apprehensive about the trip.", "zh": "Ken 從來沒在雪地開過車，所以對這趟路感到擔心。" },
+        "collocations": [{ "en": "be apprehensive about", "zh": "對……感到擔心" }, { "en": "feel apprehensive", "zh": "覺得不安" }],
+        "usage": "描述對改變或新環境的感受", "note": "指擔心還沒發生的事，後面常接 about。", "category": "daily", "difficulty": 5
+      },
+      {
+        "id": "w-entitle-v", "word": "entitle", "pos": "v.", "ipa": "/ɪnˈtaɪtl/", "zh": "給予權利、使有資格",
+        "example": { "en": "This card entitles you to one free coffee every morning.", "zh": "憑這張卡，你每天早上可以免費喝一杯咖啡。" },
+        "collocations": [{ "en": "be entitled to a refund", "zh": "有權獲得退款" }, { "en": "be entitled to vote", "zh": "有投票的權利" }],
+        "usage": "會員權益、員工福利和退費規定", "note": "常用被動 be entitled to，後面可接名詞或原形動詞。", "category": "jobs", "difficulty": 4
+      },
+      {
+        "id": "w-certification-n", "word": "certification", "pos": "n.", "ipa": "/ˌsɝːtəfəˈkeɪʃən/", "zh": "專業資格認證",
+        "example": { "en": "You need a food safety certification before you can run this kitchen.", "zh": "你要先取得食品安全認證，才能負責這間廚房。" },
+        "collocations": [{ "en": "professional certification", "zh": "專業認證" }, { "en": "a certification program", "zh": "認證課程" }, { "en": "obtain certification", "zh": "取得認證" }],
+        "usage": "徵才條件、進修課程", "note": "certification 著重專業能力的認證；certificate 是證書，例如出生證明。", "category": "jobs", "difficulty": 4
+      },
+      {
+        "id": "w-occupation-n", "word": "occupation", "pos": "n.", "ipa": "/ˌɑːkjəˈpeɪʃən/", "zh": "職業",
+        "example": { "en": "Please write your age and occupation at the top of the form.", "zh": "請在表格最上方填寫年齡和職業。" },
+        "collocations": [{ "en": "state your occupation", "zh": "填寫職業" }, { "en": "a dangerous occupation", "zh": "危險的職業" }],
+        "usage": "申請表、問卷和統計資料", "note": "occupation 指職業；occupant 指住戶或使用空間的人。", "category": "jobs", "difficulty": 4
+      }
+    ]
+  }
+]

@@ -12,6 +12,10 @@ it('60 天教材完整，個人清單和課程單字數量正確', () => {
   expect(course.days.flatMap(d => d.words)).toHaveLength(1437)
   expect(course.lists.flatMap(l => l.wordIds)).toHaveLength(630)
   expect(content.part1).toHaveLength(75)
+  const ids = new Set([...course.days, ...course.books].flatMap(d => d.words).map(w => w.id))
+  const yellow = course.books.find(b => b.id === 'yellow')!
+  expect(yellow.sections[0]!.wordIds).toHaveLength(40)
+  expect(yellow.sections.flatMap(s => s.wordIds).filter(id => !ids.has(id))).toEqual([])
 })
 
 it.each([[42, 50], [49, 50], [54, 100], [58, 100]])('Day %i 的聽力與閱讀題數都正確', (day, count) => {

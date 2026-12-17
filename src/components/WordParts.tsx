@@ -62,7 +62,7 @@ export function WordDetails({ word }: { word: StudyWord }) {
         {[
           word.category && CATEGORIES[word.category],
           word.difficulty && `難易度 ${word.difficulty}／5`,
-          word.day ? `Day ${word.day}` : '我新增的單字',
+          word.day ? `Day ${word.day}` : word.book ?? '我新增的單字',
         ].filter(Boolean).join('　')}
       </p>
     </div>

@@ -70,7 +70,7 @@ export function StudyProvider({ userId, children }: { userId: string; children: 
 
   const study = useMemo<Study | null>(() => {
     if (!state.view || !course) return null
-    const words = [...course.days.flatMap((day) => day.words), ...state.view.custom.map(fromCustom)]
+    const words = [...course.days.flatMap((day) => day.words), ...course.books.flatMap((book) => book.words), ...state.view.custom.map(fromCustom)]
     return { ...course, userId, view: state.view, words, sync: state, record }
   }, [state, course, userId, record])
 

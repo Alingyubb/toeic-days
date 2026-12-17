@@ -110,6 +110,16 @@ export interface WordGroup {
   wordIds: string[]
 }
 
+/** 使用者自己的單字書：只收單字，例句和說明自行編寫 */
+export interface WordBook {
+  id: string
+  title: string
+  /** no 和 id 會出現在網址，發布後不要改 */
+  sections: (WordGroup & { no: number })[]
+  /** 60 天課程沒有的字，不屬於任何一天 */
+  words: Word[]
+}
+
 /** Day 59、60 的考前重點 */
 export interface FinalReviewDay {
   day: number

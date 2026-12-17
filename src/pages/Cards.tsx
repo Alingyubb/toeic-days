@@ -20,7 +20,7 @@ export function Cards() {
 }
 
 function Session({ set, exitTo }: { set: string; exitTo: string }) {
-  const { view, words, days, lists } = useStudy()
+  const { view, words, days, lists, books } = useStudy()
   const navigate = useNavigate()
   // 練習途中熟悉度會改變，所以開始時就固定這一輪的單字
   const [{ title, deck }] = useState<{ title: string; deck: StudyWord[] }>(() => {
@@ -30,6 +30,13 @@ function Session({ set, exitTo }: { set: string; exitTo: string }) {
     if (list) {
       const ids = new Set(list.wordIds)
       return { title: `我的清單　${list.title}`, deck: words.filter((w) => ids.has(w.id)) }
+    }
+    const [, bookId, no] = /^book-([a-z]+)-(\d+)$/.exec(set) ?? []
+    const book = books.find((b) => b.id === bookId)
+    const section = book?.sections.find((s) => s.no === Number(no))
+    if (book && section) {
+      const byId = new Map(words.map((w) => [w.id, w]))
+      return { title: `${book.title}　${section.title}`, deck: section.wordIds.flatMap((id) => byId.get(id) ?? []) }
     }
     if (isSetKey(set)) {
       const pool = selectSet(set, words, view, taipeiDate())
@@ -57,7 +64,7 @@ function Session({ set, exitTo }: { set: string; exitTo: string }) {
 }
 
 function Picker() {
-  const { view, words, days, lists } = useStudy()
+  const { view, words, days, lists, books } = useStudy()
   const known = new Set(words.map((w) => w.id))
   const today = taipeiDate()
   return (
@@ -66,6 +73,25 @@ function Picker() {
         <h1 className="text-3xl font-bold">單字卡</h1>
         <Link className="btn btn-quiet" to="/library">單字庫</Link>
       </header>
+      {books.map((book) => (
+        <section key={book.id} className="grid gap-3" aria-labelledby={`book-${book.id}`}>
+          <h2 id={`book-${book.id}`} className="text-xl font-bold">{book.title}</h2>
+          <ul className="grid gap-3 sm:grid-cols-2">
+            {book.sections.map(({ no, title, wordIds }) => {
+              const learned = wordIds.filter((id) => view.progress.has(id)).length
+              return (
+                <li key={no}>
+                  <Link to={`/cards?set=book-${book.id}-${no}`} className="card grid gap-2 p-5 hover:border-brand">
+                    <span className="text-lg font-bold">{title}</span>
+                    <progress className="study-progress" value={learned} max={wordIds.length} aria-label="已學單字" />
+                    <span className="text-sm text-ink-2">已學 {learned}／{wordIds.length} 個</span>
+                  </Link>
+                </li>
+              )
+            })}
+          </ul>
+        </section>
+      ))}
       <section className="grid gap-3" aria-labelledby="by-day">
         <h2 id="by-day" className="text-xl font-bold">依課程學習</h2>
         <ul className="grid gap-3 sm:grid-cols-2">
