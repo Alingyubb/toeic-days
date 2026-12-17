@@ -7,6 +7,30 @@ export function Medal({ badge, earned = true }: { badge: Badge; earned?: boolean
   return <span aria-hidden className="medal" data-earned={earned}>{badge.mark}</span>
 }
 
+function BadgeList({ title, badges }: { title: string; badges: Badge[] }) {
+  const { view } = useStudy()
+  return (
+    <div className="grid gap-4">
+      <h3 className="flex items-baseline justify-between border-b border-line pb-2 font-bold">
+        {title}
+        <span className="text-sm font-normal text-ink-2">{badges.filter((badge) => view.badges.has(badge.id)).length}／{badges.length}</span>
+      </h3>
+      <ul className="grid grid-cols-3 gap-x-2 gap-y-4 sm:grid-cols-6">
+        {badges.map((badge) => {
+          const at = view.badges.get(badge.id)
+          return (
+            <li key={badge.id} className="grid content-start justify-items-center gap-1 text-center">
+              <Medal badge={badge} earned={!!at} />
+              <span className={`text-sm font-semibold ${at ? '' : 'text-ink-2'}`}>{badge.title}</span>
+              <span className="text-xs text-ink-2">{badge.description}{at && <span className="sr-only">（已獲得）</span>}</span>
+            </li>
+          )
+        })}
+      </ul>
+    </div>
+  )
+}
+
 export function BadgeWall() {
   const { view } = useStudy()
   const earned = BADGES.filter((badge) => view.badges.has(badge.id))
@@ -16,28 +40,18 @@ export function BadgeWall() {
         <h2 id="badges" className="text-xl font-bold">徽章</h2>
         <span className="text-ink-2">{earned.length}／{BADGES.length}</span>
       </div>
-      <ul className="grid grid-cols-3 gap-x-2 gap-y-4 sm:grid-cols-6">
-        {BADGES.map((badge) => {
-          const at = view.badges.get(badge.id)
-          return (
-            <li key={badge.id} className="grid justify-items-center gap-1 text-center">
-              <Medal badge={badge} earned={!!at} />
-              <span className={`text-sm font-semibold ${at ? '' : 'text-ink-2'}`}>{badge.title}</span>
-              <span className="text-xs text-ink-2">{badge.description}{at && <span className="sr-only">（已獲得）</span>}</span>
-            </li>
-          )
-        })}
-      </ul>
+      <BadgeList title="兩人一起" badges={BADGES.filter((badge) => badge.duo)} />
+      <BadgeList title="個人" badges={BADGES.filter((badge) => !badge.duo)} />
     </section>
   )
 }
 
 /** 達成條件時記錄徽章並跳出通知 */
 export function BadgeWatcher() {
-  const { view, record } = useStudy()
+  const { view, record, books } = useStudy()
   const stats = useStatsSnapshot()
   const [queue, setQueue] = useState<Badge[]>([])
-  const missing = earnedBadges(view, stats).filter((id) => !view.badges.has(id)).join()
+  const missing = earnedBadges(view, stats, books).filter((id) => !view.badges.has(id)).join()
 
   useEffect(() => {
     if (!missing) return

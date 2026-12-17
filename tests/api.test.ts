@@ -130,7 +130,7 @@ describe('統計', () => {
     expect((['minutes', 'words', 'days', 'checkins'] as const).map((metric) => goalProgress({ ...goal, metric }, stats.daily))).toEqual([30, 2, 1, 1])
 
     const progress = new Map((await api.progress()).map((p) => [p.word_id, p]))
-    const view = { progress, completedDays: new Set([1]), mistakes: [] } as unknown as Parameters<typeof earnedBadges>[0]
+    const view = { progress, completedDays: new Set([1]), mistakes: [], favorites: new Set(), goals: [] } as unknown as Parameters<typeof earnedBadges>[0]
     expect(earnedBadges(view, stats).sort()).toEqual(['days-1', 'first-mock', 'together-1'])
   })
 
