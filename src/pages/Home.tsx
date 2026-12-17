@@ -26,10 +26,7 @@ export function Home() {
         <Link className="btn btn-quiet" to={signedIn ? '/today' : '/login'}>{signedIn ? '開始學習' : '登入'}</Link>
       </header>
       <section className="grid gap-5">
-        <h1 className="max-w-2xl text-4xl font-bold sm:text-5xl">兩個人，60 天，一起考過 550 分</h1>
-        <p className="max-w-xl text-lg text-ink-2">
-          從最基礎的單字和句型開始，每天 60～90 分鐘。學過的單字會在快忘記的時候回來找你。
-        </p>
+        <h1 className="max-w-2xl text-4xl font-bold sm:text-5xl">多益學習計畫</h1>
         {!signedIn && (import.meta.env.MODE === 'mock'
           ? <Link className="btn btn-primary justify-self-start" to="/login">使用測試帳號</Link>
           : <Link className="btn btn-primary justify-self-start" to="/register">建立帳號</Link>)}
