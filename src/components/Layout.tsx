@@ -23,7 +23,7 @@ export function Layout() {
   useEffect(() => { window.scrollTo({ top: 0 }) }, [location.pathname, location.search])
   const { words, view } = useStudy()
   const due = selectSet('due', words, view, taipeiDate()).length
-  const links: [string, string, number?][] = [['/today', '今日'], ['/plan', '計畫'], ['/cards', '單字'], ['/review', '複習', due], ['/practice', '練習'], ['/together', '我們']]
+  const links: [string, string, number?][] = [['/today', '今日'], ['/plan', '計畫'], ['/cards', '單字'], ['/review', '複習', due], ['/practice', '練習'], ['/together', '進度']]
   return (
     <div className="app-shell">
       {import.meta.env.MODE === 'mock' && <div className="bg-surface-2 px-4 py-1 text-center text-sm text-ink-2">本機測試版 · 進度不會存入正式帳號</div>}

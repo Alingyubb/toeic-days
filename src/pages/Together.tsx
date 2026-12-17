@@ -17,7 +17,7 @@ export function Together() {
   const daily = stats?.daily ?? []
   return (
     <div className="grid gap-5">
-      <h1 className="text-3xl font-bold">我們的進度</h1>
+      <h1 className="text-3xl font-bold">進度</h1>
       <StatsNotice failed={failed} outdated={!!stats?.outdated} cached={stats !== null} />
       {stats && !stats.partner && <p className="card p-5">另一位還沒註冊。對方建立帳號後，這裡會自動顯示兩人的進度。</p>}
       {people.length > 0 && (
