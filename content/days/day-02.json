@@ -1,0 +1,1108 @@
+{
+  "day": 2,
+  "title": "每天都會做的事",
+  "goal": "能用現在簡單式說出每天做的事，並正確使用 do 和 does。",
+  "words": [
+    {
+      "id": "w-need-v",
+      "word": "need",
+      "pos": "v.",
+      "ipa": "/niːd/",
+      "zh": "需要",
+      "example": {
+        "en": "You need an umbrella today because of the rain.",
+        "zh": "今天下雨，你需要一把雨傘。"
+      },
+      "collocations": [
+        {
+          "en": "need help",
+          "zh": "需要幫忙"
+        },
+        {
+          "en": "need more time",
+          "zh": "需要更多時間"
+        }
+      ],
+      "usage": "Part 2 詢問對方需不需要幫忙或物品",
+      "note": "後面接動詞時要加 to，例如 need to go。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-help-v",
+      "word": "help",
+      "pos": "v.",
+      "ipa": "/help/",
+      "zh": "幫助",
+      "example": {
+        "en": "My coworkers help me when I am busy.",
+        "zh": "我忙的時候，同事會幫助我。"
+      },
+      "collocations": [
+        {
+          "en": "help a customer",
+          "zh": "幫助顧客"
+        },
+        {
+          "en": "help with the cleaning",
+          "zh": "幫忙打掃"
+        }
+      ],
+      "usage": "店員招呼顧客、請同事幫忙的對話",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-make-v",
+      "word": "make",
+      "pos": "v.",
+      "ipa": "/meɪk/",
+      "zh": "製作、使得",
+      "example": {
+        "en": "Our cook makes fresh soup every day.",
+        "zh": "我們的廚師每天都會煮新鮮的湯。"
+      },
+      "collocations": [
+        {
+          "en": "make coffee",
+          "zh": "泡咖啡"
+        },
+        {
+          "en": "make a list",
+          "zh": "列清單"
+        },
+        {
+          "en": "make a phone call",
+          "zh": "打一通電話"
+        }
+      ],
+      "usage": "Part 5 常考搭配詞，例如 make a phone call",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-get-v",
+      "word": "get",
+      "pos": "v.",
+      "ipa": "/ɡet/",
+      "zh": "取得、收到",
+      "example": {
+        "en": "Employees get their pay on the first of each month.",
+        "zh": "員工每個月一號領到薪水。"
+      },
+      "collocations": [
+        {
+          "en": "get an email",
+          "zh": "收到電子郵件"
+        },
+        {
+          "en": "get a new job",
+          "zh": "得到新工作"
+        }
+      ],
+      "usage": "詢問有沒有收到信件、文件或包裹",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-give-v",
+      "word": "give",
+      "pos": "v.",
+      "ipa": "/ɡɪv/",
+      "zh": "給予",
+      "example": {
+        "en": "The receptionist gives each visitor a map.",
+        "zh": "接待人員會給每位訪客一張地圖。"
+      },
+      "collocations": [
+        {
+          "en": "give an answer",
+          "zh": "給出答覆"
+        },
+        {
+          "en": "give me a minute",
+          "zh": "給我一點時間"
+        }
+      ],
+      "usage": "請人轉交文件、提供資料的對話",
+      "note": "可以說 give me the key，也可以說 give the key to me。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-take-v",
+      "word": "take",
+      "pos": "v.",
+      "ipa": "/teɪk/",
+      "zh": "拿取；花費（時間）",
+      "example": {
+        "en": "It takes thirty minutes to walk to the office.",
+        "zh": "走路到辦公室要花三十分鐘。"
+      },
+      "collocations": [
+        {
+          "en": "take a break",
+          "zh": "休息一下"
+        },
+        {
+          "en": "take a bus",
+          "zh": "搭公車"
+        },
+        {
+          "en": "take notes",
+          "zh": "做筆記"
+        }
+      ],
+      "usage": "說明車程或工作要花多久時間",
+      "note": "說明花多少時間時，常用 It takes 開頭。",
+      "category": "transport",
+      "difficulty": 1
+    },
+    {
+      "id": "w-use-v",
+      "word": "use",
+      "pos": "v.",
+      "ipa": "/juːz/",
+      "zh": "使用",
+      "example": {
+        "en": "Many people use their phones to pay.",
+        "zh": "很多人用手機付款。"
+      },
+      "collocations": [
+        {
+          "en": "use a computer",
+          "zh": "使用電腦"
+        },
+        {
+          "en": "use the meeting room",
+          "zh": "使用會議室"
+        }
+      ],
+      "usage": "設備使用說明、會議室使用公告",
+      "note": "當動詞時字尾唸 /z/，當名詞時字尾唸 /s/。",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-find-v",
+      "word": "find",
+      "pos": "v.",
+      "ipa": "/faɪnd/",
+      "zh": "找到",
+      "example": {
+        "en": "I can't find my keys anywhere.",
+        "zh": "我到處都找不到我的鑰匙。"
+      },
+      "collocations": [
+        {
+          "en": "find a job",
+          "zh": "找到工作"
+        },
+        {
+          "en": "find a seat",
+          "zh": "找到座位"
+        }
+      ],
+      "usage": "找不到東西或地點，向別人詢問",
+      "note": "find 是「找到」的結果，look for 是「尋找」的過程。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-call-v",
+      "word": "call",
+      "pos": "v.",
+      "ipa": "/kɔːl/",
+      "zh": "打電話",
+      "example": {
+        "en": "Please call me at this number after lunch.",
+        "zh": "請在午餐後打這個號碼給我。"
+      },
+      "collocations": [
+        {
+          "en": "call a client",
+          "zh": "打電話給客戶"
+        },
+        {
+          "en": "call the front desk",
+          "zh": "打電話給櫃檯"
+        }
+      ],
+      "usage": "Part 4 電話留言，請對方回電",
+      "note": "後面直接接人，例如 call me，不加 to。",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-check-v",
+      "word": "check",
+      "pos": "v.",
+      "ipa": "/tʃek/",
+      "zh": "檢查、查看",
+      "example": {
+        "en": "Always check your seat before you leave the train.",
+        "zh": "下火車前，一定要檢查一下你的座位。"
+      },
+      "collocations": [
+        {
+          "en": "check the schedule",
+          "zh": "查看行程表"
+        },
+        {
+          "en": "check your email",
+          "zh": "查看電子郵件"
+        }
+      ],
+      "usage": "回答「我查一下」，例如 Let me check.",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-bring-v",
+      "word": "bring",
+      "pos": "v.",
+      "ipa": "/brɪŋ/",
+      "zh": "帶來",
+      "example": {
+        "en": "Friends often bring flowers or food to our parties.",
+        "zh": "朋友常常帶花或食物來參加我們的派對。"
+      },
+      "collocations": [
+        {
+          "en": "bring your ID card",
+          "zh": "帶識別證來"
+        },
+        {
+          "en": "bring an umbrella",
+          "zh": "帶雨傘來"
+        }
+      ],
+      "usage": "活動通知中提醒要帶的東西",
+      "note": "bring 是帶過來，take 是帶走。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-keep-v",
+      "word": "keep",
+      "pos": "v.",
+      "ipa": "/kiːp/",
+      "zh": "保留、保持",
+      "example": {
+        "en": "Dad keeps all his old letters in a box.",
+        "zh": "爸爸把所有的舊信都保留在一個盒子裡。"
+      },
+      "collocations": [
+        {
+          "en": "keep the receipt",
+          "zh": "保留收據"
+        },
+        {
+          "en": "keep the room clean",
+          "zh": "保持房間乾淨"
+        }
+      ],
+      "usage": "退換貨說明，提醒顧客保留收據",
+      "note": "也可以表示平常把東西放在某處，例如 keep the keys here。",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-show-v",
+      "word": "show",
+      "pos": "v.",
+      "ipa": "/ʃoʊ/",
+      "zh": "出示、展示",
+      "example": {
+        "en": "Passengers show their tickets at the gate.",
+        "zh": "乘客在入口出示車票。"
+      },
+      "collocations": [
+        {
+          "en": "show your ticket",
+          "zh": "出示你的票"
+        },
+        {
+          "en": "show a customer the menu",
+          "zh": "給顧客看菜單"
+        }
+      ],
+      "usage": "車站、機場或大樓入口的告示",
+      "category": "travel",
+      "difficulty": 1
+    },
+    {
+      "id": "w-move-v",
+      "word": "move",
+      "pos": "v.",
+      "ipa": "/muːv/",
+      "zh": "搬動、移動",
+      "example": {
+        "en": "Let's move this table closer to the window.",
+        "zh": "我們把這張桌子搬近窗戶一點吧。"
+      },
+      "collocations": [
+        {
+          "en": "move a desk",
+          "zh": "搬桌子"
+        },
+        {
+          "en": "move to a new office",
+          "zh": "搬到新辦公室"
+        }
+      ],
+      "usage": "Part 1 搬東西的照片、公司搬遷公告",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-share-v",
+      "word": "share",
+      "pos": "v. / n.",
+      "ipa": "/ʃer/",
+      "zh": "分享、共用；股份",
+      "example": {
+        "en": "Two interns share one desk by the door.",
+        "zh": "兩位實習生共用門邊的一張桌子。"
+      },
+      "collocations": [
+        {
+          "en": "share a taxi",
+          "zh": "共乘計程車"
+        },
+        {
+          "en": "share an idea",
+          "zh": "分享想法"
+        },
+        {
+          "en": "company shares",
+          "zh": "公司股份"
+        }
+      ],
+      "usage": "同事共乘計程車、會議中交換想法",
+      "note": "當名詞時，常指公司的股份。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-follow-v",
+      "word": "follow",
+      "pos": "v.",
+      "ipa": "/ˈfɑːloʊ/",
+      "zh": "遵守；跟隨",
+      "example": {
+        "en": "The children follow their teacher into the museum.",
+        "zh": "孩子們跟著老師走進博物館。"
+      },
+      "collocations": [
+        {
+          "en": "follow the rules",
+          "zh": "遵守規則"
+        },
+        {
+          "en": "follow the signs",
+          "zh": "跟著指示牌走"
+        }
+      ],
+      "usage": "員工規定、安全須知",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-continue-v",
+      "word": "continue",
+      "pos": "v.",
+      "ipa": "/kənˈtɪnjuː/",
+      "zh": "繼續",
+      "example": {
+        "en": "The workers take a short break and then continue working.",
+        "zh": "工人們休息一下，然後繼續工作。"
+      },
+      "collocations": [
+        {
+          "en": "continue working",
+          "zh": "繼續工作"
+        },
+        {
+          "en": "continue the meeting",
+          "zh": "繼續開會"
+        }
+      ],
+      "usage": "休息後繼續開會、活動延長的公告",
+      "note": "後面可以接 V-ing，也可以接 to 加原形動詞。",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-shake-hands-phr",
+      "word": "shake hands",
+      "pos": "phr.",
+      "ipa": "/ˌʃeɪk ˈhændz/",
+      "zh": "握手",
+      "example": {
+        "en": "They are shaking hands and saying hello.",
+        "zh": "他們正在握手打招呼。"
+      },
+      "collocations": [
+        {
+          "en": "shake hands with a client",
+          "zh": "和客戶握手"
+        },
+        {
+          "en": "shake hands with each other",
+          "zh": "互相握手"
+        }
+      ],
+      "usage": "Part 1 兩人見面打招呼的照片",
+      "note": "兩個人握手，所以 hands 要用複數。",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-face-v",
+      "word": "face",
+      "pos": "v. / n.",
+      "ipa": "/feɪs/",
+      "zh": "面向；臉",
+      "example": {
+        "en": "The two players face each other across the table.",
+        "zh": "兩位選手隔著桌子面對面。"
+      },
+      "collocations": [
+        {
+          "en": "face each other",
+          "zh": "面對面"
+        },
+        {
+          "en": "face the window",
+          "zh": "面向窗戶"
+        },
+        {
+          "en": "wash your face",
+          "zh": "洗臉"
+        }
+      ],
+      "usage": "Part 1 描述人或椅子的方向",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-mop-v",
+      "word": "mop",
+      "pos": "v. / n.",
+      "ipa": "/mɑːp/",
+      "zh": "拖地；拖把",
+      "example": {
+        "en": "After closing time, the cleaners mop the dirty floor.",
+        "zh": "打烊後，清潔人員會把髒地板拖乾淨。"
+      },
+      "collocations": [
+        {
+          "en": "mop the hallway",
+          "zh": "拖走廊"
+        },
+        {
+          "en": "mop the kitchen floor",
+          "zh": "拖廚房地板"
+        }
+      ],
+      "usage": "Part 1 清潔人員打掃的照片",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-water-v",
+      "word": "water",
+      "pos": "v. / n.",
+      "ipa": "/ˈwɔːtɚ/",
+      "zh": "澆水；水",
+      "example": {
+        "en": "Does anyone water the garden on hot days?",
+        "zh": "天氣熱的時候，有人會幫花園澆水嗎？"
+      },
+      "collocations": [
+        {
+          "en": "water the plants",
+          "zh": "幫植物澆水"
+        },
+        {
+          "en": "a glass of water",
+          "zh": "一杯水"
+        }
+      ],
+      "usage": "Part 1 有人照顧花草的照片",
+      "note": "當動詞時直接接植物，例如 water the flowers。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-plant-v",
+      "word": "plant",
+      "pos": "v. / n.",
+      "ipa": "/plænt/",
+      "zh": "種植；植物、工廠",
+      "example": {
+        "en": "In spring, farmers plant rice in these fields.",
+        "zh": "春天時，農夫會在這些田裡種稻。"
+      },
+      "collocations": [
+        {
+          "en": "plant a tree",
+          "zh": "種樹"
+        },
+        {
+          "en": "office plants",
+          "zh": "辦公室的植物"
+        },
+        {
+          "en": "a car plant",
+          "zh": "汽車工廠"
+        }
+      ],
+      "usage": "Part 1 花草照片，商業文章中常指工廠",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-pack-v",
+      "word": "pack",
+      "pos": "v.",
+      "ipa": "/pæk/",
+      "zh": "打包",
+      "example": {
+        "en": "Before a trip, I pack my clothes in one suitcase.",
+        "zh": "旅行前，我會把衣服打包進一個行李箱。"
+      },
+      "collocations": [
+        {
+          "en": "pack a lunch",
+          "zh": "準備要帶出門的午餐"
+        },
+        {
+          "en": "pack a suitcase",
+          "zh": "收拾行李箱"
+        }
+      ],
+      "usage": "出差前的對話、Part 1 整理箱子的照片",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-gather-v",
+      "word": "gather",
+      "pos": "v.",
+      "ipa": "/ˈɡæðɚ/",
+      "zh": "聚集；收集",
+      "example": {
+        "en": "Every morning, the team gathers in this room to talk.",
+        "zh": "每天早上，團隊會聚在這個房間談話。"
+      },
+      "collocations": [
+        {
+          "en": "gather around the table",
+          "zh": "聚在桌子旁"
+        },
+        {
+          "en": "gather information",
+          "zh": "收集資料"
+        }
+      ],
+      "usage": "Part 1 一群人圍在一起的照片",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-line-up-phr",
+      "word": "line up",
+      "pos": "phr.",
+      "ipa": "/ˌlaɪn ˈʌp/",
+      "zh": "排隊；排成一列",
+      "example": {
+        "en": "People are lining up to buy movie tickets.",
+        "zh": "人們正在排隊買電影票。"
+      },
+      "collocations": [
+        {
+          "en": "line up for the bus",
+          "zh": "排隊等公車"
+        },
+        {
+          "en": "line up at the counter",
+          "zh": "在櫃檯前排隊"
+        }
+      ],
+      "usage": "Part 1 商店或車站前排隊的照片",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-stroll-v",
+      "word": "stroll",
+      "pos": "v. / n.",
+      "ipa": "/stroʊl/",
+      "zh": "散步",
+      "example": {
+        "en": "Couples stroll slowly by the river after dinner.",
+        "zh": "晚餐後，情侶們在河邊慢慢散步。"
+      },
+      "collocations": [
+        {
+          "en": "stroll along the beach",
+          "zh": "沿著海灘散步"
+        },
+        {
+          "en": "go for a stroll",
+          "zh": "去散步"
+        }
+      ],
+      "usage": "Part 1 公園或海邊的照片",
+      "category": "travel",
+      "difficulty": 4
+    },
+    {
+      "id": "w-take-care-of-phr",
+      "word": "take care of",
+      "pos": "phr.",
+      "ipa": "/ˌteɪk ˈker əv/",
+      "zh": "照顧；處理",
+      "example": {
+        "en": "Who takes care of your dog when you travel?",
+        "zh": "你去旅行時，誰照顧你的狗？"
+      },
+      "collocations": [
+        {
+          "en": "take care of children",
+          "zh": "照顧小孩"
+        },
+        {
+          "en": "take care of the problem",
+          "zh": "處理問題"
+        }
+      ],
+      "usage": "同事說「這件事我來處理」時常用",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-look-for-phr",
+      "word": "look for",
+      "pos": "phr.",
+      "ipa": "/ˈlʊk fɔːr/",
+      "zh": "尋找",
+      "example": {
+        "en": "Are you looking for your glasses? They're on your head.",
+        "zh": "你在找眼鏡嗎？它就在你頭上。"
+      },
+      "collocations": [
+        {
+          "en": "look for a job",
+          "zh": "找工作"
+        },
+        {
+          "en": "look for a parking space",
+          "zh": "找停車位"
+        }
+      ],
+      "usage": "商店裡顧客找商品、徵才廣告",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-wake-up-phr",
+      "word": "wake up",
+      "pos": "phr.",
+      "ipa": "/ˌweɪk ˈʌp/",
+      "zh": "醒來、叫醒",
+      "example": {
+        "en": "I wake up at six and then eat breakfast.",
+        "zh": "我六點醒來，然後吃早餐。"
+      },
+      "collocations": [
+        {
+          "en": "wake up early",
+          "zh": "早早醒來"
+        },
+        {
+          "en": "wake up late",
+          "zh": "很晚才醒"
+        }
+      ],
+      "usage": "說明早上的作息、上班遲到的原因",
+      "note": "wake up 是醒來，get up 是起床、下床。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-enjoy-v",
+      "word": "enjoy",
+      "pos": "v.",
+      "ipa": "/ɪnˈdʒɔɪ/",
+      "zh": "喜歡、享受",
+      "example": {
+        "en": "On sunny days, guests enjoy swimming in the hotel pool.",
+        "zh": "天氣好的時候，客人喜歡在飯店的泳池游泳。"
+      },
+      "collocations": [
+        {
+          "en": "enjoy your meal",
+          "zh": "享用餐點"
+        },
+        {
+          "en": "enjoy reading",
+          "zh": "喜歡閱讀"
+        }
+      ],
+      "usage": "餐廳、飯店歡迎客人的話",
+      "note": "後面接動詞時用 V-ing，例如 enjoy reading。",
+      "category": "daily",
+      "difficulty": 1
+    }
+  ],
+  "grammar": {
+    "title": "現在簡單式與 do／does",
+    "points": [
+      {
+        "heading": "看主詞決定動詞要不要加 s",
+        "body": "現在簡單式用來說習慣或固定的事，常和 every day、usually 一起出現。主詞是 I、you、we、they 或複數名詞，動詞用原形；主詞是 he、she、it 或單數名詞，動詞通常加 s。有些字的變化不同，例如 watch 變 watches、study 變 studies、have 變 has。",
+        "examples": [
+          {
+            "en": "I check my email every morning.",
+            "zh": "我每天早上查看電子郵件。"
+          },
+          {
+            "en": "The manager calls clients every day.",
+            "zh": "經理每天打電話給客戶。"
+          },
+          {
+            "en": "Our office has two meeting rooms.",
+            "zh": "我們辦公室有兩間會議室。"
+          }
+        ]
+      },
+      {
+        "heading": "否定句：don't 或 doesn't 加原形動詞",
+        "body": "原形動詞前面加 don't；主詞是 he、she、it 或單數名詞時，改用 doesn't。doesn't 已經表示單數，後面的動詞不再加 s。句子的動詞是 be 動詞時，直接在後面加 not，不用 do 或 does。",
+        "examples": [
+          {
+            "en": "We don't need a taxi.",
+            "zh": "我們不需要計程車。"
+          },
+          {
+            "en": "She doesn't use this computer.",
+            "zh": "她不使用這台電腦。"
+          }
+        ]
+      },
+      {
+        "heading": "疑問句：把 Do 或 Does 放在主詞前面",
+        "body": "主詞是 I、you、we、they 或複數名詞用 Do，是 he、she、it 或單數名詞用 Does，後面的動詞用原形。有 where、when 這類疑問詞時，疑問詞放在最前面，接著才是 do 或 does。不過 Who 當主詞時不用 does，例如 Who waters the plants?",
+        "examples": [
+          {
+            "en": "Do you work on Saturdays?",
+            "zh": "你星期六上班嗎？"
+          },
+          {
+            "en": "Does the store open at nine?",
+            "zh": "這家店九點開門嗎？"
+          },
+          {
+            "en": "Where does he keep the keys?",
+            "zh": "他把鑰匙放在哪裡？"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d02-g1",
+        "stem": "Ms. Tanaka ___ a bus to work every day.",
+        "options": [
+          "take",
+          "takes",
+          "taking",
+          "to take"
+        ],
+        "answer": 1,
+        "explain": "every day 表示習慣，主詞 Ms. Tanaka 是一個人，動詞要加 s，所以用 takes。take 少了 s；taking 前面需要 be 動詞；to take 不能直接當這句的動詞。"
+      },
+      {
+        "id": "d02-g2",
+        "stem": "Tony ___ work on Fridays. He stays home.",
+        "options": [
+          "isn't",
+          "don't",
+          "doesn't",
+          "not"
+        ],
+        "answer": 2,
+        "explain": "後句說他待在家，所以前句是否定。Tony 是一個人，後面又有原形動詞 work，要用 doesn't。isn't 後面不能接原形動詞；don't 搭配 I、you、we、they 和複數；只寫 not 少了 does。"
+      },
+      {
+        "id": "d02-g3",
+        "stem": "___ your coworkers bring lunch to the office?",
+        "options": [
+          "Do",
+          "Does",
+          "Are",
+          "Is"
+        ],
+        "answer": 0,
+        "explain": "coworkers 是複數，句中又有原形動詞 bring，所以用 Do 開頭。Does 搭配單數主詞；Are 和 Is 是 be 動詞，後面不能接原形動詞 bring，而且 Is 只搭配單數。"
+      },
+      {
+        "id": "d02-g4",
+        "stem": "Does the new intern ___ any help?",
+        "options": [
+          "needs",
+          "to need",
+          "needing",
+          "need"
+        ],
+        "answer": 3,
+        "explain": "句首已經有 Does，後面的動詞要用原形 need。needs 多加了 s，因為單數已經由 Does 表示；to need 和 needing 都不是原形動詞，不能和 Does 搭配。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d02-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Do you need some help?"
+        }
+      ],
+      "scriptZh": "你需要幫忙嗎？（A）她每天幫助顧客。（B）需要，這個箱子很重。（C）在服務台。",
+      "questions": [
+        {
+          "id": "d02-l1-q1",
+          "options": [
+            "She helps customers every day.",
+            "Yes, this box is heavy.",
+            "At the help desk."
+          ],
+          "answer": 1,
+          "explain": "Do you 問對方需不需要幫忙，B 用 Yes 回答，並說明箱子很重。A 說的是另一個人 She，只是用 helps 來混淆；C 回答的是地點，並重複了 help。"
+        }
+      ]
+    },
+    {
+      "id": "d02-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "When does Thomas call the clients?"
+        }
+      ],
+      "scriptZh": "Thomas 什麼時候打電話給客戶？（A）每個星期一早上。（B）從他的辦公室。（C）是的，他會。",
+      "questions": [
+        {
+          "id": "d02-l2-q1",
+          "options": [
+            "Every Monday morning.",
+            "From his office.",
+            "Yes, he does."
+          ],
+          "answer": 0,
+          "explain": "When 問時間，所以回答每個星期一早上。B 回答的是地點；When 問句不能用 C 的 Yes 回答。"
+        }
+      ]
+    },
+    {
+      "id": "d02-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Where do you keep the cups?"
+        }
+      ],
+      "scriptZh": "你們把杯子放在哪裡？（A）大約十個杯子。（B）午餐後。（C）在廚房裡。",
+      "questions": [
+        {
+          "id": "d02-l3-q1",
+          "options": [
+            "About ten cups.",
+            "After lunch.",
+            "In the kitchen."
+          ],
+          "answer": 2,
+          "explain": "Where 問地點，所以回答在廚房裡。A 回答的是數量，並重複 cups 來混淆；B 回答的是時間。"
+        }
+      ]
+    },
+    {
+      "id": "d02-l4",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Who waters the plants in the office?"
+        }
+      ],
+      "scriptZh": "誰負責幫辦公室的植物澆水？（A）一星期兩次。（B）Chloe 會照顧它們。（C）請給我一些冷水。",
+      "questions": [
+        {
+          "id": "d02-l4-q1",
+          "options": [
+            "Twice a week.",
+            "Chloe takes care of them.",
+            "Some cold water, please."
+          ],
+          "answer": 1,
+          "explain": "Who 問的是人，B 說 Chloe 會照顧那些植物。A 回答的是多久一次；C 的 water 是名詞「水」，是在點飲料，沒有回答是誰。"
+        }
+      ]
+    },
+    {
+      "id": "d02-l5",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Does this bus go to the airport?"
+        }
+      ],
+      "scriptZh": "這班公車有到機場嗎？（A）沒有，請搭紅色的那班。（B）機場很大。（C）他們打包行李。",
+      "questions": [
+        {
+          "id": "d02-l5-q1",
+          "options": [
+            "No, take the red one.",
+            "The airport is very big.",
+            "They pack their bags."
+          ],
+          "answer": 0,
+          "explain": "Does 開頭的問句可以用 Yes 或 No 回答，A 說這班不到，並建議搭紅色的公車。B 只是重複 airport，沒有說公車到不到；C 的 They 在問句中沒有對應的人，內容是打包行李。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d02-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "email",
+          "text": "To: Linda Walsh\nFrom: Marco Bianchi\nSubject: My new job\n\nHi Linda,\n\nI have a new job at Riverside Fitness. It is a big gym. I wake up at six. Then I take the bus to work. In the morning, I help members and answer the phone. After lunch, I check the machines. I don't clean the rooms. Another team does that.\n\nI am busy, but I enjoy the work. Do you want to visit the gym on Saturday? Please bring your sports shoes!\n\nMarco"
+        }
+      ],
+      "documentZh": "收件人：Linda Walsh。寄件人：Marco Bianchi。主旨：我的新工作。嗨，Linda：我在 Riverside Fitness 有了新工作，那是一間很大的健身房。我六點醒來，然後搭公車上班。早上我會幫助會員，也會接電話。午餐後，我會檢查機器。我不打掃房間，那是另一個團隊做的。我很忙，但我喜歡這份工作。你星期六想來健身房看看嗎？請帶你的運動鞋來！Marco。",
+      "questions": [
+        {
+          "id": "d02-r1-q1",
+          "stem": "Why does Marco write to Linda?",
+          "options": [
+            "To ask her for a job",
+            "To tell her about his job",
+            "To sell her some sports shoes",
+            "To thank her for her help"
+          ],
+          "answer": 1,
+          "explain": "主旨是 My new job，內容介紹他每天的工作，所以他寫信是要和 Linda 說自己的新工作。Marco 已經有工作，不是向她求職；他請 Linda 帶運動鞋來，不是要賣鞋給她；信中也沒有感謝她的幫忙。"
+        },
+        {
+          "id": "d02-r1-q2",
+          "stem": "What does Marco do after lunch?",
+          "options": [
+            "He answers the phone.",
+            "He cleans the rooms.",
+            "He takes the bus to work.",
+            "He checks the machines."
+          ],
+          "answer": 3,
+          "explain": "文中寫 After lunch, I check the machines，所以選檢查機器。接電話是早上的工作；打掃房間由另一個團隊負責；搭公車是早上上班前的事。"
+        },
+        {
+          "id": "d02-r1-q3",
+          "stem": "What does Marco ask Linda to bring?",
+          "options": [
+            "Her shoes",
+            "Her lunch",
+            "Her phone",
+            "Her ID card"
+          ],
+          "answer": 0,
+          "explain": "文中寫 Please bring your sports shoes，所以選鞋子。lunch 只用來說明時間，phone 是 Marco 工作時接的電話，都不是要帶的東西；識別證沒有提到。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d02-p1",
+      "stem": "Mr. Weber ___ coffee for his team every morning.",
+      "options": [
+        "make",
+        "making",
+        "makes",
+        "to make"
+      ],
+      "answer": 2,
+      "explain": "every morning 表示習慣，主詞 Mr. Weber 是一個人，動詞要加 s，所以用 makes。make 少了 s；making 前面需要 be 動詞；to make 不能直接當這句的動詞。"
+    },
+    {
+      "id": "d02-p2",
+      "stem": "We ___ have meetings on Fridays.",
+      "options": [
+        "don't",
+        "doesn't",
+        "aren't",
+        "isn't"
+      ],
+      "answer": 0,
+      "explain": "主詞是 We，後面有原形動詞 have，否定要用 don't。doesn't 搭配 he、she、it 和單數名詞；aren't 和 isn't 是 be 動詞，後面不能接原形動詞 have。"
+    },
+    {
+      "id": "d02-p3",
+      "stem": "Please ___ your ID card at the front desk.",
+      "options": [
+        "enjoy",
+        "show",
+        "stroll",
+        "continue"
+      ],
+      "answer": 1,
+      "explain": "在櫃檯要出示識別證，所以選 show。enjoy 是享受，continue 是繼續，都不能和識別證搭配；stroll 是散步，後面也不能直接接東西。"
+    },
+    {
+      "id": "d02-p4",
+      "stem": "I can't find my bag. Please help me ___ it.",
+      "options": [
+        "wake up",
+        "shake hands",
+        "line up",
+        "look for"
+      ],
+      "answer": 3,
+      "explain": "前句說找不到包包，所以請人幫忙尋找，用 look for。wake up 是叫醒，包包不會睡覺；shake hands 是握手，後面不能直接接 it；line up 是排隊或排成一列，只有一個包包，沒有辦法排列。另外，wake up 和 line up 遇到 it 時，it 要放在中間，例如 wake it up。"
+    },
+    {
+      "id": "d02-p5",
+      "stem": "It ___ ten minutes to walk to the bank.",
+      "options": [
+        "gets",
+        "takes",
+        "gives",
+        "uses"
+      ],
+      "answer": 1,
+      "explain": "說明做一件事要花多少時間，用 It takes 加時間。gets 是得到，gives 是給予，都不能表示花時間；uses 是使用，英文不會用它來說一段路要走多久。"
+    },
+    {
+      "id": "d02-p6",
+      "stem": "How often ___ Ms. Dubois water the plants?",
+      "options": [
+        "is",
+        "do",
+        "does",
+        "are"
+      ],
+      "answer": 2,
+      "explain": "Ms. Dubois 是一個人，這裡的 water 是原形動詞「澆水」，所以疑問句用 does。do 搭配 I、you、we、they 和複數；is 和 are 是 be 動詞，後面不能接原形動詞 water。"
+    }
+  ]
+}

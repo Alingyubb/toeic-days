@@ -1,0 +1,1066 @@
+{
+  "day": 43,
+  "title": "變更與取消",
+  "goal": "能看懂變更、延期和取消的通知，並用 however 和 therefore 連接前後兩句話。",
+  "words": [
+    {
+      "id": "w-change-n",
+      "word": "change",
+      "pos": "n.",
+      "ipa": "/tʃeɪndʒ/",
+      "zh": "變更、改變",
+      "example": {
+        "en": "There was a last-minute change, so we met in Room 5.",
+        "zh": "臨時有變更，所以我們改在 5 號會議室見面。"
+      },
+      "collocations": [
+        { "en": "make a change", "zh": "做出變更" },
+        { "en": "a schedule change", "zh": "時程變更" },
+        { "en": "a change of address", "zh": "地址變更" }
+      ],
+      "usage": "email 主旨和公告標題，通知時間或地點有變",
+      "note": "change 當名詞也可以指「零錢」，這時不可數，不加 s。",
+      "category": "meeting",
+      "difficulty": 1
+    },
+    {
+      "id": "w-adjust-v",
+      "word": "adjust",
+      "pos": "v.",
+      "ipa": "/əˈdʒʌst/",
+      "zh": "調整",
+      "example": {
+        "en": "Adjust the chair if it is too low for you.",
+        "zh": "椅子如果對你來說太低，就調整一下。"
+      },
+      "collocations": [
+        { "en": "adjust the chair", "zh": "調整椅子" },
+        { "en": "adjust the temperature", "zh": "調整溫度" },
+        { "en": "adjust to a new job", "zh": "適應新工作" }
+      ],
+      "usage": "Part 1 照片中有人在調整椅子、螢幕或設備",
+      "note": "adjust to 的意思是「適應」，to 後面接名詞或 V-ing。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-modify-v",
+      "word": "modify",
+      "pos": "v.",
+      "ipa": "/ˈmɑːdɪfaɪ/",
+      "zh": "修改、更改",
+      "example": {
+        "en": "You can modify your order online before we ship it.",
+        "zh": "在我們出貨之前，你可以上網修改訂單。"
+      },
+      "collocations": [
+        { "en": "modify a design", "zh": "修改設計" },
+        { "en": "modify an order", "zh": "修改訂單" }
+      ],
+      "usage": "網站說明中教顧客怎麼修改訂單或預約",
+      "note": "過去式把 y 改成 i，寫成 modified。",
+      "category": "shopping",
+      "difficulty": 4
+    },
+    {
+      "id": "w-revise-v",
+      "word": "revise",
+      "pos": "v.",
+      "ipa": "/rɪˈvaɪz/",
+      "zh": "修訂、修正",
+      "example": {
+        "en": "Please revise the report and fix the wrong numbers.",
+        "zh": "請修訂這份報告，把錯誤的數字改正。"
+      },
+      "collocations": [
+        { "en": "revise a report", "zh": "修訂報告" },
+        { "en": "a revised schedule", "zh": "修訂後的時間表" },
+        { "en": "revise a contract", "zh": "修訂合約" }
+      ],
+      "usage": "主管請人改文件，或附上修改後的時間表",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-remove-v",
+      "word": "remove",
+      "pos": "v.",
+      "ipa": "/rɪˈmuːv/",
+      "zh": "移除、拿掉",
+      "example": {
+        "en": "A worker removed the old sign from the door.",
+        "zh": "一位工人把門上的舊牌子拿了下來。"
+      },
+      "collocations": [
+        { "en": "remove a name from the list", "zh": "把名字從名單上刪除" },
+        { "en": "remove a jacket", "zh": "脫下外套" }
+      ],
+      "usage": "Part 1 照片描述有人拿下物品或脫下衣物",
+      "note": "常和 from 一起用：remove A from B，把 A 從 B 拿掉。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-reduce-v",
+      "word": "reduce",
+      "pos": "v.",
+      "ipa": "/rɪˈduːs/",
+      "zh": "降低、減少",
+      "example": {
+        "en": "To reduce waste, the cafe stopped using paper cups.",
+        "zh": "為了減少浪費，這家咖啡店不再使用紙杯。"
+      },
+      "collocations": [
+        { "en": "reduce waste", "zh": "減少浪費" },
+        { "en": "reduce costs", "zh": "降低成本" },
+        { "en": "reduce speed", "zh": "減速" }
+      ],
+      "usage": "公司會議中討論怎麼降低成本、減少用紙",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-increase-v",
+      "word": "increase",
+      "pos": "v. / n.",
+      "ipa": "/ɪnˈkriːs/",
+      "zh": "增加、提高；增加量",
+      "example": {
+        "en": "The new ad helped us increase sales by 20 percent.",
+        "zh": "新廣告幫我們把銷售額提高了百分之二十。"
+      },
+      "collocations": [
+        { "en": "increase sales", "zh": "增加銷售" },
+        { "en": "increase by 10 percent", "zh": "增加百分之十" },
+        { "en": "a price increase", "zh": "漲價" }
+      ],
+      "usage": "業績報告、漲價通知中說明數字上升",
+      "note": "當動詞時重音在後面 /ɪnˈkriːs/，當名詞時重音在前面 /ˈɪnkriːs/。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-extend-v",
+      "word": "extend",
+      "pos": "v.",
+      "ipa": "/ɪkˈstend/",
+      "zh": "延長",
+      "example": {
+        "en": "Because of high demand, they extended the sale by a week.",
+        "zh": "因為需求很高，他們把特賣延長了一週。"
+      },
+      "collocations": [
+        { "en": "extend a deadline", "zh": "延長期限" },
+        { "en": "extend business hours", "zh": "延長營業時間" },
+        { "en": "extend a contract", "zh": "延長合約" }
+      ],
+      "usage": "公告報名截止日延後、商店延長營業時間",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-shorten-v",
+      "word": "shorten",
+      "pos": "v.",
+      "ipa": "/ˈʃɔːrtn/",
+      "zh": "縮短",
+      "example": {
+        "en": "Can you shorten this speech from ten minutes to five?",
+        "zh": "你可以把這段演講從十分鐘縮短到五分鐘嗎？"
+      },
+      "collocations": [
+        { "en": "shorten a meeting", "zh": "縮短會議" },
+        { "en": "shorten the waiting time", "zh": "縮短等候時間" }
+      ],
+      "usage": "同事討論報告太長、顧客等太久時的解決辦法",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-interrupt-v",
+      "word": "interrupt",
+      "pos": "v.",
+      "ipa": "/ˌɪntəˈrʌpt/",
+      "zh": "打斷、中斷",
+      "example": {
+        "en": "Sorry to interrupt your meeting, but a client is here.",
+        "zh": "抱歉打斷你們開會，不過有位客戶來了。"
+      },
+      "collocations": [
+        { "en": "interrupt a meeting", "zh": "打斷會議" },
+        { "en": "interrupt a speaker", "zh": "打斷講者說話" }
+      ],
+      "usage": "Part 3 有人走進來說 Sorry to interrupt",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-suspend-v",
+      "word": "suspend",
+      "pos": "v.",
+      "ipa": "/səˈspend/",
+      "zh": "暫停",
+      "example": {
+        "en": "Train service was suspended for two hours because of snow.",
+        "zh": "因為下雪，火車停駛了兩個小時。"
+      },
+      "collocations": [
+        { "en": "suspend service", "zh": "暫停服務" },
+        { "en": "suspend production", "zh": "暫停生產" },
+        { "en": "suspend an account", "zh": "停用帳戶" }
+      ],
+      "usage": "交通廣播、車站公告說明列車停駛",
+      "note": "多益常用被動式 be suspended，表示服務被暫停。",
+      "category": "transport",
+      "difficulty": 4
+    },
+    {
+      "id": "w-restart-v",
+      "word": "restart",
+      "pos": "v.",
+      "ipa": "/ˌriːˈstɑːrt/",
+      "zh": "重新啟動、重新開始",
+      "example": {
+        "en": "Turn off the computer, wait a minute, and restart it.",
+        "zh": "把電腦關掉，等一分鐘，再重新啟動。"
+      },
+      "collocations": [
+        { "en": "restart a computer", "zh": "重新啟動電腦" },
+        { "en": "restart production", "zh": "重新開始生產" }
+      ],
+      "usage": "技術人員在電話中教人處理電腦問題",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-withdraw-v",
+      "word": "withdraw",
+      "pos": "v.",
+      "ipa": "/wɪðˈdrɔː/",
+      "zh": "提款；撤回",
+      "example": {
+        "en": "I need to withdraw money from the bank before lunch.",
+        "zh": "我午餐前要去銀行提款。"
+      },
+      "collocations": [
+        { "en": "withdraw money", "zh": "提款" },
+        { "en": "withdraw an application", "zh": "撤回申請" }
+      ],
+      "usage": "銀行對話中談提款，或求職者撤回申請",
+      "note": "不規則動詞：過去式 withdrew，過去分詞 withdrawn。",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-reopen-v",
+      "word": "reopen",
+      "pos": "v.",
+      "ipa": "/ˌriːˈoʊpən/",
+      "zh": "重新開放、重新開幕",
+      "example": {
+        "en": "The pool will reopen in May after the repairs.",
+        "zh": "泳池維修之後，會在五月重新開放。"
+      },
+      "collocations": [
+        { "en": "reopen a store", "zh": "讓商店重新開幕" },
+        { "en": "reopen to the public", "zh": "重新對外開放" }
+      ],
+      "usage": "整修公告中說明店家或設施哪天再開",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-relocate-v",
+      "word": "relocate",
+      "pos": "v.",
+      "ipa": "/ˌriːˈloʊkeɪt/",
+      "zh": "搬遷",
+      "example": {
+        "en": "Our office will relocate to a larger building downtown.",
+        "zh": "我們的辦公室會搬到市中心一棟更大的大樓。"
+      },
+      "collocations": [
+        { "en": "relocate to a new building", "zh": "搬到新大樓" },
+        { "en": "relocate the head office", "zh": "搬遷總公司" }
+      ],
+      "usage": "新聞或公司公告說明總部搬家、員工調到外地",
+      "note": "說明搬到哪裡時，用 relocate to 加上新地點。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-revision-n",
+      "word": "revision",
+      "pos": "n.",
+      "ipa": "/rɪˈvɪʒn/",
+      "zh": "修訂、修改之處",
+      "example": {
+        "en": "The contract needs one more revision before we sign it.",
+        "zh": "這份合約在我們簽名之前，還需要再修訂一次。"
+      },
+      "collocations": [
+        { "en": "make revisions", "zh": "進行修改" },
+        { "en": "a revision to the plan", "zh": "對計畫的修改" }
+      ],
+      "usage": "Part 5 考詞性時，常和動詞 revise 放在一起",
+      "note": "字尾 -sion 通常是名詞，動詞是 revise。",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-rearrange-v",
+      "word": "rearrange",
+      "pos": "v.",
+      "ipa": "/ˌriːəˈreɪndʒ/",
+      "zh": "重新安排、重新排列",
+      "example": {
+        "en": "Let's rearrange the desks so everyone can see the screen.",
+        "zh": "我們把桌子重新排一下，讓每個人都看得到螢幕。"
+      },
+      "collocations": [
+        { "en": "rearrange the furniture", "zh": "重新擺放家具" },
+        { "en": "rearrange a schedule", "zh": "重新安排行程" }
+      ],
+      "usage": "活動前布置場地，或調整行程的對話",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-substitute-v",
+      "word": "substitute",
+      "pos": "v.",
+      "ipa": "/ˈsʌbstɪtuːt/",
+      "zh": "替換、代替",
+      "example": {
+        "en": "If you have no butter, you can substitute oil.",
+        "zh": "如果沒有奶油，可以用油代替。"
+      },
+      "collocations": [
+        { "en": "substitute oil for butter", "zh": "用油代替奶油" },
+        { "en": "substitute for a coworker", "zh": "代替同事上班" }
+      ],
+      "usage": "餐廳換配菜、食譜換材料的說明",
+      "note": "substitute A for B 是「用 A 代替 B」，真正用到的是 A。",
+      "category": "dining",
+      "difficulty": 4
+    },
+    {
+      "id": "w-temporary-adj",
+      "word": "temporary",
+      "pos": "adj.",
+      "ipa": "/ˈtempəreri/",
+      "zh": "暫時的、臨時的",
+      "example": {
+        "en": "We used a temporary office for two weeks during the move.",
+        "zh": "搬家期間，我們用了兩個星期的臨時辦公室。"
+      },
+      "collocations": [
+        { "en": "temporary staff", "zh": "臨時員工" },
+        { "en": "a temporary closure", "zh": "暫時關閉" }
+      ],
+      "usage": "施工公告、短期職缺的徵才廣告",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-permanent-adj",
+      "word": "permanent",
+      "pos": "adj.",
+      "ipa": "/ˈpɝːmənənt/",
+      "zh": "永久的、固定的",
+      "example": {
+        "en": "She left her short-term job for a permanent position.",
+        "zh": "她辭掉短期工作，換了一份固定的正職。"
+      },
+      "collocations": [
+        { "en": "a permanent position", "zh": "正職" },
+        { "en": "a permanent address", "zh": "永久地址" }
+      ],
+      "usage": "徵才廣告說明是正職，和 temporary 相對",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-storm-n",
+      "word": "storm",
+      "pos": "n.",
+      "ipa": "/stɔːrm/",
+      "zh": "暴風雨",
+      "example": {
+        "en": "A heavy storm broke many windows last night.",
+        "zh": "昨晚的強烈暴風雨打破了許多窗戶。"
+      },
+      "collocations": [
+        { "en": "a heavy storm", "zh": "強烈暴風雨" },
+        { "en": "storm damage", "zh": "暴風雨造成的損害" },
+        { "en": "a storm warning", "zh": "暴風雨警報" }
+      ],
+      "usage": "天氣報導、說明班機延誤或活動取消的原因",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-remain-v",
+      "word": "remain",
+      "pos": "v.",
+      "ipa": "/rɪˈmeɪn/",
+      "zh": "保持；剩下",
+      "example": {
+        "en": "Will the bank remain open during the holiday?",
+        "zh": "假日期間銀行會照常營業嗎？"
+      },
+      "collocations": [
+        { "en": "remain open", "zh": "持續營業" },
+        { "en": "remain seated", "zh": "留在座位上" },
+        { "en": "remain the same", "zh": "維持不變" }
+      ],
+      "usage": "施工或假日公告中說明店家照常營業",
+      "note": "表示「保持…的狀態」時，後面接形容詞，不接副詞。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-weather-n",
+      "word": "weather",
+      "pos": "n.",
+      "ipa": "/ˈweðɚ/",
+      "zh": "天氣",
+      "example": {
+        "en": "The weather was so hot that we stayed indoors.",
+        "zh": "天氣太熱了，所以我們待在室內。"
+      },
+      "collocations": [
+        { "en": "bad weather", "zh": "惡劣的天氣" },
+        { "en": "the weather forecast", "zh": "天氣預報" }
+      ],
+      "usage": "Part 4 廣播節目的天氣報導",
+      "note": "不可數名詞，前面不加 a，字尾不加 s。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-unexpected-adj",
+      "word": "unexpected",
+      "pos": "adj.",
+      "ipa": "/ˌʌnɪkˈspektɪd/",
+      "zh": "意外的、沒想到的",
+      "example": {
+        "en": "Nobody knew she was coming; it was an unexpected visit.",
+        "zh": "沒有人知道她要來，那是一次意外的拜訪。"
+      },
+      "collocations": [
+        { "en": "an unexpected delay", "zh": "意外的延誤" },
+        { "en": "unexpected costs", "zh": "意料之外的費用" }
+      ],
+      "usage": "道歉信中解釋延誤或變更的原因",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-unfortunately-adv",
+      "word": "unfortunately",
+      "pos": "adv.",
+      "ipa": "/ʌnˈfɔːrtʃənətli/",
+      "zh": "可惜、遺憾地",
+      "example": {
+        "en": "Unfortunately, all the tickets were sold out when we arrived.",
+        "zh": "可惜我們到的時候，票已經全部賣完了。"
+      },
+      "collocations": [
+        { "en": "Unfortunately, we cannot help.", "zh": "很遺憾，我們無法幫忙。" },
+        { "en": "unfortunately for us", "zh": "對我們來說很不幸" }
+      ],
+      "usage": "聽到或讀到這個字，後面通常是壞消息，也常是考點",
+      "note": "常放在句首，後面加逗號。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-call-off-phr",
+      "word": "call off",
+      "pos": "phr.",
+      "ipa": "/ˌkɔːl ˈɔːf/",
+      "zh": "取消（活動）",
+      "example": {
+        "en": "It rained all day, so they called off the game.",
+        "zh": "雨下了一整天，所以他們取消了比賽。"
+      },
+      "collocations": [
+        { "en": "call off a meeting", "zh": "取消會議" },
+        { "en": "call off a trip", "zh": "取消旅行" }
+      ],
+      "usage": "聽力對話說 call off，選項常改寫成 cancel",
+      "note": "受詞是代名詞時放中間：call it off。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-put-off-phr",
+      "word": "put off",
+      "pos": "phr.",
+      "ipa": "/ˌpʊt ˈɔːf/",
+      "zh": "延後、拖延",
+      "example": {
+        "en": "She put off the meeting because her client was sick.",
+        "zh": "因為客戶生病了，她把會議延後。"
+      },
+      "collocations": [
+        { "en": "put off a trip until May", "zh": "把旅行延到五月" },
+        { "en": "put off making a decision", "zh": "遲遲不做決定" }
+      ],
+      "usage": "聽力對話說 put off，選項常改寫成 postpone",
+      "note": "後面接動作時用 V-ing。put off 是延後，call off 是取消，不要混淆。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-original-adj",
+      "word": "original",
+      "pos": "adj.",
+      "ipa": "/əˈrɪdʒənl/",
+      "zh": "原本的、最初的",
+      "example": {
+        "en": "The original price was $50, but now it is $30.",
+        "zh": "原本的價格是 50 美元，現在是 30 美元。"
+      },
+      "collocations": [
+        { "en": "the original plan", "zh": "原本的計畫" },
+        { "en": "the original receipt", "zh": "收據正本" }
+      ],
+      "usage": "改期通知中比較原本和新的日期，退貨規定要求收據正本",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-final-adj",
+      "word": "final",
+      "pos": "adj.",
+      "ipa": "/ˈfaɪnl/",
+      "zh": "最後的、最終的",
+      "example": {
+        "en": "After the final exam, the course is over.",
+        "zh": "考完期末考，這門課就結束了。"
+      },
+      "collocations": [
+        { "en": "a final decision", "zh": "最終決定" },
+        { "en": "the final version", "zh": "最終版本" }
+      ],
+      "usage": "文件定稿、活動最後一天的說明",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-in-case-of-phr",
+      "word": "in case of",
+      "pos": "phr.",
+      "ipa": "/ɪn ˈkeɪs əv/",
+      "zh": "萬一發生",
+      "example": {
+        "en": "In case of fire, use the stairs, not the elevator.",
+        "zh": "萬一發生火災，請走樓梯，不要搭電梯。"
+      },
+      "collocations": [
+        { "en": "in case of emergency", "zh": "如遇緊急情況" },
+        { "en": "in case of rain", "zh": "如遇下雨" }
+      ],
+      "usage": "大樓逃生告示、戶外活動的雨天備案",
+      "note": "in case of 接名詞；如果後面是句子，用 in case，不加 of。",
+      "category": "daily",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "連接副詞 however／therefore",
+    "points": [
+      {
+        "heading": "先看前後兩句的關係",
+        "body": "後一句和前一句相反，或和預期不同，用 however（然而、不過）。後一句是前一句造成的結果，用 therefore（因此）。選答案之前，先把兩句的意思都讀完。",
+        "examples": [
+          {
+            "en": "The hotel is old. However, the rooms are very clean.",
+            "zh": "這家飯店很舊。不過，房間非常乾淨。"
+          },
+          {
+            "en": "The hotel is full. Therefore, we have to stay somewhere else.",
+            "zh": "這家飯店客滿了。因此，我們得住別的地方。"
+          }
+        ]
+      },
+      {
+        "heading": "看標點：前面句號或分號，後面逗號",
+        "body": "however 和 therefore 是副詞，不能像 but、so 那樣，只用逗號就把兩個句子連起來。所以前面通常用句號或分號（;），後面加逗號。but 和 so 是連接詞，前面用逗號就可以，後面通常不加逗號。",
+        "examples": [
+          {
+            "en": "The flight was late; however, nobody complained.",
+            "zh": "班機誤點了，不過沒有人抱怨。"
+          },
+          {
+            "en": "The flight was late, but nobody complained.",
+            "zh": "班機誤點了，但是沒有人抱怨。"
+          },
+          {
+            "en": "The road is closed; therefore, we need another route.",
+            "zh": "道路封閉了，因此我們需要走另一條路線。"
+          }
+        ]
+      },
+      {
+        "heading": "和 although、because 分清楚",
+        "body": "although（雖然）和 because（因為）是連接詞，後面直接接「主詞＋動詞」，而且要和另一個句子合成一句。如果空格前面是句號或分號，空格後面緊接逗號，通常要選 however 或 therefore。這兩個字有時也會放在句子中間，例如 We have therefore decided to close early.",
+        "examples": [
+          {
+            "en": "Although it rained, the tour was not canceled.",
+            "zh": "雖然下雨了，導覽行程並沒有取消。"
+          },
+          {
+            "en": "It rained. However, the tour was not canceled.",
+            "zh": "下雨了。不過，導覽行程並沒有取消。"
+          },
+          {
+            "en": "We have therefore decided to close early.",
+            "zh": "因此，我們決定提早關門。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d43-g1",
+        "stem": "The weather was bad. ___, the soccer game was not called off.",
+        "options": ["However", "Therefore", "Because", "Although"],
+        "answer": 0,
+        "explain": "天氣不好，比賽卻沒有取消，和預期不同，所以用 However。Therefore 表示結果，但天氣不好不會造成「沒有取消」。Because 和 Although 是連接詞，後面要直接接句子，不能馬上加逗號。"
+      },
+      {
+        "id": "d43-g2",
+        "stem": "The bridge is closed for repairs. ___, all buses will take a different route today.",
+        "options": ["However", "But", "Despite", "Therefore"],
+        "answer": 3,
+        "explain": "橋封閉是原因，公車改走別的路線是結果，所以用 Therefore。However 和 But 都表示轉折，這裡兩句並不相反，而且 But 後面也不會直接加逗號。Despite（儘管）是介系詞，後面要接名詞。"
+      },
+      {
+        "id": "d43-g3",
+        "stem": "The store will close early tonight; ___, customers can still place orders online.",
+        "options": ["therefore", "however", "although", "because"],
+        "answer": 1,
+        "explain": "店會提早關，但顧客仍然（still）可以上網訂購，是轉折，而且前有分號、後有逗號，所以用 however。therefore 表示結果，提早關門不會造成「仍然可以訂購」。although 和 because 是連接詞，後面不能直接加逗號。"
+      },
+      {
+        "id": "d43-g4",
+        "stem": "We moved the meeting to Friday ___ the director was sick on Monday.",
+        "options": ["therefore", "however", "because", "despite"],
+        "answer": 2,
+        "explain": "空格前後是兩個句子，中間沒有句號或分號，需要連接詞；主管生病是改期的原因，所以用 because。therefore 和 however 是副詞，不能直接把兩個句子連起來；而且主管生病是原因，不是結果（therefore），也不是轉折（however）。despite 是介系詞，後面只能接名詞或 V-ing。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d43-l1",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Daniel, have you seen the weather forecast? A heavy storm is coming on Saturday."
+        },
+        {
+          "speaker": "M1",
+          "text": "Yes, I just saw it. Does that mean we have to call off the company picnic?"
+        },
+        {
+          "speaker": "W1",
+          "text": "I'm afraid so. The park has no indoor space, and it won't be safe outside."
+        },
+        {
+          "speaker": "M1",
+          "text": "That's too bad. Could we put it off until the following weekend?"
+        },
+        {
+          "speaker": "W1",
+          "text": "I thought about that. However, half of the staff will be on vacation then. Let's plan something new for the fall."
+        },
+        {
+          "speaker": "M1",
+          "text": "All right. But what about the food? We ordered lunch for eighty people."
+        },
+        {
+          "speaker": "W1",
+          "text": "We can get a full refund if we cancel by five today. Could you call the catering company?"
+        },
+        {
+          "speaker": "M1",
+          "text": "Sure. I'll do it right now."
+        }
+      ],
+      "scriptZh": "女：Daniel，你看到天氣預報了嗎？星期六會有強烈暴風雨。男：看到了，我剛剛才看到。這表示我們得取消公司野餐嗎？女：恐怕是的。公園沒有室內空間，而且在戶外不安全。男：太可惜了。我們可以延到下一個週末嗎？女：我想過。不過，到時候有一半的員工在休假。我們秋天再規劃新的活動吧。男：好吧。可是餐點怎麼辦？我們訂了八十人份的午餐。女：如果今天五點前取消，可以全額退款。你可以打電話給外燴公司嗎？男：沒問題，我現在就打。",
+      "questions": [
+        {
+          "id": "d43-l1-q1",
+          "stem": "What are the speakers mainly discussing?",
+          "options": [
+            "Reserving a hotel for a vacation",
+            "Hiring a new catering company",
+            "Canceling an outdoor event",
+            "Moving to a safer building"
+          ],
+          "answer": 2,
+          "explain": "兩人談的是因為暴風雨要取消公司野餐（call off the company picnic），所以選 C。A 的休假只是員工下個週末不在的原因；B 的外燴公司是已經訂好、現在要取消的廠商，不是要找新的；D 女子只說戶外不安全，沒有說要搬到別的大樓。"
+        },
+        {
+          "id": "d43-l1-q2",
+          "stem": "Why does the woman not want to hold the picnic the following weekend?",
+          "options": [
+            "Many employees will be away.",
+            "The park will be closed.",
+            "The food will cost too much.",
+            "Another storm is expected."
+          ],
+          "answer": 0,
+          "explain": "女子說 half of the staff will be on vacation then，也就是到時候很多員工不在，所以選 A。B 她只說公園沒有室內空間，沒有說公園會關閉；C 談到餐點時說的是可以退款，不是太貴；D 的暴風雨是這個星期六，沒有提到下個週末的天氣。"
+        },
+        {
+          "id": "d43-l1-q3",
+          "stem": "What will the man most likely do next?",
+          "options": [
+            "Check the weather forecast",
+            "Order lunch for eighty people",
+            "Visit the park",
+            "Make a phone call"
+          ],
+          "answer": 3,
+          "explain": "女子請他打電話給外燴公司，他說 I'll do it right now，所以選 D。A 的天氣預報他已經看過了；B 的八十人份午餐早就訂了，現在是要取消；C 沒有人說要去公園。"
+        }
+      ]
+    },
+    {
+      "id": "d43-l2",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Thank you for calling Skyline Airways. How can I help you?"
+        },
+        {
+          "speaker": "M2",
+          "text": "Hi, my name is Omar Farouk. I'm booked on the flight to Chicago tomorrow morning, but my meeting there was moved to an earlier time. Can I fly tonight instead?"
+        },
+        {
+          "speaker": "W2",
+          "text": "Let me check. Yes, there are still a few seats on the seven thirty flight this evening."
+        },
+        {
+          "speaker": "M2",
+          "text": "Great. Is there a fee for the change?"
+        },
+        {
+          "speaker": "W2",
+          "text": "It's usually fifty dollars. However, I see that you're a member of our travel club, so there's no charge."
+        },
+        {
+          "speaker": "M2",
+          "text": "That's good to hear. Can I still have an aisle seat?"
+        },
+        {
+          "speaker": "W2",
+          "text": "Unfortunately, only window seats are left on that flight. Is that all right?"
+        },
+        {
+          "speaker": "M2",
+          "text": "That's fine. Could you email me the new itinerary? I need to send it to my office."
+        }
+      ],
+      "scriptZh": "女：感謝您來電 Skyline Airways，請問需要什麼協助？男：你好，我是 Omar Farouk。我訂了明天早上飛芝加哥的班機，但是我在那邊的會議時間提前了。我可以改搭今晚的班機嗎？女：我查一下。可以，今晚七點半的班機還有幾個座位。男：太好了。更改需要手續費嗎？女：通常是五十美元。不過，我看到您是我們旅遊俱樂部的會員，所以不收費。男：太好了。我還可以坐走道座位嗎？女：很可惜，那班飛機只剩靠窗的座位了。這樣可以嗎？男：沒關係。可以把新的行程表用電子郵件寄給我嗎？我需要把它寄給公司。",
+      "questions": [
+        {
+          "id": "d43-l2-q1",
+          "stem": "Why does the man want to change his flight?",
+          "options": [
+            "His morning flight was canceled.",
+            "His meeting will start earlier.",
+            "He found a cheaper ticket.",
+            "He wants to avoid bad weather."
+          ],
+          "answer": 1,
+          "explain": "男子說 my meeting there was moved to an earlier time，也就是會議提前了，所以選 B。A 明天早上的班機沒有取消，是他自己要改；C 他只問更改要不要收費，沒有提到更便宜的票；D 沒有人提到天氣。"
+        },
+        {
+          "id": "d43-l2-q2",
+          "stem": "Why will the man not have to pay a fee?",
+          "options": [
+            "He called more than a day early.",
+            "He will take a window seat.",
+            "The airline made a mistake.",
+            "He belongs to a travel club."
+          ],
+          "answer": 3,
+          "explain": "女子說 you're a member of our travel club, so there's no charge，因為他是會員，所以選 D。A 他要搭的是今晚的班機，不是提早一天以上打來；B 坐靠窗是因為只剩靠窗座位，和費用無關；C 是他自己要改班機，航空公司沒有出錯。"
+        },
+        {
+          "id": "d43-l2-q3",
+          "stem": "What does the man ask the woman to send?",
+          "options": [
+            "A travel schedule",
+            "A payment receipt",
+            "A membership card",
+            "A map of Chicago"
+          ],
+          "answer": 0,
+          "explain": "男子說 Could you email me the new itinerary?，itinerary 就是旅行的行程表，所以選 A 的 travel schedule。B 這次更改不收費，他沒有要收據；C 他已經是會員，沒有提到會員卡；D 芝加哥只是目的地，沒有人提到地圖。"
+        }
+      ]
+    },
+    {
+      "id": "d43-l3",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Good morning. This is Jorge Medina with your weather and traffic report."
+        },
+        {
+          "speaker": "M1",
+          "text": "Last night's storm is still bringing strong winds and heavy rain to the city."
+        },
+        {
+          "speaker": "M1",
+          "text": "Because of the weather, all ferry service has been suspended until noon."
+        },
+        {
+          "speaker": "M1",
+          "text": "Harbor Bridge is also closed in both directions; therefore, drivers should take Highway 6 instead."
+        },
+        {
+          "speaker": "M1",
+          "text": "Traffic on the highway is already heavy, so leave home at least thirty minutes early."
+        },
+        {
+          "speaker": "M1",
+          "text": "However, there is some good news. The rain should stop this evening, and tomorrow will be sunny."
+        },
+        {
+          "speaker": "M1",
+          "text": "City workers will inspect the bridge tonight, and it is expected to reopen tomorrow morning."
+        },
+        {
+          "speaker": "M1",
+          "text": "I'll be back with another update at nine. Next, here is Nina Petrova with the local news."
+        }
+      ],
+      "scriptZh": "早安。我是 Jorge Medina，為您帶來天氣與交通報導。昨晚的暴風雨仍然為本市帶來強風和大雨。由於天氣的關係，所有渡輪暫停服務到中午。Harbor Bridge 雙向也都封閉，因此駕駛人應改走 6 號公路。公路上的車流量已經很大，所以請至少提早三十分鐘出門。不過，也有好消息。雨應該會在今天傍晚停止，明天會是晴天。市府人員今晚會檢查大橋，預計明天早上重新開放。我九點會再回來為您更新消息。接下來，由 Nina Petrova 為您帶來地方新聞。",
+      "questions": [
+        {
+          "id": "d43-l3-q1",
+          "stem": "What does the speaker tell drivers to do?",
+          "options": [
+            "Take the ferry instead",
+            "Wait at home until noon",
+            "Use a different road",
+            "Drive across Harbor Bridge"
+          ],
+          "answer": 2,
+          "explain": "Harbor Bridge 封閉，說話者說 drivers should take Highway 6 instead，也就是改走另一條路，所以選 C。A 的渡輪現在暫停服務；B 的中午是渡輪恢復的時間，他是請大家提早出門，不是在家等；D 的大橋雙向都封閉，不能通行。"
+        },
+        {
+          "id": "d43-l3-q2",
+          "stem": "What will probably happen tomorrow morning?",
+          "options": [
+            "Heavy rain will begin.",
+            "A bridge will open again.",
+            "Ferry service will stop.",
+            "A highway will be closed."
+          ],
+          "answer": 1,
+          "explain": "說話者說大橋 is expected to reopen tomorrow morning，所以選 B。A 的雨今天傍晚就會停，明天是晴天；C 的渡輪是現在停駛，到今天中午為止；D 的公路是開放的，只是車很多。"
+        },
+        {
+          "id": "d43-l3-q3",
+          "stem": "What will the listeners hear next?",
+          "options": [
+            "Local news",
+            "A weather update",
+            "Some music",
+            "An advertisement"
+          ],
+          "answer": 0,
+          "explain": "最後一句說 Next, here is Nina Petrova with the local news，所以選 A。B 的更新是九點才會播，不是接下來；C 的音樂和 D 的廣告都沒有提到。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d43-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "email",
+          "text": "To: All registered participants\nFrom: Sofia Rossi, Event Coordinator, Clearwater Design\nSubject: New date for our seminar\n\nDear Participants,\n\nThank you for signing up for our seminar, Color in the Modern Office. The seminar was planned for May 14. [1], our speaker, Ethan Brooks, has had an unexpected change in his travel plans. We have decided to [2] the seminar until May 21.\n\nThe time and place will remain the same: 2:00 P.M. to 4:00 P.M. in the main hall on the third floor. [3] You do not need to register again or print anything new.\n\nIf you cannot attend on May 21, please reply to this email by May 18. You may choose to receive a full refund or [4] a video of the seminar online after the event.\n\nWe are sorry for any inconvenience, and we look forward to seeing you on the new date.\n\nSincerely,\nSofia Rossi"
+        }
+      ],
+      "documentZh": "收件人：所有已報名的參加者。寄件人：Clearwater Design 活動統籌 Sofia Rossi。主旨：講座的新日期。各位參加者您好，感謝您報名我們的講座「現代辦公室的色彩」。講座原定於 5 月 14 日舉行。然而，我們的講者 Ethan Brooks 的旅行計畫臨時有了變動。我們決定把講座延到 5 月 21 日。時間和地點維持不變：下午 2:00 到 4:00，在三樓的主廳。您 5 月 14 日的入場券在新的日期仍然有效。您不需要重新報名，也不用列印任何新資料。如果您 5 月 21 日無法參加，請在 5 月 18 日前回覆這封信。您可以選擇全額退費，或在活動結束後上網觀看講座影片。造成不便，我們深感抱歉，並期待在新的日期見到您。Sofia Rossi 敬上。",
+      "questions": [
+        {
+          "id": "d43-r1-q1",
+          "stem": "[1]",
+          "options": ["Therefore", "However", "Although", "Despite"],
+          "answer": 1,
+          "explain": "前一句說講座原定 5 月 14 日，後一句說講者的計畫有變動，前後轉折，而且空格後面有逗號，所以選 However。Therefore 表示結果，但原定日期不會造成講者的計畫變動。Although 是連接詞，後面不能直接加逗號；Despite 是介系詞，後面要接名詞，也不能直接加逗號。"
+        },
+        {
+          "id": "d43-r1-q2",
+          "stem": "[2]",
+          "options": ["call off", "set up", "sign up for", "put off"],
+          "answer": 3,
+          "explain": "後面的 until May 21 說明延到哪一天，所以選 put off（延後）。call off 是取消，活動取消就不會有新日期。set up 是設置、安排，不能和 until May 21 搭配。sign up for 是報名，報名的是參加者，不是主辦單位。"
+        },
+        {
+          "id": "d43-r1-q3",
+          "stem": "[3]",
+          "options": [
+            "Your ticket for May 14 will be accepted on the new date.",
+            "The main hall will be closed for renovation until the end of June.",
+            "Please choose a new date from the list below and register by Friday.",
+            "Mr. Brooks enjoyed meeting all of you at last week's seminar."
+          ],
+          "answer": 0,
+          "explain": "下一句說不需要重新報名，也不用列印新資料，所以前面說「5 月 14 日的入場券在新日期仍然有效」最通順。主廳關閉到六月底，和「地點維持不變」矛盾。請參加者選新日期並報名，和「不需要重新報名」矛盾。講座還沒舉行，所以講者不可能上週就在講座見過大家。"
+        },
+        {
+          "id": "d43-r1-q4",
+          "stem": "[4]",
+          "options": ["watching", "watched", "watch", "watches"],
+          "answer": 2,
+          "explain": "or 前後的形式要一致：choose to receive… or watch…，兩個動詞共用前面的 to，所以用原形 watch。watching 是 V-ing，watched 是過去式或過去分詞，watches 是第三人稱單數現在式，都不能和 to receive 對等。"
+        }
+      ]
+    },
+    {
+      "id": "d43-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "notice",
+          "text": "GREENFIELD MARKET\nStore Hours During the Typhoon\n\nA typhoon is expected to reach our area on the evening of September 8. For the safety of our customers and staff, we are making the following changes.\n\nDate | Hours\nSeptember 8 | 8:00 A.M. - 3:00 P.M.\nSeptember 9 | Closed\nSeptember 10 | 11:00 A.M. - 9:00 P.M.\nSeptember 11 | 8:00 A.M. - 9:00 P.M. (regular hours)\n\nHome delivery will be suspended from September 8 through September 10 and will restart the next day. If you have already placed an order for one of those dates, our staff will call you to arrange a new delivery time.\n\nWe have plenty of food, batteries, and bottled water in stock. However, each customer may buy no more than two boxes of water until the storm has passed.\n\nThese hours may change because of the weather. Therefore, please check our website before you come to the store.\n\nThank you for your understanding. Stay safe!"
+        }
+      ],
+      "documentZh": "GREENFIELD MARKET 颱風期間營業時間。颱風預計在 9 月 8 日晚上到達本地區。為了顧客和員工的安全，我們做出以下變更。9 月 8 日：上午 8:00 至下午 3:00。9 月 9 日：休息。9 月 10 日：上午 11:00 至晚上 9:00。9 月 11 日：上午 8:00 至晚上 9:00（正常營業時間）。宅配服務在 9 月 8 日到 9 月 10 日暫停，隔天恢復。如果您已經訂了這幾天的宅配，我們的員工會打電話給您，安排新的送貨時間。食品、電池和瓶裝水的庫存都很充足。不過，在暴風雨過去之前，每位顧客最多只能買兩箱水。營業時間可能會因為天氣而變動。因此，來店之前請先查看我們的網站。感謝您的體諒，請注意安全！",
+      "questions": [
+        {
+          "id": "d43-r2-q1",
+          "stem": "What is the main purpose of the notice?",
+          "options": [
+            "To ask for workers during a storm",
+            "To describe damage to a store",
+            "To advertise a new delivery service",
+            "To announce temporary store hours"
+          ],
+          "answer": 3,
+          "explain": "標題是 Store Hours During the Typhoon，內容列出颱風期間的營業時間，所以選公布暫時的營業時間。文中沒有徵人；颱風還沒到，也沒有提到店面損壞；宅配是原本就有的服務，這次是暫停，不是宣傳新服務。"
+        },
+        {
+          "id": "d43-r2-q2",
+          "stem": "When will home delivery start again?",
+          "options": ["On September 8", "On September 10", "On September 11", "On September 12"],
+          "answer": 2,
+          "explain": "宅配從 9 月 8 日暫停到 9 月 10 日（through 包含 10 日當天），隔天恢復（restart the next day），所以是 9 月 11 日。9 月 8 日是開始暫停的日子，9 月 10 日是暫停的最後一天，9 月 12 日文中沒有提到。"
+        },
+        {
+          "id": "d43-r2-q3",
+          "stem": "What is indicated about bottled water?",
+          "options": [
+            "There is a limit on how much people can buy.",
+            "It will be delivered to homes on September 9.",
+            "It is being sold at a lower price than usual.",
+            "It is sold out until the storm has passed."
+          ],
+          "answer": 0,
+          "explain": "文中說 each customer may buy no more than two boxes of water，每人最多兩箱，所以選有數量限制。9 月 9 日宅配暫停，不會送貨；文中沒有提到降價；瓶裝水庫存充足（plenty… in stock），沒有賣完。"
+        },
+        {
+          "id": "d43-r2-q4",
+          "stem": "What should customers do before they visit the store?",
+          "options": [
+            "Call the staff",
+            "Look at the store's website",
+            "Order some batteries",
+            "Arrange a delivery time"
+          ],
+          "answer": 1,
+          "explain": "最後寫 please check our website before you come to the store，所以選查看網站。打電話的是員工，對象是已經訂宅配的顧客；電池只是店裡有庫存的商品，沒有要顧客先訂購；安排送貨時間只和已經訂宅配的人有關，不是來店前要做的事。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d43-p1",
+      "stem": "The outdoor concert was planned for Saturday. ___, it has been moved to Sunday because of heavy rain.",
+      "options": ["Therefore", "However", "Unless", "Despite"],
+      "answer": 1,
+      "explain": "原本是星期六，後來改到星期日，前後轉折，所以用 However。Therefore 表示結果，但原定星期六不會造成改期。Unless（除非）是連接詞，後面要直接接句子；Despite（儘管）是介系詞，後面要接名詞，兩者都不能直接加逗號。"
+    },
+    {
+      "id": "d43-p2",
+      "stem": "Most of the team will be on vacation next week; ___, the training session will be put off until May.",
+      "options": ["although", "however", "therefore", "because of"],
+      "answer": 2,
+      "explain": "大部分的人休假是原因，訓練延後是結果，而且前有分號、後有逗號，所以用 therefore。however 表示轉折，但這裡兩句是因果，不是相反。although 是連接詞，後面不能直接加逗號；because of 後面要接名詞，說的也是原因，不是結果。"
+    },
+    {
+      "id": "d43-p3",
+      "stem": "Ms. Clark asked the designer to ___ the flyer because the phone number on it was wrong.",
+      "options": ["revise", "interrupt", "relocate", "extend"],
+      "answer": 0,
+      "explain": "傳單上的電話號碼錯了，需要修正，所以用 revise。interrupt 是打斷，對象通常是人或會議；relocate 是搬遷，用於公司或人；extend 是延長，用於時間或期限，都不能改正錯誤的號碼。"
+    },
+    {
+      "id": "d43-p4",
+      "stem": "___, the printer you ordered is out of stock and will not be available until June.",
+      "options": ["Unfortunate", "Misfortune", "Fortunes", "Unfortunately"],
+      "answer": 3,
+      "explain": "空格在句首，後面有逗號，修飾的是整個句子，要用副詞 Unfortunately。Unfortunate 是形容詞，要修飾名詞或放在 be 動詞後面；Misfortune（不幸）和 Fortunes（財富、運氣）是名詞，不能這樣修飾整句。"
+    },
+    {
+      "id": "d43-p5",
+      "stem": "The main entrance is being repaired, so please use the ___ entrance on Pine Street until Friday.",
+      "options": ["permanent", "temporary", "unexpected", "final"],
+      "answer": 1,
+      "explain": "大門維修，只有到星期五為止要走另一個入口，所以是 temporary（臨時的）。permanent 是永久的，和 until Friday 矛盾；unexpected 是意外的，不會用來說明一個請大家使用的入口；final 是最後的，用來說順序或最終結果，這裡只是暫時換一個入口，沒有先後順序。"
+    },
+    {
+      "id": "d43-p6",
+      "stem": "The hotel restaurant will remain ___ while the lobby is being painted.",
+      "options": ["open", "openly", "opens", "openness"],
+      "answer": 0,
+      "explain": "remain 表示「保持…的狀態」，後面接形容詞，remain open 是持續營業。openly 是副詞，意思是公開地；opens 是動詞，但句中已經有動詞 remain；openness 是名詞，意思是開放的態度，餐廳不會「保持是開放的態度」。"
+    },
+    {
+      "id": "d43-p7",
+      "stem": "___ an emergency, leave the building by the nearest exit and wait in the parking lot.",
+      "options": ["On behalf of", "In charge of", "In front of", "In case of"],
+      "answer": 3,
+      "explain": "這句說明發生緊急情況時該怎麼做，所以用 In case of（萬一發生）。On behalf of 是代表某人，In charge of 是負責某事，In front of 是在某物的前面，接 an emergency 意思都不通。"
+    },
+    {
+      "id": "d43-p8",
+      "stem": "Because of the storm, the city had to ___ the street festival this weekend.",
+      "options": ["plug in", "fill out", "call off", "drop off"],
+      "answer": 2,
+      "explain": "因為暴風雨，市政府只好取消街頭慶典，所以用 call off。plug in 是插上電源，受詞是電器；fill out 是填寫，受詞是表格；drop off 是讓人下車或送交物品，都不能接慶典。"
+    },
+    {
+      "id": "d43-p9",
+      "stem": "To ___ costs, Metro Print turns off half of its machines after 6:00 P.M.",
+      "options": ["reduce", "increase", "restart", "withdraw"],
+      "answer": 0,
+      "explain": "晚上關掉一半的機器是為了省錢，所以用 reduce costs（降低成本）。increase 是增加，和關機器的目的相反；restart 是重新啟動，withdraw 是提款或撤回，都不能和 costs 搭配。"
+    },
+    {
+      "id": "d43-p10",
+      "stem": "___ the original plan was approved last week, the director still wants to make several changes.",
+      "options": ["However", "Although", "Despite", "Therefore"],
+      "answer": 1,
+      "explain": "空格後面有主詞和動詞，逗號後面又是一個句子，需要連接詞；計畫上週通過了，主管卻還（still）想修改，所以用 Although。However 和 Therefore 是副詞，不能直接把兩個句子連起來，而且放在句首時後面通常要加逗號。Despite 的意思雖然接近，但它是介系詞，後面要接名詞，不能接句子。"
+    }
+  ]
+}

@@ -1,0 +1,947 @@
+{
+  "day": 57,
+  "title": "轉折與連接",
+  "goal": "能照「看選項、看空格前後、看意思」的順序解 Part 5，並看懂表示補充、轉折和舉例的連接用語。",
+  "words": [
+    {
+      "id": "w-alternatively-adv",
+      "word": "alternatively",
+      "pos": "adv.",
+      "ipa": "/ɔːlˈtɝːnətɪvli/",
+      "zh": "或者、也可以改為",
+      "example": {
+        "en": "You can call us. Alternatively, send us an email.",
+        "zh": "您可以打電話給我們，或者也可以寄電子郵件。"
+      },
+      "collocations": [
+        { "en": "or, alternatively, pay by card", "zh": "或者也可以刷卡付款" },
+        { "en": "Alternatively, you can book online.", "zh": "您也可以改在網路上預訂。" }
+      ],
+      "usage": "公告和客服信件中，提供顧客第二種做法",
+      "note": "放在句首時後面加逗號。形容詞和名詞是 alternative（替代的；替代方案）。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-moreover-adv",
+      "word": "moreover",
+      "pos": "adv.",
+      "ipa": "/mɔːrˈoʊvɚ/",
+      "zh": "此外、況且",
+      "example": {
+        "en": "This phone is old. Moreover, its screen is broken.",
+        "zh": "這支手機很舊，況且螢幕還壞了。"
+      },
+      "collocations": [
+        { "en": "Moreover, it saves time.", "zh": "此外，它還能節省時間。" },
+        { "en": "and, moreover, it is free", "zh": "而且還是免費的" }
+      ],
+      "usage": "Part 6 信件中補充第二個理由，常考句首的連接副詞",
+      "note": "moreover 是副詞，前面通常是句號或分號，不能像 and 一樣直接接名詞。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-furthermore-adv",
+      "word": "furthermore",
+      "pos": "adv.",
+      "ipa": "/ˈfɝːðɚmɔːr/",
+      "zh": "此外、而且",
+      "example": {
+        "en": "Swimming is fun; furthermore, it is good for your heart.",
+        "zh": "游泳很好玩，而且對心臟有益。"
+      },
+      "collocations": [
+        { "en": "Furthermore, we offer free delivery.", "zh": "再者，我們提供免費送貨。" },
+        { "en": "and, furthermore, it is safe", "zh": "而且還很安全" }
+      ],
+      "usage": "提案和推薦信中，一項一項補充優點",
+      "note": "意思和 moreover 很接近，都是比較正式的用法。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-rather-adv",
+      "word": "rather",
+      "pos": "adv.",
+      "ipa": "/ˈræðɚ/",
+      "zh": "反而、而是；寧可",
+      "example": {
+        "en": "She isn't angry. Rather, she is tired.",
+        "zh": "她不是在生氣，而是累了。"
+      },
+      "collocations": [
+        { "en": "would rather stay home", "zh": "寧可待在家" },
+        { "en": "or rather", "zh": "或者更確切地說" }
+      ],
+      "usage": "Part 2 選擇問句常用 Would you rather 問對方比較想要哪一個",
+      "note": "would rather 後面接原形動詞。rather 放在形容詞前面時意思是「相當」，例如 rather cold。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-meanwhile-adv",
+      "word": "meanwhile",
+      "pos": "adv.",
+      "ipa": "/ˈmiːnwaɪl/",
+      "zh": "同時、在這期間",
+      "example": {
+        "en": "Dinner is cooking. Meanwhile, let's set the table.",
+        "zh": "晚餐正在煮，我們趁這段時間擺好餐具吧。"
+      },
+      "collocations": [
+        { "en": "Meanwhile, please wait here.", "zh": "在這期間，請在這裡等候。" },
+        { "en": "Meanwhile, sales kept growing.", "zh": "同時，銷售額持續成長。" }
+      ],
+      "usage": "施工或維修公告中，說明等待期間該怎麼做",
+      "note": "while 是連接詞，後面接句子；meanwhile 是副詞，常放在新句子的開頭。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-accordingly-adv",
+      "word": "accordingly",
+      "pos": "adv.",
+      "ipa": "/əˈkɔːrdɪŋli/",
+      "zh": "相應地、照情況；因此",
+      "example": {
+        "en": "It may snow tomorrow, so please dress accordingly.",
+        "zh": "明天可能會下雪，所以請依天氣穿著。"
+      },
+      "collocations": [
+        { "en": "plan accordingly", "zh": "依情況做規劃" },
+        { "en": "adjust the schedule accordingly", "zh": "相應地調整時程" }
+      ],
+      "usage": "通知行程或人數變更後，請大家配合調整",
+      "note": "表示「依情況」時常放在句尾。according to（根據）是介系詞，後面要接名詞。",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-regardless-adv",
+      "word": "regardless",
+      "pos": "adv.",
+      "ipa": "/rɪˈɡɑːrdləs/",
+      "zh": "不論如何、不管怎樣",
+      "example": {
+        "en": "We were tired, but we kept working regardless.",
+        "zh": "我們都累了，但不論如何還是繼續工作。"
+      },
+      "collocations": [
+        { "en": "regardless of age", "zh": "不論年齡" },
+        { "en": "continue regardless", "zh": "不論如何都繼續" }
+      ],
+      "usage": "Part 5 和 Part 6 常考 regardless of，說明規定適用所有人",
+      "note": "接名詞時要加 of：regardless of the cost（不論費用多少）。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-considerable-adj",
+      "word": "considerable",
+      "pos": "adj.",
+      "ipa": "/kənˈsɪdərəbl/",
+      "zh": "相當大的、相當多的",
+      "example": {
+        "en": "Building a new airport costs a considerable amount of money.",
+        "zh": "蓋一座新機場要花相當多的錢。"
+      },
+      "collocations": [
+        { "en": "a considerable amount of time", "zh": "相當多的時間" },
+        { "en": "considerable experience", "zh": "相當豐富的經驗" }
+      ],
+      "usage": "商業新聞和報告中，形容金額、時間或差異很大",
+      "note": "不要和 considerate（體貼的）搞混。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-noticeable-adj",
+      "word": "noticeable",
+      "pos": "adj.",
+      "ipa": "/ˈnoʊtɪsəbl/",
+      "zh": "明顯的、看得出來的",
+      "example": {
+        "en": "After painting, the old crack was no longer noticeable.",
+        "zh": "上漆之後，舊的裂縫就看不出來了。"
+      },
+      "collocations": [
+        { "en": "a noticeable change", "zh": "明顯的改變" },
+        { "en": "a noticeable improvement", "zh": "明顯的進步" }
+      ],
+      "usage": "業績報告、產品評論中形容看得出來的變化",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-reasonable-adj",
+      "word": "reasonable",
+      "pos": "adj.",
+      "ipa": "/ˈriːznəbl/",
+      "zh": "合理的、（價格）公道的",
+      "example": {
+        "en": "Twenty dollars for two big meals is quite reasonable.",
+        "zh": "兩份大餐二十美元相當合理。"
+      },
+      "collocations": [
+        { "en": "a reasonable price", "zh": "合理的價格" },
+        { "en": "a reasonable request", "zh": "合理的要求" }
+      ],
+      "usage": "餐廳和飯店評論中稱讚價格不貴",
+      "note": "名詞是 reason（理由），副詞是 reasonably（合理地）。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-competitive-adj",
+      "word": "competitive",
+      "pos": "adj.",
+      "ipa": "/kəmˈpetətɪv/",
+      "zh": "有競爭力的、競爭激烈的",
+      "example": {
+        "en": "Our competitive prices bring in shoppers from other stores.",
+        "zh": "我們的價格有競爭力，把其他商店的顧客都吸引過來。"
+      },
+      "collocations": [
+        { "en": "competitive prices", "zh": "有競爭力的價格" },
+        { "en": "a competitive salary", "zh": "有競爭力的薪水" },
+        { "en": "a competitive market", "zh": "競爭激烈的市場" }
+      ],
+      "usage": "廣告強調價格不比別家貴，徵才廣告強調薪水不錯",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-accessible-adj",
+      "word": "accessible",
+      "pos": "adj.",
+      "ipa": "/əkˈsesəbl/",
+      "zh": "容易到達的、容易取得的",
+      "example": {
+        "en": "Is the station accessible to people in wheelchairs?",
+        "zh": "坐輪椅的人方便進出這個車站嗎？"
+      },
+      "collocations": [
+        { "en": "accessible by subway", "zh": "搭地鐵可以到達的" },
+        { "en": "easily accessible", "zh": "容易到達的、容易取得的" }
+      ],
+      "usage": "介紹飯店或場地時說明交通是否方便",
+      "note": "說交通方式用 by，說誰可以使用用 to。",
+      "category": "transport",
+      "difficulty": 4
+    },
+    {
+      "id": "w-consistent-adj",
+      "word": "consistent",
+      "pos": "adj.",
+      "ipa": "/kənˈsɪstənt/",
+      "zh": "一致的、穩定的",
+      "example": {
+        "en": "His grades are consistent: he gets ninety on every test.",
+        "zh": "他的成績很穩定，每次考試都拿九十分。"
+      },
+      "collocations": [
+        { "en": "consistent quality", "zh": "穩定的品質" },
+        { "en": "be consistent with the report", "zh": "和報告一致" }
+      ],
+      "usage": "品質報告、績效評估中形容表現穩定",
+      "note": "表示「和…一致」時，後面用 with。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-comprehensive-adj",
+      "word": "comprehensive",
+      "pos": "adj.",
+      "ipa": "/ˌkɑːmprɪˈhensɪv/",
+      "zh": "全面的、完整詳盡的",
+      "example": {
+        "en": "This comprehensive guide covers every hotel in the city.",
+        "zh": "這本完整的指南介紹了市內的每一家飯店。"
+      },
+      "collocations": [
+        { "en": "comprehensive training", "zh": "全面的訓練" },
+        { "en": "a comprehensive report", "zh": "詳盡的報告" }
+      ],
+      "usage": "描述保險、訓練課程或報告的內容很完整",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-practical-adj",
+      "word": "practical",
+      "pos": "adj.",
+      "ipa": "/ˈpræktɪkl/",
+      "zh": "實用的、實際的",
+      "example": {
+        "en": "An umbrella is a more practical gift than flowers.",
+        "zh": "雨傘是比花更實用的禮物。"
+      },
+      "collocations": [
+        { "en": "practical advice", "zh": "實用的建議" },
+        { "en": "practical experience", "zh": "實務經驗" }
+      ],
+      "usage": "課程介紹、徵才廣告中強調實際用得上的能力",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-besides-prep",
+      "word": "besides",
+      "pos": "prep. / adv.",
+      "ipa": "/bɪˈsaɪdz/",
+      "zh": "除了…還有；此外",
+      "example": {
+        "en": "What languages do you speak besides English?",
+        "zh": "除了英文之外，你還會說什麼語言？"
+      },
+      "collocations": [
+        { "en": "besides English", "zh": "除了英文之外還有" },
+        { "en": "besides that", "zh": "除此之外" }
+      ],
+      "usage": "面試時詢問其他技能，或在對話中補充理由",
+      "note": "和 beside 不同：beside 沒有 s，意思是「在…旁邊」。當副詞表示「此外」時，常放在句首並加逗號。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-as-well-as-phr",
+      "word": "as well as",
+      "pos": "phr.",
+      "ipa": "/əz ˈwel əz/",
+      "zh": "以及、和",
+      "example": {
+        "en": "Children as well as adults can join this class.",
+        "zh": "小孩以及大人都可以參加這堂課。"
+      },
+      "collocations": [
+        { "en": "lunch as well as dinner", "zh": "午餐以及晚餐" },
+        { "en": "quality as well as price", "zh": "品質以及價格" }
+      ],
+      "usage": "廣告和介紹中列出一項以上的服務",
+      "note": "A as well as B 當主詞時，動詞跟著 A 變化。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-in-addition-phr",
+      "word": "in addition",
+      "pos": "phr.",
+      "ipa": "/ɪn əˈdɪʃn/",
+      "zh": "此外、另外",
+      "example": {
+        "en": "All guests get free breakfast. In addition, parking is free.",
+        "zh": "所有房客都有免費早餐。除此之外，停車也免費。"
+      },
+      "collocations": [
+        { "en": "in addition to lunch", "zh": "除了午餐之外還有" },
+        { "en": "In addition, we sell shoes.", "zh": "另外，我們也賣鞋子。" }
+      ],
+      "usage": "Part 6 和 Part 7 的信件中補充更多資訊",
+      "note": "單獨使用時常放在句首並加逗號；要接名詞時用 in addition to。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-for-example-phr",
+      "word": "for example",
+      "pos": "phr.",
+      "ipa": "/fɚ ɪɡˈzæmpl/",
+      "zh": "例如、舉例來說",
+      "example": {
+        "en": "He plays many sports, for example, tennis and golf.",
+        "zh": "他從事很多運動，例如網球和高爾夫球。"
+      },
+      "collocations": [
+        { "en": "for example, on weekends", "zh": "例如在週末" },
+        { "en": "Take this hotel, for example.", "zh": "就拿這間飯店來說。" }
+      ],
+      "usage": "簡報和文章中舉出具體例子",
+      "note": "for example 可以放在句首，再接一個完整的句子。",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-in-fact-phr",
+      "word": "in fact",
+      "pos": "phr.",
+      "ipa": "/ɪn ˈfækt/",
+      "zh": "事實上、其實",
+      "example": {
+        "en": "It looks like real leather, but in fact it's plastic.",
+        "zh": "它看起來像真皮，但其實是塑膠。"
+      },
+      "collocations": [
+        { "en": "but in fact", "zh": "但事實上" },
+        { "en": "In fact, it was free.", "zh": "事實上，那是免費的。" }
+      ],
+      "usage": "對話中更正對方的想法，或加強前一句話",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-on-the-other-hand-phr",
+      "word": "on the other hand",
+      "pos": "phr.",
+      "ipa": "/ɑːn ði ˈʌðɚ hænd/",
+      "zh": "另一方面",
+      "example": {
+        "en": "Trains are fast. On the other hand, buses are cheaper.",
+        "zh": "火車很快。另一方面，搭巴士比較便宜。"
+      },
+      "collocations": [
+        { "en": "but on the other hand", "zh": "但另一方面" },
+        { "en": "on the one hand … on the other hand", "zh": "一方面…另一方面" }
+      ],
+      "usage": "討論兩個方案時，說出相反的優缺點",
+      "note": "用來對照兩種不同的看法或情況，不用來補充同一方向的理由。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-even-though-conj",
+      "word": "even though",
+      "pos": "conj.",
+      "ipa": "/ˌiːvn ˈðoʊ/",
+      "zh": "雖然、儘管",
+      "example": {
+        "en": "My father still works even though he is eighty.",
+        "zh": "雖然我爸爸八十歲了，他還在工作。"
+      },
+      "collocations": [
+        { "en": "even though it was raining", "zh": "雖然當時在下雨" },
+        { "en": "even though the price is high", "zh": "雖然價格很高" }
+      ],
+      "usage": "Part 5 常考連接詞題，要和 despite、in spite of 區分",
+      "note": "後面接句子，用在已經是事實的情況。還沒發生、只是假設的「就算」用 even if。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-such-as-phr",
+      "word": "such as",
+      "pos": "phr.",
+      "ipa": "/ˈsʌtʃ əz/",
+      "zh": "例如、像是",
+      "example": {
+        "en": "Keep cold drinks, such as milk and juice, in the refrigerator.",
+        "zh": "請把冷飲放在冰箱裡，像是牛奶和果汁。"
+      },
+      "collocations": [
+        { "en": "big cities such as Tokyo", "zh": "像東京這樣的大城市" },
+        { "en": "items such as pens and paper", "zh": "像是筆和紙之類的物品" }
+      ],
+      "usage": "廣告和規定中列出包含的項目",
+      "note": "前面是一個大類別，後面接屬於這一類的名詞，不接完整的句子。",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-rather-than-phr",
+      "word": "rather than",
+      "pos": "phr.",
+      "ipa": "/ˈræðɚ ðən/",
+      "zh": "而不是、而非",
+      "example": {
+        "en": "Why not take the stairs rather than wait for the elevator?",
+        "zh": "何不直接走樓梯，而不是等電梯呢？"
+      },
+      "collocations": [
+        { "en": "tea rather than coffee", "zh": "茶而不是咖啡" },
+        { "en": "today rather than tomorrow", "zh": "今天而不是明天" }
+      ],
+      "usage": "說明選了哪一個、沒選哪一個，常和 instead of 一起考",
+      "note": "前後兩邊的形式通常要一致，例如名詞對名詞、動詞對動詞。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-in-spite-of-phr",
+      "word": "in spite of",
+      "pos": "phr.",
+      "ipa": "/ɪn ˈspaɪt əv/",
+      "zh": "儘管、不顧",
+      "example": {
+        "en": "In spite of the noise, the baby slept well.",
+        "zh": "儘管很吵，寶寶還是睡得很好。"
+      },
+      "collocations": [
+        { "en": "in spite of the rain", "zh": "儘管下雨" },
+        { "en": "in spite of the high cost", "zh": "儘管費用很高" }
+      ],
+      "usage": "Part 5 判斷空格後面是名詞還是句子的題目",
+      "note": "後面接名詞或 V-ing，意思和 despite 相同，但 despite 不加 of。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-not-only-phr",
+      "word": "not only",
+      "pos": "phr.",
+      "ipa": "/ˌnɑːt ˈoʊnli/",
+      "zh": "不僅、不只",
+      "example": {
+        "en": "Kate not only sings but also plays the piano.",
+        "zh": "Kate 不僅會唱歌，還會彈鋼琴。"
+      },
+      "collocations": [
+        { "en": "not only cheap but also good", "zh": "不僅便宜而且很好" },
+        { "en": "not only in Asia", "zh": "不只在亞洲" }
+      ],
+      "usage": "Part 5 看到 not only，就找後面的 but 或 but also",
+      "note": "常和 but also 搭配，兩邊的形式通常要一致，例如動詞對動詞、形容詞對形容詞。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-in-general-phr",
+      "word": "in general",
+      "pos": "phr.",
+      "ipa": "/ɪn ˈdʒenrəl/",
+      "zh": "一般來說、大致上",
+      "example": {
+        "en": "In general, older homes need more repairs.",
+        "zh": "一般來說，老房子需要比較多維修。"
+      },
+      "collocations": [
+        { "en": "people in general", "zh": "一般人" },
+        { "en": "in general terms", "zh": "概略地" }
+      ],
+      "usage": "說明大部分的情況，後面常會接例外",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-overall-adj",
+      "word": "overall",
+      "pos": "adj.",
+      "ipa": "/ˌoʊvɚˈɔːl/",
+      "zh": "整體的、總體的",
+      "example": {
+        "en": "One question was hard, but my overall score was good.",
+        "zh": "有一題很難，但我的總成績很好。"
+      },
+      "collocations": [
+        { "en": "the overall cost", "zh": "總費用" },
+        { "en": "the overall result", "zh": "整體結果" }
+      ],
+      "usage": "問卷結果、業績報告中說明整體表現",
+      "note": "也可以當副詞放在句首：Overall, the trip was great.（整體來說，這趟旅行很棒。）",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-in-other-words-phr",
+      "word": "in other words",
+      "pos": "phr.",
+      "ipa": "/ɪn ˈʌðɚ wɝːdz/",
+      "zh": "換句話說、也就是說",
+      "example": {
+        "en": "The shop is sold out; in other words, nothing is left.",
+        "zh": "這家店賣光了，也就是說，什麼都不剩了。"
+      },
+      "collocations": [
+        { "en": "or, in other words", "zh": "或者換句話說" },
+        { "en": "In other words, we need more time.", "zh": "換句話說，我們需要更多時間。" }
+      ],
+      "usage": "演講和說明中，用簡單的方式再說一次",
+      "note": "後面的內容和前一句意思相同，只是換個說法。words 要加 s。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-above-all-phr",
+      "word": "above all",
+      "pos": "phr.",
+      "ipa": "/əˌbʌv ˈɔːl/",
+      "zh": "最重要的是、尤其",
+      "example": {
+        "en": "Drive slowly, watch for children, and, above all, stay calm.",
+        "zh": "慢慢開，注意孩童，最重要的是保持冷靜。"
+      },
+      "collocations": [
+        { "en": "above all else", "zh": "最重要的是（語氣更強）" },
+        { "en": "Above all, be honest.", "zh": "最重要的是要誠實。" }
+      ],
+      "usage": "致詞或建議中，強調最重要的一點",
+      "category": "meeting",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "Part 5 解題順序總整理",
+    "points": [
+      {
+        "heading": "第一步：先看四個選項，判斷題型",
+        "body": "先不要急著翻譯整句。選項是同一個字的不同字尾（consistent、consistently），是詞性題；同一個動詞的不同形式（send、was sent），是動詞題；because、despite、however 這類字，是連接題；四個字的意思完全不同，是單字題。知道題型，就知道接下來要看哪裡。",
+        "examples": [
+          {
+            "en": "The quality of their work is consistent.",
+            "zh": "他們的工作品質很穩定。（詞性題：is 後面描述主詞，用形容詞）"
+          },
+          {
+            "en": "The package was sent this morning.",
+            "zh": "包裹今天早上寄出了。（動詞題：包裹是「被寄出」，用被動）"
+          }
+        ]
+      },
+      {
+        "heading": "第二步：看空格前後，用結構刪掉選項",
+        "body": "詞性題看前後的字：冠詞和名詞之間通常放形容詞，修飾一般動詞用副詞。動詞題依序看三件事：主詞是單數還是複數、有沒有時間提示、主詞是做動作還是被動。連接題看空格後面：接句子用連接詞，只接名詞用介系詞，後面是逗號加新句子時，通常用副詞。",
+        "examples": [
+          {
+            "en": "Even though it was late, the store was open.",
+            "zh": "雖然很晚了，商店還開著。（後面是句子，用連接詞）"
+          },
+          {
+            "en": "In spite of the late hour, the store was open.",
+            "zh": "儘管時間很晚，商店還開著。（後面是名詞，用介系詞片語）"
+          },
+          {
+            "en": "It was late. Nevertheless, the store was open.",
+            "zh": "時間很晚了。儘管如此，商店還開著。（後面是逗號和新句子，用副詞）"
+          }
+        ]
+      },
+      {
+        "heading": "第三步：還有兩個以上選項時，才看意思",
+        "body": "單字題要讀完整句，找出能支持答案的線索，也可以想想常見的搭配詞。連接題如果有兩個選項的結構都對，就判斷前後的關係是原因、轉折、補充還是舉例。選好後把答案放回句子，快速讀一次。考試時平均一題大約 20 秒，想太久就先選一個，繼續往下做。",
+        "examples": [
+          {
+            "en": "The hotel is small. In addition, it is far from the station.",
+            "zh": "這間飯店很小，另外，離車站也很遠。（兩個都是缺點，是補充）"
+          },
+          {
+            "en": "The hotel is small. On the other hand, it is very cheap.",
+            "zh": "這間飯店很小，另一方面，它非常便宜。（一個缺點、一個優點，是對照）"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d57-g1",
+        "stem": "The hotel offers clean rooms at ___ prices.",
+        "options": ["reason", "reasonable", "reasonably", "reasoning"],
+        "answer": 1,
+        "explain": "選項是同一個字的不同字尾，是詞性題。空格後面是名詞 prices，要用形容詞 reasonable（合理的）。reason 是名詞「理由」，不能這樣修飾 prices；reasonably 是副詞，不能修飾名詞；reasoning 是名詞「推理」，意思不通。"
+      },
+      {
+        "id": "d57-g2",
+        "stem": "The shipment ___ yesterday because of the storm.",
+        "options": ["delays", "will delay", "is delaying", "was delayed"],
+        "answer": 3,
+        "explain": "選項是同一個動詞的不同形式，是動詞題。yesterday 表示過去，而且貨物是「被延誤」，所以用過去被動式 was delayed。delays 是現在式，will delay 是未來式，is delaying 是現在進行式，都不能搭配 yesterday，而且都是主動。"
+      },
+      {
+        "id": "d57-g3",
+        "stem": "___ the meeting room was small, everyone found a seat.",
+        "options": ["In spite of", "Nevertheless", "Even though", "Because of"],
+        "answer": 2,
+        "explain": "這是連接題，空格後面的 the meeting room was small 有主詞和動詞，是句子，所以用連接詞 Even though（雖然）。In spite of（儘管）和 Because of（因為）後面要接名詞；Nevertheless（儘管如此）是副詞，不能把兩個句子連成一句。"
+      },
+      {
+        "id": "d57-g4",
+        "stem": "The two reports give different numbers, so the information is not ___.",
+        "options": ["consistent", "spacious", "punctual", "affordable"],
+        "answer": 0,
+        "explain": "四個形容詞的意思都不同，是單字題，要找線索。different numbers 表示兩份報告的數字不同，所以資訊不「一致」，選 consistent。spacious（寬敞的）形容空間，punctual（準時的）形容人或班次，affordable（買得起的）形容價格，都和數字不同無關。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d57-l1",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "Would you rather meet in person or talk online?" }],
+      "scriptZh": "你比較想當面談，還是在線上談？（A）我去年認識她的。（B）兩種我都可以。（C）是的，網路正常。",
+      "questions": [
+        {
+          "id": "d57-l1-q1",
+          "options": ["I met her last year.", "Either one is fine with me.", "Yes, the network is working."],
+          "answer": 1,
+          "explain": "這是選擇問句，問當面談還是線上談，B 說兩種都可以，是常見的回答方式。A 用 meet 的過去式 met 來混淆，而且 her 沒有對應的人；C 用 Yes 回答二選一的問句，內容也只是和 online 有關的網路狀況。"
+        }
+      ]
+    },
+    {
+      "id": "d57-l2",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "Why don't we hire a professional photographer for the event?" }],
+      "scriptZh": "我們何不請一位專業攝影師來拍這場活動？（A）好主意，但我們的預算夠嗎？（B）因為活動現場很擁擠。（C）在前面的入口。",
+      "questions": [
+        {
+          "id": "d57-l2-q1",
+          "options": ["Good idea, but can we afford it?", "Because the event was crowded.", "At the front entrance."],
+          "answer": 0,
+          "explain": "Why don't we 是提出建議，不是問原因。A 認同這個建議，並反問費用是否負擔得起。B 用 Because 回答原因，又重複 event，是常見陷阱；C 回答的是地點。"
+        }
+      ]
+    },
+    {
+      "id": "d57-l3",
+      "part": 2,
+      "script": [{ "speaker": "M2", "text": "The overall results of the survey look good, don't they?" }],
+      "scriptZh": "問卷的整體結果看起來不錯，對吧？（A）就在那邊的印表機旁邊。（B）大約需要十分鐘。（C）對，比去年好多了。",
+      "questions": [
+        {
+          "id": "d57-l3-q1",
+          "options": ["It's over there by the printer.", "It takes about ten minutes.", "Yes, much better than last year."],
+          "answer": 2,
+          "explain": "句尾的 don't they 是在確認對方是否同意，C 表示同意，還補充比去年好。A 的 over there 和 overall 發音相近，但回答的是位置；B 回答的是需要多少時間。"
+        }
+      ]
+    },
+    {
+      "id": "d57-l4",
+      "part": 3,
+      "script": [
+        { "speaker": "W1", "text": "Tony, Paul, we need to choose a venue for the annual party. Should we use the Garden Hotel or Harbor Hall?" },
+        { "speaker": "M1", "text": "I prefer the Garden Hotel. The price is reasonable, and it's close to the subway station." },
+        { "speaker": "W1", "text": "That's true. On the other hand, its largest room only holds eighty people, and we're expecting one hundred." },
+        { "speaker": "M2", "text": "Harbor Hall has enough space for everyone, but it isn't accessible by subway." },
+        { "speaker": "M1", "text": "We could rent a shuttle bus, then. I'll call a few companies and compare their prices." },
+        { "speaker": "W1", "text": "Great. Let's go with Harbor Hall. I'll book it right away. What about the food, Paul?" },
+        { "speaker": "M2", "text": "The hall works with several catering companies. I'll ask them for sample menus this afternoon." }
+      ],
+      "scriptZh": "女：Tony、Paul，我們得選定年會的場地。要用 Garden Hotel 還是 Harbor Hall？男 1（Tony）：我比較喜歡 Garden Hotel。價格合理，而且離地鐵站很近。女：的確。但另一方面，它最大的廳只能容納八十人，而我們預計會有一百人。男 2（Paul）：Harbor Hall 的空間夠所有人使用，但是搭地鐵到不了。男 1（Tony）：那我們可以租接駁巴士。我來打電話給幾家公司，比較一下價格。女：太好了，那就決定用 Harbor Hall。我馬上預訂。餐點方面呢，Paul？男 2（Paul）：那個場地和幾家外燴公司合作。我今天下午會請他們提供菜單樣本。",
+      "questions": [
+        {
+          "id": "d57-l4-q1",
+          "stem": "What are the speakers mainly discussing?",
+          "options": ["How to advertise a hotel", "Where to hold a party", "When to visit a client", "What to cook for dinner"],
+          "answer": 1,
+          "explain": "女子一開始就說 we need to choose a venue for the annual party，三人接著比較兩個場地，所以選 B。A 的飯店只是場地選項之一，沒有要打廣告；C 的拜訪客戶沒有提到；D 的餐點是最後才談到的細節，而且是由外燴公司準備。"
+        },
+        {
+          "id": "d57-l4-q2",
+          "stem": "What is the problem with the Garden Hotel?",
+          "options": ["It is far from the subway.", "It costs too much.", "It does not serve food.", "It is too small."],
+          "answer": 3,
+          "explain": "女子說最大的廳只能容納八十人，但預計有一百人，所以問題是空間太小，選 D。A 搭地鐵不方便的是 Harbor Hall，Garden Hotel 離地鐵站很近；B 和對話相反，Tony 說價格合理；C 沒有提到。"
+        },
+        {
+          "id": "d57-l4-q3",
+          "stem": "What does Paul say he will do this afternoon?",
+          "options": ["Ask for some menus", "Rent a bus", "Book the venue", "Count the guests"],
+          "answer": 0,
+          "explain": "女子問 What about the food, Paul?，Paul 回答今天下午會向外燴公司要菜單樣本，所以選 A。B 的巴士是 Tony 要去詢價；C 的訂場地是女子要做的事；D 的清點人數沒有提到，女子只說預計有一百人。"
+        }
+      ]
+    },
+    {
+      "id": "d57-l5",
+      "part": 4,
+      "script": [
+        { "speaker": "W2", "text": "Good evening, everyone. I'm Linda Walsh, and I started Greenfield Market twenty years ago." },
+        { "speaker": "W2", "text": "At that time, we had only one small store and three employees." },
+        { "speaker": "W2", "text": "Today, we have fifteen stores and more than four hundred employees." },
+        { "speaker": "W2", "text": "People often ask me why customers keep coming back." },
+        { "speaker": "W2", "text": "Our prices are competitive, and our food is fresh, but, above all, customers love our friendly staff." },
+        { "speaker": "W2", "text": "In March, we will launch a home delivery service as well as a new mobile app." },
+        { "speaker": "W2", "text": "Before dinner is served, I'd like to thank Thomas Weber, who has worked here since our very first day." },
+        { "speaker": "W2", "text": "Thomas, please come up to the stage now to receive your award." }
+      ],
+      "scriptZh": "大家晚安。我是 Linda Walsh，二十年前創立了 Greenfield Market。當時我們只有一家小店和三名員工。今天，我們有十五家店和四百多名員工。常有人問我，為什麼顧客會一直回來。我們的價格有競爭力，食物也新鮮，但最重要的是，顧客喜歡我們親切的員工。三月時，我們會推出送貨到府的服務以及新的手機應用程式。在晚餐上菜之前，我想感謝 Thomas Weber，他從我們開業的第一天就在這裡工作。Thomas，現在請上臺領獎。",
+      "questions": [
+        {
+          "id": "d57-l5-q1",
+          "stem": "Who is the speaker?",
+          "options": ["A restaurant chef", "A news reporter", "A company founder", "A regular customer"],
+          "answer": 2,
+          "explain": "說話者說 I started Greenfield Market twenty years ago，表示她是公司的創辦人，選 C。A 的 chef 只和晚餐有關，她沒有說自己是主廚；B 的記者沒有提到；D 的顧客是她談論的對象，不是她的身分。"
+        },
+        {
+          "id": "d57-l5-q2",
+          "stem": "According to the speaker, what do customers like most about the stores?",
+          "options": ["The low prices", "The fresh food", "The delivery service", "The friendly workers"],
+          "answer": 3,
+          "explain": "above all 的意思是「最重要的是」，後面說 customers love our friendly staff，所以選 D。A 的價格和 B 的新鮮食物她都有提到，但在 but, above all 之前，不是最主要的原因；C 的送貨服務要到三月才會推出。"
+        },
+        {
+          "id": "d57-l5-q3",
+          "stem": "What will probably happen next?",
+          "options": ["Dinner will be served.", "An award will be given.", "An app will be shown.", "A new store will open."],
+          "answer": 1,
+          "explain": "最後一句請 Thomas 現在上臺領獎，所以接下來是頒獎，選 B。A 的晚餐在感謝 Thomas 之後才會上菜；C 的應用程式三月才推出，她沒有說要現場展示；D 的開新店沒有提到。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d57-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "letter",
+          "text": "Metro Print\nOctober 3\n\nDear Ms. Khan,\n\nThis month marks ten years since Northlake Supplies placed its first order with Metro Print. [1] your trust and support, our small printing shop has become one of the largest in the city.\n\nOver the past ten years, we [2] thousands of catalogs, brochures, and business cards for you. We have always enjoyed working with your team. Moreover, your practical suggestions have helped us improve our service. [3]\n\nTo show our thanks, we would like to offer you a 15 percent discount on all orders placed before the end of December. To receive the discount, simply mention this letter when you contact us. In addition, we will provide free delivery on every order for the rest of the year, [4] of its size.\n\nWe value our relationship with you and look forward to working together for many more years.\n\nSincerely,\n\nPeter Novak\nOwner, Metro Print"
+        }
+      ],
+      "documentZh": "Metro Print，10 月 3 日。Khan 女士您好：Northlake Supplies 第一次向 Metro Print 下訂單，到這個月正好滿十年。多虧您的信任與支持，我們的小印刷店已經成為本市最大的印刷店之一。過去十年來，我們為貴公司印製了數千份型錄、手冊和名片。我們一直很喜歡和您的團隊合作。此外，您實用的建議也幫助我們改善了服務。例如，在您提議之後，我們開始提供當日印刷。為了表達感謝，我們想提供您八五折的優惠，十二月底前的所有訂單都適用。要享有折扣，只要在聯絡我們時提到這封信即可。另外，在今年剩下的時間裡，不論訂單大小，我們每一筆都免費送貨。我們很重視和您的關係，也期待未來能繼續合作許多年。Metro Print 老闆 Peter Novak 敬上。",
+      "questions": [
+        {
+          "id": "d57-r1-q1",
+          "stem": "[1]",
+          "options": ["Even though", "Thanks to", "In spite of", "In order to"],
+          "answer": 1,
+          "explain": "空格後面的 your trust and support 是名詞，而且客戶的信任和支持是印刷店成長的原因，所以用 Thanks to（多虧）。Even though 是連接詞，要接句子；In spite of 可以接名詞，但意思是「儘管」，邏輯相反；In order to 要接原形動詞，這裡的 your trust and support 是名詞。"
+        },
+        {
+          "id": "d57-r1-q2",
+          "stem": "[2]",
+          "options": ["print", "will print", "are printing", "have printed"],
+          "answer": 3,
+          "explain": "Over the past ten years（過去十年來）表示從過去持續到現在，要用現在完成式 have printed。print 是現在式，用來說習慣；will print 是未來式；are printing 是正在進行，都不能搭配這個時間。"
+        },
+        {
+          "id": "d57-r1-q3",
+          "stem": "[3]",
+          "options": [
+            "For example, we added same-day printing after you suggested it.",
+            "However, we have never received any comments from your staff.",
+            "As a result, our shop will close at the end of this month.",
+            "In other words, the payment for your last order is overdue."
+          ],
+          "answer": 0,
+          "explain": "前一句說對方的建議幫助他們改善服務，接著用 For example 舉出具體例子「當日印刷」最通順。選 However 那句說從沒收到意見，和前一句矛盾；As a result 那句說月底要停業，和後面提供折扣、期待繼續合作不符；In other words 應該換句話說明前一句，但付款逾期和建議無關。"
+        },
+        {
+          "id": "d57-r1-q4",
+          "stem": "[4]",
+          "options": ["instead", "ahead", "regardless", "according"],
+          "answer": 2,
+          "explain": "前面說每一筆訂單都免費送貨，所以是「不論大小」，用 regardless of。instead of 是「而不是」，ahead of 是「在…之前」，放在 its size 前面意思都不通；according 要搭配 to，不能接 of。"
+        }
+      ]
+    },
+    {
+      "id": "d57-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "advertisement",
+          "text": "Silverline Travel\nDay Trips for Company Groups\n\nReward your team with a day out! We have planned trips for local companies for over fifteen years. Every trip includes a friendly guide and a comfortable bus, as well as lunch at a local restaurant.\n\nTrip | Price per person\nHarbor Cruise | $75\nOld Town Tour | $50\nMountain Walk | $48\nFarm Visit | $40\n\nBook at least 30 days in advance and receive a 10% discount. To book, fill out the form on our website. Groups of more than 40 people should call us instead."
+        },
+        {
+          "kind": "email",
+          "text": "To: Olivia Martin\nFrom: Yuki Tanaka\nDate: April 3\nSubject: Our team trip\n\nHi Olivia,\n\nThank you for sending me the Silverline Travel advertisement. I'd like to take the team on one of these trips on June 12.\n\nThe Mountain Walk looks fun, but a few of our coworkers cannot walk long distances. The Harbor Cruise, on the other hand, requires very little walking, but it is far above our budget. We already visited a farm last year, so let's try the Old Town Tour. The price is reasonable, and the route is short.\n\nCould you fill out the form by April 8? There will be 32 of us, and three people need vegetarian lunches. Also, please ask Silverline to pick us up at our office rather than at the station.\n\nThanks,\nYuki"
+        },
+        {
+          "kind": "form",
+          "text": "Silverline Travel\nGroup Booking Form\n\nBooking date: April 6\nCompany: Northlake Supplies\nContact person: Olivia Martin\nTrip: Old Town Tour\nTrip date: June 12\nNumber of people: 34 (including two from our branch office)\nPickup place: Our office, 215 Lake Street\nSpecial requests: Three vegetarian lunches"
+        }
+      ],
+      "documentZh": "【廣告】Silverline Travel 公司團體一日遊。用一日出遊犒賞你的團隊！我們為本地公司規劃行程已經超過十五年。每個行程都包含親切的導遊和舒適的巴士，以及在當地餐廳享用的午餐。行程｜每人價格。海港遊船｜75 美元。老城導覽｜50 美元。山區健行｜48 美元。農場參觀｜40 美元。至少提前 30 天預訂，可享九折優惠。要預訂，請填寫我們網站上的表格。超過 40 人的團體請改用電話聯絡我們。\n\n【電子郵件】收件人：Olivia Martin。寄件人：Yuki Tanaka。日期：4 月 3 日。主旨：我們的團隊旅遊。Olivia 你好，謝謝你把 Silverline Travel 的廣告傳給我。我想在 6 月 12 日帶團隊參加其中一個行程。山區健行看起來很有趣，但我們有幾位同事沒辦法走很遠。另一方面，海港遊船幾乎不用走路，但是遠超過我們的預算。我們去年已經參觀過農場了，所以這次試試老城導覽吧。它的價格合理，路線也很短。你可以在 4 月 8 日以前填寫表格嗎？我們會有 32 個人，其中三位需要素食午餐。另外，請要求 Silverline 到我們辦公室接人，而不是到車站。謝謝，Yuki。\n\n【表格】Silverline Travel 團體預訂表。預訂日期：4 月 6 日。公司：Northlake Supplies。聯絡人：Olivia Martin。行程：老城導覽。出遊日期：6 月 12 日。人數：34 人（包含兩位分公司同事）。上車地點：我們的辦公室，湖街 215 號。特殊需求：三份素食午餐。",
+      "questions": [
+        {
+          "id": "d57-r2-q1",
+          "stem": "What is included in the price of every trip?",
+          "options": ["A souvenir", "A meal", "A boat ride", "A hotel room"],
+          "answer": 1,
+          "explain": "廣告寫 Every trip includes ... as well as lunch at a local restaurant，午餐就是 a meal。紀念品和飯店房間都沒有提到；搭船只有 Harbor Cruise 才有，不是每個行程都包含。"
+        },
+        {
+          "id": "d57-r2-q2",
+          "stem": "What is the purpose of the email?",
+          "options": ["To complain about a past trip", "To thank a travel agency", "To invite a client to lunch", "To ask a coworker to book a trip"],
+          "answer": 3,
+          "explain": "Ms. Tanaka 選好行程後，請 Ms. Martin 在 4 月 8 日以前填寫預訂表格，所以目的是請同事預訂行程。信中只說去年去過農場，沒有抱怨；她感謝的是同事傳廣告給她，不是旅行社；午餐是行程的一部分，沒有要邀請客戶。"
+        },
+        {
+          "id": "d57-r2-q3",
+          "stem": "Why did Ms. Tanaka decide against the Mountain Walk?",
+          "options": ["It costs more than the budget.", "The team did it last year.", "Some coworkers cannot walk far.", "It is not offered in June."],
+          "answer": 2,
+          "explain": "信中寫 a few of our coworkers cannot walk long distances，也就是有些同事不能走太遠。超出預算的是 Harbor Cruise；去年去過的是農場；六月不提供這個行程則沒有提到。"
+        },
+        {
+          "id": "d57-r2-q4",
+          "stem": "What information on the form is different from Ms. Tanaka's email?",
+          "options": ["The number of people", "The date of the trip", "The pickup place", "The number of vegetarian lunches"],
+          "answer": 0,
+          "explain": "電子郵件說有 32 人，表格上寫 34 人，多了兩位分公司同事，所以不同的是人數。出遊日期都是 6 月 12 日，上車地點都是辦公室，素食午餐也都是三份。"
+        },
+        {
+          "id": "d57-r2-q5",
+          "stem": "How much will Northlake Supplies most likely pay per person?",
+          "options": ["$40", "$45", "$48", "$50"],
+          "answer": 1,
+          "explain": "表格顯示他們在 4 月 6 日預訂 6 月 12 日的 Old Town Tour，提前超過 30 天。對照廣告，原價 50 美元可以打九折，所以每人 45 美元。$40 是 Farm Visit 的價格，$48 是 Mountain Walk 的價格，$50 是 Old Town Tour 還沒打折的價格。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d57-p1",
+      "stem": "There was a ___ improvement in sales after the new advertisement came out.",
+      "options": ["notice", "noticing", "noticeably", "noticeable"],
+      "answer": 3,
+      "explain": "詞性題。空格在冠詞 a 和名詞 improvement 之間，要用形容詞 noticeable（明顯的）。notice 是名詞或動詞，意思是「通知、注意到」；noticing 是「正在注意」，進步不會注意東西；noticeably 是副詞，不能修飾名詞。"
+    },
+    {
+      "id": "d57-p2",
+      "stem": "All visitors ___ to wear a badge while they are in the building.",
+      "options": ["require", "are required", "requiring", "have required"],
+      "answer": 1,
+      "explain": "動詞題。訪客是「被要求」配戴識別證，所以用被動 are required to。require 和 have required 都是主動，變成訪客去要求別人；requiring 單獨使用不能當句子的主要動詞。"
+    },
+    {
+      "id": "d57-p3",
+      "stem": "The new apartment building has a swimming pool ___ a small gym.",
+      "options": ["as well as", "in addition", "even though", "moreover"],
+      "answer": 0,
+      "explain": "連接題。空格前後都是名詞，意思是「游泳池以及小健身房」，用 as well as。in addition 要加上 to 才能接名詞；even though 是連接詞，後面要接句子；moreover 是副詞，不能連接兩個名詞。"
+    },
+    {
+      "id": "d57-p4",
+      "stem": "Mr. Fischer decided to rent a car ___ take a taxi to every meeting.",
+      "options": ["instead of", "in spite of", "rather than", "regardless"],
+      "answer": 2,
+      "explain": "空格後面的 take 是原形動詞，和前面的 rent 形式一致，所以用 rather than（而不是）。instead of 意思相近，但後面要接名詞或 V-ing（taking）；in spite of（儘管）也要接名詞或 V-ing；regardless 是副詞，不能連接兩個動詞。"
+    },
+    {
+      "id": "d57-p5",
+      "stem": "You can return the item to one of our stores. ___, you can send it back by mail.",
+      "options": ["In other words", "For example", "As a result", "Alternatively"],
+      "answer": 3,
+      "explain": "四個選項都能放在句首，所以要看意思。拿到店裡退和用郵寄退是兩種不同的做法，用 Alternatively（或者）。In other words 要換句話說同一件事；For example 要舉前一句的例子，但郵寄不是到店退貨的例子；As a result 表示結果，這兩句沒有因果關係。"
+    },
+    {
+      "id": "d57-p6",
+      "stem": "We keep our prices ___ so that customers do not shop at other stores.",
+      "options": ["competitive", "comprehensive", "fluent", "punctual"],
+      "answer": 0,
+      "explain": "單字題。線索是「讓顧客不去別家店買」，所以價格要有競爭力，用 competitive。comprehensive（全面的）常形容訓練或報告；fluent（流利的）形容語言；punctual（準時的）形容人或班次，都不能形容價格。"
+    },
+    {
+      "id": "d57-p7",
+      "stem": "The machine has performed ___ since it was repaired in March.",
+      "options": ["consistent", "consistently", "consistency", "more consistent"],
+      "answer": 1,
+      "explain": "詞性題。空格修飾動詞 performed（運作），要用副詞 consistently（穩定地）。consistent 和 more consistent 都是形容詞，不能修飾動詞；consistency 是名詞，不能用來說明運作得怎麼樣。"
+    },
+    {
+      "id": "d57-p8",
+      "stem": "Employees ___ work on weekends will receive an extra day off.",
+      "options": ["whose", "they", "who", "which"],
+      "answer": 2,
+      "explain": "空格到 weekends 是在說明哪些員工，先行詞 Employees 是人，後面又直接接動詞 work，所以用關係代名詞 who。whose 表示「…的」，後面要接名詞，就算把 work 當成名詞「工作」，整句也會少了主要動詞；they 是一般代名詞，不能帶出說明 Employees 的子句；which 用來指事物，不指人。"
+    },
+    {
+      "id": "d57-p9",
+      "stem": "By the time the guests arrived, the staff ___ all the tables.",
+      "options": ["had prepared", "have prepared", "prepare", "will prepare"],
+      "answer": 0,
+      "explain": "動詞題。客人「到達」是過去的事，而準備桌子在那之前就已經完成，所以用過去完成式 had prepared。have prepared 是現在完成式，prepare 是現在式，will prepare 是未來式，都不能和過去的 arrived 這樣搭配。"
+    },
+    {
+      "id": "d57-p10",
+      "stem": "The number of guests has changed, so please adjust the lunch order ___.",
+      "options": ["hardly", "nearly", "moreover", "accordingly"],
+      "answer": 3,
+      "explain": "人數改變了，所以要「依情況」調整午餐訂單，用 accordingly。hardly 是「幾乎不」，nearly 是「將近」，兩個字都不能這樣放在句尾，意思也不通；moreover 是「此外」，用來帶出另一個補充的句子，不能放在這裡說明怎麼調整。"
+    }
+  ]
+}

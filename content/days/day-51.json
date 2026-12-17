@@ -1,0 +1,985 @@
+{
+  "day": 51,
+  "title": "環境與能源",
+  "goal": "能從空格前後判斷要填名詞、動詞、形容詞還是副詞，並看懂和環保、節能有關的公告與報導。",
+  "words": [
+    {
+      "id": "w-renewable-adj",
+      "word": "renewable",
+      "pos": "adj.",
+      "ipa": "/rɪˈnuːəbl/",
+      "zh": "可再生的",
+      "example": {
+        "en": "Wind and sunlight are renewable because they never run out.",
+        "zh": "風和陽光是可再生的，因為它們永遠不會用完。"
+      },
+      "collocations": [
+        { "en": "renewable energy", "zh": "再生能源" },
+        { "en": "renewable resources", "zh": "可再生資源" }
+      ],
+      "usage": "能源公司的新聞稿、企業環保計畫",
+      "note": "來自動詞 renew。用在合約或執照時，意思是「可以續約、可以更新的」。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-sustainable-adj",
+      "word": "sustainable",
+      "pos": "adj.",
+      "ipa": "/səˈsteɪnəbl/",
+      "zh": "永續的、環保而能長久維持的",
+      "example": {
+        "en": "To be more sustainable, the hotel stopped using paper cups.",
+        "zh": "為了更符合永續精神，飯店不再使用紙杯。"
+      },
+      "collocations": [
+        { "en": "sustainable development", "zh": "永續發展" },
+        { "en": "sustainable materials", "zh": "永續材料" }
+      ],
+      "usage": "公司介紹、產品廣告中強調環保做法",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-recycle-v",
+      "word": "recycle",
+      "pos": "v.",
+      "ipa": "/ˌriːˈsaɪkl/",
+      "zh": "回收再利用",
+      "example": {
+        "en": "Please recycle these empty bottles instead of throwing them away.",
+        "zh": "請把這些空瓶回收，不要丟掉。"
+      },
+      "collocations": [
+        { "en": "recycle paper", "zh": "回收紙張" },
+        { "en": "recycled materials", "zh": "再生材料" }
+      ],
+      "usage": "辦公室公告、垃圾分類說明",
+      "note": "名詞是 recycling，例如 a recycling bin（回收桶）。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-conserve-v",
+      "word": "conserve",
+      "pos": "v.",
+      "ipa": "/kənˈsɝːv/",
+      "zh": "節約使用；保護（自然資源）",
+      "example": {
+        "en": "Take shorter showers to conserve water.",
+        "zh": "淋浴時間縮短一點，以節約用水。"
+      },
+      "collocations": [
+        { "en": "conserve energy", "zh": "節約能源" },
+        { "en": "conserve natural resources", "zh": "保護天然資源" }
+      ],
+      "usage": "飯店房間的節水告示、公司節能公告",
+      "category": "daily",
+      "difficulty": 4
+    },
+    {
+      "id": "w-consumption-n",
+      "word": "consumption",
+      "pos": "n.",
+      "ipa": "/kənˈsʌmpʃən/",
+      "zh": "消耗量、使用量",
+      "example": {
+        "en": "Our water consumption doubled after we built a swimming pool.",
+        "zh": "我們蓋了游泳池之後，用水量增加了一倍。"
+      },
+      "collocations": [
+        { "en": "energy consumption", "zh": "能源消耗量" },
+        { "en": "reduce consumption", "zh": "減少使用量" }
+      ],
+      "usage": "用電報告、水電帳單說明",
+      "note": "動詞是 consume（消耗）。consumer 是人，意思是「消費者」。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-emission-n",
+      "word": "emission",
+      "pos": "n.",
+      "ipa": "/ɪˈmɪʃən/",
+      "zh": "排放、排放物",
+      "example": {
+        "en": "Old trucks produce more harmful emissions than electric ones.",
+        "zh": "舊卡車產生的有害排放物比電動卡車多。"
+      },
+      "collocations": [
+        { "en": "carbon emissions", "zh": "碳排放" },
+        { "en": "reduce emissions", "zh": "減少排放" }
+      ],
+      "usage": "汽車、工廠相關的新聞報導",
+      "note": "指排放的氣體時，常用複數 emissions。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-pollution-n",
+      "word": "pollution",
+      "pos": "n.",
+      "ipa": "/pəˈluːʃən/",
+      "zh": "污染",
+      "example": {
+        "en": "Nobody can swim in that river because of the pollution.",
+        "zh": "因為污染，沒有人能在那條河裡游泳。"
+      },
+      "collocations": [
+        { "en": "air pollution", "zh": "空氣污染" },
+        { "en": "noise pollution", "zh": "噪音污染" }
+      ],
+      "usage": "城市交通、工廠相關的報導",
+      "note": "不可數名詞，不加 s。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-waste-disposal-n",
+      "word": "waste disposal",
+      "pos": "n.",
+      "ipa": "/ˈweɪst dɪˌspoʊzl/",
+      "zh": "廢棄物處理",
+      "example": {
+        "en": "For safe waste disposal, put old batteries in this red box.",
+        "zh": "為了安全處理廢棄物，請把舊電池放進這個紅色箱子。"
+      },
+      "collocations": [
+        { "en": "waste disposal company", "zh": "廢棄物處理公司" },
+        { "en": "waste disposal fee", "zh": "廢棄物處理費" }
+      ],
+      "usage": "工廠安全規定、租屋合約的費用說明",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-solar-panel-n",
+      "word": "solar panel",
+      "pos": "n.",
+      "ipa": "/ˌsoʊlɚ ˈpænl/",
+      "zh": "太陽能板",
+      "example": {
+        "en": "The solar panels on our roof turn sunlight into power.",
+        "zh": "我們屋頂上的太陽能板把陽光轉換成電力。"
+      },
+      "collocations": [
+        { "en": "install solar panels", "zh": "安裝太陽能板" },
+        { "en": "rooftop solar panels", "zh": "屋頂太陽能板" }
+      ],
+      "usage": "建築翻修公告、能源設施導覽",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-power-supply-n",
+      "word": "power supply",
+      "pos": "n.",
+      "ipa": "/ˈpaʊɚ səˌplaɪ/",
+      "zh": "電力供應、電源",
+      "example": {
+        "en": "Last night's storm cut the power supply, so we used candles.",
+        "zh": "昨晚的暴風雨使供電中斷，所以我們用了蠟燭。"
+      },
+      "collocations": [
+        { "en": "a backup power supply", "zh": "備用電源" },
+        { "en": "restore the power supply", "zh": "恢復供電" }
+      ],
+      "usage": "停電通知、設備維修對話",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-electricity-n",
+      "word": "electricity",
+      "pos": "n.",
+      "ipa": "/ɪˌlekˈtrɪsəti/",
+      "zh": "電、電力",
+      "example": {
+        "en": "Without electricity, the lights and the elevator will not work.",
+        "zh": "沒有電，電燈和電梯就無法運作。"
+      },
+      "collocations": [
+        { "en": "save electricity", "zh": "省電" },
+        { "en": "electricity bill", "zh": "電費帳單" }
+      ],
+      "usage": "停電公告、水電費帳單",
+      "note": "不可數名詞，不加 s。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-water-supply-n",
+      "word": "water supply",
+      "pos": "n.",
+      "ipa": "/ˈwɔːtɚ səˌplaɪ/",
+      "zh": "供水",
+      "example": {
+        "en": "The water supply will stop at noon, so fill some bottles.",
+        "zh": "中午會停止供水，所以先裝幾瓶水吧。"
+      },
+      "collocations": [
+        { "en": "cut off the water supply", "zh": "切斷供水" },
+        { "en": "the city's water supply", "zh": "城市供水" }
+      ],
+      "usage": "大樓停水公告、管線維修通知",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-energy-efficient-adj",
+      "word": "energy-efficient",
+      "pos": "adj.",
+      "ipa": "/ˌenɚdʒi ɪˈfɪʃənt/",
+      "zh": "節能的",
+      "example": {
+        "en": "This energy-efficient refrigerator uses half as much power as the old one.",
+        "zh": "這台節能冰箱的用電量只有舊冰箱的一半。"
+      },
+      "collocations": [
+        { "en": "energy-efficient appliances", "zh": "節能家電" },
+        { "en": "energy-efficient lighting", "zh": "節能照明" }
+      ],
+      "usage": "家電廣告、辦公室翻修計畫",
+      "category": "shopping",
+      "difficulty": 4
+    },
+    {
+      "id": "w-temperature-control-n",
+      "word": "temperature control",
+      "pos": "n.",
+      "ipa": "/ˈtemprətʃɚ kənˌtroʊl/",
+      "zh": "溫度控制",
+      "example": {
+        "en": "Good temperature control keeps the milk cold during delivery.",
+        "zh": "良好的溫度控制讓牛奶在運送途中保持低溫。"
+      },
+      "collocations": [
+        { "en": "a temperature control system", "zh": "溫控系統" },
+        { "en": "automatic temperature control", "zh": "自動溫度控制" }
+      ],
+      "usage": "食品運送、倉庫和空調設備說明",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-sensor-n",
+      "word": "sensor",
+      "pos": "n.",
+      "ipa": "/ˈsensɚ/",
+      "zh": "感測器",
+      "example": {
+        "en": "A sensor opens the door when someone walks up to it.",
+        "zh": "有人走近時，感測器會把門打開。"
+      },
+      "collocations": [
+        { "en": "motion sensor", "zh": "動作感測器" },
+        { "en": "temperature sensor", "zh": "溫度感測器" }
+      ],
+      "usage": "產品說明書、智慧建築介紹",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-reusable-adj",
+      "word": "reusable",
+      "pos": "adj.",
+      "ipa": "/ˌriːˈjuːzəbl/",
+      "zh": "可重複使用的",
+      "example": {
+        "en": "Bring a reusable bag so you don't need a new one.",
+        "zh": "帶一個可重複使用的袋子，這樣就不需要新的了。"
+      },
+      "collocations": [
+        { "en": "reusable bag", "zh": "環保袋" },
+        { "en": "reusable container", "zh": "可重複使用的容器" }
+      ],
+      "usage": "超市公告、環保商品廣告",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-environmental-adj",
+      "word": "environmental",
+      "pos": "adj.",
+      "ipa": "/ɪnˌvaɪrənˈmentl/",
+      "zh": "環境的、環保的",
+      "example": {
+        "en": "Cutting down whole forests causes serious environmental problems.",
+        "zh": "砍掉整片森林會造成嚴重的環境問題。"
+      },
+      "collocations": [
+        { "en": "environmental protection", "zh": "環境保護" },
+        { "en": "environmental group", "zh": "環保團體" }
+      ],
+      "usage": "Part 5 詞性題，常和 environment、environmentally 一起出現",
+      "note": "重音在 men，和名詞 environment 的重音位置不同。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-safety-inspection-n",
+      "word": "safety inspection",
+      "pos": "n.",
+      "ipa": "/ˈseɪfti ɪnˌspekʃən/",
+      "zh": "安全檢查",
+      "example": {
+        "en": "During the safety inspection, they found a broken fire alarm.",
+        "zh": "安全檢查期間，他們發現一個壞掉的火災警報器。"
+      },
+      "collocations": [
+        { "en": "pass a safety inspection", "zh": "通過安全檢查" },
+        { "en": "an annual safety inspection", "zh": "年度安全檢查" }
+      ],
+      "usage": "工廠或大樓公告、設施暫停開放的原因",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-fuel-n",
+      "word": "fuel",
+      "pos": "n.",
+      "ipa": "/ˈfjuːəl/",
+      "zh": "燃料、燃油",
+      "example": {
+        "en": "We stopped to buy fuel because the tank was almost empty.",
+        "zh": "我們停下來買燃油，因為油箱快空了。"
+      },
+      "collocations": [
+        { "en": "save fuel", "zh": "省油" },
+        { "en": "fuel costs", "zh": "燃料費用" }
+      ],
+      "usage": "運費調漲通知、租車說明",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-bush-n",
+      "word": "bush",
+      "pos": "n.",
+      "ipa": "/bʊʃ/",
+      "zh": "灌木、灌木叢",
+      "example": {
+        "en": "Small birds build their homes in the bushes below my window.",
+        "zh": "小鳥在我窗戶下方的灌木叢裡築巢。"
+      },
+      "collocations": [
+        { "en": "trim the bushes", "zh": "修剪灌木" },
+        { "en": "a rose bush", "zh": "玫瑰花叢" }
+      ],
+      "usage": "Part 1 庭院工作的照片描述",
+      "note": "複數加 es，寫成 bushes。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-lawn-n",
+      "word": "lawn",
+      "pos": "n.",
+      "ipa": "/lɔːn/",
+      "zh": "草坪",
+      "example": {
+        "en": "Please keep off the lawn while the new grass is growing.",
+        "zh": "新草正在生長，請不要踩踏草坪。"
+      },
+      "collocations": [
+        { "en": "mow the lawn", "zh": "割草" },
+        { "en": "the front lawn", "zh": "前院草坪" }
+      ],
+      "usage": "Part 1 戶外照片、公園公告",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-temperature-n",
+      "word": "temperature",
+      "pos": "n.",
+      "ipa": "/ˈtemprətʃɚ/",
+      "zh": "溫度、氣溫",
+      "example": {
+        "en": "The temperature dropped to five degrees after the sun went down.",
+        "zh": "太陽下山後，氣溫降到五度。"
+      },
+      "collocations": [
+        { "en": "a high temperature", "zh": "高溫" },
+        { "en": "room temperature", "zh": "室溫" }
+      ],
+      "usage": "天氣預報、產品保存說明",
+      "note": "說人 have a temperature 時，意思是「發燒」。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-environment-n",
+      "word": "environment",
+      "pos": "n.",
+      "ipa": "/ɪnˈvaɪrənmənt/",
+      "zh": "環境",
+      "example": {
+        "en": "Throwing trash into the sea is bad for the environment.",
+        "zh": "把垃圾丟進海裡對環境有害。"
+      },
+      "collocations": [
+        { "en": "protect the environment", "zh": "保護環境" },
+        { "en": "a friendly work environment", "zh": "友善的工作環境" }
+      ],
+      "usage": "環保文章；徵才廣告也常用來描述工作環境",
+      "note": "指自然環境時，前面通常要加 the。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-energy-n",
+      "word": "energy",
+      "pos": "n.",
+      "ipa": "/ˈenɚdʒi/",
+      "zh": "能源；精力",
+      "example": {
+        "en": "Heating a big house in winter takes a lot of energy.",
+        "zh": "冬天要讓一間大房子保持溫暖，需要很多能源。"
+      },
+      "collocations": [
+        { "en": "solar energy", "zh": "太陽能" },
+        { "en": "save energy", "zh": "節省能源" }
+      ],
+      "usage": "節能公告、電力公司的通知",
+      "note": "通常是不可數名詞。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-waste-n",
+      "word": "waste",
+      "pos": "n.",
+      "ipa": "/weɪst/",
+      "zh": "廢棄物；浪費",
+      "example": {
+        "en": "Food waste from the kitchen goes into the green bin.",
+        "zh": "廚房的廚餘要放進綠色的桶子。"
+      },
+      "collocations": [
+        { "en": "food waste", "zh": "廚餘、食物浪費" },
+        { "en": "a waste of time", "zh": "浪費時間" }
+      ],
+      "usage": "垃圾分類規定、減少成本的討論",
+      "note": "waste 也可以當動詞，例如 waste money（浪費錢）。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-plastic-n",
+      "word": "plastic",
+      "pos": "n.",
+      "ipa": "/ˈplæstɪk/",
+      "zh": "塑膠",
+      "example": {
+        "en": "Glass breaks easily, but plastic usually does not.",
+        "zh": "玻璃很容易破，但塑膠通常不會。"
+      },
+      "collocations": [
+        { "en": "plastic bag", "zh": "塑膠袋" },
+        { "en": "be made of plastic", "zh": "由塑膠製成" }
+      ],
+      "usage": "產品材質說明、回收規定",
+      "note": "指這種材料時通常不可數。也可以放在名詞前，例如 a plastic bottle。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-natural-adj",
+      "word": "natural",
+      "pos": "adj.",
+      "ipa": "/ˈnætʃrəl/",
+      "zh": "天然的、自然的",
+      "example": {
+        "en": "I prefer natural light, so my desk is by the window.",
+        "zh": "我比較喜歡自然光，所以我的桌子在窗邊。"
+      },
+      "collocations": [
+        { "en": "natural resources", "zh": "天然資源" },
+        { "en": "natural gas", "zh": "天然氣" }
+      ],
+      "usage": "食品和保養品廣告、租屋介紹",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-climate-n",
+      "word": "climate",
+      "pos": "n.",
+      "ipa": "/ˈklaɪmət/",
+      "zh": "氣候",
+      "example": {
+        "en": "Bananas grow well in a hot, wet climate.",
+        "zh": "香蕉在炎熱潮濕的氣候中長得很好。"
+      },
+      "collocations": [
+        { "en": "climate change", "zh": "氣候變遷" },
+        { "en": "a mild climate", "zh": "溫和的氣候" }
+      ],
+      "usage": "旅遊文章、環境議題的報導",
+      "note": "climate 是一個地區長期的氣候，weather 是當天或最近的天氣。",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-source-n",
+      "word": "source",
+      "pos": "n.",
+      "ipa": "/sɔːrs/",
+      "zh": "來源",
+      "example": {
+        "en": "For many villages, this river is the only source of water.",
+        "zh": "對許多村莊來說，這條河是唯一的水源。"
+      },
+      "collocations": [
+        { "en": "energy source", "zh": "能源來源" },
+        { "en": "a source of income", "zh": "收入來源" }
+      ],
+      "usage": "說明能源、收入或資訊從哪裡來",
+      "note": "常用 a source of＋名詞。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-cut-down-on-phr",
+      "word": "cut down on",
+      "pos": "phr.",
+      "ipa": "/ˌkʌt ˈdaʊn ɑːn/",
+      "zh": "減少（使用或攝取）",
+      "example": {
+        "en": "My doctor told me to cut down on sugar.",
+        "zh": "醫生叫我少吃糖。"
+      },
+      "collocations": [
+        { "en": "cut down on waste", "zh": "減少浪費" },
+        { "en": "cut down on spending", "zh": "減少支出" }
+      ],
+      "usage": "節省成本、健康建議的對話",
+      "note": "後面接名詞或 V-ing。cut 的過去式也是 cut。",
+      "category": "daily",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "詞性綜合",
+    "points": [
+      {
+        "heading": "先看空格前後，判斷缺什麼詞",
+        "body": "四個選項如果長得很像，只有字尾不同，就是在考詞性。先看位置：a、the、my 或形容詞後面，通常缺名詞；名詞前面或 be 動詞後面，常常缺形容詞；句子有主詞卻沒有動詞，就是缺動詞。to 後面如果是「要去做」的意思，用原形動詞。",
+        "examples": [
+          { "en": "We want to protect the environment.", "zh": "我們想要保護環境。（the 後面是名詞）" },
+          { "en": "This is an environmental problem.", "zh": "這是一個環境問題。（名詞前面是形容詞）" },
+          { "en": "The city recycles most of its glass.", "zh": "這座城市回收大部分的玻璃。（主詞後面是動詞）" }
+        ]
+      },
+      {
+        "heading": "句子已經完整，多半是缺副詞",
+        "body": "先把空格遮住。如果句子不缺主詞和動詞，該有的受詞也有了，空格通常要填副詞。runs、works 這類動詞後面可以沒有受詞。副詞可以說明動詞、形容詞或另一個副詞，大多是「形容詞＋ly」。常見位置有：動詞或受詞後面、have 和 p.p. 中間、be 動詞和 p.p. 中間，還有形容詞前面。",
+        "examples": [
+          { "en": "The new heater works efficiently.", "zh": "新的暖氣運作得很有效率。（說明動詞 works）" },
+          { "en": "The old lights were quickly replaced.", "zh": "舊電燈很快就換掉了。（放在 were 和 p.p. 中間）" },
+          { "en": "These cups are completely safe.", "zh": "這些杯子完全安全。（說明形容詞 safe）" }
+        ]
+      },
+      {
+        "heading": "字尾有例外，意思也要通",
+        "body": "字尾只是線索。friendly（友善的）、timely（及時的）有 ly，但是是形容詞；approval（核准）、renewal（更新）、proposal（提案）有 al，但是是名詞。如果有兩個名詞可以選，要再看意思：consumer 是「消費者」，consumption 是「消耗量」；visitor 是「訪客」，visit 是「拜訪」。",
+        "examples": [
+          { "en": "We received a friendly reminder.", "zh": "我們收到一則友善的提醒。（friendly 是形容詞）" },
+          { "en": "The plan needs the manager's approval.", "zh": "這項計畫需要經理的核准。（approval 是名詞）" },
+          { "en": "Water consumption is higher in summer.", "zh": "夏天的用水量比較高。（不是「消費者」）" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d51-g1",
+        "stem": "The company uses ___ energy in all of its stores.",
+        "options": ["renew", "renewal", "renewable", "renews"],
+        "answer": 2,
+        "explain": "空格在名詞 energy 前面，要用形容詞 renewable，renewable energy 是「再生能源」。renew 和 renews 是動詞，但句中已經有動詞 uses；renewal 雖然以 al 結尾，卻是名詞，意思是「更新、續約」，不能形容能源。"
+      },
+      {
+        "id": "d51-g2",
+        "stem": "The new machine runs ___ and uses less power.",
+        "options": ["efficiently", "efficient", "efficiency", "more efficient"],
+        "answer": 0,
+        "explain": "The new machine runs 已經有主詞和動詞，空格要說明「運作得怎麼樣」，所以用副詞 efficiently。efficient 是形容詞，more efficient 是形容詞的比較級，都不能修飾動詞 runs；efficiency 是名詞，意思是「效率」。"
+      },
+      {
+        "id": "d51-g3",
+        "stem": "Electricity ___ in our office is lower than it was last year.",
+        "options": ["consume", "consumer", "consumes", "consumption"],
+        "answer": 3,
+        "explain": "動詞是 is，所以空格要和 Electricity 組成名詞當主詞，而且能說「比較低」的是用電量，所以選 consumption（消耗量）。consumer 也是名詞，但意思是「消費者」，不會用「比去年低」來說明；consume 和 consumes 是動詞，但句中已經有動詞 is，不能再放一個。"
+      },
+      {
+        "id": "d51-g4",
+        "stem": "The city needs final ___ before it can build the solar power station.",
+        "options": ["approve", "approval", "approved", "approvingly"],
+        "answer": 1,
+        "explain": "needs 後面要接名詞當受詞，final 是形容詞，所以空格用名詞 approval，final approval 是「最後的核准」。approval 以 al 結尾，但不是形容詞。approve 是動詞，approved 是動詞的過去式或 p.p.，approvingly 是副詞，都不能當 needs 的受詞。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d51-l1",
+      "part": 2,
+      "script": [
+        { "speaker": "W1", "text": "Which bin should I use for these plastic bottles?" }
+      ],
+      "scriptZh": "這些塑膠瓶我應該丟哪個桶子？（A）我以前去過那裡。（B）影印機旁邊藍色的那個。（C）一瓶兩美元。",
+      "questions": [
+        {
+          "id": "d51-l1-q1",
+          "options": [
+            "I've been there before.",
+            "The blue one by the copier.",
+            "Two dollars a bottle."
+          ],
+          "answer": 1,
+          "explain": "Which bin 問的是哪一個桶子，B 的 the blue one 就是「藍色的那個桶子」。A 說的是去過某個地方，用 been 和 bin 發音相近來混淆；C 回答的是價格，只是重複 bottle。"
+        }
+      ]
+    },
+    {
+      "id": "d51-l2",
+      "part": 2,
+      "script": [
+        { "speaker": "M1", "text": "Didn't they install the solar panels last week?" }
+      ],
+      "scriptZh": "他們上星期不是安裝太陽能板了嗎？（A）沒有，因為下雨延後了。（B）一個專家小組。（C）大約兩百美元。",
+      "questions": [
+        {
+          "id": "d51-l2-q1",
+          "options": [
+            "No, the rain delayed them.",
+            "A panel of experts.",
+            "About two hundred dollars."
+          ],
+          "answer": 0,
+          "explain": "對方以為上星期已經安裝好了，A 回答沒有，並說明是下雨造成延誤。B 的 panel 是「專家小組」，和太陽能板的 panel 意思不同；C 回答的是價格，題目沒有問多少錢。"
+        }
+      ]
+    },
+    {
+      "id": "d51-l3",
+      "part": 2,
+      "script": [
+        { "speaker": "W2", "text": "This conference room feels really warm." }
+      ],
+      "scriptZh": "這間會議室感覺好熱。（A）研討會是上個月舉行的。（B）是的，他對我們很親切。（C）我來檢查一下溫度控制。",
+      "questions": [
+        {
+          "id": "d51-l3-q1",
+          "options": [
+            "The conference was last month.",
+            "Yes, he was very nice to us.",
+            "Let me check the temperature control."
+          ],
+          "answer": 2,
+          "explain": "對方說房間很熱，其實是希望有人處理，C 說要檢查溫度控制，是合適的回應。A 回答的是時間，只是重複 conference；B 把 warm 當成「待人親切」的意思，而且題目沒有提到任何男性，he 沒有對應的人。"
+        }
+      ]
+    },
+    {
+      "id": "d51-l4",
+      "part": 3,
+      "script": [
+        { "speaker": "W1", "text": "Omar, have you noticed how much paper we throw away every week? The trash cans next to the copier are always full." },
+        { "speaker": "M1", "text": "I have, and a lot of plastic bottles go into the regular trash, too. We really should start recycling." },
+        { "speaker": "W1", "text": "I agree. Sunrise Cleaning already picks up our trash, so I called them yesterday. They can collect paper and plastic for an extra forty dollars a month." },
+        { "speaker": "M1", "text": "That's not bad. Do we have to buy special bins?" },
+        { "speaker": "W1", "text": "No, they'll give us those for free. But the office manager has to approve the monthly fee first." },
+        { "speaker": "M1", "text": "Well, I'm meeting with him this afternoon about the supply budget. I can bring it up then." },
+        { "speaker": "W1", "text": "Perfect. I'll send you their price list right now so you can show it to him." },
+        { "speaker": "M1", "text": "Great. If he says yes, I'll make some signs so everyone knows what goes in each bin." }
+      ],
+      "scriptZh": "女：Omar，你有沒有注意到我們每星期丟掉多少紙？影印機旁邊的垃圾桶總是滿的。男：有，而且很多塑膠瓶也被丟進一般垃圾。我們真的應該開始回收。女：我同意。Sunrise Cleaning 本來就負責收我們的垃圾，所以我昨天打電話給他們。每個月多付四十美元，他們就可以收紙類和塑膠。男：還不錯。我們需要買專用的桶子嗎？女：不用，他們會免費給我們。不過辦公室經理要先核准每個月的費用。男：嗯，我今天下午要和他開會討論用品預算，我可以到時候提出來。女：太好了。我現在就把他們的價目表寄給你，讓你可以拿給他看。男：太棒了。如果他同意，我會做一些標示，讓大家知道每個桶子該放什麼。",
+      "questions": [
+        {
+          "id": "d51-l4-q1",
+          "stem": "What are the speakers mainly discussing?",
+          "options": [
+            "Ordering a new copier",
+            "Choosing a cleaning company",
+            "Starting a recycling program",
+            "Reducing the supply budget"
+          ],
+          "answer": 2,
+          "explain": "男子說 We really should start recycling，接著兩人討論費用、桶子和標示，所以選 C。A 的影印機只是垃圾桶的位置；B 的 Sunrise Cleaning 本來就在替他們收垃圾，不是正在挑選；D 的用品預算是男子下午另一場會議的主題，也沒有說要減少。"
+        },
+        {
+          "id": "d51-l4-q2",
+          "stem": "According to the woman, what will Sunrise Cleaning provide for free?",
+          "options": [
+            "Some bins",
+            "Some signs",
+            "Extra trash bags",
+            "Printing paper"
+          ],
+          "answer": 0,
+          "explain": "男子問需不需要買專用的桶子，女子說 they'll give us those for free，those 就是桶子，所以選 A。B 的標示是男子要自己做的；C 的垃圾袋沒有提到；D 的紙是他們要回收的東西，不是對方提供的。"
+        },
+        {
+          "id": "d51-l4-q3",
+          "stem": "What will the woman most likely do next?",
+          "options": [
+            "Make some signs",
+            "Call Sunrise Cleaning",
+            "Meet with the office manager",
+            "Send the man a price list"
+          ],
+          "answer": 3,
+          "explain": "女子說 I'll send you their price list right now，所以選 D。A 是男子在經理同意後要做的事；B 是女子昨天已經做過的事；C 是男子今天下午要做的事，不是女子。"
+        }
+      ]
+    },
+    {
+      "id": "d51-l5",
+      "part": 4,
+      "script": [
+        { "speaker": "M2", "text": "Welcome to the Summit Electronics Solar Center. My name is David Cho, and I'll be showing you around this morning." },
+        { "speaker": "M2", "text": "We have twenty thousand solar panels here, and they produce enough electricity for about two thousand homes." },
+        { "speaker": "M2", "text": "As you can see, our panels are different from the ones on most roofs." },
+        { "speaker": "M2", "text": "They have small sensors and slowly turn during the day so that they always face the sun." },
+        { "speaker": "M2", "text": "In a few minutes, we'll walk over to the control room, where our engineers monitor the power supply." },
+        { "speaker": "M2", "text": "Unfortunately, we can't go into the battery building today because of a safety inspection." },
+        { "speaker": "M2", "text": "Before we start walking, please take a hard hat from this table and put it on." },
+        { "speaker": "M2", "text": "If you have any questions during the tour, feel free to ask me." }
+      ],
+      "scriptZh": "歡迎來到 Summit Electronics 太陽能中心。我是 David Cho，今天早上由我帶各位參觀。我們這裡有兩萬片太陽能板，生產的電力足夠供應大約兩千戶家庭。各位可以看到，我們的太陽能板和大部分屋頂上的不一樣。它們有小型感測器，白天會慢慢轉動，這樣就能一直面向太陽。再過幾分鐘，我們會走到控制室，我們的工程師就在那裡監控電力供應。可惜的是，因為要做安全檢查，我們今天不能進入電池大樓。在我們出發之前，請從這張桌子拿一頂安全帽戴上。參觀途中如果有任何問題，歡迎隨時問我。",
+      "questions": [
+        {
+          "id": "d51-l5-q1",
+          "stem": "According to the speaker, what is special about the solar panels?",
+          "options": [
+            "They are made of recycled plastic.",
+            "They turn to follow the sun.",
+            "They are lighter than other panels.",
+            "They are cleaned by robots."
+          ],
+          "answer": 1,
+          "explain": "說話者說這些太陽能板白天會慢慢轉動，always face the sun，所以選 B。A 的回收塑膠、C 的重量和 D 的機器人清潔都沒有提到，他只說這些太陽能板有感測器而且會轉動。"
+        },
+        {
+          "id": "d51-l5-q2",
+          "stem": "Why is the battery building closed to visitors today?",
+          "options": [
+            "A safety check is being done.",
+            "Some new batteries are being installed.",
+            "The power supply has stopped working.",
+            "The engineers are having a meeting."
+          ],
+          "answer": 0,
+          "explain": "說話者說不能進入電池大樓是 because of a safety inspection，A 的 safety check 就是換個說法。B 的安裝新電池和 D 的工程師開會都沒有提到；C 的 power supply 是工程師在控制室監控的東西，沒有說供電停止了。"
+        },
+        {
+          "id": "d51-l5-q3",
+          "stem": "What are the listeners asked to do before they start walking?",
+          "options": [
+            "Sign a form",
+            "Turn off their phones",
+            "Put on a hard hat",
+            "Write down their questions"
+          ],
+          "answer": 2,
+          "explain": "說話者說 Before we start walking, please take a hard hat ... and put it on，所以選 C。A 的簽表格和 B 的關手機都沒有提到；D 不對，他說有問題可以在途中直接問，沒有請大家寫下來。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d51-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "press release",
+          "text": "FOR IMMEDIATE RELEASE\n\nCrestview Books Switches to Electric Vans\n\nCrestview Books announced today that it will replace all thirty of its gasoline delivery vans with electric ones by the end of next year. The first ten electric vans [1] on the road next month.\n\nThe company delivers about four thousand packages every week. According to its president, Sofia Rossi, the change will reduce harmful [2] and make local streets quieter. \"Our customers care about the environment, and so do we,\" Ms. Rossi said.\n\n[3] Crestview Books expects to save about $60,000 a year on fuel. Some of this money will be used to install solar panels on the roof of its main warehouse. The panels will provide electricity for the vans.\n\nThe company has also [4] cut down on plastic packaging. Since January, all of its orders have been shipped in recycled paper boxes.\n\nFor more information, please contact Daniel Ortiz in the public relations department at 555-0162."
+        }
+      ],
+      "documentZh": "即時發布。Crestview Books 改用電動貨車。Crestview Books 今天宣布，將在明年年底以前，把全部三十輛汽油貨車換成電動貨車。前十輛電動貨車下個月就會上路。公司每星期配送大約四千件包裹。總裁 Sofia Rossi 表示，這項改變會減少有害的排放物，也會讓當地街道更安靜。Rossi 女士說：「我們的顧客關心環境，我們也是。」新貨車的使用成本也會比較低。Crestview Books 預計每年可以省下大約 60,000 美元的燃料費。其中一部分的錢會用來在主要倉庫的屋頂安裝太陽能板。這些太陽能板會為貨車提供電力。公司也成功減少了塑膠包裝。從一月開始，所有訂單都用再生紙箱寄送。如需更多資訊，請撥打 555-0162 聯絡公關部的 Daniel Ortiz。",
+      "questions": [
+        {
+          "id": "d51-r1-q1",
+          "stem": "[1]",
+          "options": ["were", "will be", "have been", "being"],
+          "answer": 1,
+          "explain": "句尾的 next month 是未來時間，所以用 will be。were 是過去式，have been 是現在完成式，都不能搭配 next month；being 不能單獨當句子的動詞。"
+        },
+        {
+          "id": "d51-r1-q2",
+          "stem": "[2]",
+          "options": ["sensors", "inventory", "emissions", "attendance"],
+          "answer": 2,
+          "explain": "把汽油貨車換成電動貨車，會減少的是有害的「排放物」，所以用 emissions，harmful emissions 是常見搭配。sensors 是感測器，inventory 是庫存，attendance 是出席人數，都不會用 harmful（有害的）形容，也和換貨車的效果無關。"
+        },
+        {
+          "id": "d51-r1-q3",
+          "stem": "[3]",
+          "options": [
+            "The new vans will also cost less to run.",
+            "The bookstore will close early on Friday.",
+            "Ms. Rossi joined the company ten years ago.",
+            "Customers can return books within thirty days."
+          ],
+          "answer": 0,
+          "explain": "後一句說每年可以省下大約 60,000 美元的燃料費，所以前面先說「新貨車的使用成本也比較低」最通順，also 也接著前一段提到的環保好處。The bookstore will close early on Friday 談營業時間，Ms. Rossi joined the company ten years ago 談總裁的經歷，Customers can return books within thirty days 談退貨規定，都和後面省燃料費的內容接不起來。"
+        },
+        {
+          "id": "d51-r1-q4",
+          "stem": "[4]",
+          "options": ["success", "successful", "succeed", "successfully"],
+          "answer": 3,
+          "explain": "has cut down on 已經是完整的動詞，空格在 has 和 p.p. 中間，要用副詞 successfully，意思是「成功地減少了」。success 是名詞，successful 是形容詞，都不能放在這裡修飾動詞；succeed 是動詞，has 後面已經有動詞 cut，不能再加一個。"
+        }
+      ]
+    },
+    {
+      "id": "d51-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "article",
+          "text": "Fairview Daily News\nMay 12\n\nCity Parks to Use Less Water and Energy\nBy Ana Souza\n\nAfter three summers with very little rain, the city of Fairview has approved a $240,000 plan for its six parks. The work will be done in three steps.\n\nIn June, workers will install sensors in the ground. The sensors will check how dry the soil is, so the parks will be watered only when the plants need it. In July, the old lights in Riverside Park will be replaced with energy-efficient ones. Finally, in September, half of the lawn in Central Park will be removed. Bushes that grow well in a dry climate will be planted there instead.\n\n\"Most of the water we use goes to the lawns,\" said Samuel Okafor, the director of city parks. \"This plan should reduce our water consumption by 40 percent.\"\n\nResidents can learn more about the plan at a public meeting at City Hall on May 20."
+        },
+        {
+          "kind": "letter to the editor",
+          "text": "To the Editor:\n\nI read Ana Souza's article about the city parks with great interest. I own a café across the street from Central Park, and I am glad that the city wants to protect the environment. The sensors are an excellent idea.\n\nHowever, I am worried about the last step of the plan. On weekends, many families play games and have picnics on the grass in Central Park. If half of the lawn is gone, fewer people will come, and small businesses like mine will lose customers.\n\nI would like to suggest another solution. The city also owns the large lawn behind the Willow Street Theater. People rarely use it because it is next to a noisy highway. Why not plant the bushes there and leave Central Park the way it is?\n\nUnfortunately, I will be away on business on the day of the public meeting, so I hope that Mr. Okafor will read this letter and consider my idea.\n\nEmma Clark\nFairview"
+        }
+      ],
+      "documentZh": "【報導】Fairview Daily News，5 月 12 日。市立公園將減少用水和能源。記者 Ana Souza。連續三個夏天幾乎沒下雨之後，Fairview 市核准了一項 240,000 美元的計畫，用在市內六座公園。工程將分三個步驟進行。六月，工人會在地下安裝感測器。感測器會檢查土壤有多乾，所以公園只會在植物需要時才澆水。七月，Riverside Park 的舊電燈會換成節能電燈。最後，在九月，Central Park 會有一半的草坪被移除，改種在乾燥氣候中長得好的灌木。市立公園處長 Samuel Okafor 說：「我們用的水大部分都用在草坪上。這項計畫應該可以讓用水量減少百分之四十。」居民可以參加 5 月 20 日在市政府舉行的公開會議，進一步了解這項計畫。\n\n【讀者投書】編輯您好：我讀了 Ana Souza 關於市立公園的報導，非常感興趣。我在 Central Park 對面開了一家咖啡館，我很高興市政府想保護環境。感測器是非常好的主意。不過，我擔心計畫的最後一個步驟。每到週末，許多家庭會在 Central Park 的草地上玩遊戲和野餐。如果一半的草坪不見了，來的人會變少，像我這樣的小店就會失去顧客。我想建議另一個解決辦法。Willow Street Theater 後面那片大草坪也是市政府的。因為旁邊就是吵雜的公路，大家很少去那裡。為什麼不把灌木種在那裡，讓 Central Park 維持原狀呢？可惜的是，公開會議當天我要出差，所以希望 Okafor 先生會讀到這封信，並考慮我的想法。Emma Clark，Fairview。",
+      "questions": [
+        {
+          "id": "d51-r2-q1",
+          "stem": "What is the article mainly about?",
+          "options": [
+            "The opening of a seventh park",
+            "The history of Riverside Park",
+            "A plan to conserve resources",
+            "A rise in the price of water"
+          ],
+          "answer": 2,
+          "explain": "標題說市立公園要減少用水和能源，內文說明計畫的三個步驟，所以選 A plan to conserve resources（節約資源的計畫）。文中只說市內有六座公園，沒有要開第七座；Riverside Park 只提到要換電燈，沒有談歷史；水價上漲沒有提到。"
+        },
+        {
+          "id": "d51-r2-q2",
+          "stem": "What will the sensors do?",
+          "options": [
+            "Turn off lights that are not needed",
+            "Check how dry the ground is",
+            "Count the number of visitors",
+            "Find broken water pipes"
+          ],
+          "answer": 1,
+          "explain": "報導寫 The sensors will check how dry the soil is，soil（土壤）換句話說就是 the ground，所以選 Check how dry the ground is。電燈是七月另外更換的，和感測器無關；計算遊客人數和尋找破裂的水管都沒有提到。"
+        },
+        {
+          "id": "d51-r2-q3",
+          "stem": "When will the work that worries Ms. Clark take place?",
+          "options": ["In May", "In June", "In July", "In September"],
+          "answer": 3,
+          "explain": "Ms. Clark 在投書中說她擔心計畫的最後一個步驟，也就是移除 Central Park 一半的草坪。對照報導，這一步在九月進行。五月是公開會議的時間；六月是安裝感測器，她認為是好主意；七月是更換 Riverside Park 的電燈，她沒有提到。"
+        },
+        {
+          "id": "d51-r2-q4",
+          "stem": "What does Ms. Clark suggest?",
+          "options": [
+            "Putting the bushes in another place",
+            "Holding more weekend events in the park",
+            "Closing the road near the theater",
+            "Opening a café in Central Park"
+          ],
+          "answer": 0,
+          "explain": "她問為什麼不把灌木種在 Willow Street Theater 後面的草坪，讓 Central Park 維持原狀，所以選 Putting the bushes in another place。週末是家庭去野餐的時間，她沒有要求多辦活動；公路只是那片草坪很少人用的原因，她沒有要封路；她的咖啡館本來就在公園對面，沒有要在公園裡開店。"
+        },
+        {
+          "id": "d51-r2-q5",
+          "stem": "What is indicated about Ms. Clark?",
+          "options": [
+            "She works with Mr. Okafor at City Hall.",
+            "She is against all three steps of the plan.",
+            "She will not be in town on May 20.",
+            "She writes articles for the local newspaper."
+          ],
+          "answer": 2,
+          "explain": "投書說公開會議當天她要出差，對照報導，會議是 5 月 20 日，所以那天她不在城裡。她開咖啡館，不是和 Mr. Okafor 一起在市政府工作；她稱讚感測器是好主意，所以不是三個步驟都反對；寫報導的是 Ana Souza，Ms. Clark 只是寫信給編輯的讀者。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d51-p1",
+      "stem": "The city will use electric buses to reduce air ___ in the downtown area.",
+      "options": ["pollute", "polluted", "pollution", "pollutes"],
+      "answer": 2,
+      "explain": "reduce 後面要接名詞當受詞，air pollution 是「空氣污染」，所以選 pollution。pollute 和 pollutes 是動詞，不能和 air 組成受詞；polluted 是過去式或形容詞（受污染的），形容詞要放在名詞前面，要說 polluted air。"
+    },
+    {
+      "id": "d51-p2",
+      "stem": "The new air conditioner can be ___ controlled with a mobile app.",
+      "options": ["easy", "ease", "easiest", "easily"],
+      "answer": 3,
+      "explain": "can be controlled 已經是完整的被動動詞，空格放在 be 和 p.p. 中間，要用副詞 easily（容易地）。easy 是形容詞，easiest 是形容詞的最高級，都不能修飾動詞 controlled；ease 是名詞或動詞，也不能放在這裡。"
+    },
+    {
+      "id": "d51-p3",
+      "stem": "Our factory plans to ___ its use of plastic by thirty percent.",
+      "options": ["reduce", "reduction", "reducing", "reduced"],
+      "answer": 0,
+      "explain": "plan to 後面接原形動詞，表示「計畫要做」，所以選 reduce。reduction 是名詞，不能直接接受詞 its use；reducing 是 V-ing，reduced 是過去式或 p.p.，都不能接在 plans to 後面。"
+    },
+    {
+      "id": "d51-p4",
+      "stem": "The motion ___ turns on the hallway lights when someone walks by.",
+      "options": ["climate", "sensor", "emission", "bush"],
+      "answer": 1,
+      "explain": "有人經過時會自動開燈的是動作「感測器」，所以選 sensor。climate 是氣候，emission 是排放物，bush 是灌木，都不會偵測到有人經過而開燈，也不會和 motion 搭配。"
+    },
+    {
+      "id": "d51-p5",
+      "stem": "To ___ waste, the cafeteria no longer offers paper cups.",
+      "options": ["look forward to", "take part in", "cut down on", "sign up for"],
+      "answer": 2,
+      "explain": "不再提供紙杯，目的是「減少」廢棄物，所以選 cut down on。look forward to 是期待，take part in 是參加，sign up for 是報名，後面接 waste（廢棄物）都不通。"
+    },
+    {
+      "id": "d51-p6",
+      "stem": "Ms. Souza gave an ___ presentation on the benefits of solar energy.",
+      "options": ["impress", "impressive", "impressively", "impression"],
+      "answer": 1,
+      "explain": "空格在 an 和名詞 presentation 中間，要用形容詞 impressive（令人印象深刻的）。impress 是動詞，不能放在 an 後面形容名詞；impressively 是副詞，不能修飾名詞；impression 是名詞「印象」，不會和 presentation 組成這樣的詞組。"
+    },
+    {
+      "id": "d51-p7",
+      "stem": "All ___ must wear a hard hat and safety glasses inside the power plant.",
+      "options": ["visiting", "visits", "visited", "visitors"],
+      "answer": 3,
+      "explain": "空格是主詞，而且要能「戴」安全帽，所以要選表示人的名詞 visitors（訪客）。visits 也可以是名詞，但意思是「拜訪」，拜訪不會戴安全帽；visiting 是 V-ing，visited 是過去式或 p.p.，後面都沒有名詞，不能當這句的主詞。"
+    },
+    {
+      "id": "d51-p8",
+      "stem": "The number of homes with solar panels has increased ___ since 2020.",
+      "options": ["significantly", "significant", "significance", "more significant"],
+      "answer": 0,
+      "explain": "has increased 是完整的動詞，空格說明「增加了多少」，要用副詞 significantly（大幅地）。significant 是形容詞，more significant 是形容詞的比較級，都不能修飾動詞；significance 是名詞「重要性」，放在這裡會變成 increased 的受詞，意思不通。"
+    },
+    {
+      "id": "d51-p9",
+      "stem": "After last week's ___, the building manager fixed two broken railings.",
+      "options": ["power supply", "safety inspection", "solar panel", "temperature control"],
+      "answer": 1,
+      "explain": "經理修理壞掉的欄杆，是因為上星期的「安全檢查」發現了問題，所以選 safety inspection。power supply 是電力供應，solar panel 是太陽能板，temperature control 是溫度控制，都不是在上星期發生的一件事，也和修理欄杆無關。"
+    },
+    {
+      "id": "d51-p10",
+      "stem": "The city ___ that all residents recycle their glass and plastic.",
+      "options": ["recommendation", "recommending", "recommends", "to recommend"],
+      "answer": 2,
+      "explain": "The city 是主詞，that 引導後面的名詞子句，中間缺了主要動詞。主詞是單數，所以選 recommends。recommendation 是名詞；recommending 前面要有 be 動詞才能當動詞；to recommend 是不定詞，也不能單獨當主要動詞。"
+    }
+  ]
+}

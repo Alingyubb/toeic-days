@@ -1,0 +1,994 @@
+{
+  "day": 31,
+  "title": "物流與配送",
+  "goal": "能看懂和聽懂出貨、送貨的說明，並正確選用 because／because of 和 although／despite。",
+  "words": [
+    {
+      "id": "w-delivery-n",
+      "word": "delivery",
+      "pos": "n.",
+      "ipa": "/dɪˈlɪvɚi/",
+      "zh": "送貨、配送",
+      "example": {
+        "en": "Is there free delivery for orders over fifty dollars?",
+        "zh": "訂單超過五十美元有免費配送嗎？"
+      },
+      "collocations": [
+        { "en": "free delivery", "zh": "免費配送" },
+        { "en": "a delivery date", "zh": "送貨日期" },
+        { "en": "a delivery driver", "zh": "送貨司機" }
+      ],
+      "usage": "網路商店的運費說明、約送貨時間的電話留言",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-shipment-n",
+      "word": "shipment",
+      "pos": "n.",
+      "ipa": "/ˈʃɪpmənt/",
+      "zh": "一批貨物；運送",
+      "example": {
+        "en": "Fifty boxes of shoes came in this morning's shipment.",
+        "zh": "今天早上到的那批貨裡有五十箱鞋子。"
+      },
+      "collocations": [
+        { "en": "a late shipment", "zh": "遲到的貨" },
+        { "en": "receive a shipment", "zh": "收到一批貨" }
+      ],
+      "usage": "倉庫人員確認貨到了沒有，供應商通知延遲的信件",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-ship-v",
+      "word": "ship",
+      "pos": "v. / n.",
+      "ipa": "/ʃɪp/",
+      "zh": "運送、出貨；船",
+      "example": {
+        "en": "If you order before noon, we will ship your books today.",
+        "zh": "如果你在中午以前訂購，我們今天就會把書寄出。"
+      },
+      "collocations": [
+        { "en": "ship the order today", "zh": "今天出貨" },
+        { "en": "ship goods overseas", "zh": "把貨運到海外" },
+        { "en": "a cruise ship", "zh": "遊輪" }
+      ],
+      "usage": "訂單確認信中說明什麼時候出貨",
+      "note": "當動詞時，不管用船、卡車還是飛機運送都可以用。過去式是 shipped。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-package-n",
+      "word": "package",
+      "pos": "n.",
+      "ipa": "/ˈpækɪdʒ/",
+      "zh": "包裹；套裝組合",
+      "example": {
+        "en": "My sister opened the package and found a birthday gift.",
+        "zh": "我妹妹打開包裹，發現裡面是一份生日禮物。"
+      },
+      "collocations": [
+        { "en": "open the package", "zh": "打開包裹" },
+        { "en": "deliver a package", "zh": "遞送包裹" },
+        { "en": "a vacation package", "zh": "套裝度假行程" }
+      ],
+      "usage": "詢問包裹送到哪裡的對話，旅行社的套裝行程廣告",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-parcel-n",
+      "word": "parcel",
+      "pos": "n.",
+      "ipa": "/ˈpɑːrsl/",
+      "zh": "郵寄包裹",
+      "example": {
+        "en": "Grandma sent us a parcel of homemade cookies by mail.",
+        "zh": "奶奶郵寄了一包自製餅乾給我們。"
+      },
+      "collocations": [
+        { "en": "send a parcel", "zh": "寄包裹" },
+        { "en": "a parcel locker", "zh": "包裹取物櫃" }
+      ],
+      "usage": "郵局服務說明，大樓代收包裹的公告",
+      "note": "意思和 package 相近，英國比較常用 parcel，美國比較常用 package。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-warehouse-n",
+      "word": "warehouse",
+      "pos": "n.",
+      "ipa": "/ˈwerhaʊs/",
+      "zh": "倉庫",
+      "example": {
+        "en": "We keep extra products in a warehouse near the airport.",
+        "zh": "我們把多餘的產品放在機場附近的倉庫。"
+      },
+      "collocations": [
+        { "en": "store goods in a warehouse", "zh": "把貨存放在倉庫" },
+        { "en": "a warehouse manager", "zh": "倉庫經理" }
+      ],
+      "usage": "Part 1 堆滿箱子的照片，Part 3 確認庫存的對話",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-distribute-v",
+      "word": "distribute",
+      "pos": "v.",
+      "ipa": "/dɪˈstrɪbjuːt/",
+      "zh": "分發、配送",
+      "example": {
+        "en": "Staff members distributed free water bottles to the runners.",
+        "zh": "工作人員發放免費的瓶裝水給跑者。"
+      },
+      "collocations": [
+        { "en": "distribute flyers", "zh": "發傳單" },
+        { "en": "distribute goods to stores", "zh": "把貨配送到各門市" }
+      ],
+      "usage": "會議前發講義，公司把產品送到各門市的說明",
+      "note": "常用 distribute A to B，表示「把 A 分發給 B」。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-distribution-n",
+      "word": "distribution",
+      "pos": "n.",
+      "ipa": "/ˌdɪstrɪˈbjuːʃn/",
+      "zh": "配送、配銷",
+      "example": {
+        "en": "This center handles the distribution of food to 200 stores.",
+        "zh": "這個中心負責把食品配送到兩百家門市。"
+      },
+      "collocations": [
+        { "en": "a distribution center", "zh": "配送中心" },
+        { "en": "a distribution network", "zh": "配送網路" }
+      ],
+      "usage": "公司宣布新設配送中心的新聞或公告",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-carrier-n",
+      "word": "carrier",
+      "pos": "n.",
+      "ipa": "/ˈkæriɚ/",
+      "zh": "貨運公司、運輸業者",
+      "example": {
+        "en": "Which carrier can ship these boxes to Japan by Friday?",
+        "zh": "哪一家貨運公司可以在星期五以前把這些箱子運到日本？"
+      },
+      "collocations": [
+        { "en": "a shipping carrier", "zh": "貨運公司" },
+        { "en": "an air carrier", "zh": "航空公司" }
+      ],
+      "usage": "出貨通知上寫由哪家公司運送，討論要不要換貨運公司",
+      "category": "transport",
+      "difficulty": 4
+    },
+    {
+      "id": "w-tracking-n",
+      "word": "tracking",
+      "pos": "n.",
+      "ipa": "/ˈtrækɪŋ/",
+      "zh": "貨物追蹤",
+      "example": {
+        "en": "Use the tracking number to see where your order is.",
+        "zh": "用追蹤編號查看你的訂單現在在哪裡。"
+      },
+      "collocations": [
+        { "en": "a tracking number", "zh": "貨物追蹤編號" },
+        { "en": "tracking information", "zh": "貨物追蹤資訊" }
+      ],
+      "usage": "出貨通知信，客服請顧客提供追蹤編號的對話",
+      "note": "不可數名詞，不加 s。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-load-v",
+      "word": "load",
+      "pos": "v. / n.",
+      "ipa": "/loʊd/",
+      "zh": "裝載；裝載的貨物",
+      "example": {
+        "en": "Two men are loading sofas into a van.",
+        "zh": "兩個男人正在把沙發搬上一輛廂型車。"
+      },
+      "collocations": [
+        { "en": "load a truck", "zh": "把貨裝上卡車" },
+        { "en": "load boxes onto a cart", "zh": "把箱子放到推車上" },
+        { "en": "a heavy load", "zh": "很重的貨物" }
+      ],
+      "usage": "Part 1 描述工人把東西搬上車的照片",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-unload-v",
+      "word": "unload",
+      "pos": "v.",
+      "ipa": "/ʌnˈloʊd/",
+      "zh": "卸貨、卸下",
+      "example": {
+        "en": "They parked behind the store and unloaded the vegetables.",
+        "zh": "他們把車停在店後面，然後把蔬菜卸下來。"
+      },
+      "collocations": [
+        { "en": "unload boxes", "zh": "卸下箱子" },
+        { "en": "unload a truck", "zh": "卸下卡車上的貨" }
+      ],
+      "usage": "Part 1 搬運照片，倉庫人員安排人手的對話",
+      "note": "反義字是 load（裝載）。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-freight-n",
+      "word": "freight",
+      "pos": "n.",
+      "ipa": "/freɪt/",
+      "zh": "貨物運輸；運費",
+      "example": {
+        "en": "Air freight is faster but costs more than sending goods by ship.",
+        "zh": "空運比較快，但是費用比用船運貨高。"
+      },
+      "collocations": [
+        { "en": "a freight train", "zh": "貨運列車" },
+        { "en": "air freight", "zh": "空運" },
+        { "en": "freight charges", "zh": "運費" }
+      ],
+      "usage": "貨運公司的報價單，付款明細上的運費項目",
+      "note": "不可數名詞，不加 s。gh 不發音。",
+      "category": "transport",
+      "difficulty": 4
+    },
+    {
+      "id": "w-container-n",
+      "word": "container",
+      "pos": "n.",
+      "ipa": "/kənˈteɪnɚ/",
+      "zh": "容器；貨櫃",
+      "example": {
+        "en": "Each container on that ship holds about 1,000 boxes.",
+        "zh": "那艘船上的每個貨櫃大約可以裝一千個箱子。"
+      },
+      "collocations": [
+        { "en": "a plastic container", "zh": "塑膠容器" },
+        { "en": "a shipping container", "zh": "貨櫃" }
+      ],
+      "usage": "Part 1 港口貨櫃或裝食物的盒子的照片",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-logistics-n",
+      "word": "logistics",
+      "pos": "n.",
+      "ipa": "/ləˈdʒɪstɪks/",
+      "zh": "物流、後勤安排",
+      "example": {
+        "en": "Our logistics team plans how goods get to each store.",
+        "zh": "我們的物流團隊負責規劃如何把貨送到每一家店。"
+      },
+      "collocations": [
+        { "en": "a logistics company", "zh": "物流公司" },
+        { "en": "a logistics manager", "zh": "物流經理" }
+      ],
+      "usage": "徵才廣告的職稱和部門，物流公司介紹",
+      "note": "這個名詞的字尾固定有 s，例如 a logistics company，不要把 s 去掉。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-packaging-n",
+      "word": "packaging",
+      "pos": "n.",
+      "ipa": "/ˈpækɪdʒɪŋ/",
+      "zh": "包裝、包裝材料",
+      "example": {
+        "en": "The packaging was wet, but the phone inside was fine.",
+        "zh": "包裝溼了，但是裡面的手機沒有問題。"
+      },
+      "collocations": [
+        { "en": "product packaging", "zh": "產品包裝" },
+        { "en": "food packaging", "zh": "食品包裝" }
+      ],
+      "usage": "顧客反映商品損壞，討論新產品的包裝設計",
+      "note": "不可數名詞，指外面的包裝；package 指整個包裹，可以加 s。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-label-n",
+      "word": "label",
+      "pos": "n. / v.",
+      "ipa": "/ˈleɪbl/",
+      "zh": "標籤；貼標籤",
+      "example": {
+        "en": "Read the label on the bottle before you take the medicine.",
+        "zh": "吃藥之前，請先看瓶子上的標籤。"
+      },
+      "collocations": [
+        { "en": "read the label", "zh": "看標籤" },
+        { "en": "a shipping label", "zh": "寄件標籤" },
+        { "en": "label the boxes", "zh": "在箱子上貼標籤" }
+      ],
+      "usage": "退貨說明請顧客列印並貼上寄件標籤",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-courier-n",
+      "word": "courier",
+      "pos": "n.",
+      "ipa": "/ˈkʊriɚ/",
+      "zh": "快遞員、快遞公司",
+      "example": {
+        "en": "A courier on a motorcycle brought the contract to our office.",
+        "zh": "一位騎機車的快遞員把合約送到我們辦公室。"
+      },
+      "collocations": [
+        { "en": "a courier service", "zh": "快遞服務" },
+        { "en": "send documents by courier", "zh": "用快遞寄文件" }
+      ],
+      "usage": "辦公室對話中討論怎麼把緊急文件送出去",
+      "category": "transport",
+      "difficulty": 4
+    },
+    {
+      "id": "w-shipping-address-n",
+      "word": "shipping address",
+      "pos": "n.",
+      "ipa": "/ˈʃɪpɪŋ əˌdres/",
+      "zh": "收貨地址",
+      "example": {
+        "en": "I moved last month, so please change my shipping address.",
+        "zh": "我上個月搬家了，所以請更改我的收貨地址。"
+      },
+      "collocations": [
+        { "en": "confirm the shipping address", "zh": "確認收貨地址" },
+        { "en": "update your shipping address", "zh": "更新你的收貨地址" }
+      ],
+      "usage": "訂購單的欄位，寫信要求更改送貨地點",
+      "note": "帳單地址是 billing address，訂單上兩個常常一起出現。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-loading-dock-n",
+      "word": "loading dock",
+      "pos": "n.",
+      "ipa": "/ˈloʊdɪŋ ˌdɑːk/",
+      "zh": "裝卸貨平台",
+      "example": {
+        "en": "Trucks must stop at the loading dock behind the building.",
+        "zh": "卡車必須停在大樓後面的裝卸貨平台。"
+      },
+      "collocations": [
+        { "en": "at the loading dock", "zh": "在裝卸貨平台" },
+        { "en": "the loading dock entrance", "zh": "裝卸貨平台的入口" }
+      ],
+      "usage": "告訴司機貨要送到哪裡的電話或訊息",
+      "note": "通常在倉庫或大樓旁邊，讓卡車停靠搬貨，不是停船的碼頭。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-dispatch-v",
+      "word": "dispatch",
+      "pos": "v.",
+      "ipa": "/dɪˈspætʃ/",
+      "zh": "派遣、發送",
+      "example": {
+        "en": "When a water pipe broke, the city dispatched a repair team.",
+        "zh": "水管破裂時，市政府派出了一組維修人員。"
+      },
+      "collocations": [
+        { "en": "dispatch a driver", "zh": "派出司機" },
+        { "en": "dispatch an order", "zh": "寄出訂單" }
+      ],
+      "usage": "客服說明已經派人過去，或通知訂單已經寄出",
+      "category": "transport",
+      "difficulty": 4
+    },
+    {
+      "id": "w-cargo-n",
+      "word": "cargo",
+      "pos": "n.",
+      "ipa": "/ˈkɑːrɡoʊ/",
+      "zh": "船或飛機載運的貨物",
+      "example": {
+        "en": "That plane carries only cargo, so there are no passengers.",
+        "zh": "那架飛機只載貨物，所以沒有乘客。"
+      },
+      "collocations": [
+        { "en": "a cargo ship", "zh": "貨船" },
+        { "en": "load cargo", "zh": "裝載貨物" }
+      ],
+      "usage": "Part 1 港口或機場的照片，航運公司的新聞",
+      "category": "transport",
+      "difficulty": 4
+    },
+    {
+      "id": "w-track-n",
+      "word": "track",
+      "pos": "n. / v.",
+      "ipa": "/træk/",
+      "zh": "軌道；追蹤",
+      "example": {
+        "en": "With this app, customers can track their pizza on a map.",
+        "zh": "有了這個應用程式，顧客可以在地圖上追蹤他們的披薩送到哪裡。"
+      },
+      "collocations": [
+        { "en": "track a package", "zh": "追蹤包裹" },
+        { "en": "train tracks", "zh": "火車軌道" },
+        { "en": "keep track of expenses", "zh": "記錄開銷" }
+      ],
+      "usage": "網站上查詢訂單的說明，Part 1 火車站的照片",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-stack-v",
+      "word": "stack",
+      "pos": "v. / n.",
+      "ipa": "/stæk/",
+      "zh": "堆疊；一疊",
+      "example": {
+        "en": "After the party, we stacked the chairs against the wall.",
+        "zh": "派對結束後，我們把椅子疊起來靠在牆邊。"
+      },
+      "collocations": [
+        { "en": "stack the chairs", "zh": "把椅子疊起來" },
+        { "en": "a stack of paper", "zh": "一疊紙" }
+      ],
+      "usage": "Part 1 描述箱子、椅子或書疊在一起的照片",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-dock-n",
+      "word": "dock",
+      "pos": "n. / v.",
+      "ipa": "/dɑːk/",
+      "zh": "碼頭；停靠",
+      "example": {
+        "en": "Passengers are waiting at the dock for the next boat.",
+        "zh": "乘客正在碼頭等下一班船。"
+      },
+      "collocations": [
+        { "en": "a boat at the dock", "zh": "停在碼頭的船" },
+        { "en": "dock at a port", "zh": "停靠在港口" }
+      ],
+      "usage": "Part 1 船停在岸邊的照片，渡輪搭乘說明",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-fragile-adj",
+      "word": "fragile",
+      "pos": "adj.",
+      "ipa": "/ˈfrædʒl/",
+      "zh": "易碎的",
+      "example": {
+        "en": "Be careful with this box because the glasses are fragile.",
+        "zh": "這個箱子請小心拿，因為玻璃杯很容易破。"
+      },
+      "collocations": [
+        { "en": "fragile items", "zh": "易碎物品" },
+        { "en": "a fragile vase", "zh": "易碎的花瓶" }
+      ],
+      "usage": "包裹上的警告標籤，提醒搬運人員小心的對話",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-weigh-v",
+      "word": "weigh",
+      "pos": "v.",
+      "ipa": "/weɪ/",
+      "zh": "秤重；重達",
+      "example": {
+        "en": "How much does this suitcase weigh?",
+        "zh": "這個行李箱有多重？"
+      },
+      "collocations": [
+        { "en": "weigh the package", "zh": "秤包裹的重量" },
+        { "en": "weigh ten kilograms", "zh": "重達十公斤" }
+      ],
+      "usage": "郵局寄件、機場託運行李的對話",
+      "note": "gh 不發音。名詞是 weight（重量）。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-weight-n",
+      "word": "weight",
+      "pos": "n.",
+      "ipa": "/weɪt/",
+      "zh": "重量",
+      "example": {
+        "en": "My bag was two kilograms over the weight limit.",
+        "zh": "我的行李超過重量限制兩公斤。"
+      },
+      "collocations": [
+        { "en": "the weight limit", "zh": "重量限制" },
+        { "en": "the total weight", "zh": "總重量" },
+        { "en": "lose weight", "zh": "減重" }
+      ],
+      "usage": "航空公司的行李規定，運費按重量計算的表格",
+      "note": "gh 不發音，和 wait（等待）同音。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-missing-adj",
+      "word": "missing",
+      "pos": "adj.",
+      "ipa": "/ˈmɪsɪŋ/",
+      "zh": "缺少的、遺失的",
+      "example": {
+        "en": "There should be six cups here, but one is missing.",
+        "zh": "這裡應該有六個杯子，但是少了一個。"
+      },
+      "collocations": [
+        { "en": "a missing part", "zh": "缺少的零件" },
+        { "en": "missing luggage", "zh": "遺失的行李" }
+      ],
+      "usage": "顧客反映少收到東西，或詢問包裹不見的對話",
+      "note": "常用 be missing from，表示「某處少了某物」。",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-because-of-phr",
+      "word": "because of",
+      "pos": "phr.",
+      "ipa": "/bɪˈkɔːz əv/",
+      "zh": "因為、由於",
+      "example": {
+        "en": "Flights were canceled because of the storm.",
+        "zh": "班機因為暴風雨取消了。"
+      },
+      "collocations": [
+        { "en": "because of the storm", "zh": "因為暴風雨" },
+        { "en": "because of the delay", "zh": "因為延誤" }
+      ],
+      "usage": "Part 5 和 because 一起出現在選項裡，延誤公告的原因說明",
+      "note": "後面接名詞；如果後面是句子（主詞＋動詞），要用 because。",
+      "category": "daily",
+      "difficulty": 2
+    }
+  ],
+  "grammar": {
+    "title": "because／although 與 because of／despite",
+    "points": [
+      {
+        "heading": "說明原因：because 還是 because of",
+        "body": "先看空格後面有沒有「主詞＋動詞」。有的話是句子，用 because；如果只有名詞，用 because of。名詞前面可能還有 the 或形容詞，所以要一直看到逗號或句點，確認裡面有沒有動詞。because 是連接詞，because of 的用法和介系詞一樣。",
+        "examples": [
+          {
+            "en": "The truck was late because the road was closed.",
+            "zh": "卡車遲到了，因為道路封閉。"
+          },
+          {
+            "en": "The truck was late because of the heavy snow.",
+            "zh": "因為大雪，卡車遲到了。"
+          }
+        ]
+      },
+      {
+        "heading": "結果和預期相反：although 還是 despite",
+        "body": "兩個都是「雖然、儘管」的意思，判斷方法和上面一樣：後面是句子，用 although；後面只有名詞，用 despite。注意 despite 後面不加 of。",
+        "examples": [
+          {
+            "en": "Although it was raining, the courier arrived on time.",
+            "zh": "雖然在下雨，快遞員還是準時到了。"
+          },
+          {
+            "en": "Despite the rain, the courier arrived on time.",
+            "zh": "儘管下雨，快遞員還是準時到了。"
+          }
+        ]
+      },
+      {
+        "heading": "兩種都能接的時候，看前後的意思",
+        "body": "如果 because 和 although 都在選項裡，就看前後兩件事的關係：一件事造成另一件事，用 because；結果讓人意外，用 although。另外，中文會說「因為…所以…」「雖然…但是…」，英文只用一個連接詞，用了 because 就不加 so，用了 although 就不加 but。",
+        "examples": [
+          {
+            "en": "Because the box was heavy, we used a cart.",
+            "zh": "因為箱子很重，所以我們用了推車。"
+          },
+          {
+            "en": "Although the box was heavy, she carried it alone.",
+            "zh": "雖然箱子很重，但是她自己一個人搬。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d31-g1",
+        "stem": "The delivery was late ___ the driver was sick.",
+        "options": ["because of", "because", "despite", "during"],
+        "answer": 1,
+        "explain": "空格後面的 the driver was sick 有主詞和動詞，是句子，而且說明遲到的原因，所以用 because。because of（因為）、despite（儘管）和 during（在…期間）後面都接名詞，不能接句子。"
+      },
+      {
+        "id": "d31-g2",
+        "stem": "___ the bad weather, all the packages arrived on time.",
+        "options": ["Although", "Because", "So", "Despite"],
+        "answer": 3,
+        "explain": "逗號前面只有名詞 the bad weather，沒有動詞，所以用 Despite，意思是「儘管天氣不好」。Although（雖然）和 Because（因為）後面要接句子；So（所以）也是接句子來說明結果，不能只接名詞。"
+      },
+      {
+        "id": "d31-g3",
+        "stem": "___ this parcel is small, it is very heavy.",
+        "options": ["Although", "Because", "Despite", "Because of"],
+        "answer": 0,
+        "explain": "this parcel is small 是句子，要用連接詞。包裹小卻非常重，結果讓人意外，所以用 Although。Because 也能接句子，但是「因為小，所以很重」不合理；Despite 和 Because of 後面只能接名詞，不能接句子。"
+      },
+      {
+        "id": "d31-g4",
+        "stem": "The loading dock is closed today ___ a problem with the door.",
+        "options": ["because", "although", "because of", "so"],
+        "answer": 2,
+        "explain": "空格後面的 a problem with the door 是名詞加上補充說明，沒有動詞，所以用 because of，意思是「因為門有問題」。because（因為）、although（雖然）和 so（所以）在這裡都要接有主詞和動詞的句子。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d31-l1",
+      "part": 2,
+      "script": [
+        { "speaker": "M1", "text": "Why hasn't the shipment arrived yet?" }
+      ],
+      "scriptZh": "那批貨為什麼還沒到？（A）大約五十箱。（B）因為下雪，道路封閉了。（C）對，那艘船非常大。",
+      "questions": [
+        {
+          "id": "d31-l1-q1",
+          "options": [
+            "About fifty boxes.",
+            "The roads are closed because of the snow.",
+            "Yes, the ship is very large."
+          ],
+          "answer": 1,
+          "explain": "Why 問原因，B 說因為下雪而封路，就是貨還沒到的理由。A 回答的是數量；C 用 ship 和 shipment 發音相近來混淆，而且 Why 問句不能用 Yes 回答。"
+        }
+      ]
+    },
+    {
+      "id": "d31-l2",
+      "part": 2,
+      "script": [
+        { "speaker": "W1", "text": "Which carrier do you use for heavy packages?" }
+      ],
+      "scriptZh": "你們寄很重的包裹時，用哪一家貨運公司？（A）通常是 Blue Harbor Shipping。（B）就業博覽會在下星期二下午。（C）大約十公斤。",
+      "questions": [
+        {
+          "id": "d31-l2-q1",
+          "options": [
+            "Blue Harbor Shipping, usually.",
+            "The career fair is next Tuesday afternoon.",
+            "About ten kilograms."
+          ],
+          "answer": 0,
+          "explain": "Which carrier 問的是哪一家貨運公司，A 說出了公司名稱。B 用 career（職涯）和 carrier 發音相近來混淆，內容和寄貨無關；C 回答的是重量，用 heavy 讓人誤會。"
+        }
+      ]
+    },
+    {
+      "id": "d31-l3",
+      "part": 2,
+      "script": [
+        { "speaker": "W2", "text": "This box is too heavy for one person." }
+      ],
+      "scriptZh": "這個箱子太重了，一個人搬不動。（A）只住一晚，謝謝。（B）不，我沒有生病。（C）我去拿一台推車。",
+      "questions": [
+        {
+          "id": "d31-l3-q1",
+          "options": [
+            "Just one night, please.",
+            "No, I'm not sick.",
+            "I'll go and get a cart."
+          ],
+          "answer": 2,
+          "explain": "對方說箱子太重，C 提出用推車搬的解決辦法。A 是訂飯店時的回答，只是重複 one；B 說的是身體狀況，和搬箱子無關。"
+        }
+      ]
+    },
+    {
+      "id": "d31-l4",
+      "part": 3,
+      "script": [
+        { "speaker": "M1", "text": "Blue Harbor Shipping, this is Ethan. How can I help you?" },
+        { "speaker": "W1", "text": "Hi, I'm calling about a missing package. Your website says it was delivered yesterday, but I never received it." },
+        { "speaker": "M1", "text": "I'm sorry to hear that. Could you give me your tracking number, please?" },
+        { "speaker": "W1", "text": "Sure. It's 4-0-7-2-9. It's a set of coffee cups for my mother's birthday." },
+        { "speaker": "M1", "text": "Thank you. According to our records, the driver left it with your neighbor in Apartment 5B because no one answered the door." },
+        { "speaker": "W1", "text": "Oh, I see. Although I was home all day, I didn't hear the doorbell. It's been broken since last week." },
+        { "speaker": "M1", "text": "That explains it. Would you like me to call the driver to make sure?" },
+        { "speaker": "W1", "text": "No, that's OK. I'll go and ask my neighbor right now. Thanks for your help." }
+      ],
+      "scriptZh": "男：Blue Harbor Shipping，我是 Ethan，有什麼可以為您服務的嗎？女：你好，我打電話來是想問一個不見的包裹。你們網站說昨天已經送到了，但是我一直沒有收到。男：很抱歉聽到這件事。可以請您提供追蹤編號嗎？女：好的，是 40729。裡面是一組咖啡杯，要給我媽媽當生日禮物。男：謝謝。根據我們的紀錄，因為沒有人應門，司機把包裹交給您住在 5B 的鄰居了。女：喔，原來如此。雖然我一整天都在家，但是我沒聽到門鈴。門鈴從上星期就壞了。男：這就說得通了。需要我打電話給司機確認一下嗎？女：不用，沒關係。我現在就去問我的鄰居。謝謝你的幫忙。",
+      "questions": [
+        {
+          "id": "d31-l4-q1",
+          "stem": "Why is the woman calling?",
+          "options": [
+            "To change a shipping address",
+            "To ask about a missing package",
+            "To order a set of cups",
+            "To report a broken item"
+          ],
+          "answer": 1,
+          "explain": "女子說 I'm calling about a missing package，所以選 B。A 的收貨地址沒有提到要更改；C 的咖啡杯是包裹裡的東西，她已經買了；D 的 broken 在對話中說的是她家的門鈴，不是商品。"
+        },
+        {
+          "id": "d31-l4-q2",
+          "stem": "Why did the driver leave the package with a neighbor?",
+          "options": [
+            "The address was wrong.",
+            "The box was too heavy.",
+            "No one answered the door.",
+            "The woman left a note asking for it."
+          ],
+          "answer": 2,
+          "explain": "男子說 because no one answered the door，因為沒有人應門，所以選 C。A 的地址錯誤和 B 的箱子太重都沒有提到；D 的字條沒有提到，而且女子打電話時根本不知道包裹在鄰居那裡。"
+        },
+        {
+          "id": "d31-l4-q3",
+          "stem": "What will the woman probably do next?",
+          "options": [
+            "Talk to her neighbor",
+            "Call the driver",
+            "Fix her doorbell",
+            "Visit a website"
+          ],
+          "answer": 0,
+          "explain": "女子最後說 I'll go and ask my neighbor right now，所以選 A。B 是男子提議由他來打電話，而且女子說不用；C 的門鈴壞了，但她沒有說現在要修；D 的網站是她打電話之前看的。"
+        }
+      ]
+    },
+    {
+      "id": "d31-l5",
+      "part": 4,
+      "script": [
+        { "speaker": "M2", "text": "Hello, this message is for Olivia Martin at Silverline Travel." },
+        { "speaker": "M2", "text": "This is Peter Novak from Metro Print. Your order of two thousand brochures is ready." },
+        { "speaker": "M2", "text": "We planned to deliver it this Thursday, but our truck needs some repairs." },
+        { "speaker": "M2", "text": "Because of this problem, we would like to move the delivery to Friday morning, between nine and eleven." },
+        { "speaker": "M2", "text": "There are ten heavy boxes, so our driver will need to use the loading dock behind your building." },
+        { "speaker": "M2", "text": "Please call me back at 555-0164 before five o'clock today to confirm the new time." },
+        { "speaker": "M2", "text": "We're sorry for the delay, and we will not charge you for delivery this time. Thank you." }
+      ],
+      "scriptZh": "您好，這則留言是要給 Silverline Travel 的 Olivia Martin。我是 Metro Print 的 Peter Novak。您訂的兩千份小冊子已經準備好了。我們原本打算這個星期四送過去，但是我們的卡車需要維修。因為這個問題，我們想把送貨時間改到星期五早上九點到十一點之間。總共有十個很重的箱子，所以我們的司機需要使用你們大樓後面的裝卸貨平台。請在今天五點以前回電到 555-0164，確認新的時間。很抱歉造成延誤，這次我們不會向您收取運費。謝謝。",
+      "questions": [
+        {
+          "id": "d31-l5-q1",
+          "stem": "What is the message mainly about?",
+          "options": [
+            "A mistake in a brochure",
+            "The opening of an office",
+            "A trip on Friday",
+            "A new delivery time"
+          ],
+          "answer": 3,
+          "explain": "說話者說要把送貨時間從星期四改到星期五早上，所以選 D。A 的小冊子已經準備好，沒有說印錯；B 的辦公室開幕沒有提到；C 的星期五是送貨的日子，不是旅行。"
+        },
+        {
+          "id": "d31-l5-q2",
+          "stem": "What caused the change?",
+          "options": [
+            "Bad weather",
+            "A missing box",
+            "A truck problem",
+            "A wrong address"
+          ],
+          "answer": 2,
+          "explain": "說話者說 our truck needs some repairs，接著說 Because of this problem 要改時間，所以選 C。A 的天氣和 D 的地址錯誤都沒有提到；B 的箱子有十個，沒有說少了一箱。"
+        },
+        {
+          "id": "d31-l5-q3",
+          "stem": "What is the listener asked to do today?",
+          "options": [
+            "Return a phone call",
+            "Pick up some boxes",
+            "Pay a delivery fee",
+            "Send a new design"
+          ],
+          "answer": 0,
+          "explain": "說話者說 Please call me back ... before five o'clock today，請對方今天回電，所以選 A。B 不對，箱子會由司機送過去；C 不對，這次不收運費；D 的新設計沒有提到。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d31-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "notice",
+          "text": "Greenfield Market\nNew Weekend Delivery Service\n\nStarting on May 4, Greenfield Market will deliver orders on Saturdays and Sundays. [1] many of our customers work during the week, weekends are often the best time for a delivery. Please read the rules below before you place a weekend order.\n\n1. You must place your order by 3:00 P.M. on Friday. [2]\n\n2. Weekend delivery is free for orders over $60. For smaller orders, there is a $5 fee.\n\n3. The weight limit for each box is 15 kilograms. We will pack heavier orders in several boxes.\n\n4. Someone must be at home to [3] the order. Our drivers cannot leave fresh food outside your door.\n\n[4] the extra work, our drivers are happy to offer this service. For more information, please call customer service at 555-0138.\n\nThank you for shopping with us."
+        }
+      ],
+      "documentZh": "Greenfield Market 全新週末配送服務。從 5 月 4 日開始，Greenfield Market 將在星期六和星期日配送訂單。因為我們許多顧客平日要上班，週末常常是最適合送貨的時間。訂購週末配送之前，請先閱讀以下規定。1. 您必須在星期五下午 3:00 以前下訂單。較晚的訂單會在星期一寄出。2. 訂單超過 60 美元，週末配送免費。金額較小的訂單要收 5 美元的費用。3. 每個箱子的重量限制是 15 公斤。較重的訂單，我們會分裝成幾個箱子。4. 家裡必須有人收貨。我們的司機不能把生鮮食品放在您的門外。儘管工作量增加，我們的司機還是很樂意提供這項服務。如需更多資訊，請撥打客服電話 555-0138。感謝您到本店購物。",
+      "questions": [
+        {
+          "id": "d31-r1-q1",
+          "stem": "[1]",
+          "options": ["Because of", "Because", "Despite", "During"],
+          "answer": 1,
+          "explain": "空格後面的 many of our customers work 有主詞和動詞，是句子，而且說明為什麼週末適合送貨，所以用 Because。Because of（因為）、Despite（儘管）和 During（在…期間）後面都接名詞，不能接句子。"
+        },
+        {
+          "id": "d31-r1-q2",
+          "stem": "[2]",
+          "options": [
+            "Later orders will be sent out on Monday.",
+            "Our first store opened ten years ago.",
+            "That is why the food was cold.",
+            "The boxes were delivered yesterday."
+          ],
+          "answer": 0,
+          "explain": "前一句規定星期五下午 3:00 以前要下訂單，接著說明較晚的訂單會怎麼處理最通順。Our first store opened ten years ago. 說的是開店歷史，和訂購時間無關；That is why the food was cold. 前面沒有提到食物變冷的原因；The boxes were delivered yesterday. 說的是已經送到的箱子，但這裡在說明新規定。"
+        },
+        {
+          "id": "d31-r1-q3",
+          "stem": "[3]",
+          "options": ["reply", "arrive", "attend", "receive"],
+          "answer": 3,
+          "explain": "後一句說司機不能把生鮮食品放在門外，所以家裡要有人「收貨」，用 receive the order。reply 是「回覆」，後面要先加 to 才能接名詞；arrive 是「到達」，後面不能直接接 the order；attend 是「出席」，要搭配會議或活動。"
+        },
+        {
+          "id": "d31-r1-q4",
+          "stem": "[4]",
+          "options": ["Although", "Because", "Despite", "While"],
+          "answer": 2,
+          "explain": "逗號前面只有名詞 the extra work，而且「工作增加」和「很樂意」是相反的關係，所以用 Despite。Although（雖然）、Because（因為）和 While（當…的時候）在這裡後面都要有主詞和動詞，不能只接 the extra work。"
+        }
+      ]
+    },
+    {
+      "id": "d31-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "text message",
+          "text": "Wei-Chen Lin (8:12 A.M.): Good morning, Yuki. My truck is loaded with forty boxes of office chairs for your warehouse, but Highway 6 is closed because of an accident.\nYuki Tanaka (8:14 A.M.): Thanks for telling me. How late will you be?\nWei-Chen Lin (8:15 A.M.): I have to take a detour, so I should be there around 9:30 instead of 9:00.\nYuki Tanaka (8:17 A.M.): No problem. Loading Dock 2 will be busy then, so please come to Loading Dock 4.\nWei-Chen Lin (8:18 A.M.): OK. Can someone help me unload the boxes? They're heavy, and my coworker is off today.\nYuki Tanaka (8:20 A.M.): Sure. Thomas and I will meet you there. Are all the boxes in good condition?\nWei-Chen Lin (8:21 A.M.): One got wet because of the rain this morning. Despite that, the chair inside looks fine.\nYuki Tanaka (8:23 A.M.): I'd still like to check it. Please unload that box first.\nWei-Chen Lin (8:24 A.M.): Will do. See you soon."
+        }
+      ],
+      "documentZh": "Wei-Chen Lin（8:12）：早安，Yuki。我的卡車已經裝好要送到你們倉庫的四十箱辦公椅，但是 6 號公路因為車禍封閉了。Yuki Tanaka（8:14）：謝謝你告訴我。你會晚多久？Wei-Chen Lin（8:15）：我得繞路，所以大概會在 9:30 到，而不是 9:00。Yuki Tanaka（8:17）：沒問題。到時候 2 號裝卸貨平台會很忙，所以請到 4 號裝卸貨平台。Wei-Chen Lin（8:18）：好的。有人可以幫我卸下箱子嗎？箱子很重，而且我同事今天休假。Yuki Tanaka（8:20）：當然。Thomas 和我會在那裡等你。所有箱子的狀況都良好嗎？Wei-Chen Lin（8:21）：有一箱因為今天早上的雨淋溼了。儘管如此，裡面的椅子看起來沒有問題。Yuki Tanaka（8:23）：我還是想檢查一下。請先卸下那一箱。Wei-Chen Lin（8:24）：沒問題。待會見。",
+      "questions": [
+        {
+          "id": "d31-r2-q1",
+          "stem": "Why will Mr. Lin be late?",
+          "options": [
+            "His truck needs repairs.",
+            "The boxes are not ready.",
+            "A road is closed.",
+            "He has to pick up a coworker."
+          ],
+          "answer": 2,
+          "explain": "Mr. Lin 說 Highway 6 is closed because of an accident，所以他得繞路。卡車需要維修沒有提到；箱子已經裝上卡車了，不是還沒準備好；他的同事今天休假，他不用去接人。"
+        },
+        {
+          "id": "d31-r2-q2",
+          "stem": "Where should Mr. Lin take the shipment?",
+          "options": [
+            "To Loading Dock 2",
+            "To Loading Dock 4",
+            "To the front entrance",
+            "To a parking lot"
+          ],
+          "answer": 1,
+          "explain": "Ms. Tanaka 說 please come to Loading Dock 4，所以選 4 號裝卸貨平台。2 號到時候會很忙，所以不能去；前門入口和停車場都沒有提到。"
+        },
+        {
+          "id": "d31-r2-q3",
+          "stem": "What does Mr. Lin ask for?",
+          "options": [
+            "A later delivery date",
+            "Directions to the warehouse",
+            "A larger truck",
+            "Help with the boxes"
+          ],
+          "answer": 3,
+          "explain": "Mr. Lin 問 Can someone help me unload the boxes?，是請人幫忙卸貨。他今天 9:30 就會送到，沒有要求改到別的日期；他說要繞路，但沒有請對方告訴他怎麼走；更大的卡車沒有提到。"
+        },
+        {
+          "id": "d31-r2-q4",
+          "stem": "At 8:24 A.M., what does Mr. Lin mean when he writes, \"Will do\"?",
+          "options": [
+            "He will unload the wet box first.",
+            "He will bring some new chairs.",
+            "He will wait for the rain to stop.",
+            "He will get there before 9:00."
+          ],
+          "answer": 0,
+          "explain": "Will do 表示「好，我會照做」。前一句 Ms. Tanaka 請他先卸下淋溼的那一箱，所以選 He will unload the wet box first。她沒有要他帶新椅子來，也沒有要他等雨停；他早就說大約 9:30 才會到，不會在 9:00 以前到。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d31-p1",
+      "stem": "The warehouse was closed for two days ___ the storm.",
+      "options": ["because of", "because", "although", "while"],
+      "answer": 0,
+      "explain": "空格後面的 the storm 是名詞，而且是倉庫關閉的原因，所以用 because of。because（因為）、although（雖然）和 while（當…的時候）在這裡後面都要接有主詞和動詞的句子，不能只接名詞。"
+    },
+    {
+      "id": "d31-p2",
+      "stem": "___ the shipment left on time, it arrived three days late.",
+      "options": ["Because of", "Despite", "Although", "During"],
+      "answer": 2,
+      "explain": "the shipment left on time 有主詞和動詞，是句子，而且「準時出發」和「晚到」是相反的結果，所以用 Although。Because of（因為）、Despite（儘管）和 During（在…期間）後面都接名詞，不能接句子。"
+    },
+    {
+      "id": "d31-p3",
+      "stem": "There are glass vases inside, so please mark the box as ___.",
+      "options": ["punctual", "fragile", "missing", "vacant"],
+      "answer": 1,
+      "explain": "裡面是玻璃花瓶，所以箱子要標示「易碎」，選 fragile。punctual 是「準時的」，用來形容人或班車；missing 是「遺失的」，但箱子就在這裡；vacant 是「空著的」，用來形容房間或職缺，而且箱子裡有花瓶。"
+    },
+    {
+      "id": "d31-p4",
+      "stem": "Greenfield Market opened a new ___ center to get fresh food to its stores faster.",
+      "options": ["distributes", "distribute", "to distribute", "distribution"],
+      "answer": 3,
+      "explain": "空格在 new 和名詞 center 中間，用名詞 distribution 組成 distribution center（配送中心）。distribute 是動詞原形，distributes 是第三人稱單數動詞，to distribute 是不定詞，都不能放在這裡修飾 center。"
+    },
+    {
+      "id": "d31-p5",
+      "stem": "Workers are ___ boxes from the truck and moving them into the warehouse.",
+      "options": ["unloading", "attending", "boarding", "arriving"],
+      "answer": 0,
+      "explain": "從卡車上把箱子「卸下來」再搬進倉庫，所以選 unloading。attending 是「出席」，要接會議或活動；boarding 是「登上」，要接飛機或火車；arriving 是「到達」，後面不能直接接 boxes。"
+    },
+    {
+      "id": "d31-p6",
+      "stem": "Customers can use the ___ number to see where their orders are.",
+      "options": ["parking", "boarding", "training", "tracking"],
+      "answer": 3,
+      "explain": "要查訂單現在在哪裡，用的是 tracking number（貨物追蹤編號）。parking 是「停車」，boarding 是「登機」，training 是「訓練」，這些號碼都不能用來查訂單的位置。"
+    },
+    {
+      "id": "d31-p7",
+      "stem": "Packages sent by regular mail must not ___ more than twenty kilograms.",
+      "options": ["weight", "weigh", "weighs", "weighing"],
+      "answer": 1,
+      "explain": "must not 後面要接動詞原形，所以用 weigh，意思是「重達」。weight 是名詞「重量」；weighs 加了 s，weighing 是 V-ing，都不是原形。"
+    },
+    {
+      "id": "d31-p8",
+      "stem": "___ the high shipping cost, many customers still choose next-day delivery.",
+      "options": ["Although", "Because", "Despite", "While"],
+      "answer": 2,
+      "explain": "the high shipping cost 是名詞，沒有動詞，所以用 Despite，意思是「儘管運費很高」，也和 still（仍然）互相呼應。Although（雖然）、Because（因為）和 While（當…的時候）在這裡後面都要接有主詞和動詞的句子。"
+    },
+    {
+      "id": "d31-p9",
+      "stem": "Ms. Petrova called the store because two parts were ___ from the box.",
+      "options": ["qualified", "crowded", "pending", "missing"],
+      "answer": 3,
+      "explain": "be missing from the box 表示「箱子裡少了東西」，這也是她打電話到店裡的原因。qualified 是「合格的」，形容人有能力；crowded 是「擁擠的」，形容地方；pending 是「待處理的」，形容申請或訂單，都不能形容箱子裡的零件。"
+    },
+    {
+      "id": "d31-p10",
+      "stem": "Your order will be ___ by our warehouse staff this afternoon.",
+      "options": ["ship", "shipping", "shipped", "shipment"],
+      "answer": 2,
+      "explain": "訂單是「被」倉庫人員寄出的，用被動式 be 動詞加過去分詞，所以選 shipped。ship 是原形，不能直接放在 be 後面；shipping 會變成訂單自己在運送東西，和後面的 by our warehouse staff 不合；shipment 是名詞「一批貨」，放進去意思不通。"
+    }
+  ]
+}

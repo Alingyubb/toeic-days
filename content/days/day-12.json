@@ -1,0 +1,832 @@
+{
+  "day": 12,
+  "title": "辦公室環境",
+  "goal": "能說出辦公室裡的設備和用品，並正確使用 I、me、my 這類代名詞。",
+  "words": [
+    {
+      "id": "w-colleague-n",
+      "word": "colleague",
+      "pos": "n.",
+      "ipa": "/ˈkɑːliːɡ/",
+      "zh": "同事",
+      "example": {
+        "en": "My colleague at the next desk answers my phone when I'm out.",
+        "zh": "我外出時，隔壁座位的同事會幫我接電話。"
+      },
+      "collocations": [
+        { "en": "work with a colleague", "zh": "和同事一起工作" },
+        { "en": "a former colleague", "zh": "以前的同事" }
+      ],
+      "usage": "Part 3 辦公室對話、介紹團隊成員的電子郵件",
+      "note": "意思和 coworker 相同，但語氣比較正式。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-supervisor-n",
+      "word": "supervisor",
+      "pos": "n.",
+      "ipa": "/ˈsuːpɚvaɪzɚ/",
+      "zh": "主管、上司",
+      "example": {
+        "en": "Her supervisor checks her work at the end of each day.",
+        "zh": "她的主管每天下班前都會檢查她的工作。"
+      },
+      "collocations": [
+        { "en": "ask your supervisor", "zh": "問你的主管" },
+        { "en": "a shift supervisor", "zh": "值班主管" }
+      ],
+      "usage": "請假規定、員工手冊中說明要向誰報告",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-branch-n",
+      "word": "branch",
+      "pos": "n.",
+      "ipa": "/bræntʃ/",
+      "zh": "分店、分公司",
+      "example": {
+        "en": "The bank opened a new branch near our house last month.",
+        "zh": "那家銀行上個月在我們家附近開了一間新分行。"
+      },
+      "collocations": [
+        { "en": "open a branch office", "zh": "開設分公司" },
+        { "en": "a branch manager", "zh": "分店經理" }
+      ],
+      "usage": "公司擴展的新聞、銀行或商店的公告",
+      "note": "也有「樹枝」的意思。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-headquarters-n",
+      "word": "headquarters",
+      "pos": "n.",
+      "ipa": "/ˈhedkwɔːrtɚz/",
+      "zh": "總部",
+      "example": {
+        "en": "All the top managers work at the company's headquarters in London.",
+        "zh": "所有高階主管都在公司的倫敦總部工作。"
+      },
+      "collocations": [
+        { "en": "move the headquarters", "zh": "搬遷總部" },
+        { "en": "company headquarters", "zh": "公司總部" }
+      ],
+      "usage": "公司簡介、搬遷新聞，常和 branch 一起出現",
+      "note": "字尾本來就有 s，指一個總部時也不能去掉。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-equipment-n",
+      "word": "equipment",
+      "pos": "n.",
+      "ipa": "/ɪˈkwɪpmənt/",
+      "zh": "設備",
+      "example": {
+        "en": "The gym has new equipment, such as exercise bikes and weights.",
+        "zh": "健身房有新的設備，例如健身腳踏車和重訓器材。"
+      },
+      "collocations": [
+        { "en": "office equipment", "zh": "辦公設備" },
+        { "en": "a piece of equipment", "zh": "一件設備" }
+      ],
+      "usage": "設備維修通知、採購文件，Part 5 常考不可數",
+      "note": "不可數名詞，不加 s。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-furniture-n",
+      "word": "furniture",
+      "pos": "n.",
+      "ipa": "/ˈfɝːnɪtʃɚ/",
+      "zh": "家具",
+      "example": {
+        "en": "We need more furniture because we only have one chair.",
+        "zh": "我們需要更多家具，因為我們只有一張椅子。"
+      },
+      "collocations": [
+        { "en": "move the furniture", "zh": "搬家具" },
+        { "en": "a furniture store", "zh": "家具店" }
+      ],
+      "usage": "辦公室搬遷公告、家具店廣告",
+      "note": "不可數名詞，不加 s；一件家具是 a piece of furniture。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-cabinet-n",
+      "word": "cabinet",
+      "pos": "n.",
+      "ipa": "/ˈkæbɪnət/",
+      "zh": "櫃子",
+      "example": {
+        "en": "He keeps important files in the metal cabinet and locks it.",
+        "zh": "他把重要檔案放在金屬櫃裡，並且上鎖。"
+      },
+      "collocations": [
+        { "en": "a filing cabinet", "zh": "檔案櫃" },
+        { "en": "a kitchen cabinet", "zh": "廚房櫥櫃" }
+      ],
+      "usage": "Part 1 辦公室或廚房照片、詢問東西放在哪裡",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-drawer-n",
+      "word": "drawer",
+      "pos": "n.",
+      "ipa": "/drɔːr/",
+      "zh": "抽屜",
+      "example": {
+        "en": "Your keys are inside the top drawer of my desk.",
+        "zh": "你的鑰匙在我書桌最上面的抽屜裡。"
+      },
+      "collocations": [
+        { "en": "open the top drawer", "zh": "打開最上面的抽屜" },
+        { "en": "a desk drawer", "zh": "書桌抽屜" }
+      ],
+      "usage": "Part 1 照片描述、Part 2 回答 Where 問句",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-badge-n",
+      "word": "badge",
+      "pos": "n.",
+      "ipa": "/bædʒ/",
+      "zh": "識別證",
+      "example": {
+        "en": "Wear your badge so visitors can see your name.",
+        "zh": "請戴上識別證，讓訪客看得到你的名字。"
+      },
+      "collocations": [
+        { "en": "an ID badge", "zh": "身分識別證" },
+        { "en": "wear a badge", "zh": "佩戴識別證" }
+      ],
+      "usage": "大樓進出規定、研討會報到說明",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-workspace-n",
+      "word": "workspace",
+      "pos": "n.",
+      "ipa": "/ˈwɝːkspeɪs/",
+      "zh": "工作空間",
+      "example": {
+        "en": "This bright workspace has room for twenty desks.",
+        "zh": "這個明亮的工作空間放得下二十張辦公桌。"
+      },
+      "collocations": [
+        { "en": "a shared workspace", "zh": "共用工作空間" },
+        { "en": "an open workspace", "zh": "開放式工作空間" }
+      ],
+      "usage": "辦公室出租廣告、辦公室整修公告",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-elevator-n",
+      "word": "elevator",
+      "pos": "n.",
+      "ipa": "/ˈeləveɪtɚ/",
+      "zh": "電梯",
+      "example": {
+        "en": "Nobody wants to use the stairs, so the elevator is full.",
+        "zh": "沒有人想走樓梯，所以電梯裡擠滿了人。"
+      },
+      "collocations": [
+        { "en": "take the elevator", "zh": "搭電梯" },
+        { "en": "wait for the elevator", "zh": "等電梯" }
+      ],
+      "usage": "大樓維修公告、飯店或辦公大樓的指路對話",
+      "note": "英式英文說 lift。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-shelf-n",
+      "word": "shelf",
+      "pos": "n.",
+      "ipa": "/ʃelf/",
+      "zh": "架子",
+      "example": {
+        "en": "Grace can't reach the books on the top shelf.",
+        "zh": "Grace 拿不到架子最上層的書。"
+      },
+      "collocations": [
+        { "en": "on the top shelf", "zh": "在架子最上層" },
+        { "en": "a store shelf", "zh": "商店貨架" }
+      ],
+      "usage": "Part 1 商店、圖書館或辦公室照片",
+      "note": "複數是 shelves。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-stationery-n",
+      "word": "stationery",
+      "pos": "n.",
+      "ipa": "/ˈsteɪʃəneri/",
+      "zh": "文具",
+      "example": {
+        "en": "At that stationery shop, I bought pens, notebooks, and envelopes.",
+        "zh": "我在那家文具店買了筆、筆記本和信封。"
+      },
+      "collocations": [
+        { "en": "a stationery store", "zh": "文具店" },
+        { "en": "office stationery", "zh": "辦公室文具" }
+      ],
+      "usage": "訂購單、文具店廣告",
+      "note": "不可數名詞，不加 s。stationary 的拼法只差一個字母，意思是「靜止的」。",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-extension-n",
+      "word": "extension",
+      "pos": "n.",
+      "ipa": "/ɪkˈstenʃn/",
+      "zh": "分機；延長",
+      "example": {
+        "en": "Call our main number, then ask for extension 30.",
+        "zh": "請打我們的總機號碼，再請對方轉分機 30。"
+      },
+      "collocations": [
+        { "en": "dial extension 205", "zh": "撥分機 205" },
+        { "en": "an extension number", "zh": "分機號碼" },
+        { "en": "a deadline extension", "zh": "期限延長" }
+      ],
+      "usage": "公告最後的聯絡方式、電話留言",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-conference-room-n",
+      "word": "conference room",
+      "pos": "n.",
+      "ipa": "/ˈkɑːnfərəns ruːm/",
+      "zh": "會議室",
+      "example": {
+        "en": "Twelve people are having a meeting in the conference room.",
+        "zh": "有十二個人正在會議室裡開會。"
+      },
+      "collocations": [
+        { "en": "book a conference room", "zh": "預訂會議室" },
+        { "en": "a large conference room", "zh": "大會議室" }
+      ],
+      "usage": "會議通知、更改會議地點的對話",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-storage-n",
+      "word": "storage",
+      "pos": "n.",
+      "ipa": "/ˈstɔːrɪdʒ/",
+      "zh": "儲藏空間、存放",
+      "example": {
+        "en": "Old desks and boxes go into the storage room downstairs.",
+        "zh": "舊桌子和箱子要放進樓下的儲藏室。"
+      },
+      "collocations": [
+        { "en": "a storage room", "zh": "儲藏室" },
+        { "en": "storage space", "zh": "儲藏空間" }
+      ],
+      "usage": "說明用品放在哪裡、倉庫或辦公室出租廣告",
+      "note": "不可數名詞，不加 s。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-workstation-n",
+      "word": "workstation",
+      "pos": "n.",
+      "ipa": "/ˈwɝːksteɪʃn/",
+      "zh": "工作站、個人工作座位",
+      "example": {
+        "en": "Each workstation has a desk, a computer, and a phone.",
+        "zh": "每個工作座位都有一張桌子、一台電腦和一支電話。"
+      },
+      "collocations": [
+        { "en": "a computer workstation", "zh": "電腦工作站" },
+        { "en": "clean your workstation", "zh": "清理你的工作座位" }
+      ],
+      "usage": "Part 1 照片描述、辦公室座位安排的公告",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-outlet-n",
+      "word": "outlet",
+      "pos": "n.",
+      "ipa": "/ˈaʊtlet/",
+      "zh": "插座",
+      "example": {
+        "en": "Is there an outlet where I can charge my phone?",
+        "zh": "有插座可以讓我幫手機充電嗎？"
+      },
+      "collocations": [
+        { "en": "an electrical outlet", "zh": "電源插座" },
+        { "en": "a wall outlet", "zh": "牆上的插座" }
+      ],
+      "usage": "會議室設備說明、咖啡店或機場的對話",
+      "note": "在購物情境中也指暢貨中心，例如 an outlet mall。",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-copier-n",
+      "word": "copier",
+      "pos": "n.",
+      "ipa": "/ˈkɑːpiɚ/",
+      "zh": "影印機",
+      "example": {
+        "en": "The copier is broken, so I can't make any copies.",
+        "zh": "影印機壞了，所以我沒辦法影印。"
+      },
+      "collocations": [
+        { "en": "use the copier", "zh": "使用影印機" },
+        { "en": "fix the copier", "zh": "修理影印機" }
+      ],
+      "usage": "機器故障的對話、使用規定的公告",
+      "note": "也可以說 copy machine 或 photocopier。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-supplies-n",
+      "word": "supplies",
+      "pos": "n.",
+      "ipa": "/səˈplaɪz/",
+      "zh": "用品、耗材",
+      "example": {
+        "en": "Supplies like pens, paper, and tape are in that room.",
+        "zh": "筆、紙和膠帶這類用品在那個房間裡。"
+      },
+      "collocations": [
+        { "en": "order office supplies", "zh": "訂購辦公用品" },
+        { "en": "cleaning supplies", "zh": "清潔用品" }
+      ],
+      "usage": "訂購單、詢問用品存放位置的對話",
+      "note": "表示「用品」時通常用複數，動詞也用複數的形式，例如 are。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-laptop-n",
+      "word": "laptop",
+      "pos": "n.",
+      "ipa": "/ˈlæptɑːp/",
+      "zh": "筆記型電腦",
+      "example": {
+        "en": "She carries a light laptop and works on the train.",
+        "zh": "她帶著一台輕便的筆電，在火車上工作。"
+      },
+      "collocations": [
+        { "en": "bring your laptop", "zh": "帶你的筆電" },
+        { "en": "a company laptop", "zh": "公司配發的筆電" }
+      ],
+      "usage": "會議準備事項、Part 1 有人使用電腦的照片",
+      "note": "notebook 在英文裡通常指筆記本，筆電要說 laptop。",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-carpet-n",
+      "word": "carpet",
+      "pos": "n.",
+      "ipa": "/ˈkɑːrpɪt/",
+      "zh": "地毯",
+      "example": {
+        "en": "Please take off your shoes before you walk on the carpet.",
+        "zh": "走上地毯之前，請先脫鞋。"
+      },
+      "collocations": [
+        { "en": "clean the carpet", "zh": "清理地毯" },
+        { "en": "a new carpet", "zh": "新地毯" }
+      ],
+      "usage": "辦公室清潔或整修公告、Part 1 室內照片",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-air-conditioner-n",
+      "word": "air conditioner",
+      "pos": "n.",
+      "ipa": "/ˈer kənˌdɪʃənɚ/",
+      "zh": "冷氣機、空調",
+      "example": {
+        "en": "It's hot in here, so please turn on the air conditioner.",
+        "zh": "這裡很熱，請打開冷氣。"
+      },
+      "collocations": [
+        { "en": "turn on the air conditioner", "zh": "打開冷氣" },
+        { "en": "repair the air conditioner", "zh": "修理冷氣" }
+      ],
+      "usage": "抱怨室內太熱的對話、維修通知",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-trash-can-n",
+      "word": "trash can",
+      "pos": "n.",
+      "ipa": "/ˈtræʃ kæn/",
+      "zh": "垃圾桶",
+      "example": {
+        "en": "Don't leave your empty bottles here; use the trash can.",
+        "zh": "空瓶子不要放在這裡，請丟進垃圾桶。"
+      },
+      "collocations": [
+        { "en": "empty the trash can", "zh": "清空垃圾桶" },
+        { "en": "put it in the trash can", "zh": "把它丟進垃圾桶" }
+      ],
+      "usage": "Part 1 街道或辦公室照片、休息室使用規定",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-whiteboard-n",
+      "word": "whiteboard",
+      "pos": "n.",
+      "ipa": "/ˈwaɪtbɔːrd/",
+      "zh": "白板",
+      "example": {
+        "en": "The teacher wrote three new words on the whiteboard.",
+        "zh": "老師在白板上寫了三個新單字。"
+      },
+      "collocations": [
+        { "en": "write on the whiteboard", "zh": "寫在白板上" },
+        { "en": "clean the whiteboard", "zh": "擦白板" }
+      ],
+      "usage": "Part 1 會議照片、會議室設備說明",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-bulletin-board-n",
+      "word": "bulletin board",
+      "pos": "n.",
+      "ipa": "/ˈbʊlətɪn bɔːrd/",
+      "zh": "布告欄",
+      "example": {
+        "en": "You can read company notices on the bulletin board.",
+        "zh": "你可以在布告欄上看到公司的公告。"
+      },
+      "collocations": [
+        { "en": "on the bulletin board", "zh": "在布告欄上" },
+        { "en": "check the bulletin board", "zh": "查看布告欄" }
+      ],
+      "usage": "公告說明報名表或班表貼在哪裡",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-stapler-n",
+      "word": "stapler",
+      "pos": "n.",
+      "ipa": "/ˈsteɪplɚ/",
+      "zh": "釘書機",
+      "example": {
+        "en": "With a stapler, you can keep these ten pages together.",
+        "zh": "有了釘書機，你就可以把這十頁訂在一起。"
+      },
+      "collocations": [
+        { "en": "borrow a stapler", "zh": "借釘書機" },
+        { "en": "an electric stapler", "zh": "電動釘書機" }
+      ],
+      "usage": "向同事借文具的對話、辦公用品訂購單",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-neat-adj",
+      "word": "neat",
+      "pos": "adj.",
+      "ipa": "/niːt/",
+      "zh": "整齊的",
+      "example": {
+        "en": "Kenji's desk is always neat, and he can find everything quickly.",
+        "zh": "Kenji 的桌子總是很整齊，他很快就能找到每樣東西。"
+      },
+      "collocations": [
+        { "en": "neat and clean", "zh": "乾淨整齊" },
+        { "en": "keep your desk neat", "zh": "保持桌面整齊" }
+      ],
+      "usage": "辦公室環境規定、描述房間或座位",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-put-away-phr",
+      "word": "put away",
+      "pos": "phr.",
+      "ipa": "/ˌpʊt əˈweɪ/",
+      "zh": "收好、放回原處",
+      "example": {
+        "en": "After the meeting, put away the chairs and clean the table.",
+        "zh": "開完會後，請把椅子收好，並清理桌子。"
+      },
+      "collocations": [
+        { "en": "put away the files", "zh": "把檔案收好" },
+        { "en": "put your phone away", "zh": "把你的手機收起來" }
+      ],
+      "usage": "會議室使用規定、下班前的整理提醒",
+      "note": "受詞是代名詞時要放中間，說 put it away 或 put them away。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-run-out-of-phr",
+      "word": "run out of",
+      "pos": "phr.",
+      "ipa": "/ˌrʌn ˈaʊt əv/",
+      "zh": "用完、耗盡",
+      "example": {
+        "en": "When we run out of paper, we can't print anything.",
+        "zh": "紙用完的時候，我們什麼都不能印。"
+      },
+      "collocations": [
+        { "en": "run out of paper", "zh": "紙用完了" },
+        { "en": "run out of time", "zh": "時間用完了" }
+      ],
+      "usage": "辦公用品或商品用完，需要再訂購的對話",
+      "note": "過去式是 ran out of。主詞通常是人，of 後面接用完的東西。",
+      "category": "office",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "代名詞：主格、受格、所有格",
+    "points": [
+      {
+        "heading": "放在動詞前面當主詞：I、he、she、we、they",
+        "body": "代名詞用來代替人或東西的名稱，避免一直重複。空格在動詞前面，而且句子還沒有主詞，就用 I、you、he、she、it、we、they，這一組叫主格。用 and 連接兩個人當主詞時，也用這一組。",
+        "examples": [
+          { "en": "She works at our headquarters.", "zh": "她在我們的總部工作。" },
+          { "en": "They are in the conference room.", "zh": "他們在會議室裡。" },
+          { "en": "Mr. Larsen and I share an office.", "zh": "Larsen 先生和我共用一間辦公室。" }
+        ]
+      },
+      {
+        "heading": "放在動詞或介系詞後面：me、him、her、us、them",
+        "body": "空格在動詞後面當受詞，或是在 to、for、with 這類介系詞後面，而且空格後面沒有要修飾的名詞，就用 me、you、him、her、it、us、them，這一組叫受格。動詞後面先接人、再接東西時，人也用受格，例如 send us the files。you 和 it 的主格和受格長得一樣。",
+        "examples": [
+          { "en": "My supervisor helps me every day.", "zh": "我的主管每天都幫助我。" },
+          { "en": "Please give this badge to him.", "zh": "請把這張識別證交給他。" },
+          { "en": "These files are important. Please put them away.", "zh": "這些檔案很重要，請把它們收好。" }
+        ]
+      },
+      {
+        "heading": "放在名詞前面表示「誰的」：my、his、her、our、their",
+        "body": "空格後面是名詞，就用 my、your、his、her、its、our、their，這一組叫所有格。中間有形容詞也一樣，例如 our new copier。her 可以當受格，也可以當所有格，要看後面有沒有它修飾的名詞。後面沒有名詞時，要改用 mine、yours、his、hers、ours、theirs，意思是「…的東西」。另外，its 是「它的」，it's 是 it is 或 it has 的縮寫。",
+        "examples": [
+          { "en": "Her laptop is on the shelf.", "zh": "她的筆電在架子上。" },
+          { "en": "The company is cleaning its carpets today.", "zh": "公司今天在清理它的地毯。" },
+          { "en": "This stapler is mine.", "zh": "這個釘書機是我的。" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d12-g1",
+        "stem": "Mr. Mori is my colleague. ___ works at our Tokyo branch.",
+        "options": ["Him", "Their", "He", "They"],
+        "answer": 2,
+        "explain": "空格在動詞 works 前面當主詞，代替 Mr. Mori 一個人，所以用主格 He。Him 是受格，要放在動詞或介系詞後面；Their 是「他們的」，後面要接名詞，不能自己當主詞；They 是複數，動詞要用 work。"
+      },
+      {
+        "id": "d12-g2",
+        "stem": "Ms. Patel is our visitor today. Please give ___ this badge.",
+        "options": ["her", "she", "he", "their"],
+        "answer": 0,
+        "explain": "空格在動詞 give 後面，先說給誰，再說給什麼東西（this badge），所以用受格 her。she 和 he 都是主格，要放在動詞前面當主詞；their 是「他們的」，後面要直接接名詞，例如 their badge，不能接 this badge。"
+      },
+      {
+        "id": "d12-g3",
+        "stem": "The company moved ___ headquarters to Taipei last year.",
+        "options": ["it", "its", "it's", "them"],
+        "answer": 1,
+        "explain": "空格後面是名詞 headquarters，意思是「公司的總部」，所以用所有格 its。it 和 them 都不能放在名詞前面表示「誰的」；it's 是 it is 或 it has 的縮寫，放進去句子不通。"
+      },
+      {
+        "id": "d12-g4",
+        "stem": "This laptop is not ___. My laptop is on the shelf.",
+        "options": ["me", "my", "I", "mine"],
+        "answer": 3,
+        "explain": "空格後面沒有名詞，意思是「不是我的」，所以用 mine，等於 my laptop。my 後面要接名詞；me 和 I 指的是「我」這個人，意思會變成「這台筆電不是我」。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d12-l1",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "Where do we keep the office supplies?" }],
+      "scriptZh": "我們的辦公用品放在哪裡？（A）在門邊的櫃子裡。（B）是的，我上星期訂了。（C）在星期二下午。",
+      "questions": [
+        {
+          "id": "d12-l1-q1",
+          "options": ["In the cabinet by the door.", "Yes, I ordered them last week.", "On Tuesday afternoon."],
+          "answer": 0,
+          "explain": "Where 問地點，所以回答在門邊的櫃子裡。Where 問句不能用 B 的 Yes 回答，B 只是用訂購用品來混淆；C 回答的是時間。"
+        }
+      ]
+    },
+    {
+      "id": "d12-l2",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "Whose laptop is this on the table?" }],
+      "scriptZh": "桌上這台筆電是誰的？（A）這是一張新桌子。（B）我想是 Priya 的。（C）不，他今天不在這裡。",
+      "questions": [
+        {
+          "id": "d12-l2-q1",
+          "options": ["It's a new table.", "I think it's Priya's.", "No, he isn't here today."],
+          "answer": 1,
+          "explain": "Whose 問東西是誰的，所以回答是 Priya 的。A 只是重複 table，說的是桌子；Whose 問句不能用 C 的 No 回答，而且 he 在問句中沒有對應的人。"
+        }
+      ]
+    },
+    {
+      "id": "d12-l3",
+      "part": 2,
+      "script": [{ "speaker": "W2", "text": "Could you help me move this furniture?" }],
+      "scriptZh": "你可以幫我搬這些家具嗎？（A）他們去年搬家了。（B）在家具店。（C）當然，要搬到哪裡？",
+      "questions": [
+        {
+          "id": "d12-l3-q1",
+          "options": ["They moved last year.", "At the furniture store.", "Sure, where should it go?"],
+          "answer": 2,
+          "explain": "對方請人幫忙搬家具，C 先用 Sure 答應，再問要搬到哪裡。A 重複 move，但說的是有人搬家；B 重複 furniture，回答的是地點，沒有說要不要幫忙。"
+        }
+      ]
+    },
+    {
+      "id": "d12-l4",
+      "part": 2,
+      "script": [{ "speaker": "M2", "text": "Why is the conference room so hot?" }],
+      "scriptZh": "會議室為什麼這麼熱？（A）冷氣壞了。（B）好，請給我一杯熱茶。（C）兩點的時候。",
+      "questions": [
+        {
+          "id": "d12-l4-q1",
+          "options": ["The air conditioner is broken.", "Yes, a cup of hot tea, please.", "At two o'clock."],
+          "answer": 0,
+          "explain": "Why 問原因，A 說冷氣壞了，正好說明會議室為什麼熱。Why 問句不能用 B 的 Yes 回答，B 只是重複 hot，說的是點飲料；C 回答的是時間。"
+        }
+      ]
+    },
+    {
+      "id": "d12-l5",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "We ran out of paper for the copier." }],
+      "scriptZh": "我們影印機的紙用完了。（A）他每天早上在公園跑步。（B）請給我一杯咖啡。（C）我今天會再訂一些。",
+      "questions": [
+        {
+          "id": "d12-l5-q1",
+          "options": ["He runs in the park every morning.", "A cup of coffee, please.", "I'll order some more today."],
+          "answer": 2,
+          "explain": "這是直述句，說影印紙用完了，C 說會再訂一些，正好解決問題。A 的 runs 是跑步，和 ran out of 的意思無關；B 用 coffee 和 copier 的相近發音混淆，說的是點咖啡。"
+        }
+      ]
+    },
+    {
+      "id": "d12-l6",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "Should we take the stairs or the elevator?" }],
+      "scriptZh": "我們要走樓梯還是搭電梯？（A）是的，我們做了。（B）電梯比較快。（C）她在走廊等。",
+      "questions": [
+        {
+          "id": "d12-l6-q1",
+          "options": ["Yes, we did.", "The elevator is faster.", "She's waiting in the hallway."],
+          "answer": 1,
+          "explain": "A or B 的問句要從兩個選一個，B 說電梯比較快，就是建議搭電梯。這種二選一的問句不能用 A 的 Yes 回答，而且 did 說的是過去的事；C 回答某個人在哪裡，問句裡沒有提到任何女性。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d12-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "memo",
+          "text": "To: All staff\nFrom: Karen Olsen, Office Manager\nSubject: Our new copier\n\nWe have a new copier on the second floor. It is next to the elevator. Please follow these rules:\n\n1. Before you start, hold your badge against the screen.\n2. For more than ten pages, use both sides of the paper.\n3. Do not leave your documents on the copier. Take them with you.\n4. If we run out of paper, get more from the storage room.\n\nIf the copier stops working, please do not open it. Call Samuel Okafor at extension 214, and he will help you.\n\nThank you,\nKaren"
+        }
+      ],
+      "documentZh": "收件人：全體員工。寄件人：辦公室經理 Karen Olsen。主旨：我們的新影印機。我們在二樓有一台新影印機，就在電梯旁邊。請遵守以下規定：1. 開始使用前，請把識別證靠在螢幕上。2. 超過十頁時，請使用紙張的兩面。3. 不要把文件留在影印機上，請帶走。4. 如果紙用完了，請到儲藏室拿。如果影印機停止運作，請不要打開它。請撥分機 214 找 Samuel Okafor，他會幫你。謝謝，Karen。",
+      "questions": [
+        {
+          "id": "d12-r1-q1",
+          "stem": "What is the purpose of the memo?",
+          "options": [
+            "To order more office supplies",
+            "To explain how to use a machine",
+            "To introduce a new employee",
+            "To move a meeting to another room"
+          ],
+          "answer": 1,
+          "explain": "文中介紹新影印機，並寫 Please follow these rules，列出使用規定，所以目的是說明怎麼使用機器。文中只說紙用完要去儲藏室拿，沒有要訂購用品；Samuel Okafor 是出問題時的聯絡人，文中沒有說他是新員工；也沒有提到會議。"
+        },
+        {
+          "id": "d12-r1-q2",
+          "stem": "What should employees do before they use the copier?",
+          "options": [
+            "Use their badges",
+            "Clean the screen",
+            "Call Mr. Okafor",
+            "Get more paper"
+          ],
+          "answer": 0,
+          "explain": "第 1 條寫 Before you start, hold your badge against the screen，所以要先用識別證。文中的螢幕是用來感應識別證，沒有要求清潔；機器停止運作時才要打電話給 Mr. Okafor；紙用完時才要去拿紙。"
+        },
+        {
+          "id": "d12-r1-q3",
+          "stem": "Where can employees find more paper?",
+          "options": [
+            "Next to the elevator",
+            "On Ms. Olsen's desk",
+            "In the storage room",
+            "In the conference room"
+          ],
+          "answer": 2,
+          "explain": "第 4 條寫 get more from the storage room，所以紙在儲藏室。電梯旁邊是影印機的位置，不是放紙的地方；Ms. Olsen 的桌子和會議室文中都沒有提到。"
+        },
+        {
+          "id": "d12-r1-q4",
+          "stem": "What should employees do if the copier stops working?",
+          "options": [
+            "Open it carefully",
+            "Email Ms. Olsen",
+            "Use another copier",
+            "Call extension 214"
+          ],
+          "answer": 3,
+          "explain": "最後一段寫 Call Samuel Okafor at extension 214，所以要撥分機 214。文中明確說 do not open it，不能自己打開；Ms. Olsen 是寫這份備忘錄的人，但沒有請大家寄電子郵件給她；也沒有提到其他影印機。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d12-p1",
+      "stem": "Ms. Adeyemi always keeps ___ desk neat.",
+      "options": ["she", "her", "hers", "him"],
+      "answer": 1,
+      "explain": "空格後面是名詞 desk，意思是「她的桌子」，所以用所有格 her。she 是主格，要當主詞；hers 的意思是「她的東西」，後面不能再接名詞；him 是受格，不能放在名詞前面表示「誰的」。"
+    },
+    {
+      "id": "d12-p2",
+      "stem": "The new chairs are heavy. Can you help me move ___?",
+      "options": ["they", "their", "them", "it"],
+      "answer": 2,
+      "explain": "空格在動詞 move 後面當受詞，代替複數的 chairs，所以用受格 them。they 是主格，要放在動詞前面；their 後面要接名詞；it 只能代替單數的東西，不能代替 chairs。"
+    },
+    {
+      "id": "d12-p3",
+      "stem": "Your desk is not neat. Please ___ the files before you go home.",
+      "options": ["put away", "run out of", "get off", "show up"],
+      "answer": 0,
+      "explain": "桌子不整齊，所以要把檔案收好，用 put away。run out of 是用完，不能用來請人整理檔案；get off 是下車，後面接公車或火車；show up 是出現、到場，後面不能直接接受詞。"
+    },
+    {
+      "id": "d12-p4",
+      "stem": "The office bought a lot of new ___ last month.",
+      "options": ["shelf", "laptop", "equipment", "copier"],
+      "answer": 2,
+      "explain": "a lot of 後面要接複數名詞或不可數名詞，equipment 是不可數，不用加 s，所以選它。shelf、laptop 和 copier 都是可數名詞，這裡要寫成複數 shelves、laptops、copiers 才對。"
+    },
+    {
+      "id": "d12-p5",
+      "stem": "Mr. Kumar and ___ work at the same branch.",
+      "options": ["me", "my", "him", "I"],
+      "answer": 3,
+      "explain": "Mr. Kumar 和空格一起當 work 的主詞，所以用主格 I。me 和 him 都是受格，要放在動詞或介系詞後面；my 後面要接名詞，這裡的 work 是動詞。"
+    },
+    {
+      "id": "d12-p6",
+      "stem": "My phone battery is low. Is there an ___ near this desk?",
+      "options": ["outlet", "elevator", "envelope", "apron"],
+      "answer": 0,
+      "explain": "手機快沒電了，所以要找插座 outlet 充電。elevator 是電梯，envelope 是信封，apron 是圍裙，都不能解決手機沒電的問題。"
+    },
+    {
+      "id": "d12-p7",
+      "stem": "If you want to leave early, please ask your ___ first.",
+      "options": ["stationery", "supervisor", "carpet", "whiteboard"],
+      "answer": 1,
+      "explain": "想提早離開，要先問人，所以選主管 supervisor。stationery 是文具，carpet 是地毯，whiteboard 是白板，都是東西，不能回答問題。"
+    },
+    {
+      "id": "d12-p8",
+      "stem": "The employees really like ___ new workspace.",
+      "options": ["they", "them", "theirs", "their"],
+      "answer": 3,
+      "explain": "空格後面有名詞 workspace，中間的 new 只是形容詞，所以用所有格 their，表示「他們的新工作空間」。they 是主格，要當主詞；them 是受格，後面不能再接名詞；theirs 的意思是「他們的東西」，後面也不能接名詞。"
+    }
+  ]
+}

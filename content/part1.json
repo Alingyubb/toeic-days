@@ -1,0 +1,2177 @@
+[
+  {
+    "day": 2,
+    "id": "d02-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "Someone is washing their hands."
+      }
+    ],
+    "scriptZh": "（A）有人正在切水果。（B）有人正在洗手。（C）有人正在擦乾碗盤。（D）有人正在喝水。",
+    "photo": {
+      "file": "photos/rawpixel-fc593883.jpg",
+      "alt": "雙手在水龍頭下沖洗"
+    },
+    "questions": [
+      {
+        "id": "d02-a1-q1",
+        "options": [
+          "Someone is cutting some fruit.",
+          "Someone is washing their hands.",
+          "Someone is drying the dishes.",
+          "Someone is drinking some water."
+        ],
+        "answer": 1,
+        "explain": "照片裡有一雙手放在水龍頭下沖水，所以是在洗手。A 的水果只是背景裡的東西，沒有人在切；C 沒有看到碗盤；D 提到水，但沒有人在喝。"
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "id": "d02-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "Someone is watering a plant."
+      }
+    ],
+    "scriptZh": "（A）有人正在替植物澆水。（B）有人正在種樹。（C）有人正在搬花。（D）有人正在洗鍋子。",
+    "photo": {
+      "file": "photos/rawpixel-98f93919.jpg",
+      "alt": "一個人拿著綠色澆水壺替小植物澆水"
+    },
+    "questions": [
+      {
+        "id": "d02-a2-q1",
+        "options": [
+          "Someone is watering a plant.",
+          "Someone is planting a tree.",
+          "Someone is carrying some flowers.",
+          "Someone is washing a pot."
+        ],
+        "answer": 0,
+        "explain": "這個人拿著澆水壺對著小植物倒水，動作是澆水。B 沒有挖土或把樹放進土裡；C 沒有搬花；D 的 pot 可以指鍋子或花盆，但照片裡沒有人在洗。"
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "id": "d03-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "There is a lamp on the desk."
+      }
+    ],
+    "scriptZh": "（A）筆電在地板上。（B）有一位男子坐在書桌前。（C）門是開著的。（D）書桌上有一盞檯燈。",
+    "photo": {
+      "file": "photos/stocksnap-56fbe10c.jpg",
+      "alt": "窗邊的書桌上有檯燈、闔上的筆電和盆栽"
+    },
+    "questions": [
+      {
+        "id": "d03-a1-q1",
+        "options": [
+          "The laptop is on the floor.",
+          "A man is sitting at the desk.",
+          "The door is open.",
+          "There is a lamp on the desk."
+        ],
+        "answer": 3,
+        "explain": "書桌上有一盞檯燈，D 正確。A 的筆電在書桌上，不在地板上；B 照片裡沒有人；C 看到的是窗戶，沒有開著的門。"
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "id": "d03-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "There is a table in front of the sofa."
+      }
+    ],
+    "scriptZh": "（A）有一位女子坐在沙發上。（B）沙發在床的旁邊。（C）沙發前面有一張桌子。（D）桌上放滿了書。",
+    "photo": {
+      "file": "photos/stocksnap-cd32a1a0.jpg",
+      "alt": "灰色沙發上有抱枕，前面有一張矮桌"
+    },
+    "questions": [
+      {
+        "id": "d03-a2-q1",
+        "options": [
+          "A woman is sitting on the sofa.",
+          "The sofa is next to a bed.",
+          "There is a table in front of the sofa.",
+          "The table is covered with books."
+        ],
+        "answer": 2,
+        "explain": "沙發前面有一張矮桌，所以 C 正確。A 沙發上只有抱枕，沒有人；B 照片裡沒有床；D 桌面是空的，沒有書。"
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "id": "d03-a3",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "There are two pictures on the wall."
+      }
+    ],
+    "scriptZh": "（A）牆上有兩幅畫。（B）床上有一隻貓。（C）有人正在關窗戶。（D）檯燈在地板上。",
+    "photo": {
+      "file": "photos/stocksnap-ca6a0a14.jpg",
+      "alt": "臥室的牆上掛著兩幅畫，床邊有檯燈"
+    },
+    "questions": [
+      {
+        "id": "d03-a3-q1",
+        "options": [
+          "There are two pictures on the wall.",
+          "There is a cat on the bed.",
+          "Someone is closing the window.",
+          "The lamps are on the floor."
+        ],
+        "answer": 0,
+        "explain": "床頭上方的牆面掛著兩幅畫，A 正確。B 床上只有枕頭；C 房間裡沒有人；D 檯燈放在床邊，不是放在地板上。"
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "id": "d05-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "She is sitting on a bench."
+      }
+    ],
+    "scriptZh": "（A）她躺在草地上。（B）她坐在長椅上。（C）她站在樹的後面。（D）她沿著小徑走。",
+    "photo": {
+      "file": "photos/stocksnap-7e404302.jpg",
+      "alt": "一位女子坐在公園的紅色長椅上"
+    },
+    "questions": [
+      {
+        "id": "d05-a1-q1",
+        "options": [
+          "She is lying on the grass.",
+          "She is sitting on a bench.",
+          "She is standing behind a tree.",
+          "She is walking along a path."
+        ],
+        "answer": 1,
+        "explain": "女子坐在紅色長椅上，B 正確。A、C、D 的地點聽起來都和公園有關，但她沒有躺著、站著，也沒有在走路。"
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "id": "d05-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "A path goes through the trees."
+      }
+    ],
+    "scriptZh": "（A）有一輛車停在樹下。（B）有人坐在小徑上。（C）一條小徑穿過樹林。（D）小徑的盡頭有一間房子。",
+    "photo": {
+      "file": "photos/stocksnap-3306b512.jpg",
+      "alt": "木板步道穿過森林"
+    },
+    "questions": [
+      {
+        "id": "d05-a2-q1",
+        "options": [
+          "A car is parked under a tree.",
+          "People are sitting on the path.",
+          "A path goes through the trees.",
+          "There is a house at the end of the path."
+        ],
+        "answer": 2,
+        "explain": "照片中有一條木板步道穿過樹林，C 正確。A 沒有車；B 沒有人；D 看不到房子。"
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "id": "d05-a3",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "There is a bus shelter beside the road."
+      }
+    ],
+    "scriptZh": "（A）有人正在上公車。（B）有一輛公車停在轉角。（C）有一位男子在長椅上等候。（D）馬路旁邊有一座公車候車亭。",
+    "photo": {
+      "file": "photos/rawpixel-72fcc145.jpg",
+      "alt": "路邊有一座沒有人的公車候車亭"
+    },
+    "questions": [
+      {
+        "id": "d05-a3-q1",
+        "options": [
+          "People are getting on a bus.",
+          "A bus is stopping at the corner.",
+          "A man is waiting on the bench.",
+          "There is a bus shelter beside the road."
+        ],
+        "answer": 3,
+        "explain": "馬路旁有一座候車亭，D 正確。A、B 照片裡沒有公車；C 候車亭裡沒有人。看到公車站，不代表就有公車和乘客。"
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "id": "d06-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "They are shaking hands."
+      }
+    ],
+    "scriptZh": "（A）他們正在握手。（B）他們正在喝咖啡。（C）他們正在寫名字。（D）他們正在排隊。",
+    "photo": {
+      "file": "photos/stocksnap-258657f8.jpg",
+      "alt": "兩個人隔著桌子握手，桌上有一個杯子"
+    },
+    "questions": [
+      {
+        "id": "d06-a1-q1",
+        "options": [
+          "They are shaking hands.",
+          "They are drinking coffee.",
+          "They are writing their names.",
+          "They are standing in line."
+        ],
+        "answer": 0,
+        "explain": "兩個人隔著桌子握手，A 正確。B 桌上有杯子，但沒有人在喝；C 沒有人在寫字；D 沒有人在排隊。"
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "id": "d06-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "The woman is talking on the phone."
+      }
+    ],
+    "scriptZh": "（A）女子正在看訊息。（B）女子正在講電話。（C）男子正在開門。（D）男子坐在窗戶旁邊。",
+    "photo": {
+      "file": "photos/stocksnap-7c441f10.jpg",
+      "alt": "一位女子把手機貼在耳邊，後方坐著一位男子"
+    },
+    "questions": [
+      {
+        "id": "d06-a2-q1",
+        "options": [
+          "The woman is reading a message.",
+          "The woman is talking on the phone.",
+          "The man is opening a door.",
+          "The man is sitting next to a window."
+        ],
+        "answer": 1,
+        "explain": "女子把手機貼在耳邊，是在講電話，B 正確。A 看訊息時手機會拿在眼前；C 後方的男子坐著，沒有開門；D 照片裡看不到窗戶。"
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "id": "d08-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "Some of the chairs are empty."
+      }
+    ],
+    "scriptZh": "（A）餐廳裡坐滿了人。（B）有一位服務生正在搬椅子。（C）有些椅子是空的。（D）桌子擺在外面的街上。",
+    "photo": {
+      "file": "photos/stocksnap-66e2d498.jpg",
+      "alt": "餐廳裡有許多沒有人坐的桌椅"
+    },
+    "questions": [
+      {
+        "id": "d08-a1-q1",
+        "options": [
+          "The restaurant is full of people.",
+          "A waiter is carrying some chairs.",
+          "Some of the chairs are empty.",
+          "The tables are outside on the street."
+        ],
+        "answer": 2,
+        "explain": "前面的桌椅都沒有人坐，C 正確。A 剛好相反；B 沒有人在搬椅子；D 桌椅在室內，不在街上。"
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "id": "d08-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "There are many leaves on the ground."
+      }
+    ],
+    "scriptZh": "（A）長椅上坐滿了人。（B）樹上沒有葉子。（C）有人正在清理長椅。（D）地上有很多葉子。",
+    "photo": {
+      "file": "photos/stocksnap-7732479e.jpg",
+      "alt": "秋天的公園，長椅周圍的地面鋪滿落葉"
+    },
+    "questions": [
+      {
+        "id": "d08-a2-q1",
+        "options": [
+          "The bench is full of people.",
+          "The trees have no leaves.",
+          "Someone is cleaning the bench.",
+          "There are many leaves on the ground."
+        ],
+        "answer": 3,
+        "explain": "長椅四周的地面鋪滿落葉，D 正確。A 長椅上沒有人；B 樹上還有黃色的葉子；C 照片裡沒有人。"
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "id": "d09-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "She is writing on a board."
+      }
+    ],
+    "scriptZh": "（A）她正在擦窗戶。（B）她正在板子上寫字。（C）她正在掛一幅畫。（D）她正在穿上外套。",
+    "photo": {
+      "file": "photos/stocksnap-bec76cd3.jpg",
+      "alt": "一位女子背對鏡頭，在白板上寫字"
+    },
+    "questions": [
+      {
+        "id": "d09-a1-q1",
+        "options": [
+          "She is cleaning a window.",
+          "She is writing on a board.",
+          "She is hanging a picture.",
+          "She is putting on a jacket."
+        ],
+        "answer": 1,
+        "explain": "女子舉手拿筆在白板上寫字，B 正確。A、C 的動作也會舉手，但面前是白板；D 的 putting on 指正在穿上，她已經穿好外套了。"
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "id": "d09-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "He is taking a picture."
+      }
+    ],
+    "scriptZh": "（A）他正在拍照。（B）他正在爬樹。（C）他正在喝瓶子裡的水。（D）他正在看地圖。",
+    "photo": {
+      "file": "photos/stocksnap-457cf8ab.jpg",
+      "alt": "一位男子站在棕櫚樹旁，拿著相機拍照"
+    },
+    "questions": [
+      {
+        "id": "d09-a2-q1",
+        "options": [
+          "He is taking a picture.",
+          "He is climbing a tree.",
+          "He is drinking from a bottle.",
+          "He is looking at a map."
+        ],
+        "answer": 0,
+        "explain": "男子把相機拿到眼前，正在拍照，A 正確。B 他站在樹旁邊，沒有爬樹；C、D 手上拿的是相機，不是瓶子或地圖。"
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "id": "d09-a3",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "She is reading outdoors."
+      }
+    ],
+    "scriptZh": "（A）她正在種花。（B）她正在公園跑步。（C）她站在樹下。（D）她正在戶外看書。",
+    "photo": {
+      "file": "photos/rawpixel-991cb3f5.jpg",
+      "alt": "一位女子坐在草地旁看書"
+    },
+    "questions": [
+      {
+        "id": "d09-a3-q1",
+        "options": [
+          "She is planting some flowers.",
+          "She is running in the park.",
+          "She is standing under a tree.",
+          "She is reading outdoors."
+        ],
+        "answer": 3,
+        "explain": "女子坐在戶外，低頭看手上的書，D 正確。A 草地上有小花，但她沒有在種；B 她沒有在跑；C 她是坐著，不是站著。"
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "id": "d10-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "She is carrying some shopping bags."
+      }
+    ],
+    "scriptZh": "（A）她正在付錢給收銀員。（B）她正在試穿鞋子。（C）她拿著購物袋。（D）她正在把食物放進推車。",
+    "photo": {
+      "file": "photos/stocksnap-d484358c.jpg",
+      "alt": "一位女子拿著幾個購物袋走在商店旁"
+    },
+    "questions": [
+      {
+        "id": "d10-a1-q1",
+        "options": [
+          "She is paying a cashier.",
+          "She is trying on some shoes.",
+          "She is carrying some shopping bags.",
+          "She is putting food in a cart."
+        ],
+        "answer": 2,
+        "explain": "女子手上拿著幾個購物袋，C 正確。A、B、D 都和購物有關，但照片裡沒有收銀員、她也沒有試鞋子，更沒有推車。"
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "id": "d10-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "She is looking at some clothes."
+      }
+    ],
+    "scriptZh": "（A）她正在看衣服。（B）她正在洗襯衫。（C）她正在和店員說話。（D）她正在關店。",
+    "photo": {
+      "file": "photos/stocksnap-bc2b3cbf.jpg",
+      "alt": "一位女子在店裡翻看衣架上的衣服"
+    },
+    "questions": [
+      {
+        "id": "d10-a2-q1",
+        "options": [
+          "She is looking at some clothes.",
+          "She is washing a shirt.",
+          "She is talking to a clerk.",
+          "She is closing the store."
+        ],
+        "answer": 0,
+        "explain": "女子站在衣架前翻看衣服，A 正確。B 她沒有在洗衣服；C 照片裡只有她一個人；D 沒有關店的動作。"
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "id": "d10-a3",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "The carts are in a long row."
+      }
+    ],
+    "scriptZh": "（A）有人正在推推車。（B）推車排成長長的一排。（C）推車裡裝滿了食品雜貨。（D）有一位店員正在清理推車。",
+    "photo": {
+      "file": "photos/rawpixel-51daace7.jpg",
+      "alt": "許多購物推車整齊排成一排"
+    },
+    "questions": [
+      {
+        "id": "d10-a3-q1",
+        "options": [
+          "People are pushing carts.",
+          "The carts are in a long row.",
+          "The carts are full of groceries.",
+          "A clerk is cleaning a cart."
+        ],
+        "answer": 1,
+        "explain": "購物推車一台接一台排成一排，B 正確。A、D 照片裡沒有人；C 推車都是空的。"
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "id": "d11-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "He is riding a bicycle."
+      }
+    ],
+    "scriptZh": "（A）他正在修理腳踏車。（B）他正在等公車。（C）他正在下車。（D）他正在騎腳踏車。",
+    "photo": {
+      "file": "photos/stocksnap-38cc0268.jpg",
+      "alt": "一位男子在石磚路上騎腳踏車"
+    },
+    "questions": [
+      {
+        "id": "d11-a1-q1",
+        "options": [
+          "He is fixing a bicycle.",
+          "He is waiting for a bus.",
+          "He is getting out of a car.",
+          "He is riding a bicycle."
+        ],
+        "answer": 3,
+        "explain": "男子正騎著腳踏車前進，D 正確。A 也提到腳踏車，但他不是在修理；B、C 照片裡沒有公車，他也不是從車子裡出來。"
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "id": "d11-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "The bicycles are parked in a row."
+      }
+    ],
+    "scriptZh": "（A）腳踏車停成一排。（B）有人沿著小路騎車。（C）腳踏車在卡車上。（D）有一位男子正在買腳踏車。",
+    "photo": {
+      "file": "photos/rawpixel-fb64de1f.jpg",
+      "alt": "紅色腳踏車在人行道旁停成一排"
+    },
+    "questions": [
+      {
+        "id": "d11-a2-q1",
+        "options": [
+          "The bicycles are parked in a row.",
+          "People are riding along the path.",
+          "The bicycles are on a truck.",
+          "A man is buying a bicycle."
+        ],
+        "answer": 0,
+        "explain": "紅色腳踏車整齊停成一排，A 正確。B 這些車停著，沒有人在騎；C 沒有卡車；D 沒有人在買車。"
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "id": "d12-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "He is typing on a laptop."
+      }
+    ],
+    "scriptZh": "（A）他正在戴上手錶。（B）他正在用筆電打字。（C）他正在接電話。（D）他正在關燈。",
+    "photo": {
+      "file": "photos/stocksnap-66dc98ae.jpg",
+      "alt": "一位男子在筆電上打字，桌上有圖紙和手機"
+    },
+    "questions": [
+      {
+        "id": "d12-a1-q1",
+        "options": [
+          "He is putting on a watch.",
+          "He is typing on a laptop.",
+          "He is answering the phone.",
+          "He is turning off a light."
+        ],
+        "answer": 1,
+        "explain": "男子的雙手放在筆電鍵盤上打字，B 正確。A 手錶已經戴在手上，putting on 是指正在戴上；C 手機放在桌上，沒有拿起來；D 沒有關燈的動作。"
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "id": "d12-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "There are several computers on the tables."
+      }
+    ],
+    "scriptZh": "（A）椅子在桌子上。（B）有一位女子正在修電腦。（C）桌上有好幾台電腦。（D）螢幕在箱子裡。",
+    "photo": {
+      "file": "photos/rawpixel-5078f9ae.jpg",
+      "alt": "教室的長桌上擺著一排電腦"
+    },
+    "questions": [
+      {
+        "id": "d12-a2-q1",
+        "options": [
+          "The chairs are on the tables.",
+          "A woman is fixing a computer.",
+          "There are several computers on the tables.",
+          "The screens are in boxes."
+        ],
+        "answer": 2,
+        "explain": "長桌上擺了好幾台電腦，C 正確。A 椅子放在桌子旁邊，不在桌上；B 沒有人；D 螢幕都擺出來了，不在箱子裡。"
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "id": "d12-a3",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "There are many chairs around the table."
+      }
+    ],
+    "scriptZh": "（A）有人圍著桌子坐。（B）有人正在擦窗戶。（C）椅子在門的附近。（D）桌子周圍有很多椅子。",
+    "photo": {
+      "file": "photos/stocksnap-8bf63371.jpg",
+      "alt": "會議室的長桌周圍排滿了椅子"
+    },
+    "questions": [
+      {
+        "id": "d12-a3-q1",
+        "options": [
+          "People are sitting around the table.",
+          "Someone is cleaning the windows.",
+          "The chairs are near the door.",
+          "There are many chairs around the table."
+        ],
+        "answer": 3,
+        "explain": "會議桌周圍排滿了椅子，D 正確。A 聽起來很像，但椅子上沒有人；B 照片裡沒有人；C 椅子圍著桌子，不是放在門邊。"
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "id": "d13-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "One of the people is writing on some paper."
+      }
+    ],
+    "scriptZh": "（A）其中一個人正在紙上寫字。（B）他們正在闔上筆電。（C）他們站在白板附近。（D）其中一個人正在喝咖啡。",
+    "photo": {
+      "file": "photos/stocksnap-b73d6a7e.jpg",
+      "alt": "幾個人圍著桌子開會，其中一人拿筆在紙上寫"
+    },
+    "questions": [
+      {
+        "id": "d13-a1-q1",
+        "options": [
+          "One of the people is writing on some paper.",
+          "They are closing their laptops.",
+          "They are standing near a whiteboard.",
+          "One of the people is drinking coffee."
+        ],
+        "answer": 0,
+        "explain": "有一個人拿著筆在紙上寫東西，A 正確。B 兩台筆電都開著，沒有人要闔上；C 他們坐著，也沒有白板；D 沒有人在喝咖啡。"
+      }
+    ]
+  },
+  {
+    "day": 16,
+    "id": "d16-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "She is looking at her phone."
+      }
+    ],
+    "scriptZh": "（A）她正在把花插進花瓶。（B）她正在摘下眼鏡。（C）她正在看手機。（D）她正在用筆電打字。",
+    "photo": {
+      "file": "photos/stocksnap-8c2197cb.jpg",
+      "alt": "一位戴眼鏡的女子看著手機，桌上有筆電和花"
+    },
+    "questions": [
+      {
+        "id": "d16-a1-q1",
+        "options": [
+          "She is putting some flowers in a vase.",
+          "She is taking off her glasses.",
+          "She is looking at her phone.",
+          "She is typing on a laptop."
+        ],
+        "answer": 2,
+        "explain": "女子手裡拿著手機，正低頭看，C 正確。A、D 的花和筆電都在桌上，但她沒有碰；B 她戴著眼鏡，沒有要摘下來。"
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "id": "d17-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "A worker is filling out a form."
+      }
+    ],
+    "scriptZh": "（A）有一位工人正在戴安全帽。（B）有一位工人正在填寫表格。（C）有一位工人正在打開工具箱。（D）有一位工人正在量牆壁。",
+    "photo": {
+      "file": "photos/rawpixel-16050bfe.jpg",
+      "alt": "穿反光背心的工人在夾板的紙上寫字"
+    },
+    "questions": [
+      {
+        "id": "d17-a1-q1",
+        "options": [
+          "A worker is putting on a helmet.",
+          "A worker is filling out a form.",
+          "A worker is opening a toolbox.",
+          "A worker is measuring a wall."
+        ],
+        "answer": 1,
+        "explain": "穿反光背心的工人正在夾板上的紙張寫字，也就是填寫表格，B 正確。A、C、D 都是工地常見的動作，但照片裡沒有。"
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "id": "d24-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "He is standing on a platform."
+      }
+    ],
+    "scriptZh": "（A）他站在月台上。（B）他坐在行李箱上。（C）他正在買票。（D）他正在下火車。",
+    "photo": {
+      "file": "photos/stocksnap-9b53d065.jpg",
+      "alt": "背著背包的男子站在月台上，列車正在通過"
+    },
+    "questions": [
+      {
+        "id": "d24-a1-q1",
+        "options": [
+          "He is standing on a platform.",
+          "He is sitting on a suitcase.",
+          "He is buying a ticket.",
+          "He is getting off a train."
+        ],
+        "answer": 0,
+        "explain": "男子背著背包站在月台上，A 正確。B 他站著，也沒有行李箱；C 沒有售票處；D 列車還在移動，他沒有上下車。"
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "id": "d24-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "A train is next to the platform."
+      }
+    ],
+    "scriptZh": "（A）乘客正在排隊等候。（B）有一列火車正在過橋。（C）工人正在修理鐵軌。（D）有一列火車在月台旁邊。",
+    "photo": {
+      "file": "photos/stocksnap-a3bfe466.jpg",
+      "alt": "藍白色列車停靠在車站月台旁"
+    },
+    "questions": [
+      {
+        "id": "d24-a2-q1",
+        "options": [
+          "Passengers are waiting in line.",
+          "A train is crossing a bridge.",
+          "Workers are repairing the tracks.",
+          "A train is next to the platform."
+        ],
+        "answer": 3,
+        "explain": "列車就在月台旁邊，D 正確。A 月台上沒有排隊的人；B 火車在車站裡，不在橋上；C 看得到鐵軌，但沒有工人在修理。"
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "id": "d24-a3",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "People are waiting to cross the street."
+      }
+    ],
+    "scriptZh": "（A）有人正在搭上計程車。（B）有人正跑過馬路。（C）有人正等著過馬路。（D）有人坐在公車站。",
+    "photo": {
+      "file": "photos/stocksnap-589e3175.jpg",
+      "alt": "夜晚的路口，許多人在紅燈前等著過馬路"
+    },
+    "questions": [
+      {
+        "id": "d24-a3-q1",
+        "options": [
+          "People are getting into a taxi.",
+          "People are running across the street.",
+          "People are waiting to cross the street.",
+          "People are sitting at a bus stop."
+        ],
+        "answer": 2,
+        "explain": "行人號誌是紅燈，一群人站在斑馬線前等候，C 正確。A 沒有計程車；B 他們站著沒有跑；D 他們是站在路口，不是坐在公車站。"
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "id": "d25-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "They are walking through a hallway."
+      }
+    ],
+    "scriptZh": "（A）他們正在櫃檯報到。（B）他們正走過一條走廊。（C）他們正在把行李裝上車。（D）他們坐在登機門附近。",
+    "photo": {
+      "file": "photos/stocksnap-1dc13122.jpg",
+      "alt": "兩位旅客拉著行李走在機場的長廊裡"
+    },
+    "questions": [
+      {
+        "id": "d25-a1-q1",
+        "options": [
+          "They are checking in at a counter.",
+          "They are walking through a hallway.",
+          "They are loading bags into a car.",
+          "They are sitting near a gate."
+        ],
+        "answer": 1,
+        "explain": "兩個人帶著行李走在長廊裡，B 正確。A、C、D 都是旅行時會做的事，但照片裡沒有櫃檯或汽車，他們也不是坐著。"
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "id": "d25-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "A person is sitting beside a suitcase."
+      }
+    ],
+    "scriptZh": "（A）有人正在打包行李箱。（B）有人正在抬起行李箱。（C）行李箱在推車上。（D）有人坐在行李箱旁邊。",
+    "photo": {
+      "file": "photos/rawpixel-f7d9bb8a.jpg",
+      "alt": "一個人坐在椅子上，旁邊放著紅色行李箱"
+    },
+    "questions": [
+      {
+        "id": "d25-a2-q1",
+        "options": [
+          "A person is packing a suitcase.",
+          "A person is lifting a suitcase.",
+          "The suitcase is on a cart.",
+          "A person is sitting beside a suitcase."
+        ],
+        "answer": 3,
+        "explain": "紅色行李箱放在坐著的人旁邊，D 正確。A 行李箱是關著的；B 行李箱立在地上，沒有人抬；C 沒有推車。"
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "id": "d27-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "The table is ready for a meal."
+      }
+    ],
+    "scriptZh": "（A）餐桌已經準備好可以用餐。（B）有一位服務生正在倒水。（C）有人正在吃晚餐。（D）盤子在水槽裡。",
+    "photo": {
+      "file": "photos/stocksnap-2b1984a5.jpg",
+      "alt": "木桌上擺好了餐盤、餐具和玻璃杯"
+    },
+    "questions": [
+      {
+        "id": "d27-a1-q1",
+        "options": [
+          "The table is ready for a meal.",
+          "A waiter is pouring some water.",
+          "People are eating dinner.",
+          "The plates are in the sink."
+        ],
+        "answer": 0,
+        "explain": "桌上已經擺好盤子、刀叉和杯子，等著客人用餐，A 正確。B、C 照片裡沒有人；D 盤子在桌上，不在水槽裡。"
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "id": "d27-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "Someone is holding a plate of food."
+      }
+    ],
+    "scriptZh": "（A）有人正在洗盤子。（B）有人正在看菜單。（C）有人端著一盤食物。（D）有人正在付帳。",
+    "photo": {
+      "file": "photos/rawpixel-3b11aa1f.jpg",
+      "alt": "一隻手端著一盤剛做好的料理"
+    },
+    "questions": [
+      {
+        "id": "d27-a2-q1",
+        "options": [
+          "Someone is washing a plate.",
+          "Someone is reading a menu.",
+          "Someone is holding a plate of food.",
+          "Someone is paying the bill."
+        ],
+        "answer": 2,
+        "explain": "有人用手端著一盤食物，C 正確。A 也提到盤子，但沒有在洗；B、D 照片裡沒有菜單或帳單。"
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "id": "d27-a3",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "A man is working in a kitchen."
+      }
+    ],
+    "scriptZh": "（A）有一位男子正在擺放餐具。（B）有一位男子正在廚房工作。（C）有一位男子正在接受點餐。（D）有一位男子端著一托盤飲料。",
+    "photo": {
+      "file": "photos/stocksnap-ff771d44.jpg",
+      "alt": "廚師背對鏡頭，在餐廳廚房裡工作"
+    },
+    "questions": [
+      {
+        "id": "d27-a3-q1",
+        "options": [
+          "A man is setting a table.",
+          "A man is working in a kitchen.",
+          "A man is taking an order.",
+          "A man is carrying a tray of drinks."
+        ],
+        "answer": 1,
+        "explain": "男子穿著廚師服站在廚房工作檯前，B 正確。A、C、D 是服務生在外場做的事，和照片裡的廚房不符。"
+      }
+    ]
+  },
+  {
+    "day": 30,
+    "id": "d30-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "Cartons are stacked on the shelves."
+      }
+    ],
+    "scriptZh": "（A）有一位店員正在張貼標示。（B）顧客正在打開箱子。（C）有些紙盒在地板上。（D）紙盒堆疊在貨架上。",
+    "photo": {
+      "file": "photos/rawpixel-8e2fae93.jpg",
+      "alt": "超市貨架上堆滿盒裝雞蛋"
+    },
+    "questions": [
+      {
+        "id": "d30-a1-q1",
+        "options": [
+          "A clerk is putting up a sign.",
+          "Customers are opening some boxes.",
+          "Some cartons are on the floor.",
+          "Cartons are stacked on the shelves."
+        ],
+        "answer": 3,
+        "explain": "盒裝商品一盒一盒堆在貨架上，D 正確。A、B 照片裡沒有人；C 紙盒在貨架上，不在地板上。"
+      }
+    ]
+  },
+  {
+    "day": 30,
+    "id": "d30-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "Shoes are displayed in rows."
+      }
+    ],
+    "scriptZh": "（A）鞋子一排一排陳列著。（B）有人正在試穿一雙鞋。（C）鞋子正被裝進盒子。（D）有人正在清理一雙靴子。",
+    "photo": {
+      "file": "photos/rawpixel-0768e20d.jpg",
+      "alt": "許多彩色鞋子整齊排成好幾排"
+    },
+    "questions": [
+      {
+        "id": "d30-a2-q1",
+        "options": [
+          "Shoes are displayed in rows.",
+          "Someone is trying on a pair of shoes.",
+          "Shoes are being packed into boxes.",
+          "Someone is cleaning a pair of boots."
+        ],
+        "answer": 0,
+        "explain": "各種顏色的鞋子排成好幾排，A 正確。B、D 照片裡沒有人；C 的 are being packed 表示正在裝箱，但鞋子都陳列在外面。"
+      }
+    ]
+  },
+  {
+    "day": 31,
+    "id": "d31-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "Goods are stored on tall shelves."
+      }
+    ],
+    "scriptZh": "（A）工人正在把貨裝上卡車。（B）貨物存放在高大的貨架上。（C）包裹正在秤重。（D）貨架正在上油漆。",
+    "photo": {
+      "file": "photos/rawpixel-66c99923.jpg",
+      "alt": "倉庫的高貨架上堆滿木箱和貨物"
+    },
+    "questions": [
+      {
+        "id": "d31-a1-q1",
+        "options": [
+          "Workers are loading a truck.",
+          "Goods are stored on tall shelves.",
+          "Packages are being weighed.",
+          "The shelves are being painted."
+        ],
+        "answer": 1,
+        "explain": "倉庫的高貨架上放滿了貨物，B 正確。A 沒有工人和卡車；C、D 的 being＋過去分詞表示有人正在做，但照片裡沒有人。"
+      }
+    ]
+  },
+  {
+    "day": 33,
+    "id": "d33-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "Someone is repairing a car."
+      }
+    ],
+    "scriptZh": "（A）有一輛車正在清洗。（B）有一位男子正開車上班。（C）有人正在修車。（D）有些工具在箱子裡。",
+    "photo": {
+      "file": "photos/rawpixel-39423050.jpg",
+      "alt": "一個人躺在車子底下修車，旁邊散落著工具"
+    },
+    "questions": [
+      {
+        "id": "d33-a1-q1",
+        "options": [
+          "A car is being washed.",
+          "A man is driving to work.",
+          "Someone is repairing a car.",
+          "Some tools are in a box."
+        ],
+        "answer": 2,
+        "explain": "有人躺在車子下面，輪胎也拆掉了，表示正在修車，C 正確。A 沒有人在洗車；B 沒有人在開車；D 工具散在地上，不在箱子裡。"
+      }
+    ]
+  },
+  {
+    "day": 33,
+    "id": "d33-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "A man is working on some wires."
+      }
+    ],
+    "scriptZh": "（A）有一位男子正在處理電線。（B）有一位男子正在摘下眼鏡。（C）有一位男子正在打開電腦。（D）有一位男子正在粉刷櫃子。",
+    "photo": {
+      "file": "photos/stocksnap-383e78cf.jpg",
+      "alt": "戴安全帽的技術人員在配電箱前處理電線"
+    },
+    "questions": [
+      {
+        "id": "d33-a2-q1",
+        "options": [
+          "A man is working on some wires.",
+          "A man is taking off his glasses.",
+          "A man is turning on a computer.",
+          "A man is painting a cabinet."
+        ],
+        "answer": 0,
+        "explain": "戴安全帽的男子把手伸進配電箱處理電線，A 正確。B 他戴著眼鏡，沒有要摘下來；C 面前是配電箱，不是電腦；D 沒有在刷油漆。"
+      }
+    ]
+  },
+  {
+    "day": 39,
+    "id": "d39-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "The workers are wearing protective gear."
+      }
+    ],
+    "scriptZh": "（A）工人正在清潔地板。（B）工人正在收拾工具。（C）其中一位工人正在爬梯子。（D）工人穿戴著防護裝備。",
+    "photo": {
+      "file": "photos/rawpixel-7049de92.jpg",
+      "alt": "戴著面罩和手套的工人正在焊接，火花四濺"
+    },
+    "questions": [
+      {
+        "id": "d39-a1-q1",
+        "options": [
+          "The workers are cleaning the floor.",
+          "The workers are putting away their tools.",
+          "One of the workers is climbing a ladder.",
+          "The workers are wearing protective gear."
+        ],
+        "answer": 3,
+        "explain": "兩位工人都戴著防護面罩，前面那位還戴手套，D 正確。A、C 沒有這些動作；B 前面的工人還在使用工具，不是在收拾。"
+      }
+    ]
+  },
+  {
+    "day": 39,
+    "id": "d39-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "The men are wearing helmets."
+      }
+    ],
+    "scriptZh": "（A）這些男子正在種樹。（B）這些男子戴著安全帽。（C）這些男子正在上卡車。（D）這些男子正在掛制服。",
+    "photo": {
+      "file": "photos/rawpixel-2904a429.jpg",
+      "alt": "幾位戴藍色安全帽的工作人員站在樹林裡"
+    },
+    "questions": [
+      {
+        "id": "d39-a2-q1",
+        "options": [
+          "The men are planting some trees.",
+          "The men are wearing helmets.",
+          "The men are getting into a truck.",
+          "The men are hanging up their uniforms."
+        ],
+        "answer": 1,
+        "explain": "每個人都戴著藍色安全帽，B 正確。wearing 描述穿戴的狀態。A 背景有樹，但沒有人在種；C 沒有卡車；D 他們穿著制服，沒有在掛。"
+      }
+    ]
+  },
+  {
+    "day": 40,
+    "id": "d40-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "A building is under construction."
+      }
+    ],
+    "scriptZh": "（A）有一道圍籬正在修理。（B）工人正在擦窗戶。（C）有一棟大樓正在施工。（D）有一台起重機倒在地上。",
+    "photo": {
+      "file": "photos/stocksnap-4aa01768.jpg",
+      "alt": "紅色起重機旁有一棟還沒蓋完的高樓"
+    },
+    "questions": [
+      {
+        "id": "d40-a1-q1",
+        "options": [
+          "A fence is being repaired.",
+          "Workers are cleaning the windows.",
+          "A building is under construction.",
+          "A crane is lying on the ground."
+        ],
+        "answer": 2,
+        "explain": "大樓上半部還沒完成，旁邊有起重機，表示正在施工，C 正確。A 沒有圍籬；B 看不到工人在擦窗戶；D 起重機立在大樓旁邊。"
+      }
+    ]
+  },
+  {
+    "day": 40,
+    "id": "d40-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "Two workers are on the outside of a building."
+      }
+    ],
+    "scriptZh": "（A）兩位工人在大樓的外側。（B）兩位工人靠在欄杆上。（C）兩位工人正在卸下磚塊。（D）兩位工人正走進電梯。",
+    "photo": {
+      "file": "photos/stocksnap-48849b3c.jpg",
+      "alt": "兩位戴安全帽的工人在大樓外牆的平台上"
+    },
+    "questions": [
+      {
+        "id": "d40-a2-q1",
+        "options": [
+          "Two workers are on the outside of a building.",
+          "Two workers are leaning against a railing.",
+          "Two workers are unloading some bricks.",
+          "Two workers are entering an elevator."
+        ],
+        "answer": 0,
+        "explain": "兩位戴安全帽的工人在大樓外牆邊工作，A 正確。B 他們沒有靠著欄杆；C 沒有磚塊；D 他們在戶外，沒有電梯。"
+      }
+    ]
+  },
+  {
+    "day": 40,
+    "id": "d40-a3",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "There are railings along the stairs."
+      }
+    ],
+    "scriptZh": "（A）有些人正在爬樓梯。（B）有一張地毯正被移走。（C）有一把梯子靠在牆上。（D）樓梯旁邊有欄杆。",
+    "photo": {
+      "file": "photos/stocksnap-3d879589.jpg",
+      "alt": "從上往下看的樓梯間，樓梯旁有欄杆"
+    },
+    "questions": [
+      {
+        "id": "d40-a3-q1",
+        "options": [
+          "Some people are climbing the stairs.",
+          "A carpet is being removed.",
+          "A ladder is leaning against a wall.",
+          "There are railings along the stairs."
+        ],
+        "answer": 3,
+        "explain": "樓梯一圈一圈往下，旁邊都有欄杆，D 正確。A 樓梯上沒有人；B 沒有地毯；C 的 ladder 是梯子，不是樓梯。"
+      }
+    ]
+  },
+  {
+    "day": 50,
+    "id": "d50-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "Two men are talking at a desk."
+      }
+    ],
+    "scriptZh": "（A）醫生正在看 X 光片。（B）兩位男子在桌前談話。（C）有一位病人躺在床上。（D）兩位男子正在握手。",
+    "photo": {
+      "file": "photos/stocksnap-b25a51ed.jpg",
+      "alt": "穿白袍的醫生和一位男子隔著桌子談話"
+    },
+    "questions": [
+      {
+        "id": "d50-a1-q1",
+        "options": [
+          "The doctor is examining an X-ray.",
+          "Two men are talking at a desk.",
+          "A patient is lying on a bed.",
+          "The men are shaking hands."
+        ],
+        "answer": 1,
+        "explain": "醫生和一位男子隔著桌子談話，B 正確。A、C 都和看診有關，但照片裡沒有 X 光片和病床；D 男子舉起手在說話，不是在握手。"
+      }
+    ]
+  },
+  {
+    "day": 51,
+    "id": "d51-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "A tractor is in a field."
+      }
+    ],
+    "scriptZh": "（A）有一台牽引機在田裡。（B）有一位農夫正在餵動物。（C）有一輛卡車正在裝草。（D）有些樹正被砍掉。",
+    "photo": {
+      "file": "photos/rawpixel-898c4c33.jpg",
+      "alt": "紅色牽引機在草地上作業"
+    },
+    "questions": [
+      {
+        "id": "d51-a1-q1",
+        "options": [
+          "A tractor is in a field.",
+          "A farmer is feeding some animals.",
+          "A truck is being loaded with grass.",
+          "Some trees are being cut down."
+        ],
+        "answer": 0,
+        "explain": "一台紅色牽引機在草地上，A 正確。B 沒有動物；C 沒有卡車；D 後面有一排樹，但沒有人在砍。"
+      }
+    ]
+  },
+  {
+    "day": 51,
+    "id": "d51-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "A lawn mower is on the grass."
+      }
+    ],
+    "scriptZh": "（A）有一位男子正在割草。（B）有一台機器正在修理。（C）有一台割草機在草地上。（D）有人正在收集落葉。",
+    "photo": {
+      "file": "photos/rawpixel-b5fccf33.jpg",
+      "alt": "紅色割草機停在草地上，旁邊沒有人"
+    },
+    "questions": [
+      {
+        "id": "d51-a2-q1",
+        "options": [
+          "A man is cutting the grass.",
+          "A machine is being repaired.",
+          "A lawn mower is on the grass.",
+          "Some leaves are being gathered."
+        ],
+        "answer": 2,
+        "explain": "割草機停在草地上，C 正確。A 是最大的陷阱：看到割草機，不代表有人正在割草；B、D 的 being＋過去分詞也都需要有人在做。"
+      }
+    ]
+  },
+  {
+    "day": 53,
+    "id": "d53-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "Some boats are in the harbor."
+      }
+    ],
+    "scriptZh": "（A）遊客正在登上渡輪。（B）港口裡有一些船。（C）有人在海灘附近游泳。（D）有一艘船正在上油漆。",
+    "photo": {
+      "file": "photos/stocksnap-b01b4dec.jpg",
+      "alt": "平靜的港口停著幾艘船，岸邊有房屋"
+    },
+    "questions": [
+      {
+        "id": "d53-a1-q1",
+        "options": [
+          "Tourists are boarding a ferry.",
+          "Some boats are in the harbor.",
+          "People are swimming near the beach.",
+          "A boat is being painted."
+        ],
+        "answer": 1,
+        "explain": "平靜的港口停著幾艘船，B 正確。A、C 照片裡看不到遊客或游泳的人；D 沒有人在刷油漆。"
+      }
+    ]
+  },
+  {
+    "day": 53,
+    "id": "d53-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "A stone bridge crosses over the water."
+      }
+    ],
+    "scriptZh": "（A）遊客正走過一座橋。（B）有一艘船正從橋下通過。（C）有一座橋正在興建。（D）一座石橋橫跨水面。",
+    "photo": {
+      "file": "photos/stocksnap-168b664b.jpg",
+      "alt": "古老的石造拱橋橫跨小溪"
+    },
+    "questions": [
+      {
+        "id": "d53-a2-q1",
+        "options": [
+          "Tourists are walking across a bridge.",
+          "A boat is passing under a bridge.",
+          "A bridge is being built.",
+          "A stone bridge crosses over the water."
+        ],
+        "answer": 3,
+        "explain": "一座石造拱橋橫跨小溪，D 正確。A 橋上沒有人；B 水面上沒有船；C 橋早就蓋好了，沒有在施工。"
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "id": "t07-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "She is playing the guitar."
+      }
+    ],
+    "scriptZh": "（A）她正在買吉他。（B）她正在關上包包。（C）她正在彈吉他。（D）她正在講電話。",
+    "photo": {
+      "file": "photos/stocksnap-a00d7b22.jpg",
+      "alt": "一位女子坐在海邊彈吉他"
+    },
+    "questions": [
+      {
+        "id": "t07-a1-q1",
+        "options": [
+          "She is buying a guitar.",
+          "She is closing her bag.",
+          "She is playing the guitar.",
+          "She is talking on the phone."
+        ],
+        "answer": 2,
+        "explain": "女子抱著吉他，手放在琴弦上彈奏，C 正確。A 也提到吉他，但照片裡不是商店；B、D 沒有包包或電話。"
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "id": "t07-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "There are some brooms near the wall."
+      }
+    ],
+    "scriptZh": "（A）有人正在清潔地板。（B）牆邊有幾把掃把。（C）桌上有一個水桶。（D）有人正在粉刷牆壁。",
+    "photo": {
+      "file": "photos/rawpixel-360e98d8.jpg",
+      "alt": "幾把掃把靠在白色牆角"
+    },
+    "questions": [
+      {
+        "id": "t07-a2-q1",
+        "options": [
+          "Someone is cleaning the floor.",
+          "There are some brooms near the wall.",
+          "There is a bucket on the table.",
+          "Someone is painting the wall."
+        ],
+        "answer": 1,
+        "explain": "牆邊靠著幾把掃把，B 正確。A 看到掃把，不代表有人正在掃地；C 沒有桌子和水桶；D 沒有人。"
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "id": "t14-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "Someone is pouring milk into a cup."
+      }
+    ],
+    "scriptZh": "（A）有人正在洗杯子。（B）有人正在喝咖啡。（C）有人正在付飲料的錢。（D）有人正在把牛奶倒進杯子。",
+    "photo": {
+      "file": "photos/stocksnap-b391cee0.jpg",
+      "alt": "咖啡師把牛奶倒進咖啡杯，做出拉花"
+    },
+    "questions": [
+      {
+        "id": "t14-a1-q1",
+        "options": [
+          "Someone is washing a cup.",
+          "Someone is drinking some coffee.",
+          "Someone is paying for a drink.",
+          "Someone is pouring milk into a cup."
+        ],
+        "answer": 3,
+        "explain": "一隻手拿著杯子，另一隻手把牛奶倒進去，D 正確。A、B 也和杯子、咖啡有關，但動作不對；C 沒有付錢。"
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "id": "t14-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "There is a lot of bread on the shelves."
+      }
+    ],
+    "scriptZh": "（A）架子上有很多麵包。（B）有一位麵包師傅正在切麵包。（C）架子是空的。（D）顧客正在排隊。",
+    "photo": {
+      "file": "photos/rawpixel-d0ffcc26.jpg",
+      "alt": "木架上擺滿各種麵包"
+    },
+    "questions": [
+      {
+        "id": "t14-a2-q1",
+        "options": [
+          "There is a lot of bread on the shelves.",
+          "A baker is cutting some bread.",
+          "The shelves are empty.",
+          "Customers are waiting in line."
+        ],
+        "answer": 0,
+        "explain": "架子上擺滿了麵包，A 正確。B、D 照片裡沒有人；C 剛好相反。"
+      }
+    ]
+  },
+  {
+    "day": 21,
+    "id": "t21-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "The shelves are filled with books."
+      }
+    ],
+    "scriptZh": "（A）有一位女子正在借書。（B）書架上放滿了書。（C）書正被放進箱子。（D）有些學生在桌前讀書。",
+    "photo": {
+      "file": "photos/rawpixel-8c059f96.jpg",
+      "alt": "圖書館裡一整排放滿書的書架"
+    },
+    "questions": [
+      {
+        "id": "t21-a1-q1",
+        "options": [
+          "A woman is borrowing a book.",
+          "The shelves are filled with books.",
+          "Books are being put into boxes.",
+          "Some students are studying at a table."
+        ],
+        "answer": 1,
+        "explain": "一整排書架放滿了書，B 正確。A、D 照片裡沒有人；C 書都在架上，沒有箱子。"
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "id": "t28-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "They are having a meal together."
+      }
+    ],
+    "scriptZh": "（A）他們正在看菜單點餐。（B）有一位服務生正在收拾餐桌。（C）他們正在一起用餐。（D）他們正在廚房做菜。",
+    "photo": {
+      "file": "photos/stocksnap-c7bfb7ff.jpg",
+      "alt": "從上往下拍，幾個人圍著桌子吃漢堡和薯條"
+    },
+    "questions": [
+      {
+        "id": "t28-a1-q1",
+        "options": [
+          "They are ordering from a menu.",
+          "A waiter is clearing the table.",
+          "They are having a meal together.",
+          "They are cooking in a kitchen."
+        ],
+        "answer": 2,
+        "explain": "幾個人圍著桌子，盤子裡都有食物，正在一起用餐，C 正確。A 沒有菜單；B 沒有服務生；D 他們在餐桌旁，不在廚房。"
+      }
+    ]
+  },
+  {
+    "day": 35,
+    "id": "t35-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "Fruit is displayed at a market."
+      }
+    ],
+    "scriptZh": "（A）有一位攤販正在秤蔬菜。（B）顧客正在把籃子裝滿。（C）有些箱子正在配送。（D）水果陳列在市場裡。",
+    "photo": {
+      "file": "photos/stocksnap-b6583e05.jpg",
+      "alt": "市場攤位上擺滿一盒一盒的水果"
+    },
+    "questions": [
+      {
+        "id": "t35-a1-q1",
+        "options": [
+          "A vendor is weighing some vegetables.",
+          "Customers are filling their baskets.",
+          "Some boxes are being delivered.",
+          "Fruit is displayed at a market."
+        ],
+        "answer": 3,
+        "explain": "攤位上擺滿一盒一盒的水果，D 正確。A、B 照片裡沒有人；C 盒子已經擺好，沒有人在配送。"
+      }
+    ]
+  },
+  {
+    "day": 42,
+    "id": "t42-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "Some customers are standing near a counter."
+      }
+    ],
+    "scriptZh": "（A）有些顧客站在櫃檯附近。（B）有一個時鐘正從牆上被取下來。（C）顧客正在穿上外套。（D）有些椅子堆放在門邊。",
+    "photo": {
+      "file": "photos/stocksnap-7db5bc40.jpg",
+      "alt": "咖啡店裡，幾位顧客站在櫃檯旁"
+    },
+    "questions": [
+      {
+        "id": "t42-a1-q1",
+        "options": [
+          "Some customers are standing near a counter.",
+          "A clock is being taken off the wall.",
+          "The customers are putting on their coats.",
+          "Some chairs are stacked by the door."
+        ],
+        "answer": 0,
+        "explain": "幾位顧客站在櫃檯旁邊，A 正確。B 牆上有時鐘，但沒有人在拿；C 沒有人在穿外套；D 沒有堆疊的椅子。"
+      }
+    ]
+  },
+  {
+    "day": 42,
+    "id": "t42-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "Some coats are hanging on a rack."
+      }
+    ],
+    "scriptZh": "（A）有一位女子正在試穿大衣。（B）有些大衣掛在衣架上。（C）有些衣服正在摺疊。（D）有些大衣放在地板上。",
+    "photo": {
+      "file": "photos/rawpixel-e83b0408.jpg",
+      "alt": "服飾店的白色衣架上掛著一排大衣"
+    },
+    "questions": [
+      {
+        "id": "t42-a2-q1",
+        "options": [
+          "A woman is trying on a coat.",
+          "Some coats are hanging on a rack.",
+          "Some clothes are being folded.",
+          "Some coats are lying on the floor."
+        ],
+        "answer": 1,
+        "explain": "大衣一件一件掛在衣架上，B 正確。A、C 照片裡沒有人；D 大衣掛著，不在地板上。"
+      }
+    ]
+  },
+  {
+    "day": 42,
+    "id": "t42-a3",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "Some people are sitting on a long bench."
+      }
+    ],
+    "scriptZh": "（A）有些人正在修剪樹木。（B）有些人正在過橋。（C）有些人坐在長椅上。（D）有些人正在騎腳踏車。",
+    "photo": {
+      "file": "photos/stocksnap-094a2698.jpg",
+      "alt": "林蔭步道旁的長椅上坐著幾個人"
+    },
+    "questions": [
+      {
+        "id": "t42-a3-q1",
+        "options": [
+          "Some people are trimming the trees.",
+          "Some people are crossing a bridge.",
+          "Some people are sitting on a long bench.",
+          "Some people are riding bicycles."
+        ],
+        "answer": 2,
+        "explain": "步道旁的長椅上坐著幾個人，C 正確。A 有樹，但沒有人在修剪；B、D 沒有橋和腳踏車。"
+      }
+    ]
+  },
+  {
+    "day": 49,
+    "id": "t49-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "A man is working behind a counter."
+      }
+    ],
+    "scriptZh": "（A）有一位男子正在疊椅子。（B）有一位男子正把杯子遞給顧客。（C）有一位男子正在擦窗戶。（D）有一位男子在櫃檯後面工作。",
+    "photo": {
+      "file": "photos/stocksnap-212bcb2a.jpg",
+      "alt": "穿圍裙的男子在咖啡店櫃檯後面工作"
+    },
+    "questions": [
+      {
+        "id": "t49-a1-q1",
+        "options": [
+          "A man is stacking some chairs.",
+          "A man is handing a cup to a customer.",
+          "A man is wiping a window.",
+          "A man is working behind a counter."
+        ],
+        "answer": 3,
+        "explain": "穿圍裙的男子站在櫃檯後面工作，D 正確。A 店裡有高腳椅，但沒有人在疊；B 櫃檯前沒有顧客；C 他沒有在擦窗戶。"
+      }
+    ]
+  },
+  {
+    "day": 49,
+    "id": "t49-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "A plant is sitting near the window."
+      }
+    ],
+    "scriptZh": "（A）有人正用毛巾擦乾碗盤。（B）窗戶附近放著一盆植物。（C）有人正在爐子上煮東西。（D）水槽正在修理。",
+    "photo": {
+      "file": "photos/stocksnap-1fff238c.jpg",
+      "alt": "沒有人的廚房，窗邊有一盆植物"
+    },
+    "questions": [
+      {
+        "id": "t49-a2-q1",
+        "options": [
+          "Dishes are being dried with a towel.",
+          "A plant is sitting near the window.",
+          "Someone is cooking on a stove.",
+          "The sink is being repaired."
+        ],
+        "answer": 1,
+        "explain": "窗邊放著一盆植物，B 正確。sit 也可以表示物品放在某處。A、C、D 都需要有人在做動作，但廚房裡沒有人。"
+      }
+    ]
+  },
+  {
+    "day": 49,
+    "id": "t49-a3",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "A man is walking across a street."
+      }
+    ],
+    "scriptZh": "（A）有一位男子正走過馬路。（B）有一位男子正坐進廂型車。（C）有一位男子在公車站等車。（D）有一位男子正撿起一些紙張。",
+    "photo": {
+      "file": "photos/stocksnap-09c876a1.jpg",
+      "alt": "一位男子拿著文件走過馬路"
+    },
+    "questions": [
+      {
+        "id": "t49-a3-q1",
+        "options": [
+          "A man is walking across a street.",
+          "A man is getting into a van.",
+          "A man is waiting at a bus stop.",
+          "A man is picking up some papers."
+        ],
+        "answer": 0,
+        "explain": "男子正走過馬路，A 正確。B 後面有一輛白色廂型車，但和他無關；C 他在走路，不是在等車；D 文件已經拿在手上，沒有要撿。"
+      }
+    ]
+  },
+  {
+    "day": 54,
+    "id": "t54-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "A person is holding a newspaper."
+      }
+    ],
+    "scriptZh": "（A）有一張長椅正在上油漆。（B）有人正在摺毯子。（C）有人正在買報紙。（D）有人拿著報紙。",
+    "photo": {
+      "file": "photos/stocksnap-f88eb9fc.jpg",
+      "alt": "坐在長椅上的人用雙手攤開報紙，遮住了臉"
+    },
+    "questions": [
+      {
+        "id": "t54-a1-q1",
+        "options": [
+          "A bench is being painted.",
+          "A person is folding a blanket.",
+          "A person is buying a newspaper.",
+          "A person is holding a newspaper."
+        ],
+        "answer": 3,
+        "explain": "坐著的人用雙手攤開一份報紙，D 正確。A 長椅上坐著人，沒有在刷油漆；B 沒有毯子；C 也提到報紙，但沒有在買。"
+      }
+    ]
+  },
+  {
+    "day": 54,
+    "id": "t54-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "Some suitcases are piled up."
+      }
+    ],
+    "scriptZh": "（A）有些行李箱堆在一起。（B）有一位旅客正在關上行李箱。（C）有些行李正被裝上飛機。（D）有一張標籤正從箱子上撕下來。",
+    "photo": {
+      "file": "photos/rawpixel-7aac3f42.jpg",
+      "alt": "許多舊式行李箱堆疊在一起"
+    },
+    "questions": [
+      {
+        "id": "t54-a2-q1",
+        "options": [
+          "Some suitcases are piled up.",
+          "A traveler is closing a suitcase.",
+          "Some bags are being loaded onto a plane.",
+          "A label is being removed from a box."
+        ],
+        "answer": 0,
+        "explain": "好幾個舊行李箱堆在一起，A 正確。B 沒有旅客；C 沒有飛機；D 行李箱上貼著標籤，但沒有人在撕。"
+      }
+    ]
+  },
+  {
+    "day": 54,
+    "id": "t54-a3",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "Workers are on the outside of a tall building."
+      }
+    ],
+    "scriptZh": "（A）工人正在砌牆。（B）工人正在搬梯子。（C）工人在高樓的外側。（D）工人正從窗戶往外看。",
+    "photo": {
+      "file": "photos/stocksnap-fab57e17.jpg",
+      "alt": "兩位工人用繩索吊在玻璃帷幕大樓外"
+    },
+    "questions": [
+      {
+        "id": "t54-a3-q1",
+        "options": [
+          "Workers are building a wall.",
+          "Workers are carrying a ladder.",
+          "Workers are on the outside of a tall building.",
+          "Workers are looking out of a window."
+        ],
+        "answer": 2,
+        "explain": "兩位工人用繩索吊在大樓外牆，C 正確。A 大樓已經蓋好；B 他們用的是繩索，沒有梯子；D 他們在窗戶外面，不是從裡面往外看。"
+      }
+    ]
+  },
+  {
+    "day": 54,
+    "id": "t54-a4",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "A light is hanging above a table."
+      }
+    ],
+    "scriptZh": "（A）有些椅子正在搬動。（B）有一盞燈掛在桌子上方。（C）有一幅畫放在椅子上。（D）有人正在上菜。",
+    "photo": {
+      "file": "photos/stocksnap-de93411e.jpg",
+      "alt": "餐桌上方掛著一盞吊燈，周圍有四張白椅子"
+    },
+    "questions": [
+      {
+        "id": "t54-a4-q1",
+        "options": [
+          "Some chairs are being moved.",
+          "A light is hanging above a table.",
+          "A picture is lying on a chair.",
+          "A meal is being served."
+        ],
+        "answer": 1,
+        "explain": "餐桌上方掛著一盞燈，B 正確。A、D 照片裡沒有人；C 畫掛在牆上，不在椅子上。"
+      }
+    ]
+  },
+  {
+    "day": 54,
+    "id": "t54-a5",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "Some boats are lined up beside a dock."
+      }
+    ],
+    "scriptZh": "（A）有些人在湖裡游泳。（B）有一艘船正被拉上岸。（C）乘客正在下船。（D）有些船在碼頭旁排成一排。",
+    "photo": {
+      "file": "photos/stocksnap-51b73a97.jpg",
+      "alt": "湖邊碼頭旁整齊停放一排小船，平台上有人"
+    },
+    "questions": [
+      {
+        "id": "t54-a5-q1",
+        "options": [
+          "Some people are swimming in a lake.",
+          "A boat is being pulled onto the beach.",
+          "Passengers are getting off a ship.",
+          "Some boats are lined up beside a dock."
+        ],
+        "answer": 3,
+        "explain": "碼頭旁整齊排著一排小船，D 正確。A 人都在平台上，不在水裡；B 船都停在水面上；C 沒有大船和下船的乘客。"
+      }
+    ]
+  },
+  {
+    "day": 54,
+    "id": "t54-a6",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "She is wearing gloves."
+      }
+    ],
+    "scriptZh": "（A）她戴著手套。（B）她正在穿上實驗衣。（C）她正在寫筆記。（D）她正透過窗戶往外看。",
+    "photo": {
+      "file": "photos/rawpixel-be37217b.jpg",
+      "alt": "穿實驗衣、戴手套的研究人員在操作儀器"
+    },
+    "questions": [
+      {
+        "id": "t54-a6-q1",
+        "options": [
+          "She is wearing gloves.",
+          "She is putting on a lab coat.",
+          "She is writing down some notes.",
+          "She is looking through a window."
+        ],
+        "answer": 0,
+        "explain": "研究人員雙手戴著手套操作儀器，A 正確。B 是常見陷阱：實驗衣已經穿在身上，putting on 是指正在穿上；C、D 她低頭看著儀器，沒有寫字或看窗外。"
+      }
+    ]
+  },
+  {
+    "day": 56,
+    "id": "t56-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "Water is rising from a fountain."
+      }
+    ],
+    "scriptZh": "（A）有人圍著水池站。（B）有一艘船正橫越湖面。（C）水從噴泉中噴出。（D）有些樹正在種植。",
+    "photo": {
+      "file": "photos/stocksnap-ced46c9d.jpg",
+      "alt": "日落時湖中央的噴泉正在噴水"
+    },
+    "questions": [
+      {
+        "id": "t56-a1-q1",
+        "options": [
+          "People are standing around a pool.",
+          "A boat is crossing the lake.",
+          "Water is rising from a fountain.",
+          "Some trees are being planted."
+        ],
+        "answer": 2,
+        "explain": "湖中央有一座噴泉正在噴水，C 正確。A、B 照片裡沒有人和船；D 岸邊有樹，但沒有人在種。"
+      }
+    ]
+  },
+  {
+    "day": 58,
+    "id": "t58-a1",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "Some students have raised their hands."
+      }
+    ],
+    "scriptZh": "（A）學生正要離開教室。（B）有些學生舉起了手。（C）有一位老師正在發書。（D）有些學生正在黑板上寫字。",
+    "photo": {
+      "file": "photos/rawpixel-25d8f506.jpg",
+      "alt": "教室裡有兩位學生舉手"
+    },
+    "questions": [
+      {
+        "id": "t58-a1-q1",
+        "options": [
+          "The students are leaving the classroom.",
+          "Some students have raised their hands.",
+          "A teacher is handing out some books.",
+          "Some students are writing on the board."
+        ],
+        "answer": 1,
+        "explain": "有兩位學生舉起手，B 正確。have raised 表示已經舉起來了。A 學生都坐著；C 照片裡沒有看到老師；D 沒有人在黑板前。"
+      }
+    ]
+  },
+  {
+    "day": 58,
+    "id": "t58-a2",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "Several vehicles are on the road."
+      }
+    ],
+    "scriptZh": "（A）有一輛車正被拖走。（B）行人正在過馬路。（C）道路正在維修。（D）有好幾輛車在路上。",
+    "photo": {
+      "file": "photos/stocksnap-faa1b83b.jpg",
+      "alt": "市區道路上有許多車輛開著車燈"
+    },
+    "questions": [
+      {
+        "id": "t58-a2-q1",
+        "options": [
+          "A car is being towed away.",
+          "Pedestrians are crossing the road.",
+          "The road is being repaired.",
+          "Several vehicles are on the road."
+        ],
+        "answer": 3,
+        "explain": "路上有好幾輛車，D 正確。vehicle 是車輛的總稱，考題常用來代替 car。A 沒有拖吊車；B 沒有行人；C 沒有施工的人或設備。"
+      }
+    ]
+  },
+  {
+    "day": 58,
+    "id": "t58-a3",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "A man is facing a wall."
+      }
+    ],
+    "scriptZh": "（A）有一位男子正在爬梯子。（B）有一位男子正在扣襯衫鈕扣。（C）有一位男子面對著牆壁。（D）有一位男子正在搬家具。",
+    "photo": {
+      "file": "photos/stocksnap-e1fed958.jpg",
+      "alt": "穿吊帶工作褲的男子拿著刷具，面對黃色條紋牆"
+    },
+    "questions": [
+      {
+        "id": "t58-a3-q1",
+        "options": [
+          "A man is climbing a ladder.",
+          "A man is buttoning his shirt.",
+          "A man is facing a wall.",
+          "A man is moving some furniture."
+        ],
+        "answer": 2,
+        "explain": "男子背對鏡頭，面對著牆壁，C 正確。face 在這裡是動詞，意思是面對。A 沒有梯子；B 他的手沒有碰襯衫；D 房間裡沒有家具。"
+      }
+    ]
+  },
+  {
+    "day": 58,
+    "id": "t58-a4",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "Machines are lined up along the walls."
+      }
+    ],
+    "scriptZh": "（A）機器沿著牆壁排成一排。（B）有些衣服晾在外面。（C）有人正在拖地板。（D）有一台推車正被推過走道。",
+    "photo": {
+      "file": "photos/stocksnap-59344d1c.jpg",
+      "alt": "自助洗衣店兩側排滿洗衣機，中間有一台推車"
+    },
+    "questions": [
+      {
+        "id": "t58-a4-q1",
+        "options": [
+          "Machines are lined up along the walls.",
+          "Some clothes are hanging outside.",
+          "A floor is being mopped.",
+          "A cart is being pushed down an aisle."
+        ],
+        "answer": 0,
+        "explain": "兩側牆邊排滿了洗衣機，A 正確。B 這裡是室內；C 沒有人在拖地；D 推車停在中間，沒有人在推。"
+      }
+    ]
+  },
+  {
+    "day": 58,
+    "id": "t58-a5",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "W1",
+        "text": "Some cushions have been placed on a sofa."
+      }
+    ],
+    "scriptZh": "（A）有一張地毯正被捲起來。（B）窗簾已經被拆下來了。（C）有人正在排列抱枕。（D）沙發上放著一些抱枕。",
+    "photo": {
+      "file": "photos/stocksnap-ab2997e5.jpg",
+      "alt": "明亮的客廳，白色沙發上放著抱枕"
+    },
+    "questions": [
+      {
+        "id": "t58-a5-q1",
+        "options": [
+          "A rug is being rolled up.",
+          "The curtains have been taken down.",
+          "Someone is arranging some cushions.",
+          "Some cushions have been placed on a sofa."
+        ],
+        "answer": 3,
+        "explain": "沙發上擺著幾個抱枕，D 正確。have been placed 描述已經放好的狀態。C 的 is arranging 需要有人在做，但客廳裡沒有人；A 地毯鋪在地上；B 窗簾還掛著。"
+      }
+    ]
+  },
+  {
+    "day": 58,
+    "id": "t58-a6",
+    "part": 1,
+    "script": [
+      {
+        "speaker": "M1",
+        "text": "She is working with some equipment."
+      }
+    ],
+    "scriptZh": "（A）她正在拿下口罩。（B）她正在操作設備。（C）她正搬著箱子下樓。（D）她正對著麥克風說話。",
+    "photo": {
+      "file": "photos/rawpixel-6fa5cd1f.jpg",
+      "alt": "戴口罩的技術人員正在操作儀器"
+    },
+    "questions": [
+      {
+        "id": "t58-a6-q1",
+        "options": [
+          "She is removing her mask.",
+          "She is working with some equipment.",
+          "She is carrying a box down the stairs.",
+          "She is speaking into a microphone."
+        ],
+        "answer": 1,
+        "explain": "戴口罩的女子伸手操作儀器，B 正確。A 口罩好好戴在臉上；C 沒有樓梯；D 沒有麥克風。"
+      }
+    ]
+  }
+]

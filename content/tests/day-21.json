@@ -1,0 +1,505 @@
+{
+  "day": 21,
+  "title": "第三次階段測驗",
+  "goal": "檢查 Day 15～20 學過的單字、文法和題型，找出需要加強的地方。",
+  "listening": [
+    {
+      "id": "t21-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Could you fill out this form, please?"
+        }
+      ],
+      "scriptZh": "可以請你填寫這張表格嗎？（A）當然。你有筆嗎？（B）在四樓。（C）是的，杯子是滿的。",
+      "questions": [
+        {
+          "id": "t21-l1-q1",
+          "options": [
+            "Sure. Do you have a pen?",
+            "It's on the fourth floor.",
+            "Yes, the glass is full."
+          ],
+          "answer": 0,
+          "explain": "Could you 是禮貌的請求，A 用 Sure 答應，並借筆來填表格。B 回答的是地點，用發音相近的 fourth 和 floor 混淆 form；C 用發音相近的 full 混淆 fill，說的是杯子，和表格無關。"
+        }
+      ]
+    },
+    {
+      "id": "t21-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Why did they postpone the training session?"
+        }
+      ],
+      "scriptZh": "他們為什麼把訓練課程延期？（A）兩個小時。（B）在主要的訓練教室。（C）講師沒趕上班機。",
+      "questions": [
+        {
+          "id": "t21-l2-q1",
+          "options": [
+            "For two hours.",
+            "In the main training room.",
+            "The instructor missed her flight."
+          ],
+          "answer": 2,
+          "explain": "Why 問原因，C 說講師沒趕上班機，所以課程延期；回答原因不一定要用 because 開頭。A 回答的是時間多長；B 重複題目的 training，但回答的是地點。"
+        }
+      ]
+    },
+    {
+      "id": "t21-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Who has the sales figures for June?"
+        }
+      ],
+      "scriptZh": "誰有六月的銷售數字？（A）在六月底。（B）去問問 Fischer 先生。（C）是的，這些鞋子正在特價。",
+      "questions": [
+        {
+          "id": "t21-l3-q1",
+          "options": [
+            "At the end of June.",
+            "Check with Mr. Fischer.",
+            "Yes, the shoes are on sale."
+          ],
+          "answer": 1,
+          "explain": "Who 問的是誰，B 請對方去問 Fischer 先生，表示他可能有資料，這是常見的間接回答。A 重複 June，但回答的是時間；C 用 on sale（特價）混淆 sales（銷售），而且 Who 問句不能用 Yes 回答。"
+        }
+      ]
+    },
+    {
+      "id": "t21-l4",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "How many people applied for the position?"
+        }
+      ],
+      "scriptZh": "有多少人應徵這個職位？（A）請在星期一以前回覆。（B）那是全職的職位。（C）我想大概三十個。",
+      "questions": [
+        {
+          "id": "t21-l4-q1",
+          "options": [
+            "Please reply by Monday.",
+            "It's a full-time position.",
+            "About thirty, I think."
+          ],
+          "answer": 2,
+          "explain": "How many people 問人數，所以回答大約三十個。A 用發音相近的 reply（回覆）混淆 applied（應徵），說的是期限；B 重複 position，說的是職位的類型，沒有回答人數。"
+        }
+      ]
+    },
+    {
+      "id": "t21-l5",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Do I get extra pay for working overtime?"
+        }
+      ],
+      "scriptZh": "我加班有額外的薪水嗎？（A）我問問薪資部門。（B）是的，我用信用卡付的。（C）現在快三點了。",
+      "questions": [
+        {
+          "id": "t21-l5-q1",
+          "options": [
+            "Let me ask the payroll office.",
+            "Yes, I paid by credit card.",
+            "It's almost three o'clock."
+          ],
+          "answer": 0,
+          "explain": "A 沒有直接說 Yes 或 No，但表示會幫忙問薪資部門，是合理的間接回答。B 雖然有 Yes，但說的是自己用信用卡付錢，只是用 paid 混淆 pay；C 回答的是現在幾點，用時間混淆 overtime（加班）。"
+        }
+      ]
+    },
+    {
+      "id": "t21-l6",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Do you want to take the beginner course or the advanced one?"
+        }
+      ],
+      "scriptZh": "你想上初級課程還是進階課程？（A）是的，那很有用。（B）進階的對我來說太難了。（C）每週二晚上。",
+      "questions": [
+        {
+          "id": "t21-l6-q1",
+          "options": [
+            "Yes, it was very useful.",
+            "The advanced one is too hard for me.",
+            "On Tuesday evenings."
+          ],
+          "answer": 1,
+          "explain": "對方請你二選一，B 說進階課程太難，意思就是想上初級課程。A 說的是過去的事，而且選擇問句通常不用 Yes 回答；C 回答的是上課時間，沒有說要選哪一門。"
+        }
+      ]
+    },
+    {
+      "id": "t21-l7",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Good morning, Riverside Fitness. How can I help you?"
+        },
+        {
+          "speaker": "M1",
+          "text": "Hi, my name is Kenji Mori. Is the swimming instructor position still open?"
+        },
+        {
+          "speaker": "W1",
+          "text": "Yes, it is. We need someone for the evening shift. Do you have any teaching experience?"
+        },
+        {
+          "speaker": "M1",
+          "text": "Yes. I taught swimming to beginners for three years. What is the hourly wage?"
+        },
+        {
+          "speaker": "W1",
+          "text": "It's twenty dollars. To apply, please bring your resume to our front desk by Friday."
+        },
+        {
+          "speaker": "M1",
+          "text": "Great. I'll drop by tomorrow afternoon."
+        }
+      ],
+      "scriptZh": "女：早安，Riverside 健身中心。有什麼我能幫忙的嗎？男：你好，我叫 Kenji Mori。游泳教練的職位還有缺嗎？女：有的。我們需要一個上晚班的人。你有教學經驗嗎？男：有，我教初學者游泳教了三年。請問時薪是多少？女：二十美元。如果要應徵，請在星期五以前把履歷表送到我們的櫃檯。男：太好了。我明天下午會順道過去一趟。",
+      "questions": [
+        {
+          "id": "t21-l7-q1",
+          "stem": "Why is the man calling?",
+          "options": [
+            "To sign up for a swimming class",
+            "To ask about a job opening",
+            "To change his work shift",
+            "To thank an instructor"
+          ],
+          "answer": 1,
+          "explain": "男生一開始就問 Is the swimming instructor position still open?，是在詢問職缺，所以選 B。A 用 swimming 混淆，他是想教游泳，不是要報名上課；C 的晚班是這份工作的時段，他還沒有在那裡上班；D 的感謝教練，對話中沒有提到。"
+        },
+        {
+          "id": "t21-l7-q2",
+          "stem": "What does the man say about his past experience?",
+          "options": [
+            "He worked at a front desk.",
+            "He managed a sports store.",
+            "He worked the evening shift.",
+            "He taught beginners."
+          ],
+          "answer": 3,
+          "explain": "男生說 I taught swimming to beginners for three years，所以選 D。A 的 front desk 是女生請他送履歷表的地方；B 的管理運動用品店沒有提到；C 的 evening shift 是這個職缺需要的時段，不是他以前的經驗。"
+        },
+        {
+          "id": "t21-l7-q3",
+          "stem": "What will the man probably do tomorrow?",
+          "options": [
+            "Bring in his resume",
+            "Teach a swimming lesson",
+            "Send an online application",
+            "Start his new job"
+          ],
+          "answer": 0,
+          "explain": "女生請他把履歷表送到櫃檯，男生回答明天下午會過去一趟（drop by），可以推測他是要去送履歷表，所以選 A。B 的教游泳是他過去的經驗；C 不對，因為他要親自送去，不是線上應徵；D 不對，因為他才正要應徵，還沒有被錄取。"
+        }
+      ]
+    },
+    {
+      "id": "t21-l8",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Hannah, are you working overtime again tonight?"
+        },
+        {
+          "speaker": "W2",
+          "text": "Yes. The deadline for this report is ten o'clock tomorrow morning."
+        },
+        {
+          "speaker": "M2",
+          "text": "You look tired. Did you stay late yesterday, too?"
+        },
+        {
+          "speaker": "W2",
+          "text": "Yes, I was here until nine. But I'm taking Friday off. I plan to visit my parents."
+        },
+        {
+          "speaker": "M2",
+          "text": "Good. You deserve a day off. Can I help you with anything now?"
+        },
+        {
+          "speaker": "W2",
+          "text": "Thanks, Lucas. Could you check the figures in these two charts?"
+        }
+      ],
+      "scriptZh": "男：Hannah，你今天晚上又要加班嗎？女：對，這份報告的截止時間是明天早上十點。男：你看起來很累。昨天也待到很晚嗎？女：對，我在這裡待到九點。不過我星期五休假，打算去看我爸媽。男：很好，你應該休一天假。現在有什麼我能幫忙的嗎？女：謝謝你，Lucas。可以請你檢查這兩張圖表裡的數字嗎？",
+      "questions": [
+        {
+          "id": "t21-l8-q1",
+          "stem": "Why is the woman working overtime tonight?",
+          "options": [
+            "She came to work late.",
+            "She has a meeting at nine.",
+            "She needs to finish a report.",
+            "She is covering a coworker's shift."
+          ],
+          "answer": 2,
+          "explain": "女生說報告的截止時間是明天早上十點，所以今晚要加班把它完成，選 C。A 的 late 在對話中是指昨天待到很晚，不是遲到；B 的九點是她昨天離開的時間，不是開會時間；D 的幫同事代班沒有提到。"
+        },
+        {
+          "id": "t21-l8-q2",
+          "stem": "What does the woman plan to do on Friday?",
+          "options": [
+            "See her family",
+            "Write another report",
+            "Work from home",
+            "Attend a training session"
+          ],
+          "answer": 0,
+          "explain": "女生說星期五休假，打算 visit my parents，A 用 see her family 換句話說。B 不對，因為報告是她今天晚上加班要趕完的，她沒有說星期五要再寫一份；C 不對，因為她那天請假不上班，不是在家工作；D 的參加訓練課程沒有提到。"
+        },
+        {
+          "id": "t21-l8-q3",
+          "stem": "What does the woman ask the man to do?",
+          "options": [
+            "Print two charts",
+            "Call her manager",
+            "Work her shift on Friday",
+            "Look over some numbers"
+          ],
+          "answer": 3,
+          "explain": "女生說 Could you check the figures，figures 就是數字，D 用 look over some numbers 換句話說。A 重複 two charts，但她是請對方檢查圖表裡的數字，不是列印圖表；B 的打電話給經理和 C 的星期五代班都沒有提到。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "t21-p1",
+      "stem": "If you feel sick tomorrow, please ___ at home and call your supervisor.",
+      "options": [
+        "stay",
+        "stays",
+        "stayed",
+        "staying"
+      ],
+      "answer": 0,
+      "explain": "逗號後面是請對方做事的祈使句，please 後面用動詞原形，所以選 stay，和後面的 call 一樣都是原形。stays 用於第三人稱單數主詞，stayed 是過去式，staying 不能直接當祈使句的動詞。"
+    },
+    {
+      "id": "t21-p2",
+      "stem": "The instructions on the second page of the form ___ not very clear.",
+      "options": [
+        "is",
+        "has",
+        "are",
+        "was"
+      ],
+      "answer": 2,
+      "explain": "先把 on the second page of the form 遮起來，主詞是複數的 instructions，所以用 are。is 和 was 都搭配單數主詞，不要被前面的 page 和 form 誤導；has 也是單數用的動詞，而且後面不能直接接 not very clear。"
+    },
+    {
+      "id": "t21-p3",
+      "stem": "Please include two references in your ___ for the sales position.",
+      "options": [
+        "apply",
+        "applied",
+        "applicant",
+        "application"
+      ],
+      "answer": 3,
+      "explain": "your 後面、for 前面缺一個名詞，意思是在應徵資料裡附上兩位推薦人，所以選 application。applicant 雖然也是名詞，但指的是應徵的人，不能把推薦人資料放在人裡面；apply 是動詞原形，applied 是過去式，都不能接在 your 後面當名詞。"
+    },
+    {
+      "id": "t21-p4",
+      "stem": "The instructor shared some very ___ information about job interviews.",
+      "options": [
+        "helps",
+        "helpful",
+        "help",
+        "helpfully"
+      ],
+      "answer": 1,
+      "explain": "空格前面有 very，後面有名詞 information，要用形容詞 helpful 來說明是什麼樣的資訊，字尾 -ful 常是形容詞。helps 是動詞；help 是動詞或名詞，不能用 very 修飾；helpfully 是副詞，不能直接說明名詞。"
+    },
+    {
+      "id": "t21-p5",
+      "stem": "Our manager responds ___ to every request from job applicants.",
+      "options": [
+        "prompt",
+        "promptness",
+        "promptly",
+        "prompted"
+      ],
+      "answer": 2,
+      "explain": "空格要說明動詞 responds「怎麼回應」，所以用副詞 promptly（迅速地）。prompt 在這裡是形容詞，不能說明動詞；promptness 是名詞；prompted 是動詞的過去式，句中已經有動詞 responds 了。"
+    },
+    {
+      "id": "t21-p6",
+      "stem": "Mr. Nguyen finished ___ the sales data late last night.",
+      "options": [
+        "update",
+        "to update",
+        "updated",
+        "updating"
+      ],
+      "answer": 3,
+      "explain": "finish 後面接動作時要用 V-ing，所以選 updating。to update 是不定詞，finish 後面不這樣用；update 是原形，updated 是過去式，都不能直接接在 finished 後面。"
+    },
+    {
+      "id": "t21-p7",
+      "stem": "Ms. Dubois hopes ___ a promotion before the end of the year.",
+      "options": [
+        "to earn",
+        "earning",
+        "earned",
+        "earns"
+      ],
+      "answer": 0,
+      "explain": "hope 後面接動作時要用 to＋原形動詞，表示還沒發生、希望做到的事，所以選 to earn。earning 是 V-ing，hope 後面不這樣用；earned 是過去式，earns 是現在式，句中已經有動詞 hopes，不能再直接接一個動詞。"
+    },
+    {
+      "id": "t21-p8",
+      "stem": "Our health ___ covers part of the cost of a doctor's visit.",
+      "options": [
+        "deadline",
+        "insurance",
+        "vacancy",
+        "signature"
+      ],
+      "answer": 1,
+      "explain": "能支付部分看醫生費用的是健康保險 health insurance，cover 在這裡是「支付（費用）」。deadline 是截止期限，vacancy 是職缺或空房，signature 是簽名，都不能和 health 搭配，也不能支付醫療費用。"
+    },
+    {
+      "id": "t21-p9",
+      "stem": "We always ___ our reports for errors before we send them to clients.",
+      "options": [
+        "proofread",
+        "subscribe",
+        "deserve",
+        "notify"
+      ],
+      "answer": 0,
+      "explain": "寄給客戶之前先找出報告裡的錯誤（for errors），就是校對 proofread。subscribe 是訂閱，後面要先加 to 才能接訂閱的東西；deserve 是應得，語意不通；notify 是通知，後面要接被通知的人，不能接報告。"
+    },
+    {
+      "id": "t21-p10",
+      "stem": "Please ___ the workshop by Thursday because only ten seats are left.",
+      "options": [
+        "run out of",
+        "put away",
+        "sign up for",
+        "get off"
+      ],
+      "answer": 2,
+      "explain": "只剩十個座位，所以要請大家在星期四以前報名 sign up for 這場工作坊。run out of 是用完，put away 是把東西收好，get off 是下車，意思都和 workshop 搭不起來。"
+    }
+  ],
+  "reading": [
+    {
+      "id": "t21-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "email",
+          "text": "To: Marco Bianchi\nFrom: Priya Patel, Human Resources\nSubject: Your first day at Northlake Supplies\n\nDear Mr. Bianchi,\n\nWelcome to Northlake Supplies! Your first day of work is next Monday. Please arrive at 8:45 A.M. and go to the front desk. The receptionist will give you your employee badge.\n\nOrientation starts at 9:00 A.M. in the conference room. At noon, you will have lunch with your supervisor, Anil Kumar. After lunch, he will show you your workstation.\n\nI attached two forms to this email. One is for the payroll office, and the other is for your health insurance. Please fill out both forms and email them back to me by Thursday.\n\nIf you have any questions, please contact me. We look forward to working with you.\n\nSincerely,\nPriya Patel"
+        }
+      ],
+      "documentZh": "收件人：Marco Bianchi。寄件人：人力資源部 Priya Patel。主旨：你在 Northlake Supplies 的第一天。Bianchi 先生您好，歡迎加入 Northlake Supplies！你第一天上班是下星期一。請在早上 8:45 抵達，並到櫃檯報到，接待人員會給你員工識別證。新人訓練早上 9:00 在會議室開始。中午你會和你的主管 Anil Kumar 一起吃午餐。午餐後，他會帶你去看你的工作座位。我在這封郵件裡附上了兩張表格，一張是給薪資部門的，另一張是辦理你的健康保險用的。請把兩張表格都填好，在星期四以前用電子郵件寄回給我。如果有任何問題，請和我聯絡。我們期待與你共事。Priya Patel 敬上。",
+      "questions": [
+        {
+          "id": "t21-r1-q1",
+          "stem": "Why did Ms. Patel write to Mr. Bianchi?",
+          "options": [
+            "To invite him to a job interview",
+            "To prepare him for his first day",
+            "To ask him to lead an orientation",
+            "To tell him about a change in his salary"
+          ],
+          "answer": 1,
+          "explain": "主旨是 Your first day at Northlake Supplies，內容也在說明報到時間、當天行程和要先填的表格，所以是幫他為第一天上班做準備。他已經被錄取，不是要邀他面試；新人訓練是他要去參加，不是由他帶領；信裡只提到給薪資部門的表格，沒有說薪水有變動。"
+        },
+        {
+          "id": "t21-r1-q2",
+          "stem": "What should Mr. Bianchi do by Thursday?",
+          "options": [
+            "Meet Mr. Kumar",
+            "Pick up his badge",
+            "Call an insurance company",
+            "Return two forms"
+          ],
+          "answer": 3,
+          "explain": "文中請他填好兩張表格，並 email them back to me by Thursday，所以要交回兩張表格。和 Mr. Kumar 見面、領識別證都是下星期一上班當天的事；保險的部分只要填表格，沒有要他打電話給保險公司。"
+        },
+        {
+          "id": "t21-r1-q3",
+          "stem": "What will Mr. Bianchi do first on Monday?",
+          "options": [
+            "Go to the front desk",
+            "Eat lunch with his supervisor",
+            "Attend an orientation",
+            "See his workstation"
+          ],
+          "answer": 0,
+          "explain": "文中請他 8:45 抵達後 go to the front desk，這是當天的第一件事。新人訓練 9:00 才開始；和主管吃午餐是中午；看工作座位是在午餐之後。"
+        }
+      ]
+    },
+    {
+      "id": "t21-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "advertisement",
+          "text": "Better Business Writing in English\n\nDo you worry about making mistakes in your emails and reports? This eight-week course will help you write clearly and correctly at work.\n\nIn this course, you will:\n- Practice writing emails, letters, and short reports\n- Learn to check your own work for errors\n- Get notes on your writing from the instructor every week\n\nInstructor | Grace Adeyemi\nTime | Tuesdays, 7:00–9:00 P.M.\nPlace | Maplewood Bank Building, Room 204\nCost | $240 (course materials are included)\n\nThis course is not for beginners. Please take the short level test on our website before you sign up.\n\nSign up by September 5 and save $40! Each class has only twelve students, so the seats fill up quickly.\n\nQuestions? Please call us at 555-0168."
+        }
+      ],
+      "documentZh": "提升商用英文寫作。你會擔心在電子郵件和報告裡寫錯嗎？這門為期八週的課程會幫助你在工作上寫得清楚又正確。在這門課中，你會：練習寫電子郵件、信件和簡短的報告；學會檢查自己寫的內容有沒有錯誤；每週得到講師對你文章的評語。講師：Grace Adeyemi。時間：每週二晚上 7:00 到 9:00。地點：Maplewood 銀行大樓 204 室。費用：240 美元（包含課程教材）。這門課不適合初學者。報名前，請先在我們的網站上做一個簡短的程度測驗。在 9 月 5 日以前報名可以省 40 美元！每班只有十二位學生，名額很快就會滿。有問題嗎？請撥打 555-0168。",
+      "questions": [
+        {
+          "id": "t21-r2-q1",
+          "stem": "Who is the course most likely for?",
+          "options": [
+            "People who are just starting to learn English",
+            "People who want to work at a bank",
+            "People who write in English at work",
+            "People who teach business courses"
+          ],
+          "answer": 2,
+          "explain": "廣告說這門課幫助你 write clearly and correctly at work，練習的也是電子郵件、信件和報告，所以適合工作上要用英文寫作的人。文中說 not for beginners，所以不適合剛開始學英文的人；銀行大樓只是上課地點；課程教的是寫作，沒有說是給老師上的。"
+        },
+        {
+          "id": "t21-r2-q2",
+          "stem": "How much will a person pay if he or she signs up on September 3?",
+          "options": [
+            "$40",
+            "$200",
+            "$240",
+            "$280"
+          ],
+          "answer": 1,
+          "explain": "原價是 $240，9 月 5 日以前報名可以省 $40，9 月 3 日符合條件，所以付 $200。$40 是折扣的金額，不是費用；$240 是沒有折扣的原價；$280 是把折扣加上去了，應該要減掉才對。"
+        },
+        {
+          "id": "t21-r2-q3",
+          "stem": "What is true about the course?",
+          "options": [
+            "It meets twice a week.",
+            "Its materials cost extra.",
+            "It has small classes.",
+            "It is taught online."
+          ],
+          "answer": 2,
+          "explain": "文中寫 Each class has only twelve students，每班只有十二人，也就是小班制。上課時間只有星期二，所以是一週一次；費用已經包含教材，不用另外付錢；上課地點是 Maplewood Bank Building 的 204 室，網站上做的只有程度測驗。"
+        }
+      ]
+    }
+  ]
+}

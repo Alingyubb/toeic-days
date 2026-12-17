@@ -1,0 +1,1287 @@
+{
+  "day": 22,
+  "title": "專案管理",
+  "goal": "能用現在完成式說明專案的進度，並看懂進度報告和時程表。",
+  "words": [
+    {
+      "id": "w-project-n",
+      "word": "project",
+      "pos": "n.",
+      "ipa": "/ˈprɑːdʒekt/",
+      "zh": "專案",
+      "example": {
+        "en": "The bridge project will take two years to finish.",
+        "zh": "這個造橋專案要花兩年才能完成。"
+      },
+      "collocations": [
+        {
+          "en": "start a new project",
+          "zh": "開始新專案"
+        },
+        {
+          "en": "project manager",
+          "zh": "專案經理"
+        }
+      ],
+      "usage": "同事討論進度、向客戶說明工作狀況",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-task-n",
+      "word": "task",
+      "pos": "n.",
+      "ipa": "/tæsk/",
+      "zh": "任務、工作",
+      "example": {
+        "en": "Making copies is an easy task and only takes five minutes.",
+        "zh": "影印是簡單的工作，只要花五分鐘。"
+      },
+      "collocations": [
+        {
+          "en": "an easy task",
+          "zh": "簡單的任務"
+        },
+        {
+          "en": "daily tasks",
+          "zh": "每天的工作"
+        }
+      ],
+      "usage": "時程表的欄位名稱、主管分派工作",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-progress-n",
+      "word": "progress",
+      "pos": "n.",
+      "ipa": "/ˈprɑːɡres/",
+      "zh": "進度、進展",
+      "example": {
+        "en": "We are making good progress and should finish early.",
+        "zh": "我們進展順利，應該會提早完成。"
+      },
+      "collocations": [
+        {
+          "en": "make progress",
+          "zh": "有進展"
+        },
+        {
+          "en": "a progress report",
+          "zh": "進度報告"
+        }
+      ],
+      "usage": "會議中報告專案做到哪裡",
+      "note": "不可數名詞，不加 a 也不加 s。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-goal-n",
+      "word": "goal",
+      "pos": "n.",
+      "ipa": "/ɡoʊl/",
+      "zh": "目標",
+      "example": {
+        "en": "Our goal this year is to open three new stores.",
+        "zh": "我們今年的目標是開三家新店。"
+      },
+      "collocations": [
+        {
+          "en": "reach our goal",
+          "zh": "達成我們的目標"
+        },
+        {
+          "en": "a sales goal",
+          "zh": "銷售目標"
+        }
+      ],
+      "usage": "年度計畫、業務會議的談話",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-result-n",
+      "word": "result",
+      "pos": "n.",
+      "ipa": "/rɪˈzʌlt/",
+      "zh": "結果",
+      "example": {
+        "en": "The results of your blood test will be ready tomorrow.",
+        "zh": "你的抽血檢查結果明天會出來。"
+      },
+      "collocations": [
+        {
+          "en": "the test results",
+          "zh": "測試結果"
+        },
+        {
+          "en": "as a result",
+          "zh": "因此"
+        }
+      ],
+      "usage": "問卷、產品測試或健康檢查的通知",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-responsible-adj",
+      "word": "responsible",
+      "pos": "adj.",
+      "ipa": "/rɪˈspɑːnsəbl/",
+      "zh": "負責的",
+      "example": {
+        "en": "A guard is responsible for locking the doors at night.",
+        "zh": "有一位警衛負責在晚上鎖門。"
+      },
+      "collocations": [
+        {
+          "en": "be responsible for sales",
+          "zh": "負責業務"
+        },
+        {
+          "en": "a responsible employee",
+          "zh": "有責任感的員工"
+        }
+      ],
+      "usage": "徵才廣告說明工作內容、Part 5 考後面的 for",
+      "note": "說明負責什麼事時用 be responsible for，for 後面接名詞或 V-ing。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-manage-v",
+      "word": "manage",
+      "pos": "v.",
+      "ipa": "/ˈmænɪdʒ/",
+      "zh": "管理；設法做到",
+      "example": {
+        "en": "Nina manages a small hotel and its ten workers.",
+        "zh": "Nina 管理一家小飯店和店裡的十名員工。"
+      },
+      "collocations": [
+        {
+          "en": "manage a store",
+          "zh": "管理一家店"
+        },
+        {
+          "en": "manage to finish",
+          "zh": "設法完成"
+        }
+      ],
+      "usage": "履歷和人物介紹中的工作經歷",
+      "note": "manage to 加原形動詞，意思是「設法做到」。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-complete-v",
+      "word": "complete",
+      "pos": "v. / adj.",
+      "ipa": "/kəmˈpliːt/",
+      "zh": "完成；完整的",
+      "example": {
+        "en": "It took the workers six months to complete the new road.",
+        "zh": "工人們花了六個月才完成這條新道路。"
+      },
+      "collocations": [
+        {
+          "en": "complete the project",
+          "zh": "完成專案"
+        },
+        {
+          "en": "a complete list",
+          "zh": "完整的清單"
+        }
+      ],
+      "usage": "說明工程完工時間、請人填完表格",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-prepare-v",
+      "word": "prepare",
+      "pos": "v.",
+      "ipa": "/prɪˈper/",
+      "zh": "準備",
+      "example": {
+        "en": "I need ten minutes to prepare the room before the meeting.",
+        "zh": "會議前我需要十分鐘準備場地。"
+      },
+      "collocations": [
+        {
+          "en": "prepare for the exam",
+          "zh": "準備考試"
+        },
+        {
+          "en": "prepare a report",
+          "zh": "準備報告"
+        }
+      ],
+      "usage": "Part 3 詢問會議或活動的準備工作",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-organize-v",
+      "word": "organize",
+      "pos": "v.",
+      "ipa": "/ˈɔːrɡənaɪz/",
+      "zh": "籌辦；整理",
+      "example": {
+        "en": "Who can organize a birthday party for fifty people?",
+        "zh": "誰能籌辦一場五十人的生日派對？"
+      },
+      "collocations": [
+        {
+          "en": "organize an event",
+          "zh": "籌辦活動"
+        },
+        {
+          "en": "organize files",
+          "zh": "整理檔案"
+        }
+      ],
+      "usage": "公司活動公告、徵求志工的通知",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-assign-v",
+      "word": "assign",
+      "pos": "v.",
+      "ipa": "/əˈsaɪn/",
+      "zh": "指派、分配（工作）",
+      "example": {
+        "en": "Every Monday, the boss assigns each person a different job.",
+        "zh": "老闆每週一會指派不同的工作給每個人。"
+      },
+      "collocations": [
+        {
+          "en": "assign a task",
+          "zh": "分派工作"
+        },
+        {
+          "en": "assign work to the team",
+          "zh": "把工作分派給團隊"
+        }
+      ],
+      "usage": "主管安排每個人的工作或座位",
+      "note": "字中的 g 不發音。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-monitor-v",
+      "word": "monitor",
+      "pos": "v.",
+      "ipa": "/ˈmɑːnɪtɚ/",
+      "zh": "監控、追蹤",
+      "example": {
+        "en": "Nurses monitor the sick man's heart all night.",
+        "zh": "護理師整晚監測那位生病男士的心臟狀況。"
+      },
+      "collocations": [
+        {
+          "en": "monitor progress",
+          "zh": "追蹤進度"
+        },
+        {
+          "en": "monitor the temperature",
+          "zh": "監控溫度"
+        }
+      ],
+      "usage": "專案追蹤、工廠品質和安全的說明",
+      "note": "當名詞時，常指電腦的「螢幕」。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-evaluate-v",
+      "word": "evaluate",
+      "pos": "v.",
+      "ipa": "/ɪˈvæljueɪt/",
+      "zh": "評估",
+      "example": {
+        "en": "Before we buy the machine, let's evaluate its good and bad points.",
+        "zh": "買這台機器之前，我們先評估它的優缺點吧。"
+      },
+      "collocations": [
+        {
+          "en": "evaluate the results",
+          "zh": "評估結果"
+        },
+        {
+          "en": "evaluate an employee's performance",
+          "zh": "評估員工的表現"
+        }
+      ],
+      "usage": "員工考核、比較供應商或產品",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-achieve-v",
+      "word": "achieve",
+      "pos": "v.",
+      "ipa": "/əˈtʃiːv/",
+      "zh": "達成",
+      "example": {
+        "en": "If we work hard, we can achieve our sales goal.",
+        "zh": "如果我們努力工作，就能達成銷售目標。"
+      },
+      "collocations": [
+        {
+          "en": "achieve a goal",
+          "zh": "達成目標"
+        },
+        {
+          "en": "achieve good results",
+          "zh": "取得好成果"
+        }
+      ],
+      "usage": "業績報告、表揚員工的談話",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-objective-n",
+      "word": "objective",
+      "pos": "n.",
+      "ipa": "/əbˈdʒektɪv/",
+      "zh": "目的、具體目標",
+      "example": {
+        "en": "Safety is the main objective of the new factory rules.",
+        "zh": "安全是工廠新規定的主要目的。"
+      },
+      "collocations": [
+        {
+          "en": "the main objective",
+          "zh": "主要目的"
+        },
+        {
+          "en": "a business objective",
+          "zh": "商業目標"
+        }
+      ],
+      "usage": "企劃書、訓練課程說明的開頭",
+      "note": "意思和 goal 相近，但比較正式，常用在工作文件裡。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-milestone-n",
+      "word": "milestone",
+      "pos": "n.",
+      "ipa": "/ˈmaɪlstoʊn/",
+      "zh": "里程碑",
+      "example": {
+        "en": "Our company has reached a big milestone: ten years in business.",
+        "zh": "我們公司達到一個重要的里程碑：開業滿十年。"
+      },
+      "collocations": [
+        {
+          "en": "reach a milestone",
+          "zh": "達到里程碑"
+        },
+        {
+          "en": "a project milestone",
+          "zh": "專案里程碑"
+        }
+      ],
+      "usage": "專案時程表、公司週年的新聞稿",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-resource-n",
+      "word": "resource",
+      "pos": "n.",
+      "ipa": "/ˈriːsɔːrs/",
+      "zh": "資源",
+      "example": {
+        "en": "This small school needs more resources, such as books and computers.",
+        "zh": "這所小學校需要更多資源，例如書籍和電腦。"
+      },
+      "collocations": [
+        {
+          "en": "human resources",
+          "zh": "人力資源"
+        },
+        {
+          "en": "online resources",
+          "zh": "線上資源"
+        }
+      ],
+      "usage": "人資部門的名稱、討論人力和經費",
+      "note": "指人力、金錢或設備時，通常用複數 resources。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-allocate-v",
+      "word": "allocate",
+      "pos": "v.",
+      "ipa": "/ˈæləkeɪt/",
+      "zh": "分配（時間、金錢等）",
+      "example": {
+        "en": "The city will allocate more money to its parks next year.",
+        "zh": "市政府明年會分配更多經費給公園。"
+      },
+      "collocations": [
+        {
+          "en": "allocate resources",
+          "zh": "分配資源"
+        },
+        {
+          "en": "allocate time for training",
+          "zh": "撥出時間做訓練"
+        }
+      ],
+      "usage": "預算會議、安排人力和時間",
+      "category": "finance",
+      "difficulty": 4
+    },
+    {
+      "id": "w-coordinate-v",
+      "word": "coordinate",
+      "pos": "v.",
+      "ipa": "/koʊˈɔːrdəneɪt/",
+      "zh": "協調",
+      "example": {
+        "en": "One person must coordinate the schedules of all three teams.",
+        "zh": "必須有一個人協調三個團隊的時程。"
+      },
+      "collocations": [
+        {
+          "en": "coordinate a project",
+          "zh": "統籌專案"
+        },
+        {
+          "en": "coordinate with other departments",
+          "zh": "和其他部門協調"
+        }
+      ],
+      "usage": "徵才廣告的職責說明、跨部門合作",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-implement-v",
+      "word": "implement",
+      "pos": "v.",
+      "ipa": "/ˈɪmpləment/",
+      "zh": "實施",
+      "example": {
+        "en": "Starting Monday, the store will implement new parking rules.",
+        "zh": "從星期一開始，這家店會實施新的停車規定。"
+      },
+      "collocations": [
+        {
+          "en": "implement a plan",
+          "zh": "實施計畫"
+        },
+        {
+          "en": "implement a new policy",
+          "zh": "實施新規定"
+        }
+      ],
+      "usage": "公司公告新制度或新系統上線",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-challenge-n",
+      "word": "challenge",
+      "pos": "n.",
+      "ipa": "/ˈtʃælɪndʒ/",
+      "zh": "挑戰",
+      "example": {
+        "en": "Moving 200 desks in one day was a real challenge.",
+        "zh": "一天內搬兩百張桌子真是一大挑戰。"
+      },
+      "collocations": [
+        {
+          "en": "face a challenge",
+          "zh": "面對挑戰"
+        },
+        {
+          "en": "a big challenge",
+          "zh": "很大的挑戰"
+        }
+      ],
+      "usage": "面試談工作經驗、報告專案遇到的困難",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-outcome-n",
+      "word": "outcome",
+      "pos": "n.",
+      "ipa": "/ˈaʊtkʌm/",
+      "zh": "最後的結果、成果",
+      "example": {
+        "en": "Nobody knows the outcome of the game yet.",
+        "zh": "還沒有人知道比賽最後的結果。"
+      },
+      "collocations": [
+        {
+          "en": "the outcome of the meeting",
+          "zh": "會議的結果"
+        },
+        {
+          "en": "a successful outcome",
+          "zh": "成功的結果"
+        }
+      ],
+      "usage": "會議或協商後的通知信",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-assignment-n",
+      "word": "assignment",
+      "pos": "n.",
+      "ipa": "/əˈsaɪnmənt/",
+      "zh": "指派的工作；作業",
+      "example": {
+        "en": "The teacher gave us a reading assignment for the weekend.",
+        "zh": "老師給了我們一份週末的閱讀作業。"
+      },
+      "collocations": [
+        {
+          "en": "a new assignment",
+          "zh": "新的任務"
+        },
+        {
+          "en": "complete an assignment",
+          "zh": "完成指派的工作"
+        }
+      ],
+      "usage": "人事調動、訓練課程的作業說明",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-lead-v",
+      "word": "lead",
+      "pos": "v.",
+      "ipa": "/liːd/",
+      "zh": "帶領",
+      "example": {
+        "en": "Daniel will lead twenty visitors through the factory this afternoon.",
+        "zh": "Daniel 今天下午會帶領二十位訪客參觀工廠。"
+      },
+      "collocations": [
+        {
+          "en": "lead a team",
+          "zh": "帶領團隊"
+        },
+        {
+          "en": "lead a meeting",
+          "zh": "主持會議"
+        }
+      ],
+      "usage": "人事公告介紹新主管、導覽活動",
+      "note": "過去式和過去分詞都是 led，唸 /led/。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-teamwork-n",
+      "word": "teamwork",
+      "pos": "n.",
+      "ipa": "/ˈtiːmwɝːk/",
+      "zh": "團隊合作",
+      "example": {
+        "en": "With good teamwork, the five of us finished in an hour.",
+        "zh": "靠著良好的團隊合作，我們五個人一小時就完成了。"
+      },
+      "collocations": [
+        {
+          "en": "good teamwork",
+          "zh": "良好的團隊合作"
+        },
+        {
+          "en": "teamwork skills",
+          "zh": "團隊合作能力"
+        }
+      ],
+      "usage": "徵才條件、主管感謝團隊的談話",
+      "note": "不可數名詞，不加 s。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-effort-n",
+      "word": "effort",
+      "pos": "n.",
+      "ipa": "/ˈefɚt/",
+      "zh": "努力",
+      "example": {
+        "en": "Learning a new language takes time and effort.",
+        "zh": "學習新語言需要時間和努力。"
+      },
+      "collocations": [
+        {
+          "en": "make an effort",
+          "zh": "付出努力"
+        },
+        {
+          "en": "a team effort",
+          "zh": "團隊共同的努力"
+        }
+      ],
+      "usage": "感謝信、頒獎典禮的談話",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-responsibility-n",
+      "word": "responsibility",
+      "pos": "n.",
+      "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+      "zh": "責任、職責",
+      "example": {
+        "en": "The dog is your responsibility, so please feed him every day.",
+        "zh": "這隻狗是你的責任，所以請每天餵牠。"
+      },
+      "collocations": [
+        {
+          "en": "take responsibility",
+          "zh": "負起責任"
+        },
+        {
+          "en": "job responsibilities",
+          "zh": "工作職責"
+        }
+      ],
+      "usage": "徵才廣告列出職責的段落標題",
+      "note": "說明對什麼事負責時，用 take responsibility for。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-success-n",
+      "word": "success",
+      "pos": "n.",
+      "ipa": "/səkˈses/",
+      "zh": "成功",
+      "example": {
+        "en": "Every table is full, so the new restaurant is a success.",
+        "zh": "每張桌子都坐滿了，所以這家新餐廳很成功。"
+      },
+      "collocations": [
+        {
+          "en": "a great success",
+          "zh": "非常成功"
+        },
+        {
+          "en": "the key to success",
+          "zh": "成功的關鍵"
+        }
+      ],
+      "usage": "活動後的感謝信、Part 5 詞性題",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-since-prep",
+      "word": "since",
+      "pos": "prep. / conj.",
+      "ipa": "/sɪns/",
+      "zh": "自從；因為",
+      "example": {
+        "en": "Emma has lived in this house since 2010.",
+        "zh": "Emma 從 2010 年就住在這棟房子裡。"
+      },
+      "collocations": [
+        {
+          "en": "since 2020",
+          "zh": "從 2020 年以來"
+        },
+        {
+          "en": "since last week",
+          "zh": "從上週到現在"
+        }
+      ],
+      "usage": "Part 5 考現在完成式的重要線索",
+      "note": "意思是「自從」時，後面接開始的時間點，或說明當時發生什麼事的句子，不接「三個月」這類一段時間。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-in-charge-of-phr",
+      "word": "in charge of",
+      "pos": "phr.",
+      "ipa": "/ɪn ˈtʃɑːrdʒ əv/",
+      "zh": "負責管理、掌管",
+      "example": {
+        "en": "Mr. Ramos is in charge of the kitchen and its six cooks.",
+        "zh": "Ramos 先生掌管廚房和六位廚師。"
+      },
+      "collocations": [
+        {
+          "en": "be in charge of a project",
+          "zh": "負責一個專案"
+        },
+        {
+          "en": "the person in charge of sales",
+          "zh": "負責業務的人"
+        }
+      ],
+      "usage": "Part 2 問「誰負責」、時程表的負責人欄位",
+      "note": "它不是動詞，說某人負責什麼時，前面要有 be 動詞，例如 She is in charge of sales。",
+      "category": "business",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "現在完成式",
+    "points": [
+      {
+        "heading": "形式：have 或 has 加過去分詞",
+        "body": "he、she、it 和單數名詞用 has，I、you、we、they 和複數名詞用 have，後面的動詞用過去分詞。多數動詞的過去分詞和過去式一樣，也是加 ed，例如 finished。有些要個別記住，例如 send 變 sent、make 變 made、do 變 done。否定用 haven't 或 hasn't，疑問句把 Have 或 Has 放到主詞前面。",
+        "examples": [
+          {
+            "en": "She has finished the report.",
+            "zh": "她已經完成報告了。"
+          },
+          {
+            "en": "The clients haven't replied.",
+            "zh": "客戶們還沒有回覆。"
+          },
+          {
+            "en": "Have you done your task?",
+            "zh": "你做完你的工作了嗎？"
+          }
+        ]
+      },
+      {
+        "heading": "從過去持續到現在：看 since 和 for",
+        "body": "事情從過去開始，到現在還在繼續，就用現在完成式。說從過去到現在一共做了多少，也用現在完成式，例如 She has read three books since May。since 後面接開始的時間點，例如 since Monday；也可以接句子，例如 since I joined the team。for 後面接一段時間，例如 for two years。要注意，for 也能用在過去式，表示那件事已經結束了。",
+        "examples": [
+          {
+            "en": "I have worked here since 2020.",
+            "zh": "我從 2020 年就在這裡工作。"
+          },
+          {
+            "en": "He has led the team for two years.",
+            "zh": "他帶領這個團隊兩年了。"
+          },
+          {
+            "en": "Sales have been good since we opened the new store.",
+            "zh": "自從我們開了新店，銷售一直很好。"
+          }
+        ]
+      },
+      {
+        "heading": "already、just、yet 常配完成式；yesterday 用過去式",
+        "body": "只說事情做了沒有，不說是什麼時候做的，就用現在完成式。already 是「已經」，just 是「剛剛」，通常放在 have 或 has 後面；yet 是「還沒」或「了嗎」，通常放在否定句和疑問句的句尾。句中有 yesterday、last week、two days ago 這類過去的時間，就改用過去簡單式。美式口語有時也把 already、just、yet 和過去式一起用，作答時先看句中有沒有明確的過去時間。",
+        "examples": [
+          {
+            "en": "We have already reached our goal.",
+            "zh": "我們已經達成目標了。"
+          },
+          {
+            "en": "The results haven't arrived yet.",
+            "zh": "結果還沒送來。"
+          },
+          {
+            "en": "We reached our goal last week.",
+            "zh": "我們上星期達成了目標。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d22-g1",
+        "stem": "The team has ___ the first task.",
+        "options": [
+          "complete",
+          "completes",
+          "completed",
+          "completing"
+        ],
+        "answer": 2,
+        "explain": "has 後面接過去分詞，組成現在完成式，所以用 completed。complete 是原形，completes 是現在式，都不能接在 has 後面當動詞；completing 要搭配 be 動詞，不能直接接 has。"
+      },
+      {
+        "id": "d22-g2",
+        "stem": "Ms. Torres ___ in charge of this project since March.",
+        "options": [
+          "is",
+          "has been",
+          "have been",
+          "was"
+        ],
+        "answer": 1,
+        "explain": "since March 表示從三月持續到現在，用現在完成式；主詞是單數，所以選 has been。is 只說現在，was 只說過去，都不能表示從三月持續到現在；have been 搭配 I、you 或複數主詞。"
+      },
+      {
+        "id": "d22-g3",
+        "stem": "We have worked on this website ___ three months.",
+        "options": [
+          "for",
+          "since",
+          "ago",
+          "until"
+        ],
+        "answer": 0,
+        "explain": "three months 是一段時間，所以用 for。since 後面要接開始的時間點，例如 since May；ago 要放在時間後面，而且搭配過去式；until 的意思是「直到」，後面也要接時間點。"
+      },
+      {
+        "id": "d22-g4",
+        "stem": "Mr. Brooks ___ the test results to the client yesterday.",
+        "options": [
+          "has sent",
+          "have sent",
+          "sends",
+          "sent"
+        ],
+        "answer": 3,
+        "explain": "yesterday 是明確的過去時間，要用過去簡單式 sent。has sent 是現在完成式，不能和 yesterday 一起用；have sent 也是完成式，而且不搭配單數主詞；sends 是現在式，時間不對。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d22-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Who is in charge of the website project?"
+        }
+      ],
+      "scriptZh": "誰負責這個網站專案？（A）沒有額外的費用。（B）它下星期開始。（C）設計部的 Torres 女士。",
+      "questions": [
+        {
+          "id": "d22-l1-q1",
+          "options": [
+            "There's no extra charge.",
+            "It starts next week.",
+            "Ms. Torres in the design department."
+          ],
+          "answer": 2,
+          "explain": "Who 問的是人，所以回答設計部的 Torres 女士。A 重複 charge，但這裡的意思是「費用」，和 in charge of 無關；B 回答的是開始的時間。"
+        }
+      ]
+    },
+    {
+      "id": "d22-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Have you finished the progress report yet?"
+        }
+      ],
+      "scriptZh": "你完成進度報告了嗎？（A）快好了，我還需要一個小時。（B）她有很好的進展。（C）他是報社記者。",
+      "questions": [
+        {
+          "id": "d22-l2-q1",
+          "options": [
+            "Almost. I need one more hour.",
+            "She made good progress.",
+            "He's a newspaper reporter."
+          ],
+          "answer": 0,
+          "explain": "對方問報告完成了沒有，A 說快好了，還要一個小時。B 重複 progress，但問的是「你」，不是「她」；C 用 reporter 和 report 的相近發音混淆，說的是某個人的職業。"
+        }
+      ]
+    },
+    {
+      "id": "d22-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "How long have you led the sales team?"
+        }
+      ],
+      "scriptZh": "你帶領業務團隊多久了？（A）大約十個人。（B）從去年一月開始。（C）是的，特賣快結束了。",
+      "questions": [
+        {
+          "id": "d22-l3-q1",
+          "options": [
+            "About ten people.",
+            "Since last January.",
+            "Yes, the sale ends soon."
+          ],
+          "answer": 1,
+          "explain": "How long 問時間多久，B 用 since 說明從什麼時候開始。A 回答的是人數，問句要用 How many 才對；How long 問句不能用 C 的 Yes 回答，C 的 sale 也是「特賣」，不是業務團隊。"
+        }
+      ]
+    },
+    {
+      "id": "d22-l4",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Hi, Ethan. Have you finished the new menu design for Brightway Foods yet?"
+        },
+        {
+          "speaker": "M1",
+          "text": "Not yet, Laura. We've completed the front cover, but the client hasn't sent us the food photos."
+        },
+        {
+          "speaker": "W1",
+          "text": "That's a problem. The deadline is this Friday."
+        },
+        {
+          "speaker": "M1",
+          "text": "I know. I've sent two emails since Monday, but nobody has replied."
+        },
+        {
+          "speaker": "W1",
+          "text": "OK. I'll call their manager this afternoon. I've known her for years."
+        },
+        {
+          "speaker": "M1",
+          "text": "Thanks. If the photos arrive tomorrow, we can still finish on time."
+        }
+      ],
+      "scriptZh": "女：嗨，Ethan。你完成 Brightway Foods 的新菜單設計了嗎？男：還沒，Laura。我們已經完成封面，但是客戶還沒把食物的照片寄給我們。女：這是個問題。截止期限是這個星期五。男：我知道。我從星期一到現在已經寄了兩封電子郵件，但是都沒有人回覆。女：好，我今天下午會打電話給他們的經理。我認識她很多年了。男：謝謝。如果照片明天送到，我們還是可以準時完成。",
+      "questions": [
+        {
+          "id": "d22-l4-q1",
+          "stem": "What are the speakers mainly discussing?",
+          "options": [
+            "A job interview",
+            "A design project",
+            "A restaurant opening",
+            "A cooking class"
+          ],
+          "answer": 1,
+          "explain": "女子一開始就問新菜單的設計完成了沒有，兩人接著討論進度，所以選 B。A 的面試和 D 的烹飪課都沒有提到；C，他們談的是菜單的設計，不是餐廳開幕。"
+        },
+        {
+          "id": "d22-l4-q2",
+          "stem": "What is the problem?",
+          "options": [
+            "The client did not like the front cover.",
+            "The deadline has changed.",
+            "A computer is not working.",
+            "Some photos have not arrived."
+          ],
+          "answer": 3,
+          "explain": "男子說 the client hasn't sent us the food photos，也就是照片還沒送來，所以選 D。A，封面已經完成，但沒有說客戶不喜歡；B，期限是星期五，沒有說改過；C 的電腦故障沒有提到。"
+        },
+        {
+          "id": "d22-l4-q3",
+          "stem": "What will the woman do this afternoon?",
+          "options": [
+            "Call a manager",
+            "Take some photos",
+            "Write two emails",
+            "Meet a new client"
+          ],
+          "answer": 0,
+          "explain": "女子說 I'll call their manager this afternoon，所以選 A。B，照片是由客戶提供，不是她去拍；C，兩封電子郵件是男子已經寄出的；D，她要打電話給認識很多年的經理，不是和新客戶見面。"
+        }
+      ]
+    },
+    {
+      "id": "d22-l5",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Good morning, team. Here is a short progress report on the online store for Highland Tools."
+        },
+        {
+          "speaker": "M2",
+          "text": "We started in March, and we have already reached two big milestones."
+        },
+        {
+          "speaker": "M2",
+          "text": "The design is complete, and we have added all the product photos."
+        },
+        {
+          "speaker": "M2",
+          "text": "However, we haven't tested the checkout page yet."
+        },
+        {
+          "speaker": "M2",
+          "text": "Isabel's team is responsible for that, and they will start testing it tomorrow."
+        },
+        {
+          "speaker": "M2",
+          "text": "The client wants to open the store on June 1, so we still have three weeks."
+        },
+        {
+          "speaker": "M2",
+          "text": "If you have any questions, please email me before noon today."
+        },
+        {
+          "speaker": "M2",
+          "text": "Thank you all for your effort and good teamwork."
+        }
+      ],
+      "scriptZh": "各位團隊成員早安。以下是 Highland Tools 網路商店的簡短進度報告。我們從三月開始，已經達到兩個重要的里程碑。設計已經完成，所有的產品照片也都放上去了。不過，我們還沒有測試結帳頁面。這件事由 Isabel 的團隊負責，他們明天會開始測試。客戶想在 6 月 1 日開店，所以我們還有三個星期。如果有任何問題，請在今天中午以前寄電子郵件給我。謝謝大家的努力和良好的團隊合作。",
+      "questions": [
+        {
+          "id": "d22-l5-q1",
+          "stem": "What is the talk mainly about?",
+          "options": [
+            "The results of an interview",
+            "A change in store hours",
+            "The progress of a project",
+            "A training course for clients"
+          ],
+          "answer": 2,
+          "explain": "說話者一開始就說 Here is a short progress report，接著說明哪些完成了、哪些還沒做，所以選 C。A 的面試和 D 的訓練課程都沒有提到；B，談話說的是網路商店的開店日期，不是更改營業時間。"
+        },
+        {
+          "id": "d22-l5-q2",
+          "stem": "What will Isabel's team do tomorrow?",
+          "options": [
+            "Test a page",
+            "Take product photos",
+            "Open a store",
+            "Visit a client"
+          ],
+          "answer": 0,
+          "explain": "談話中提到結帳頁面還沒測試，Isabel 的團隊 will start testing it tomorrow，所以選 A。B，產品照片已經都放上去了；C，開店是 6 月 1 日的事；D，沒有說要拜訪客戶。"
+        },
+        {
+          "id": "d22-l5-q3",
+          "stem": "What should listeners do if they have questions?",
+          "options": [
+            "Come to a meeting at noon",
+            "Call the client",
+            "Speak to Isabel",
+            "Send an email"
+          ],
+          "answer": 3,
+          "explain": "說話者說有問題的話 please email me before noon today，所以選 D。A，中午是寄信的期限，不是開會的時間；B，沒有請大家打電話給客戶；C，Isabel 的團隊負責測試，問題是要寄給說話者。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d22-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "email",
+          "text": "To: Emma Clark, Pinewood Clinic\nFrom: Daniel Ortiz, Clearwater Design\nSubject: Your new website\n\nDear Ms. Clark,\n\nI am writing to update you on your website project. We have made good progress since our meeting on April 3. My team has completed the home page and the page about your doctors.\n\nHowever, we have not finished the online appointment page yet. We found an error during a test last week, and our engineers are working on it now. We plan to complete this page by April 28, three days behind schedule. The opening date of the website, May 6, has not changed.\n\nPlease look over the two finished pages and send me your comments by April 22.\n\nSincerely,\nDaniel Ortiz\nProject Manager"
+        }
+      ],
+      "documentZh": "收件人：Pinewood Clinic 的 Emma Clark。寄件人：Clearwater Design 的 Daniel Ortiz。主旨：您的新網站。Clark 女士您好，我寫信是要向您說明網站專案的最新進度。從 4 月 3 日開會到現在，我們進展順利。我的團隊已經完成首頁和介紹貴診所醫師的頁面。不過，我們還沒有完成線上預約頁面。上週測試時，我們發現了一個錯誤，工程師正在處理。我們預計在 4 月 28 日以前完成這個頁面，比原訂進度晚三天。網站的啟用日期 5 月 6 日沒有改變。請您看一下這兩個完成的頁面，並在 4 月 22 日以前把意見寄給我。專案經理 Daniel Ortiz 敬上。",
+      "questions": [
+        {
+          "id": "d22-r1-q1",
+          "stem": "Why did Mr. Ortiz write the email?",
+          "options": [
+            "To make a doctor's appointment",
+            "To apply for a position",
+            "To report on a project",
+            "To ask for a payment"
+          ],
+          "answer": 2,
+          "explain": "第一句就寫 I am writing to update you on your website project，是在說明專案進度。文中的預約是指網站的預約頁面，不是他要看醫生；應徵工作和付款都沒有提到。"
+        },
+        {
+          "id": "d22-r1-q2",
+          "stem": "Why is the appointment page not ready?",
+          "options": [
+            "The team found an error.",
+            "Ms. Clark changed the design.",
+            "An engineer is on sick leave.",
+            "The doctors did not reply."
+          ],
+          "answer": 0,
+          "explain": "文中寫 We found an error during a test last week，所以是團隊在測試時發現了錯誤，工程師還在處理。文中沒有說 Ms. Clark 更改設計；也沒有說有工程師請病假；醫師沒有回覆這件事，文中也沒有提到。"
+        },
+        {
+          "id": "d22-r1-q3",
+          "stem": "When will the new website open?",
+          "options": [
+            "On April 3",
+            "On April 22",
+            "On April 28",
+            "On May 6"
+          ],
+          "answer": 3,
+          "explain": "文中寫 The opening date of the website, May 6, has not changed，所以是 5 月 6 日。April 3 是開會的日期，April 22 是回覆意見的期限，April 28 是預約頁面預計完成的日期。"
+        },
+        {
+          "id": "d22-r1-q4",
+          "stem": "What does Mr. Ortiz ask Ms. Clark to do?",
+          "options": [
+            "Attend a meeting",
+            "Review two pages",
+            "Test the appointment page",
+            "Choose a new opening date"
+          ],
+          "answer": 1,
+          "explain": "最後一段寫 Please look over the two finished pages，look over 就是查看，意思和 review 相近。會議在 4 月 3 日已經開過了；預約頁面由他的團隊處理；啟用日期沒有改變，不需要重選。"
+        }
+      ]
+    },
+    {
+      "id": "d22-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "schedule",
+          "text": "Brightway Foods: Website Update Project\nProject Manager: Nina Petrova\nLast updated: July 10\n\nDates | Task | Person in charge\nJuly 1–5 | Prepare the page design | Jorge Ramos\nJuly 8–12 | Write and check the text | Laura Schmidt\nJuly 15–19 | Take new product photos | Jorge Ramos\nJuly 22–26 | Test all pages | Wei-Chen Lin\nJuly 30 | Open the new website | Nina Petrova\n\nNotes\n- We have completed the page design. Thank you, Mr. Ramos!\n- When you finish a task, please send a short report to Ms. Petrova.\n- If you need more time, contact Ms. Petrova right away. She can assign another person to help you.\n- Customers can use the old website until July 29."
+        }
+      ],
+      "documentZh": "Brightway Foods 網站改版專案。專案經理：Nina Petrova。最後更新：7 月 10 日。時程表（日期｜工作｜負責人）：7 月 1 日至 5 日｜準備頁面設計｜Jorge Ramos；7 月 8 日至 12 日｜撰寫並檢查文字｜Laura Schmidt；7 月 15 日至 19 日｜拍攝新的產品照片｜Jorge Ramos；7 月 22 日至 26 日｜測試所有頁面｜Wei-Chen Lin；7 月 30 日｜啟用新網站｜Nina Petrova。備註：我們已經完成頁面設計，謝謝 Ramos 先生！完成一項工作後，請寄一份簡短的報告給 Petrova 女士。如果需要更多時間，請馬上聯絡 Petrova 女士，她可以指派另一個人來幫忙。顧客可以使用舊網站到 7 月 29 日為止。",
+      "questions": [
+        {
+          "id": "d22-r2-q1",
+          "stem": "Who is responsible for testing the pages?",
+          "options": [
+            "Jorge Ramos",
+            "Wei-Chen Lin",
+            "Nina Petrova",
+            "Laura Schmidt"
+          ],
+          "answer": 1,
+          "explain": "表格中 Test all pages 這一列的負責人是 Wei-Chen Lin。Jorge Ramos 負責頁面設計和產品照片，Nina Petrova 是專案經理，負責啟用新網站，Laura Schmidt 負責文字。"
+        },
+        {
+          "id": "d22-r2-q2",
+          "stem": "Which task has the team already completed?",
+          "options": [
+            "Checking the text",
+            "Taking product photos",
+            "Testing the pages",
+            "Preparing the page design"
+          ],
+          "answer": 3,
+          "explain": "備註寫 We have completed the page design，所以頁面設計已經完成。這份時程表在 7 月 10 日更新，當時文字的工作要到 12 日才結束，拍照和測試頁面則都還沒開始。"
+        },
+        {
+          "id": "d22-r2-q3",
+          "stem": "What should team members do if they need more time?",
+          "options": [
+            "Contact Ms. Petrova",
+            "Change the schedule",
+            "Work on the weekend",
+            "Ask Mr. Ramos for help"
+          ],
+          "answer": 0,
+          "explain": "備註寫 If you need more time, contact Ms. Petrova right away，所以要聯絡 Petrova 女士。文中沒有請大家自己更改時程表，也沒有提到週末工作；安排人手幫忙的是 Ms. Petrova，不是 Mr. Ramos。"
+        },
+        {
+          "id": "d22-r2-q4",
+          "stem": "What will happen on July 30?",
+          "options": [
+            "A new product will go on sale.",
+            "Mr. Ramos will take photos.",
+            "The new website will open.",
+            "Ms. Petrova will write a report."
+          ],
+          "answer": 2,
+          "explain": "表格中 July 30 的工作是 Open the new website，所以新網站會啟用。文中只提到拍產品照片，沒有說新產品要上市；Mr. Ramos 拍照是 7 月 15 日至 19 日；報告是其他人寫給 Ms. Petrova 的，不是她要寫。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d22-p1",
+      "stem": "Ms. Schmidt is ___ for the new website project.",
+      "options": [
+        "responsibility",
+        "responsible",
+        "responsibly",
+        "response"
+      ],
+      "answer": 1,
+      "explain": "be 動詞後面用形容詞說明主詞，be responsible for 是「負責」，所以選 responsible。responsibility 是名詞「責任」，responsibly 是副詞，response 是名詞「回覆」，都不能放在這裡說明 Ms. Schmidt 負責專案。"
+    },
+    {
+      "id": "d22-p2",
+      "stem": "The design team has not finished the report ___.",
+      "options": [
+        "ago",
+        "just",
+        "never",
+        "yet"
+      ],
+      "answer": 3,
+      "explain": "has not finished 是現在完成式的否定句，句尾用 yet 表示「還沒」。ago 前面要有一段時間，而且搭配過去式；just 的意思是「剛剛」，要放在 has 後面，不放句尾；never 本身就是否定，不能再和 not 一起用，也不放句尾。"
+    },
+    {
+      "id": "d22-p3",
+      "stem": "The manager will ___ a different task to each team member.",
+      "options": [
+        "assign",
+        "achieve",
+        "arrive",
+        "monitor"
+      ],
+      "answer": 0,
+      "explain": "assign A to B 是「把 A 分派給 B」，符合句意。achieve 是「達成」，monitor 是「追蹤」，都不能表示把工作交給某人，後面也不接 to each team member；arrive 是「到達」，後面不能直接接 a different task。"
+    },
+    {
+      "id": "d22-p4",
+      "stem": "Ms. Petrova has led five projects ___ she joined our company.",
+      "options": [
+        "during",
+        "from",
+        "since",
+        "with"
+      ],
+      "answer": 2,
+      "explain": "空格後面是完整的句子 she joined our company，前面又是現在完成式，所以用 since 表示「自從」。during「在…期間」、from「從」和 with「和」都是介系詞，後面要接名詞，不能接 she joined 這樣的句子。"
+    },
+    {
+      "id": "d22-p5",
+      "stem": "The training event last week was a great ___.",
+      "options": [
+        "succeed",
+        "successful",
+        "successfully",
+        "success"
+      ],
+      "answer": 3,
+      "explain": "前面有 a great，後面需要名詞，所以選 success，a great success 是「非常成功」。succeed 是動詞，successful 是形容詞，successfully 是副詞，都不能當 a great 後面的名詞。"
+    },
+    {
+      "id": "d22-p6",
+      "stem": "Clearwater Design ___ three new engineers since January.",
+      "options": [
+        "has hired",
+        "hires",
+        "is hiring",
+        "hire"
+      ],
+      "answer": 0,
+      "explain": "since January 表示從一月到現在，要用現在完成式；公司名稱當單數，所以用 has hired。hires 和 hire 是現在式，is hiring 是現在進行式，都不能表示從一月到現在已經僱用的人數；hire 也不搭配單數主詞。"
+    },
+    {
+      "id": "d22-p7",
+      "stem": "Thanks to everyone's ___, we finished the project two weeks early.",
+      "options": [
+        "absences",
+        "delays",
+        "efforts",
+        "mistakes"
+      ],
+      "answer": 2,
+      "explain": "Thanks to 是「多虧」，專案能提早兩週完成，原因是大家的努力 efforts。absences 是「缺席」，delays 是「延誤」，mistakes 是「錯誤」，這三種情況都會讓進度變慢，和提早完成互相矛盾。"
+    },
+    {
+      "id": "d22-p8",
+      "stem": "Mr. Lin will ___ the team's progress and write a report every week.",
+      "options": [
+        "hire",
+        "monitor",
+        "postpone",
+        "attend"
+      ],
+      "answer": 1,
+      "explain": "monitor progress 是「追蹤進度」，和每週寫報告的意思相符。hire 是「僱用」，後面通常接人；postpone 是「延後」，用在會議或活動；attend 是「參加」，用在會議或課程，都不能搭配 progress。"
+    }
+  ]
+}

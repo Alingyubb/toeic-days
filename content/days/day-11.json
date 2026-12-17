@@ -1,0 +1,718 @@
+{
+  "day": 11,
+  "title": "交通工具",
+  "goal": "能用過去簡單式說出昨天怎麼去某個地方，並看懂公車時刻表。",
+  "words": [
+    {
+      "id": "w-train-n",
+      "word": "train",
+      "pos": "n.",
+      "ipa": "/treɪn/",
+      "zh": "火車",
+      "example": { "en": "The train leaves from Platform 2 at noon.", "zh": "火車中午從第二月台開出。" },
+      "collocations": [
+        { "en": "catch a train", "zh": "趕搭火車" },
+        { "en": "a train ticket", "zh": "火車票" }
+      ],
+      "usage": "車站廣播、查詢火車時刻的對話",
+      "note": "當動詞時是「訓練」，例如 train an intern。",
+      "category": "transport",
+      "difficulty": 1
+    },
+    {
+      "id": "w-bus-n",
+      "word": "bus",
+      "pos": "n.",
+      "ipa": "/bʌs/",
+      "zh": "公車",
+      "example": { "en": "Thirty students rode the school bus to the museum.", "zh": "三十名學生搭校車去博物館。" },
+      "collocations": [
+        { "en": "a bus stop", "zh": "公車站" },
+        { "en": "take a bus", "zh": "搭公車" }
+      ],
+      "usage": "Part 7 公車時刻表、Part 1 等公車的照片",
+      "category": "transport",
+      "difficulty": 1
+    },
+    {
+      "id": "w-car-n",
+      "word": "car",
+      "pos": "n.",
+      "ipa": "/kɑːr/",
+      "zh": "汽車、車子",
+      "example": { "en": "Her car was too small for five people.", "zh": "她的車太小，坐不下五個人。" },
+      "collocations": [
+        { "en": "drive a car", "zh": "開車" },
+        { "en": "a rental car", "zh": "租來的車" }
+      ],
+      "usage": "租車公司的廣告、說明怎麼上班的對話",
+      "category": "transport",
+      "difficulty": 1
+    },
+    {
+      "id": "w-taxi-n",
+      "word": "taxi",
+      "pos": "n.",
+      "ipa": "/ˈtæksi/",
+      "zh": "計程車",
+      "example": { "en": "It started to rain, so we took a taxi.", "zh": "開始下雨了，所以我們搭了計程車。" },
+      "collocations": [
+        { "en": "call a taxi", "zh": "叫計程車" },
+        { "en": "a taxi driver", "zh": "計程車司機" }
+      ],
+      "usage": "請飯店櫃檯幫忙叫車的對話",
+      "category": "transport",
+      "difficulty": 1
+    },
+    {
+      "id": "w-airport-n",
+      "word": "airport",
+      "pos": "n.",
+      "ipa": "/ˈerpɔːrt/",
+      "zh": "機場",
+      "example": { "en": "My plane landed at the airport two hours late.", "zh": "我的飛機晚了兩個小時才降落在機場。" },
+      "collocations": [
+        { "en": "arrive at the airport", "zh": "抵達機場" },
+        { "en": "an airport bus", "zh": "機場巴士" }
+      ],
+      "usage": "Part 4 機場廣播、安排接送客戶的對話",
+      "category": "travel",
+      "difficulty": 1
+    },
+    {
+      "id": "w-station-n",
+      "word": "station",
+      "pos": "n.",
+      "ipa": "/ˈsteɪʃn/",
+      "zh": "車站",
+      "example": { "en": "Let's meet at the station ten minutes before the train leaves.", "zh": "我們在火車開走前十分鐘到車站會合吧。" },
+      "collocations": [
+        { "en": "a train station", "zh": "火車站" },
+        { "en": "a gas station", "zh": "加油站" }
+      ],
+      "usage": "問路對話、說明飯店或辦公室的位置",
+      "category": "transport",
+      "difficulty": 1
+    },
+    {
+      "id": "w-ticket-n",
+      "word": "ticket",
+      "pos": "n.",
+      "ipa": "/ˈtɪkɪt/",
+      "zh": "票、車票",
+      "example": { "en": "Did you buy a ticket for the 9:30 train?", "zh": "你買了九點半那班火車的票嗎？" },
+      "collocations": [
+        { "en": "a round-trip ticket", "zh": "來回票" },
+        { "en": "a ticket office", "zh": "售票處" }
+      ],
+      "usage": "買車票、訂機票或買戲票的對話",
+      "category": "travel",
+      "difficulty": 1
+    },
+    {
+      "id": "w-road-n",
+      "word": "road",
+      "pos": "n.",
+      "ipa": "/roʊd/",
+      "zh": "道路",
+      "example": { "en": "Drive slowly because the road is wet.", "zh": "路面是濕的，請慢慢開。" },
+      "collocations": [
+        { "en": "a main road", "zh": "主要道路" },
+        { "en": "road work", "zh": "道路施工" }
+      ],
+      "usage": "道路施工公告、廣播的路況報導",
+      "category": "transport",
+      "difficulty": 1
+    },
+    {
+      "id": "w-traffic-n",
+      "word": "traffic",
+      "pos": "n.",
+      "ipa": "/ˈtræfɪk/",
+      "zh": "交通、車流",
+      "example": { "en": "Heavy traffic made everyone late for work this morning.", "zh": "今天早上車流量大，害大家上班都遲到了。" },
+      "collocations": [
+        { "en": "heavy traffic", "zh": "車流量大" },
+        { "en": "be stuck in traffic", "zh": "塞在車陣中" }
+      ],
+      "usage": "Part 4 路況報導、說明遲到的原因",
+      "note": "不可數名詞，不加 s；車很多要說 heavy traffic。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-passenger-n",
+      "word": "passenger",
+      "pos": "n.",
+      "ipa": "/ˈpæsɪndʒɚ/",
+      "zh": "乘客",
+      "example": { "en": "All passengers must wait until the train stops.", "zh": "所有乘客都必須等到火車停下來。" },
+      "collocations": [
+        { "en": "bus passengers", "zh": "公車乘客" },
+        { "en": "a passenger seat", "zh": "副駕駛座、乘客座位" }
+      ],
+      "usage": "Part 4 車站、機場和飛機上的廣播",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-subway-n",
+      "word": "subway",
+      "pos": "n.",
+      "ipa": "/ˈsʌbweɪ/",
+      "zh": "地鐵",
+      "example": { "en": "The subway runs under the busy streets of the city.", "zh": "地鐵行駛在這座城市繁忙的街道下方。" },
+      "collocations": [
+        { "en": "take the subway", "zh": "搭地鐵" },
+        { "en": "a subway station", "zh": "地鐵站" }
+      ],
+      "usage": "建議客戶或同事怎麼到辦公室",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-driver-n",
+      "word": "driver",
+      "pos": "n.",
+      "ipa": "/ˈdraɪvɚ/",
+      "zh": "駕駛、司機",
+      "example": { "en": "Our driver stopped the bus for a short break.", "zh": "我們的司機把巴士停下來，短暫休息一下。" },
+      "collocations": [
+        { "en": "a truck driver", "zh": "卡車司機" },
+        { "en": "a driver's license", "zh": "駕照" }
+      ],
+      "usage": "送貨公司的徵才廣告、接送客人的安排",
+      "category": "jobs",
+      "difficulty": 1
+    },
+    {
+      "id": "w-automobile-n",
+      "word": "automobile",
+      "pos": "n.",
+      "ipa": "/ˈɔːtəməbiːl/",
+      "zh": "汽車",
+      "example": { "en": "Workers at that factory build two hundred automobiles a day.", "zh": "那家工廠的工人一天製造兩百輛汽車。" },
+      "collocations": [
+        { "en": "automobile parts", "zh": "汽車零件" },
+        { "en": "the automobile industry", "zh": "汽車產業" }
+      ],
+      "usage": "商業新聞、汽車零件公司的介紹",
+      "note": "意思和 car 相同，但比較正式，日常對話多半用 car。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-pedestrian-n",
+      "word": "pedestrian",
+      "pos": "n.",
+      "ipa": "/pəˈdestriən/",
+      "zh": "行人",
+      "example": { "en": "Pedestrians are crossing the street while the cars wait.", "zh": "行人正在過馬路，車子則停下來等候。" },
+      "collocations": [
+        { "en": "a pedestrian bridge", "zh": "行人天橋" },
+        { "en": "watch out for pedestrians", "zh": "小心行人" }
+      ],
+      "usage": "Part 1 路口照片、道路施工公告",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-crosswalk-n",
+      "word": "crosswalk",
+      "pos": "n.",
+      "ipa": "/ˈkrɔːswɔːk/",
+      "zh": "斑馬線",
+      "example": { "en": "For your safety, please use the crosswalk at the corner.", "zh": "為了您的安全，請走轉角的斑馬線。" },
+      "collocations": [
+        { "en": "use the crosswalk", "zh": "走斑馬線" },
+        { "en": "stop at the crosswalk", "zh": "在斑馬線前停下" }
+      ],
+      "usage": "Part 1 行人過馬路的照片",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-seat-n",
+      "word": "seat",
+      "pos": "n.",
+      "ipa": "/siːt/",
+      "zh": "座位",
+      "example": { "en": "Is this seat taken, or can I sit here?", "zh": "這個座位有人坐嗎？還是我可以坐這裡？" },
+      "collocations": [
+        { "en": "a window seat", "zh": "靠窗座位" },
+        { "en": "an aisle seat", "zh": "靠走道座位" },
+        { "en": "take a seat", "zh": "坐下" }
+      ],
+      "usage": "訂機票、車票或戲票時選座位",
+      "category": "travel",
+      "difficulty": 1
+    },
+    {
+      "id": "w-ferry-n",
+      "word": "ferry",
+      "pos": "n.",
+      "ipa": "/ˈferi/",
+      "zh": "渡輪",
+      "example": { "en": "There is no bridge, so people go to the island by ferry.", "zh": "那裡沒有橋，所以大家搭渡輪去島上。" },
+      "collocations": [
+        { "en": "take a ferry", "zh": "搭渡輪" },
+        { "en": "a ferry ticket", "zh": "渡輪船票" }
+      ],
+      "usage": "Part 7 旅遊行程、渡輪時刻表",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-truck-n",
+      "word": "truck",
+      "pos": "n.",
+      "ipa": "/trʌk/",
+      "zh": "卡車",
+      "example": { "en": "A big truck brought forty new desks to our office.", "zh": "一輛大卡車把四十張新桌子送到我們辦公室。" },
+      "collocations": [
+        { "en": "a delivery truck", "zh": "送貨卡車" },
+        { "en": "load a truck", "zh": "把貨物裝上卡車" }
+      ],
+      "usage": "Part 1 工人搬貨的照片、送貨安排",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-parking-lot-n",
+      "word": "parking lot",
+      "pos": "n.",
+      "ipa": "/ˈpɑːrkɪŋ lɑːt/",
+      "zh": "停車場",
+      "example": { "en": "On Sundays, there are only two cars in the parking lot.", "zh": "星期天停車場裡只有兩輛車。" },
+      "collocations": [
+        { "en": "an empty parking lot", "zh": "空的停車場" },
+        { "en": "a customer parking lot", "zh": "顧客停車場" }
+      ],
+      "usage": "停車場整修或關閉的公告",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-park-v",
+      "word": "park",
+      "pos": "v. / n.",
+      "ipa": "/pɑːrk/",
+      "zh": "停車；公園",
+      "example": { "en": "You can't park here because this is a bus stop.", "zh": "這裡是公車站，所以你不能在這裡停車。" },
+      "collocations": [
+        { "en": "park on the street", "zh": "停在路邊" },
+        { "en": "park a car", "zh": "停車" },
+        { "en": "a city park", "zh": "城市公園" }
+      ],
+      "usage": "訪客停車說明、Part 1 車子停在路邊的照片",
+      "note": "名詞 park 是「公園」，「停車場」要說 parking lot。",
+      "category": "transport",
+      "difficulty": 1
+    },
+    {
+      "id": "w-bridge-n",
+      "word": "bridge",
+      "pos": "n.",
+      "ipa": "/brɪdʒ/",
+      "zh": "橋",
+      "example": { "en": "Boats pass under the old bridge every hour.", "zh": "每個小時都有船從那座老橋下方經過。" },
+      "collocations": [
+        { "en": "cross the bridge", "zh": "過橋" },
+        { "en": "build a bridge", "zh": "造橋" }
+      ],
+      "usage": "Part 1 河邊風景照、Part 4 路況報導",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-traffic-light-n",
+      "word": "traffic light",
+      "pos": "n.",
+      "ipa": "/ˈtræfɪk laɪt/",
+      "zh": "紅綠燈",
+      "example": { "en": "When the traffic light turned red, all the cars stopped.", "zh": "紅綠燈變成紅燈時，所有車子都停了下來。" },
+      "collocations": [
+        { "en": "stop at the traffic light", "zh": "在紅綠燈前停下" },
+        { "en": "turn left at the traffic light", "zh": "在紅綠燈左轉" }
+      ],
+      "usage": "指路的對話，常當作轉彎的地標",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-tire-n",
+      "word": "tire",
+      "pos": "n.",
+      "ipa": "/ˈtaɪɚ/",
+      "zh": "輪胎",
+      "example": { "en": "One of my bicycle tires has no air.", "zh": "我的腳踏車有一個輪胎沒氣了。" },
+      "collocations": [
+        { "en": "change a tire", "zh": "換輪胎" },
+        { "en": "a flat tire", "zh": "沒氣的輪胎" }
+      ],
+      "usage": "修車廠的對話、Part 1 修車的照片",
+      "note": "和 tired（疲倦的）拼法很像，不要看錯。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-bicycle-n",
+      "word": "bicycle",
+      "pos": "n.",
+      "ipa": "/ˈbaɪsɪkl/",
+      "zh": "腳踏車",
+      "example": { "en": "After work, he rides his bicycle along the river.", "zh": "下班後，他會沿著河邊騎腳踏車。" },
+      "collocations": [
+        { "en": "ride a bicycle", "zh": "騎腳踏車" },
+        { "en": "a bicycle shop", "zh": "腳踏車店" }
+      ],
+      "usage": "Part 1 有人騎車或停放腳踏車的照片",
+      "note": "口語常說 bike。",
+      "category": "transport",
+      "difficulty": 1
+    },
+    {
+      "id": "w-get-on-phr",
+      "word": "get on",
+      "pos": "phr.",
+      "ipa": "/ˌɡet ˈɑːn/",
+      "zh": "上車",
+      "example": { "en": "Please wait in line and get on the bus one by one.", "zh": "請排隊等候，一個一個上公車。" },
+      "collocations": [
+        { "en": "get on the bus", "zh": "上公車" },
+        { "en": "get on the train", "zh": "上火車" }
+      ],
+      "usage": "Part 1 乘客上車的照片、車站廣播",
+      "note": "bus、train、plane 用 get on；car 和 taxi 要用 get in。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-get-off-phr",
+      "word": "get off",
+      "pos": "phr.",
+      "ipa": "/ˌɡet ˈɔːf/",
+      "zh": "下車",
+      "example": { "en": "Passengers for the museum should get off at the next stop.", "zh": "要去博物館的乘客應該在下一站下車。" },
+      "collocations": [
+        { "en": "get off the train", "zh": "下火車" },
+        { "en": "get off at the next stop", "zh": "在下一站下車" }
+      ],
+      "usage": "說明到公司或餐廳要在哪一站下車",
+      "note": "bus、train、plane 用 get off；car 和 taxi 要用 get out of。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-speed-n",
+      "word": "speed",
+      "pos": "n.",
+      "ipa": "/spiːd/",
+      "zh": "速度",
+      "example": { "en": "The train reached a top speed of 300 kilometers an hour.", "zh": "這列火車達到了時速三百公里的最高速度。" },
+      "collocations": [
+        { "en": "the speed limit", "zh": "速限" },
+        { "en": "at high speed", "zh": "高速地" }
+      ],
+      "usage": "行車安全公告，也用在介紹機器或網路的廣告",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-traffic-jam-n",
+      "word": "traffic jam",
+      "pos": "n.",
+      "ipa": "/ˈtræfɪk dʒæm/",
+      "zh": "塞車",
+      "example": { "en": "We sat in a traffic jam for an hour without moving.", "zh": "我們塞車塞了一個小時，動彈不得。" },
+      "collocations": [
+        { "en": "be stuck in a traffic jam", "zh": "遇到塞車、卡在路上" },
+        { "en": "avoid a traffic jam", "zh": "避開塞車" }
+      ],
+      "usage": "打電話說明會晚到的原因",
+      "note": "traffic jam 可數，可以說 a traffic jam；traffic 單獨使用時不可數。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-cross-v",
+      "word": "cross",
+      "pos": "v.",
+      "ipa": "/krɔːs/",
+      "zh": "穿越、越過",
+      "example": { "en": "Look both ways before you cross the road.", "zh": "過馬路前要看左右兩邊。" },
+      "collocations": [
+        { "en": "cross the street", "zh": "過馬路" },
+        { "en": "cross the river", "zh": "過河" }
+      ],
+      "usage": "Part 1 行人過馬路的照片、問路對話",
+      "note": "cross 是動詞，across 是介系詞，例如 walk across the street。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-on-foot-phr",
+      "word": "on foot",
+      "pos": "phr.",
+      "ipa": "/ˌɑːn ˈfʊt/",
+      "zh": "步行、走路",
+      "example": { "en": "My office is nearby, so I go there on foot.", "zh": "我的辦公室就在附近，所以我走路過去。" },
+      "collocations": [
+        { "en": "go there on foot", "zh": "走路過去" },
+        { "en": "ten minutes on foot", "zh": "步行十分鐘" }
+      ],
+      "usage": "Part 2 回答怎麼去某個地方",
+      "note": "搭車用 by，例如 by bus；走路通常用 on foot。",
+      "category": "transport",
+      "difficulty": 2
+    }
+  ],
+  "grammar": {
+    "title": "過去簡單式",
+    "points": [
+      {
+        "heading": "看到過去的時間，動詞用過去式",
+        "body": "句子說的是已經結束的事，常有 yesterday、last week、two hours ago 這類時間，動詞就用過去式。多數動詞加 ed，字尾已經有 e 的只加 d。有些字的拼法要調整，例如 stop 變 stopped、study 變 studied。主詞是誰都用同一個過去式。",
+        "examples": [
+          { "en": "She parked near the station yesterday.", "zh": "她昨天把車停在車站附近。" },
+          { "en": "Our train arrived two hours late yesterday.", "zh": "我們的火車昨天晚了兩個小時才到。" }
+        ]
+      },
+      {
+        "heading": "常用動詞和 be 動詞有自己的過去式",
+        "body": "有些動詞不加 ed，要個別記住，例如 go 變 went、take 變 took、get 變 got、buy 變 bought、leave 變 left。be 動詞的過去式有兩個：I、he、she、it 和單數名詞用 was，you、we、they 和複數名詞用 were。",
+        "examples": [
+          { "en": "I took the subway to work yesterday.", "zh": "我昨天搭地鐵上班。" },
+          { "en": "The bus was full this morning.", "zh": "今天早上公車客滿了。" },
+          { "en": "We were at the airport two hours ago.", "zh": "我們兩個小時前在機場。" }
+        ]
+      },
+      {
+        "heading": "否定用 didn't，疑問用 Did，後面接原形動詞",
+        "body": "一般動詞的否定句是 didn't 加原形動詞，疑問句把 Did 放在主詞前面，動詞也用原形。did 已經表示過去，所以後面不再用過去式。句子的動詞是 was 或 were 時不用 did，否定寫成 wasn't、weren't，疑問句把 was、were 移到主詞前面。",
+        "examples": [
+          { "en": "He didn't buy a ticket.", "zh": "他沒有買票。" },
+          { "en": "Did you get off at the wrong station?", "zh": "你是不是下錯站了？" },
+          { "en": "Were the drivers late yesterday?", "zh": "司機們昨天遲到了嗎？" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d11-g1",
+        "stem": "We ___ to the airport by taxi yesterday.",
+        "options": ["go", "goes", "went", "going"],
+        "answer": 2,
+        "explain": "yesterday 是過去的時間，動詞要用過去式，go 的過去式是 went。go 和 goes 都是現在式，而且 goes 只搭配 he、she、it 這類單數主詞；going 前面需要 be 動詞。"
+      },
+      {
+        "id": "d11-g2",
+        "stem": "The train ___ ten minutes late last Friday.",
+        "options": ["was", "were", "is", "be"],
+        "answer": 0,
+        "explain": "last Friday 表示過去，主詞 The train 是單數，所以用 was。were 搭配 you 和複數；is 是現在式，和 last Friday 不合；be 是原形，不能直接當這句的動詞。"
+      },
+      {
+        "id": "d11-g3",
+        "stem": "Mr. Silva didn't ___ his car this morning.",
+        "options": ["drove", "drives", "driving", "drive"],
+        "answer": 3,
+        "explain": "didn't 後面要接原形動詞，所以用 drive。drove 是過去式，但 didn't 已經表示過去，不能重複；drives 多了 s；driving 要搭配 be 動詞，不能接在 didn't 後面。"
+      },
+      {
+        "id": "d11-g4",
+        "stem": "Where ___ the passengers get off last night?",
+        "options": ["do", "did", "were", "was"],
+        "answer": 1,
+        "explain": "last night 表示過去，句中又有原形的一般動詞 get off，所以疑問句用 did。do 是現在式；were 和 was 是 be 動詞，後面不能接原形動詞 get，而且 was 只搭配單數主詞。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d11-l1",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "How did you get to the airport?" }],
+      "scriptZh": "你是怎麼去機場的？（A）搭計程車。（B）六點鐘。（C）有，我收到了。",
+      "questions": [
+        {
+          "id": "d11-l1-q1",
+          "options": ["By taxi.", "At six o'clock.", "Yes, I got it."],
+          "answer": 0,
+          "explain": "How did you get to 問的是交通方式，所以回答搭計程車。B 回答的是時間；C 用 got 來混淆題目的 get，而且 How 問句不能用 Yes 回答。"
+        }
+      ]
+    },
+    {
+      "id": "d11-l2",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "Did you take the subway this morning?" }],
+      "scriptZh": "你今天早上是搭地鐵嗎？（A）請給我兩張票。（B）在下一站。（C）不是，我走路來的。",
+      "questions": [
+        {
+          "id": "d11-l2-q1",
+          "options": ["Two tickets, please.", "At the next station.", "No, I came on foot."],
+          "answer": 2,
+          "explain": "Did you 開頭的問句可以用 Yes 或 No 回答，C 用 No 表示不是搭地鐵，而是走路來的。A 是買票時說的話，B 回答的是地點，兩個都只是和地鐵有關，沒有回答有沒有搭。"
+        }
+      ]
+    },
+    {
+      "id": "d11-l3",
+      "part": 2,
+      "script": [{ "speaker": "W2", "text": "When did the train leave?" }],
+      "scriptZh": "火車是什麼時候開走的？（A）從第三月台。（B）大約十分鐘前。（C）他住在這附近。",
+      "questions": [
+        {
+          "id": "d11-l3-q1",
+          "options": ["From Platform 3.", "About ten minutes ago.", "He lives near here."],
+          "answer": 1,
+          "explain": "When 問時間，所以回答大約十分鐘前。A 回答的是地點；C 的 lives 和題目的 leave 發音相近，但意思是「居住」，而且題目中沒有提到 He。"
+        }
+      ]
+    },
+    {
+      "id": "d11-l4",
+      "part": 2,
+      "script": [{ "speaker": "M2", "text": "Where did you park your car?" }],
+      "scriptZh": "你把車停在哪裡？（A）辦公大樓後面。（B）那座公園很漂亮。（C）它非常貴。",
+      "questions": [
+        {
+          "id": "d11-l4-q1",
+          "options": ["Behind the office building.", "The park is beautiful.", "It was very expensive."],
+          "answer": 0,
+          "explain": "Where 問地點，所以回答辦公大樓後面。題目的 park 是動詞「停車」，B 的 park 是名詞「公園」，用同一個字來混淆；C 說的是價錢，沒有回答地點。"
+        }
+      ]
+    },
+    {
+      "id": "d11-l5",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "The traffic was really heavy this morning." }],
+      "scriptZh": "今天早上車流量真的很大。（A）在轉角的紅綠燈。（B）對啊，我花了一個小時才到這裡。（C）不用了，這個箱子很輕。",
+      "questions": [
+        {
+          "id": "d11-l5-q1",
+          "options": ["At the traffic light on the corner.", "Yes, it took me an hour to get here.", "No thanks, this box is light."],
+          "answer": 1,
+          "explain": "對方說早上車很多，B 表示同意，並說自己花了一個小時才到。A 重複 traffic，但回答的是地點；C 把 heavy 當成「重的」，說的是箱子的重量，和車流無關。"
+        }
+      ]
+    },
+    {
+      "id": "d11-l6",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "Who drove you to the station?" }],
+      "scriptZh": "誰開車送你去車站？（A）車程很短。（B）在公車站。（C）是我哥哥。",
+      "questions": [
+        {
+          "id": "d11-l6-q1",
+          "options": ["It's a short drive.", "At the bus station.", "My brother did."],
+          "answer": 2,
+          "explain": "Who 問的是人，C 回答是哥哥，did 代替 drove me to the station。A 用 drive 混淆題目的 drove，說的是車程長短；B 重複 station，回答的是地點。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d11-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "schedule",
+          "text": "CITY AIRPORT BUS\n\nTo the airport\nCity Center | Harborview Hotel | Airport\n6:00 A.M. | 6:20 A.M. | 7:00 A.M.\n9:00 A.M. | 9:20 A.M. | 10:00 A.M.\n2:00 P.M. | 2:20 P.M. | 3:00 P.M.\n\nTo the city center\nAirport | Harborview Hotel | City Center\n8:00 A.M. | 8:40 A.M. | 9:00 A.M.\n5:00 P.M. | 5:40 P.M. | 6:00 P.M.\n\nTickets are $8 for adults and $4 for children. Please pay the driver in cash.\n\nThe 6:00 A.M. bus does not run on weekends. Traffic is heavy after 5:00 P.M., so the last bus is often late.\n\nOn March 1, we added a stop at the Harborview Hotel."
+        }
+      ],
+      "documentZh": "城市機場巴士。往機場：市中心、Harborview Hotel、機場。第一班 6:00、6:20、7:00（上午）；第二班 9:00、9:20、10:00（上午）；第三班 2:00、2:20、3:00（下午）。往市中心：機場、Harborview Hotel、市中心。第一班 8:00、8:40、9:00（上午）；第二班 5:00、5:40、6:00（下午）。票價大人 8 美元，兒童 4 美元，請付現金給司機。上午 6:00 的班次週末不行駛。下午 5:00 以後車流量大，所以末班車經常誤點。我們在 3 月 1 日新增了 Harborview Hotel 這一站。",
+      "questions": [
+        {
+          "id": "d11-r1-q1",
+          "stem": "What is the schedule for?",
+          "options": ["Night trains", "Hotel tours", "Airport buses", "Delivery trucks"],
+          "answer": 2,
+          "explain": "標題是 CITY AIRPORT BUS，表格列出往返機場的時間，所以選機場巴士。文中沒有提到火車和送貨卡車；Harborview Hotel 只是其中一站，不是飯店的導覽行程。"
+        },
+        {
+          "id": "d11-r1-q2",
+          "stem": "A hotel guest wants to arrive at the airport at 10:00 A.M. When does the bus leave the hotel?",
+          "options": ["At 8:40 A.M.", "At 9:20 A.M.", "At 9:00 A.M.", "At 6:20 A.M."],
+          "answer": 1,
+          "explain": "看「往機場」的表格，上午 10:00 到機場的那班車，在 Harborview Hotel 的時間是 9:20。8:40 是往市中心的班次；9:00 是同一班車從市中心開出的時間；6:20 那班車 7:00 就到機場了。"
+        },
+        {
+          "id": "d11-r1-q3",
+          "stem": "What is true about the 6:00 A.M. bus?",
+          "options": ["It runs only on weekdays.", "It is free for children.", "It does not stop at the hotel.", "It is often late."],
+          "answer": 0,
+          "explain": "文中寫 The 6:00 A.M. bus does not run on weekends，週末不行駛，也就是只有平日行駛。兒童票要 4 美元，不是免費；這班車 6:20 會停飯店；經常誤點的是下午的末班車。"
+        },
+        {
+          "id": "d11-r1-q4",
+          "stem": "What happened on March 1?",
+          "options": ["A hotel opened.", "Ticket prices went up.", "A new driver started work.", "A bus stop was added."],
+          "answer": 3,
+          "explain": "文中寫 On March 1, we added a stop，表示新增了一個公車站，所以選 A bus stop was added。新增的是飯店這一站，沒有說飯店在那天開幕；文中只列出票價，沒有說漲價；也沒有提到新司機。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d11-p1",
+      "stem": "Ms. Kim ___ her car in front of the hotel last night.",
+      "options": ["parked", "parks", "park", "parking"],
+      "answer": 0,
+      "explain": "last night 是過去的時間，所以用過去式 parked。parks 和 park 都是現在式，而且 park 也不搭配 Ms. Kim 這種單數主詞；parking 前面需要 be 動詞。"
+    },
+    {
+      "id": "d11-p2",
+      "stem": "All ___ must show their tickets before they get on the train.",
+      "options": ["crosswalks", "bridges", "passengers", "tires"],
+      "answer": 2,
+      "explain": "要出示車票、搭上火車的是人，所以選乘客 passengers。crosswalks 是斑馬線，bridges 是橋，tires 是輪胎，都是東西，不會出示車票。"
+    },
+    {
+      "id": "d11-p3",
+      "stem": "Did Mr. Fischer ___ a ticket at the station?",
+      "options": ["bought", "buy", "buys", "buying"],
+      "answer": 1,
+      "explain": "句首的 Did 已經表示過去，後面的動詞用原形 buy。bought 是過去式，和 Did 重複；buys 多了 s；buying 要搭配 be 動詞，不能和 Did 一起用。"
+    },
+    {
+      "id": "d11-p4",
+      "stem": "The ___ was heavy this morning, so many employees arrived late.",
+      "options": ["seat", "ticket", "speed", "traffic"],
+      "answer": 3,
+      "explain": "heavy traffic 表示車流量大，正好說明員工遲到的原因。seat 是座位，ticket 是票，它們重不重都不會讓很多人遲到；speed 是速度，用 high 或 low 形容，不用 heavy。"
+    },
+    {
+      "id": "d11-p5",
+      "stem": "The ferry ___ the island two hours ago.",
+      "options": ["leaves", "will leave", "left", "leaving"],
+      "answer": 2,
+      "explain": "two hours ago 是兩個小時前，表示過去，leave 的過去式是 left。leaves 是現在式；will leave 表示未來，和 ago 矛盾；leaving 前面需要 be 動詞。"
+    },
+    {
+      "id": "d11-p6",
+      "stem": "There ___ no empty seats on the bus yesterday.",
+      "options": ["were", "was", "are", "be"],
+      "answer": 0,
+      "explain": "yesterday 表示過去，後面的 seats 是複數，所以用 were。was 搭配單數；are 是現在式，和 yesterday 不合；be 是原形，不能直接當這句的動詞。"
+    },
+    {
+      "id": "d11-p7",
+      "stem": "Get off the bus ___ the next stop, and then turn left.",
+      "options": ["into", "at", "between", "to"],
+      "answer": 1,
+      "explain": "在某一站下車用 at，get off at the next stop 是「在下一站下車」。into 表示進到裡面；between 要用在兩者之間，這裡只有一站；to 表示前往的方向，不能表示下車的地點。"
+    },
+    {
+      "id": "d11-p8",
+      "stem": "Pedestrians should use the crosswalk to ___ the street.",
+      "options": ["crosses", "crossed", "across", "cross"],
+      "answer": 3,
+      "explain": "這裡的 to 表示目的，後面接原形動詞 cross，意思是「走斑馬線過馬路」。crosses 多了 s，crossed 是過去式，都不是原形；across 是介系詞，不能當動詞。"
+    }
+  ]
+}

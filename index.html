@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="兩個人一起走完 60 天的多益學習計畫" />
+    <title>TOEIC 60 Days</title>
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#f4f6fd" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#12152a" media="(prefers-color-scheme: dark)" />
+    <script>
+      // 在畫面出現前套用主題，避免深色模式閃白
+      try {
+        const t = localStorage.getItem('theme')
+        const dark = t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.classList.toggle('dark', dark)
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

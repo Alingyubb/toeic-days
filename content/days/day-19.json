@@ -1,0 +1,919 @@
+{
+  "day": 19,
+  "title": "薪資與福利",
+  "goal": "能看懂薪水、保險和休假的說明，並判斷什麼時候要用 -ly 結尾的副詞。",
+  "words": [
+    {
+      "id": "w-salary-n",
+      "word": "salary",
+      "pos": "n.",
+      "ipa": "/ˈsæləri/",
+      "zh": "薪水、薪資",
+      "example": {
+        "en": "The company pays my salary on the fifth of every month.",
+        "zh": "公司每個月五號發薪水給我。"
+      },
+      "collocations": [
+        { "en": "a monthly salary", "zh": "月薪" },
+        { "en": "a starting salary", "zh": "起薪" },
+        { "en": "a high salary", "zh": "高薪" }
+      ],
+      "usage": "徵才廣告的待遇說明、面試時談薪水",
+      "note": "salary 通常指固定的月薪或年薪；說薪水高低用 high 和 low。",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-wage-n",
+      "word": "wage",
+      "pos": "n.",
+      "ipa": "/weɪdʒ/",
+      "zh": "工資（按小時或天數計算）",
+      "example": {
+        "en": "This restaurant pays cooks a wage of twenty dollars an hour.",
+        "zh": "這家餐廳付給廚師每小時二十美元的工資。"
+      },
+      "collocations": [
+        { "en": "an hourly wage", "zh": "時薪" },
+        { "en": "the minimum wage", "zh": "最低工資" }
+      ],
+      "usage": "工廠、商店和餐廳的徵才廣告，薪資新聞",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-bonus-n",
+      "word": "bonus",
+      "pos": "n.",
+      "ipa": "/ˈboʊnəs/",
+      "zh": "獎金",
+      "example": {
+        "en": "Everyone got an extra month's pay as a year-end bonus.",
+        "zh": "每個人都多領一個月的薪水當年終獎金。"
+      },
+      "collocations": [
+        { "en": "a year-end bonus", "zh": "年終獎金" },
+        { "en": "receive a bonus", "zh": "領到獎金" }
+      ],
+      "usage": "公司宣布業績好、發獎金給員工的公告",
+      "note": "複數是 bonuses。",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-benefit-n",
+      "word": "benefit",
+      "pos": "n.",
+      "ipa": "/ˈbenɪfɪt/",
+      "zh": "福利；好處",
+      "example": {
+        "en": "Free lunch and health care are two benefits of this job.",
+        "zh": "免費午餐和醫療照顧是這份工作的兩項福利。"
+      },
+      "collocations": [
+        { "en": "employee benefits", "zh": "員工福利" },
+        { "en": "the benefits of exercise", "zh": "運動的好處" }
+      ],
+      "usage": "徵才廣告最後列出的保險、休假等待遇",
+      "note": "指公司福利時，通常用複數 benefits。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-insurance-n",
+      "word": "insurance",
+      "pos": "n.",
+      "ipa": "/ɪnˈʃʊrəns/",
+      "zh": "保險",
+      "example": {
+        "en": "Does your insurance pay for a visit to the doctor?",
+        "zh": "你的保險會支付看醫生的費用嗎？"
+      },
+      "collocations": [
+        { "en": "health insurance", "zh": "健康保險" },
+        { "en": "car insurance", "zh": "汽車保險" },
+        { "en": "an insurance company", "zh": "保險公司" }
+      ],
+      "usage": "新人報到說明、診所櫃檯詢問保險資料",
+      "note": "不可數名詞，不加 s。",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-pension-n",
+      "word": "pension",
+      "pos": "n.",
+      "ipa": "/ˈpenʃən/",
+      "zh": "退休金",
+      "example": {
+        "en": "My grandfather stopped working and now lives on his pension.",
+        "zh": "我爺爺不再工作了，現在靠退休金生活。"
+      },
+      "collocations": [
+        { "en": "a pension plan", "zh": "退休金計畫" },
+        { "en": "receive a pension", "zh": "領退休金" }
+      ],
+      "usage": "員工福利說明、退休規劃的文章",
+      "note": "指退休後定期領到的錢，不是退休這件事。",
+      "category": "finance",
+      "difficulty": 4
+    },
+    {
+      "id": "w-income-n",
+      "word": "income",
+      "pos": "n.",
+      "ipa": "/ˈɪnkʌm/",
+      "zh": "收入",
+      "example": {
+        "en": "She has two jobs now, so her monthly income is much higher.",
+        "zh": "她現在有兩份工作，所以每月收入高了很多。"
+      },
+      "collocations": [
+        { "en": "monthly income", "zh": "每月收入" },
+        { "en": "income tax", "zh": "所得稅" },
+        { "en": "a high income", "zh": "高收入" }
+      ],
+      "usage": "向銀行申請貸款或信用卡時填寫的資料",
+      "note": "income 包含薪水、房租等所有收入，範圍比 salary 大。",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-overtime-n",
+      "word": "overtime",
+      "pos": "n. / adv.",
+      "ipa": "/ˈoʊvɚtaɪm/",
+      "zh": "加班（時間）；超時（工作）",
+      "example": {
+        "en": "We worked overtime until ten last night to finish the order.",
+        "zh": "為了完成訂單，我們昨晚加班到十點。"
+      },
+      "collocations": [
+        { "en": "work overtime", "zh": "加班" },
+        { "en": "overtime pay", "zh": "加班費" }
+      ],
+      "usage": "主管詢問誰能加班、說明加班費怎麼算",
+      "note": "當名詞時不可數，不說 an overtime。work overtime（加班）的 overtime 是副詞。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-shift-n",
+      "word": "shift",
+      "pos": "n.",
+      "ipa": "/ʃɪft/",
+      "zh": "輪班、值班時段",
+      "example": {
+        "en": "Nurses on the night shift work from midnight to eight.",
+        "zh": "上夜班的護理師從午夜工作到早上八點。"
+      },
+      "collocations": [
+        { "en": "the night shift", "zh": "夜班" },
+        { "en": "the morning shift", "zh": "早班" },
+        { "en": "a shift worker", "zh": "輪班工作者" }
+      ],
+      "usage": "工廠、醫院和商店同事之間商量換班",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-absence-n",
+      "word": "absence",
+      "pos": "n.",
+      "ipa": "/ˈæbsəns/",
+      "zh": "缺席、缺勤",
+      "example": {
+        "en": "Please explain your absence from yesterday's meeting.",
+        "zh": "請說明你昨天為什麼沒有出席會議。"
+      },
+      "collocations": [
+        { "en": "absence from work", "zh": "沒有上班、缺勤" },
+        { "en": "a long absence", "zh": "長時間不在" }
+      ],
+      "usage": "員工手冊的請假規定、說明代理人的郵件",
+      "note": "「從某處缺席」用 from：absence from work。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-vacation-n",
+      "word": "vacation",
+      "pos": "n.",
+      "ipa": "/veɪˈkeɪʃən/",
+      "zh": "假期、度假",
+      "example": {
+        "en": "Paul is on vacation in Canada until next Monday.",
+        "zh": "Paul 正在加拿大度假，下星期一才回來。"
+      },
+      "collocations": [
+        { "en": "on vacation", "zh": "休假中" },
+        { "en": "take a vacation", "zh": "休假、去度假" },
+        { "en": "paid vacation", "zh": "帶薪休假" }
+      ],
+      "usage": "休假自動回覆郵件、向人資詢問特休天數",
+      "note": "「正在休假」用 on vacation，中間不加 a。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-promotion-n",
+      "word": "promotion",
+      "pos": "n.",
+      "ipa": "/prəˈmoʊʃən/",
+      "zh": "升遷；促銷",
+      "example": {
+        "en": "After her promotion, Aisha became the sales manager.",
+        "zh": "Aisha 升遷之後成為業務經理。"
+      },
+      "collocations": [
+        { "en": "get a promotion", "zh": "獲得升遷" },
+        { "en": "a special promotion", "zh": "特別促銷活動" }
+      ],
+      "usage": "恭喜同事升遷的郵件；商店的優惠廣告",
+      "note": "看上下文判斷意思：說到職位是升遷，說到商品是促銷。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-retire-v",
+      "word": "retire",
+      "pos": "v.",
+      "ipa": "/rɪˈtaɪɚ/",
+      "zh": "退休（動詞）",
+      "example": {
+        "en": "My uncle is 64 and plans to retire next year.",
+        "zh": "我叔叔 64 歲，打算明年退休。"
+      },
+      "collocations": [
+        { "en": "retire next year", "zh": "明年退休" },
+        { "en": "retire early", "zh": "提早退休" },
+        { "en": "retire from the company", "zh": "從公司退休" }
+      ],
+      "usage": "同事退休的公告、歡送會的談話",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-contract-n",
+      "word": "contract",
+      "pos": "n.",
+      "ipa": "/ˈkɑːntrækt/",
+      "zh": "合約",
+      "example": {
+        "en": "The contract says he will work here for one year.",
+        "zh": "合約上寫著他會在這裡工作一年。"
+      },
+      "collocations": [
+        { "en": "a one-year contract", "zh": "一年合約" },
+        { "en": "sign a contract", "zh": "簽合約" }
+      ],
+      "usage": "錄取後簽約、和廠商談合作條件",
+      "note": "one-year 放在名詞前面當形容詞，year 不加 s。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-payroll-n",
+      "word": "payroll",
+      "pos": "n.",
+      "ipa": "/ˈpeɪroʊl/",
+      "zh": "薪資名冊；薪資總額",
+      "example": {
+        "en": "Two new workers joined us, so please add them to the payroll.",
+        "zh": "我們來了兩位新員工，請把他們加進薪資名冊。"
+      },
+      "collocations": [
+        { "en": "the payroll department", "zh": "負責發薪水的部門" },
+        { "en": "on the payroll", "zh": "在領薪名單上、受僱" }
+      ],
+      "usage": "薪水有問題時要聯絡的單位、人事部門的公告",
+      "category": "finance",
+      "difficulty": 4
+    },
+    {
+      "id": "w-compensation-n",
+      "word": "compensation",
+      "pos": "n.",
+      "ipa": "/ˌkɑːmpənˈseɪʃən/",
+      "zh": "薪酬；補償、賠償",
+      "example": {
+        "en": "The airline lost my bag and offered $200 as compensation.",
+        "zh": "航空公司弄丟我的行李，願意賠償 200 美元。"
+      },
+      "collocations": [
+        { "en": "a compensation package", "zh": "整體薪酬待遇" },
+        { "en": "receive compensation", "zh": "得到補償" }
+      ],
+      "usage": "徵才廣告說明整體待遇；向航空公司或商店要求賠償",
+      "note": "通常不可數。談工作待遇時，可以包含薪水、獎金和福利。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-allowance-n",
+      "word": "allowance",
+      "pos": "n.",
+      "ipa": "/əˈlaʊəns/",
+      "zh": "津貼、補助",
+      "example": {
+        "en": "Sales staff get a travel allowance for taxis and hotels.",
+        "zh": "業務人員有差旅津貼，可以用來搭計程車和住飯店。"
+      },
+      "collocations": [
+        { "en": "a travel allowance", "zh": "差旅津貼" },
+        { "en": "a meal allowance", "zh": "餐費補助" }
+      ],
+      "usage": "出差規定、徵才廣告的福利項目",
+      "category": "finance",
+      "difficulty": 4
+    },
+    {
+      "id": "w-retirement-n",
+      "word": "retirement",
+      "pos": "n.",
+      "ipa": "/rɪˈtaɪɚmənt/",
+      "zh": "退休（名詞）、退休生活",
+      "example": {
+        "en": "Ms. Walsh is saving money for her retirement at 65.",
+        "zh": "Walsh 女士正在存錢，為 65 歲退休做準備。"
+      },
+      "collocations": [
+        { "en": "a retirement party", "zh": "退休歡送會" },
+        { "en": "a retirement plan", "zh": "退休儲蓄計畫" },
+        { "en": "early retirement", "zh": "提早退休" }
+      ],
+      "usage": "退休歡送會的邀請函、銀行的理財廣告",
+      "note": "動詞是 retire，加上名詞字尾 -ment 就是 retirement。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-reimburse-v",
+      "word": "reimburse",
+      "pos": "v.",
+      "ipa": "/ˌriːɪmˈbɝːs/",
+      "zh": "償還（代墊的費用）、報銷",
+      "example": {
+        "en": "Keep your taxi receipts, and we will reimburse you later.",
+        "zh": "請保留計程車收據，我們之後會把錢還給你。"
+      },
+      "collocations": [
+        { "en": "reimburse employees for travel costs", "zh": "償還員工代墊的差旅費" },
+        { "en": "reimburse the cost", "zh": "償還這筆費用" }
+      ],
+      "usage": "出差回來後繳交收據、請公司還錢的郵件",
+      "note": "常用句型：reimburse 人 for 費用。付錢的是公司，不是員工。",
+      "category": "finance",
+      "difficulty": 5
+    },
+    {
+      "id": "w-premium-n",
+      "word": "premium",
+      "pos": "n.",
+      "ipa": "/ˈpriːmiəm/",
+      "zh": "保險費",
+      "example": {
+        "en": "I pay a premium of $50 a month for car insurance.",
+        "zh": "我的汽車保險每個月要付 50 美元的保險費。"
+      },
+      "collocations": [
+        { "en": "an insurance premium", "zh": "保險費" },
+        { "en": "pay a monthly premium", "zh": "每月繳保險費" }
+      ],
+      "usage": "保險公司的通知信、員工保險說明",
+      "note": "也可以當形容詞，意思是「高級的」，例如 premium coffee（高級咖啡）。",
+      "category": "finance",
+      "difficulty": 5
+    },
+    {
+      "id": "w-commission-n",
+      "word": "commission",
+      "pos": "n.",
+      "ipa": "/kəˈmɪʃən/",
+      "zh": "佣金、抽成",
+      "example": {
+        "en": "For every car he sells, Tony earns a 5% commission.",
+        "zh": "Tony 每賣出一輛車，就能賺 5% 的佣金。"
+      },
+      "collocations": [
+        { "en": "earn a commission", "zh": "賺取佣金" },
+        { "en": "a sales commission", "zh": "銷售佣金" },
+        { "en": "work on commission", "zh": "靠抽成計酬工作" }
+      ],
+      "usage": "業務員、房屋仲介的徵才廣告",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-raise-n",
+      "word": "raise",
+      "pos": "n.",
+      "ipa": "/reɪz/",
+      "zh": "加薪",
+      "example": {
+        "en": "I asked for a raise because my pay was too low.",
+        "zh": "我的薪水太低，所以我要求加薪。"
+      },
+      "collocations": [
+        { "en": "ask for a raise", "zh": "要求加薪" },
+        { "en": "get a raise", "zh": "獲得加薪" },
+        { "en": "a pay raise", "zh": "加薪" }
+      ],
+      "usage": "和主管談工作表現與薪水",
+      "note": "raise 也是動詞「舉起、提高」，例如 raise your hand（舉手）。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-day-off-n",
+      "word": "day off",
+      "pos": "n.",
+      "ipa": "/ˌdeɪ ˈɔːf/",
+      "zh": "休假日、不用上班的日子",
+      "example": {
+        "en": "Sunday is my day off, so I usually sleep late.",
+        "zh": "星期天是我的休假日，所以我通常睡到很晚。"
+      },
+      "collocations": [
+        { "en": "take a day off", "zh": "請一天假" },
+        { "en": "on my day off", "zh": "在我休假那天" }
+      ],
+      "usage": "向主管請假、同事聊休假安排",
+      "note": "複數的 s 加在 day：two days off。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-sick-leave-n",
+      "word": "sick leave",
+      "pos": "n.",
+      "ipa": "/ˈsɪk liːv/",
+      "zh": "病假",
+      "example": {
+        "en": "Linda has a bad cold and is on sick leave today.",
+        "zh": "Linda 得了重感冒，今天請病假。"
+      },
+      "collocations": [
+        { "en": "take sick leave", "zh": "請病假" },
+        { "en": "on sick leave", "zh": "請病假中" },
+        { "en": "paid sick leave", "zh": "帶薪病假" }
+      ],
+      "usage": "員工手冊的請假規定、同事不在的原因",
+      "note": "leave 在這裡是名詞「假」，不可數，不說 a sick leave。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-earn-v",
+      "word": "earn",
+      "pos": "v.",
+      "ipa": "/ɝːn/",
+      "zh": "賺得（錢）",
+      "example": {
+        "en": "How much do taxi drivers earn in a month?",
+        "zh": "計程車司機一個月賺多少錢？"
+      },
+      "collocations": [
+        { "en": "earn money", "zh": "賺錢" },
+        { "en": "earn a living", "zh": "謀生" }
+      ],
+      "usage": "談收入、會員消費累積點數的廣告",
+      "note": "也可以用在錢以外的東西，例如 earn points（累積點數）。",
+      "category": "finance",
+      "difficulty": 2
+    },
+    {
+      "id": "w-hourly-adj",
+      "word": "hourly",
+      "pos": "adj.",
+      "ipa": "/ˈaʊɚli/",
+      "zh": "每小時的、按小時計算的",
+      "example": {
+        "en": "Our hourly pay is $15, so eight hours is $120.",
+        "zh": "我們的時薪是 15 美元，所以八小時是 120 美元。"
+      },
+      "collocations": [
+        { "en": "an hourly rate", "zh": "每小時的費用、時薪" },
+        { "en": "hourly workers", "zh": "領時薪的員工" }
+      ],
+      "usage": "兼職徵才廣告、停車場的收費標示",
+      "note": "h 不發音，所以前面用 an：an hourly rate。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-deserve-v",
+      "word": "deserve",
+      "pos": "v.",
+      "ipa": "/dɪˈzɝːv/",
+      "zh": "應得、值得",
+      "example": {
+        "en": "You finished all this work alone, so you deserve a rest.",
+        "zh": "你一個人做完這麼多工作，應該好好休息一下。"
+      },
+      "collocations": [
+        { "en": "deserve a raise", "zh": "應該獲得加薪" },
+        { "en": "deserve a break", "zh": "應該休息一下" }
+      ],
+      "usage": "稱讚同事表現好、恭喜對方升遷或得獎",
+      "note": "通常不用進行式，不說 is deserving a raise。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-reward-n",
+      "word": "reward",
+      "pos": "n.",
+      "ipa": "/rɪˈwɔːrd/",
+      "zh": "獎勵、回報",
+      "example": {
+        "en": "As a reward for good work, the team got a free dinner.",
+        "zh": "團隊表現良好，得到一頓免費晚餐當作獎勵。"
+      },
+      "collocations": [
+        { "en": "a reward for hard work", "zh": "努力工作的回報" },
+        { "en": "a rewards card", "zh": "集點卡、會員回饋卡" }
+      ],
+      "usage": "公司獎勵員工的公告、商店的會員回饋活動",
+      "note": "「因為某件事得到的獎勵」用 for：a reward for good work。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-cover-v",
+      "word": "cover",
+      "pos": "v.",
+      "ipa": "/ˈkʌvɚ/",
+      "zh": "涵蓋；支付（費用）",
+      "example": {
+        "en": "Will the company cover my hotel and food costs?",
+        "zh": "公司會支付我的住宿和餐飲費用嗎？"
+      },
+      "collocations": [
+        { "en": "cover the cost", "zh": "支付費用" },
+        { "en": "cover a wide range of topics", "zh": "涵蓋很多主題" }
+      ],
+      "usage": "保險理賠範圍、出差費用由誰付",
+      "note": "也有「蓋住」的意思，例如 cover the table with a cloth（用布蓋住桌子）。",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-work-from-home-phr",
+      "word": "work from home",
+      "pos": "phr.",
+      "ipa": "/ˌwɝːk frəm ˈhoʊm/",
+      "zh": "在家工作、居家辦公",
+      "example": {
+        "en": "On Fridays, I work from home and join meetings online.",
+        "zh": "我每個星期五在家工作，線上參加會議。"
+      },
+      "collocations": [
+        { "en": "work from home two days a week", "zh": "每週在家工作兩天" },
+        { "en": "a work-from-home job", "zh": "在家工作的職位" }
+      ],
+      "usage": "徵才廣告的彈性工作說明、同事安排會議方式",
+      "note": "介系詞用 from，home 前面不加 my。",
+      "category": "office",
+      "difficulty": 2
+    }
+  ],
+  "grammar": {
+    "title": "詞性判斷：副詞 -ly",
+    "points": [
+      {
+        "heading": "先看空格在說明哪個字",
+        "body": "說明名詞用形容詞；說明動詞「怎麼做」，或說明形容詞「有多……」，用副詞。副詞常放在動詞前面、動詞後面或形容詞前面；動詞有受詞時，常放在受詞後面。",
+        "examples": [
+          {
+            "en": "She is a careful worker.",
+            "zh": "她是個細心的員工。（careful 說明名詞 worker）"
+          },
+          {
+            "en": "She checks the contract carefully.",
+            "zh": "她仔細檢查合約。（carefully 說明動詞 checks）"
+          },
+          {
+            "en": "The manager is extremely busy.",
+            "zh": "經理非常忙。（extremely 說明形容詞 busy）"
+          }
+        ]
+      },
+      {
+        "heading": "很多副詞是「形容詞加 ly」",
+        "body": "quick 加 ly 就是 quickly。字尾是子音加 y 時，通常把 y 改成 i 再加 ly，例如 easy 變成 easily。字尾是子音加 le 時，通常去掉 e 再加 y，例如 simple 變成 simply。",
+        "examples": [
+          {
+            "en": "The payroll office replied quickly.",
+            "zh": "薪資部門很快就回覆了。"
+          },
+          {
+            "en": "You can easily find the form online.",
+            "zh": "你可以輕鬆在網路上找到這份表格。"
+          }
+        ]
+      },
+      {
+        "heading": "小心例外：有 -ly 不代表就是副詞",
+        "body": "friendly（友善的）是形容詞。hourly、daily、weekly 和 monthly 可以當形容詞，也可以當副詞。hard、fast、late 和 early 的形容詞和副詞寫法相同，字尾不用再加 ly。hardly 是「幾乎不」，lately 是「最近」，意思和 hard、late 不同。",
+        "examples": [
+          {
+            "en": "The staff here are very friendly.",
+            "zh": "這裡的員工非常友善。"
+          },
+          {
+            "en": "He earns a monthly salary.",
+            "zh": "他領的是月薪。"
+          },
+          {
+            "en": "They work hard every day.",
+            "zh": "他們每天都努力工作。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d19-g1",
+        "stem": "Ms. Walsh checks the payroll ___ every month.",
+        "options": ["careful", "care", "carefully", "careless"],
+        "answer": 2,
+        "explain": "空格說明動詞 checks 是怎麼做的，要用副詞 carefully。careful（細心的）和 careless（粗心的）都是形容詞，不能說明動詞；care 是名詞或動詞，放在受詞 the payroll 後面不通。"
+      },
+      {
+        "id": "d19-g2",
+        "stem": "The new insurance plan is ___ cheap.",
+        "options": ["surprise", "surprised", "surprising", "surprisingly"],
+        "answer": 3,
+        "explain": "空格後面是形容詞 cheap，說明「便宜得令人驚訝」要用副詞 surprisingly。surprise 是名詞或動詞；surprised（感到驚訝的）和 surprising（令人驚訝的）都是形容詞，不能用來說明另一個形容詞 cheap。"
+      },
+      {
+        "id": "d19-g3",
+        "stem": "This job pays a ___ salary of $3,000.",
+        "options": ["monthly", "month", "months", "quickly"],
+        "answer": 0,
+        "explain": "空格後面是名詞 salary，要用形容詞。monthly 雖然有 -ly，但可以當形容詞，意思是「每月的」。month 和 months 是名詞，「月薪」不說 month salary 或 months salary；quickly 是副詞，不能說明名詞。"
+      },
+      {
+        "id": "d19-g4",
+        "stem": "The night shift worked ___ to finish the order on time.",
+        "options": ["hardly", "hard", "busy", "careful"],
+        "answer": 1,
+        "explain": "The night shift 在這裡指上夜班的員工。空格說明動詞 worked，意思是「努力地」。hard 不加 ly 就能當副詞。hardly 的意思是「幾乎不」，通常放在動詞前面，意思也和準時完成訂單矛盾；busy 和 careful 都是形容詞，不能說明動詞。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d19-l1",
+      "part": 2,
+      "script": [
+        { "speaker": "M1", "text": "When will we get our bonus?" }
+      ],
+      "scriptZh": "我們什麼時候會領到獎金？（A）大約三百美元。（B）十二月底。（C）從薪資部門。",
+      "questions": [
+        {
+          "id": "d19-l1-q1",
+          "options": [
+            "About three hundred dollars.",
+            "At the end of December.",
+            "From the payroll office."
+          ],
+          "answer": 1,
+          "explain": "When 問時間，所以回答十二月底。A 回答的是金額，問句要用 How much；C 回答的是從哪裡領，沒有說時間。"
+        }
+      ]
+    },
+    {
+      "id": "d19-l2",
+      "part": 2,
+      "script": [
+        { "speaker": "W1", "text": "Who is working the night shift this weekend?" }
+      ],
+      "scriptZh": "這個週末誰上夜班？（A）Marco。（B）十一點。（C）對，燈是亮的。",
+      "questions": [
+        {
+          "id": "d19-l2-q1",
+          "options": [
+            "Marco is.",
+            "At eleven o'clock.",
+            "Yes, the light is on."
+          ],
+          "answer": 0,
+          "explain": "Who 問人，Marco is 就是「Marco 要上夜班」。B 回答的是時間；Who 問句不能用 C 的 Yes 回答，而且 C 用發音和 night 相近的 light 來混淆。"
+        }
+      ]
+    },
+    {
+      "id": "d19-l3",
+      "part": 2,
+      "script": [
+        { "speaker": "M2", "text": "Do I need to sign this contract today?" }
+      ],
+      "scriptZh": "我今天需要簽這份合約嗎？（A）告示牌在門旁邊。（B）這是我的聯絡電話。（C）不用，明天也可以。",
+      "questions": [
+        {
+          "id": "d19-l3-q1",
+          "options": [
+            "The sign is by the door.",
+            "Here's my contact number.",
+            "No, tomorrow is fine."
+          ],
+          "answer": 2,
+          "explain": "對方問今天是不是一定要簽，C 回答不用，明天簽也可以。A 的 sign 是名詞「告示牌」，不是「簽名」；B 用發音和 contract 相近的 contact 來混淆，給電話號碼也沒有回答問題。"
+        }
+      ]
+    },
+    {
+      "id": "d19-l4",
+      "part": 2,
+      "script": [
+        { "speaker": "W2", "text": "I'd like to work from home tomorrow." }
+      ],
+      "scriptZh": "我明天想在家工作。（A）她六點回家了。（B）好，請告訴你的團隊。（C）沒有，我沒在那裡工作過。",
+      "questions": [
+        {
+          "id": "d19-l4-q1",
+          "options": [
+            "She went home at six.",
+            "Sure. Please tell your team.",
+            "No, I didn't work there."
+          ],
+          "answer": 1,
+          "explain": "對方提出想在家工作，B 表示同意，並請她告訴團隊。A 重複 home，但 She 在題目中沒有對應的人；C 重複 work，說的是自己過去有沒有在某處工作，和明天的請求無關。"
+        }
+      ]
+    },
+    {
+      "id": "d19-l5",
+      "part": 3,
+      "script": [
+        { "speaker": "M1", "text": "Hi, Chloe. How many vacation days do I still have this year?" },
+        { "speaker": "W1", "text": "Let me check. You still have six days, Marco." },
+        { "speaker": "M1", "text": "Great. I'd like to take four days off in August." },
+        { "speaker": "W1", "text": "No problem. Please fill out the vacation form on our website." },
+        { "speaker": "M1", "text": "OK, I'll do that now. Then I'll tell my manager." }
+      ],
+      "scriptZh": "男：嗨，Chloe。我今年還有幾天特休？女：我查一下。你還有六天，Marco。男：太好了。我想在八月休四天。女：沒問題。請填寫我們網站上的休假表格。男：好，我現在就填，然後再告訴我的經理。",
+      "questions": [
+        {
+          "id": "d19-l5-q1",
+          "stem": "What does the man ask about?",
+          "options": [
+            "His monthly salary",
+            "His health insurance",
+            "His vacation days",
+            "His work shifts"
+          ],
+          "answer": 2,
+          "explain": "男子一開始問 How many vacation days do I still have this year，是在問特休天數，所以選 C。A 的月薪、B 的健康保險和 D 的輪班時間，對話中都沒有提到。"
+        },
+        {
+          "id": "d19-l5-q2",
+          "stem": "How many days does the man want to take off?",
+          "options": [
+            "Two",
+            "Four",
+            "Six",
+            "Eight"
+          ],
+          "answer": 1,
+          "explain": "男子說 I'd like to take four days off in August，所以選 B。C 的六天是他今年還剩下的天數；A 的兩天是休完四天後剩下的天數，不是他要休的天數；D 的八天，對話中沒有提到。"
+        },
+        {
+          "id": "d19-l5-q3",
+          "stem": "What does the woman tell the man to do?",
+          "options": [
+            "Call her in August",
+            "Talk to his manager",
+            "Visit another office",
+            "Fill out a form"
+          ],
+          "answer": 3,
+          "explain": "女子說 Please fill out the vacation form on our website，請他填表格，所以選 D。A，August 是男子想休假的月份，女子沒有請他打電話；B，告訴經理是男子自己說要做的，不是女子的要求；C，沒有提到去別的辦公室。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d19-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "web page",
+          "text": "Greenfield Market: Employee Benefits\nQuestions and Answers\n\nQ: When does my health insurance start?\nA: It starts on your first day of work. The company pays the full premium.\n\nQ: How many vacation days do I get?\nA: Full-time employees get twelve days a year. Part-time employees get six.\n\nQ: Can I work overtime?\nA: Yes, but please ask your supervisor first.\n\nQ: What should I do if I am sick?\nA: Call your store manager before your shift starts. If your absence is longer than two days, please bring a doctor's note.\n\nIf you have other questions, please call Thomas Weber at extension 214."
+        }
+      ],
+      "documentZh": "Greenfield Market：員工福利。問與答。問：我的健康保險什麼時候開始？答：從你上班的第一天開始，公司會支付全部的保險費。問：我有幾天特休？答：全職員工一年有十二天，兼職員工有六天。問：我可以加班嗎？答：可以，但請先詢問你的主管。問：生病時該怎麼做？答：請在你的班次開始前打電話給店經理。如果缺勤超過兩天，請帶醫生證明來。如果有其他問題，請撥分機 214 找 Thomas Weber。",
+      "questions": [
+        {
+          "id": "d19-r1-q1",
+          "stem": "What is the web page mainly about?",
+          "options": [
+            "How to apply for a job",
+            "Benefits for employees",
+            "New products in the store",
+            "A change in store hours"
+          ],
+          "answer": 1,
+          "explain": "標題就是 Employee Benefits，內容說明保險、休假、加班和病假，所以主題是員工福利。文中沒有說怎麼應徵工作，也沒有提到新產品或營業時間改變。"
+        },
+        {
+          "id": "d19-r1-q2",
+          "stem": "How many vacation days do part-time employees get each year?",
+          "options": [
+            "Two",
+            "Four",
+            "Six",
+            "Twelve"
+          ],
+          "answer": 2,
+          "explain": "文中寫 Part-time employees get six，所以兼職員工有六天。Twelve 是全職員工的天數；Two 出現在缺勤超過兩天的規定，和特休無關；Four 沒有提到。"
+        },
+        {
+          "id": "d19-r1-q3",
+          "stem": "According to the web page, who should employees ask before they work overtime?",
+          "options": [
+            "Their supervisor",
+            "The store manager",
+            "Mr. Weber",
+            "A doctor"
+          ],
+          "answer": 0,
+          "explain": "關於加班的回答寫 please ask your supervisor first，所以要先問主管。store manager 是生病時要打電話通知的人；Mr. Weber 負責回答其他問題；doctor 只出現在醫生證明的規定裡。"
+        },
+        {
+          "id": "d19-r1-q4",
+          "stem": "When does an employee need to bring a doctor's note?",
+          "options": [
+            "On the first day of work",
+            "Before a long vacation",
+            "After a one-day absence",
+            "After a three-day absence"
+          ],
+          "answer": 3,
+          "explain": "文中寫缺勤 longer than two days（超過兩天）要帶醫生證明，三天超過兩天，所以需要。一天沒有超過兩天，不需要；上班第一天是保險開始的日子；文中沒有說休長假前要帶醫生證明。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d19-p1",
+      "stem": "Mr. Weber will ___ next month after 40 years at the company.",
+      "options": ["deserve", "earn", "retire", "reimburse"],
+      "answer": 2,
+      "explain": "在公司工作 40 年後要離開職場，所以用 retire（退休）。deserve 是應得，earn 是賺得，reimburse 是償還費用，這三個動詞後面通常要接受詞，例如 earn money，這裡沒有受詞，意思也不完整。"
+    },
+    {
+      "id": "d19-p2",
+      "stem": "Employees can ___ check their overtime hours on our website.",
+      "options": ["easy", "easily", "ease", "easiness"],
+      "answer": 1,
+      "explain": "空格在 can 和動詞 check 中間，說明「輕鬆地查看」，要用副詞 easily。easy 是形容詞，不能說明動詞；ease 是名詞或動詞，easiness 是名詞，都不能放在 can 和 check 中間。"
+    },
+    {
+      "id": "d19-p3",
+      "stem": "Pay for the hotel first, and we will ___ you for the cost.",
+      "options": ["reimburse", "retire", "earn", "hire"],
+      "answer": 0,
+      "explain": "員工先付飯店費用，公司之後再把錢還給他，句型是 reimburse 人 for 費用。retire 是退休，earn 是賺錢，hire 是僱用，都不能和 for the cost 連成通順的意思。"
+    },
+    {
+      "id": "d19-p4",
+      "stem": "Ms. Khan speaks ___ to new employees about their benefits.",
+      "options": ["polite", "politeness", "impolite", "politely"],
+      "answer": 3,
+      "explain": "空格說明動詞 speaks，要用副詞 politely（有禮貌地）。polite 和 impolite（沒禮貌的）都是形容詞，不能說明動詞；politeness 是名詞「禮貌」，放在 speaks 後面不通。"
+    },
+    {
+      "id": "d19-p5",
+      "stem": "Tony is tired because he worked the night ___ at the factory.",
+      "options": ["premium", "shift", "pension", "raise"],
+      "answer": 1,
+      "explain": "work the night shift 的意思是上夜班，也說明了他為什麼累。premium 是保險費，pension 是退休金，raise 是加薪，都不能和 worked the night 搭配。"
+    },
+    {
+      "id": "d19-p6",
+      "stem": "My manager ___ agreed to my request for a day off.",
+      "options": ["final", "finality", "finally", "finalize"],
+      "answer": 2,
+      "explain": "句子已經有主詞 My manager 和動詞 agreed，空格在中間說明動詞，要用副詞 finally（終於）。final 是形容詞，finality 是名詞，finalize 是動詞，都不能放在主詞和動詞中間說明 agreed。"
+    },
+    {
+      "id": "d19-p7",
+      "stem": "New employees need to sign a one-year ___ on their first day.",
+      "options": ["shift", "absence", "insurance", "contract"],
+      "answer": 3,
+      "explain": "新員工要簽的是一年合約 contract。shift 是輪班，absence 是缺勤，都不是可以簽名的文件；insurance 是保險，而且是不可數名詞，前面不能用 a。"
+    },
+    {
+      "id": "d19-p8",
+      "stem": "If you have a bad cold, please take ___ and rest at home.",
+      "options": ["sick leave", "overtime pay", "a promotion", "a contract"],
+      "answer": 0,
+      "explain": "得了重感冒要在家休息，所以請病假，說 take sick leave。overtime pay 是加班費，a promotion 是升遷，a contract 是合約，都和生病在家休息無關。"
+    }
+  ]
+}

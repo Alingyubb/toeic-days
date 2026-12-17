@@ -1,0 +1,1016 @@
+{
+  "day": 55,
+  "title": "品質與評估",
+  "goal": "能比較產品的品質與測試結果，並正確選出比較級、最高級、as…as 和數量詞。",
+  "words": [
+    {
+      "id": "w-manufacturing-n",
+      "word": "manufacturing",
+      "pos": "n.",
+      "ipa": "/ˌmænjəˈfæktʃərɪŋ/",
+      "zh": "製造業、製造",
+      "example": {
+        "en": "With over a hundred factories, the city is known for car manufacturing.",
+        "zh": "這座城市有一百多間工廠，以汽車製造業聞名。"
+      },
+      "collocations": [
+        { "en": "manufacturing plant", "zh": "製造工廠" },
+        { "en": "manufacturing costs", "zh": "製造成本" },
+        { "en": "the manufacturing process", "zh": "製造過程" }
+      ],
+      "usage": "公司介紹、產業新聞、工廠職缺",
+      "note": "不可數名詞，不加 s。製造商是 manufacturer。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-quality-control-n",
+      "word": "quality control",
+      "pos": "n.",
+      "ipa": "/ˈkwɑːləti kənˌtroʊl/",
+      "zh": "品質管制",
+      "example": {
+        "en": "Quality control checks every phone before it leaves the factory.",
+        "zh": "每支手機出廠前，品管部門都會檢查。"
+      },
+      "collocations": [
+        { "en": "quality control inspector", "zh": "品管檢查員" },
+        { "en": "strict quality control", "zh": "嚴格的品質管制" }
+      ],
+      "usage": "工廠職稱、會議中討論產品問題",
+      "note": "不可數名詞，常縮寫成 QC，也可以指公司的品管部門。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-defective-adj",
+      "word": "defective",
+      "pos": "adj.",
+      "ipa": "/dɪˈfektɪv/",
+      "zh": "有瑕疵的",
+      "example": {
+        "en": "My new kettle was defective, so the store replaced it.",
+        "zh": "我新買的熱水壺有瑕疵，所以店家幫我換了一個。"
+      },
+      "collocations": [
+        { "en": "a defective product", "zh": "瑕疵品" },
+        { "en": "replace a defective part", "zh": "更換有瑕疵的零件" }
+      ],
+      "usage": "退換貨信件、客服對話、保固說明",
+      "note": "名詞是 defect（瑕疵）。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-durability-n",
+      "word": "durability",
+      "pos": "n.",
+      "ipa": "/ˌdʊrəˈbɪləti/",
+      "zh": "耐用性",
+      "example": {
+        "en": "To test the chair's durability, we dropped it fifty times.",
+        "zh": "為了測試椅子的耐用性，我們把它摔了五十次。"
+      },
+      "collocations": [
+        { "en": "test the durability", "zh": "測試耐用性" },
+        { "en": "improve durability", "zh": "提高耐用性" }
+      ],
+      "usage": "產品測試報告、廣告中的產品特色",
+      "note": "不可數名詞；形容詞是 durable。",
+      "category": "shopping",
+      "difficulty": 4
+    },
+    {
+      "id": "w-precision-n",
+      "word": "precision",
+      "pos": "n.",
+      "ipa": "/prɪˈsɪʒn/",
+      "zh": "精確度",
+      "example": {
+        "en": "A watchmaker needs precision because the parts are so small.",
+        "zh": "製錶師需要很高的精確度，因為零件非常小。"
+      },
+      "collocations": [
+        { "en": "with great precision", "zh": "非常精確地" },
+        { "en": "precision tools", "zh": "精密工具" }
+      ],
+      "usage": "機器規格、製造過程的說明",
+      "note": "不可數名詞；形容詞是 precise（精確的）。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-product-line-n",
+      "word": "product line",
+      "pos": "n.",
+      "ipa": "/ˈprɑːdʌkt laɪn/",
+      "zh": "產品線、產品系列",
+      "example": {
+        "en": "We are adding two face creams to our skin care product line.",
+        "zh": "我們要在護膚產品線中增加兩款面霜。"
+      },
+      "collocations": [
+        { "en": "expand a product line", "zh": "擴大產品線" },
+        { "en": "a new product line", "zh": "新的產品系列" }
+      ],
+      "usage": "行銷會議、公司發表新產品的新聞",
+      "note": "指同一類的整組產品，不是工廠的生產線（assembly line）。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-batch-n",
+      "word": "batch",
+      "pos": "n.",
+      "ipa": "/bætʃ/",
+      "zh": "一批、批次",
+      "example": {
+        "en": "The first batch of cookies burned, so I baked another.",
+        "zh": "第一批餅乾烤焦了，所以我又烤了一批。"
+      },
+      "collocations": [
+        { "en": "a batch of orders", "zh": "一批訂單" },
+        { "en": "batch number", "zh": "批號" },
+        { "en": "in batches", "zh": "分批" }
+      ],
+      "usage": "生產進度、說明哪一批產品有問題",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-assembly-worker-n",
+      "word": "assembly worker",
+      "pos": "n.",
+      "ipa": "/əˈsembli ˌwɝːkɚ/",
+      "zh": "組裝工人",
+      "example": {
+        "en": "Each assembly worker puts two wheels on the bike frame.",
+        "zh": "每位組裝工人要把兩個輪子裝到自行車車架上。"
+      },
+      "collocations": [
+        { "en": "hire assembly workers", "zh": "雇用組裝工人" },
+        { "en": "an experienced assembly worker", "zh": "有經驗的組裝工人" }
+      ],
+      "usage": "工廠徵才廣告、Part 1 生產線照片",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-innovative-adj",
+      "word": "innovative",
+      "pos": "adj.",
+      "ipa": "/ˈɪnəveɪtɪv/",
+      "zh": "創新的",
+      "example": {
+        "en": "This innovative umbrella dries itself, unlike any other on the market.",
+        "zh": "這把創新的雨傘會自動變乾，和市面上其他的雨傘都不同。"
+      },
+      "collocations": [
+        { "en": "an innovative product", "zh": "創新的產品" },
+        { "en": "innovative technology", "zh": "創新的技術" }
+      ],
+      "usage": "產品廣告、公司得獎新聞",
+      "note": "名詞是 innovation（創新）。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-prerequisite-n",
+      "word": "prerequisite",
+      "pos": "n.",
+      "ipa": "/ˌpriːˈrekwəzɪt/",
+      "zh": "先決條件",
+      "example": {
+        "en": "Spanish 1 is a prerequisite, so take it before Spanish 2.",
+        "zh": "西班牙文一是先決條件，所以要先修完才能修西班牙文二。"
+      },
+      "collocations": [
+        { "en": "a prerequisite for the course", "zh": "修這門課的先決條件" },
+        { "en": "meet the prerequisites", "zh": "符合先決條件" }
+      ],
+      "usage": "徵才廣告的應徵條件、課程報名說明",
+      "note": "後面常接 for。",
+      "category": "jobs",
+      "difficulty": 5
+    },
+    {
+      "id": "w-recommendation-n",
+      "word": "recommendation",
+      "pos": "n.",
+      "ipa": "/ˌrekəmənˈdeɪʃn/",
+      "zh": "推薦、建議",
+      "example": {
+        "en": "On my doctor's recommendation, I started walking after dinner.",
+        "zh": "在醫生的建議下，我開始在晚餐後散步。"
+      },
+      "collocations": [
+        { "en": "a letter of recommendation", "zh": "推薦信" },
+        { "en": "make a recommendation", "zh": "提出建議" }
+      ],
+      "usage": "求職文件、報告最後的建議事項",
+      "note": "動詞是 recommend，注意是一個 c、兩個 m。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-expectation-n",
+      "word": "expectation",
+      "pos": "n.",
+      "ipa": "/ˌekspekˈteɪʃn/",
+      "zh": "期望",
+      "example": {
+        "en": "Our expectations were low, but the movie was wonderful.",
+        "zh": "我們原本的期望很低，但電影非常精彩。"
+      },
+      "collocations": [
+        { "en": "meet expectations", "zh": "符合期望" },
+        { "en": "exceed expectations", "zh": "超出期望" }
+      ],
+      "usage": "業績報告、顧客評論",
+      "note": "表示對結果的期望時，常用複數 expectations。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-preference-n",
+      "word": "preference",
+      "pos": "n.",
+      "ipa": "/ˈprefrəns/",
+      "zh": "偏好",
+      "example": {
+        "en": "Tea or coffee? Let me know your preference.",
+        "zh": "茶還是咖啡？告訴我你比較喜歡哪一種。"
+      },
+      "collocations": [
+        { "en": "have a preference for aisle seats", "zh": "偏好靠走道的座位" },
+        { "en": "customer preferences", "zh": "顧客的偏好" }
+      ],
+      "usage": "市場調查、訂位或訂餐時詢問需求",
+      "note": "「對…的偏好」用 preference for。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-comparison-n",
+      "word": "comparison",
+      "pos": "n.",
+      "ipa": "/kəmˈperɪsn/",
+      "zh": "比較",
+      "example": {
+        "en": "After a comparison of three phone plans, she chose the cheapest.",
+        "zh": "比較了三種手機方案後，她選了最便宜的。"
+      },
+      "collocations": [
+        { "en": "in comparison with last year", "zh": "和去年相比" },
+        { "en": "price comparison", "zh": "比價" }
+      ],
+      "usage": "產品比較表、銷售報告",
+      "note": "動詞是 compare。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-alternative-n",
+      "word": "alternative",
+      "pos": "n.",
+      "ipa": "/ɔːlˈtɝːnətɪv/",
+      "zh": "替代方案、其他選擇",
+      "example": {
+        "en": "If the highway is closed, Route 9 is a good alternative.",
+        "zh": "如果高速公路封閉，9 號公路是不錯的替代路線。"
+      },
+      "collocations": [
+        { "en": "an alternative to plastic", "zh": "塑膠的替代品" },
+        { "en": "a cheaper alternative", "zh": "更便宜的選擇" }
+      ],
+      "usage": "商品缺貨、行程變更時提出其他選擇",
+      "note": "「…的替代品」用 alternative to。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-advantage-n",
+      "word": "advantage",
+      "pos": "n.",
+      "ipa": "/ədˈvæntɪdʒ/",
+      "zh": "優點、優勢",
+      "example": {
+        "en": "One advantage of living downtown is the short trip to work.",
+        "zh": "住在市中心的一個優點是上班路程很短。"
+      },
+      "collocations": [
+        { "en": "take advantage of the sale", "zh": "把握特賣的機會" },
+        { "en": "an advantage over other companies", "zh": "勝過其他公司的優勢" }
+      ],
+      "usage": "比較產品或方案、促銷廣告",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-disadvantage-n",
+      "word": "disadvantage",
+      "pos": "n.",
+      "ipa": "/ˌdɪsədˈvæntɪdʒ/",
+      "zh": "缺點、不利之處",
+      "example": {
+        "en": "The apartment is cheap, but its main disadvantage is the noise.",
+        "zh": "這間公寓很便宜，但它主要的缺點是吵。"
+      },
+      "collocations": [
+        { "en": "the main disadvantage", "zh": "主要缺點" },
+        { "en": "advantages and disadvantages", "zh": "優缺點" }
+      ],
+      "usage": "產品評論、會議中討論方案的好壞",
+      "note": "字首 dis- 表示相反，是 advantage 的反義字。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-efficiency-n",
+      "word": "efficiency",
+      "pos": "n.",
+      "ipa": "/ɪˈfɪʃnsi/",
+      "zh": "效率",
+      "example": {
+        "en": "Thanks to better efficiency, we now finish orders in half the time.",
+        "zh": "多虧效率提高，我們現在只要一半的時間就能完成訂單。"
+      },
+      "collocations": [
+        { "en": "improve efficiency", "zh": "提高效率" },
+        { "en": "energy efficiency", "zh": "能源效率" }
+      ],
+      "usage": "工作流程改善、家電產品說明",
+      "note": "形容詞是 efficient（有效率的）。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-product-review-n",
+      "word": "product review",
+      "pos": "n.",
+      "ipa": "/ˈprɑːdʌkt rɪˌvjuː/",
+      "zh": "產品評論",
+      "example": {
+        "en": "He wrote a product review saying the blender was too loud.",
+        "zh": "他寫了一篇產品評論，說這台果汁機太吵。"
+      },
+      "collocations": [
+        { "en": "post a product review", "zh": "發表產品評論" },
+        { "en": "read product reviews online", "zh": "上網看產品評論" }
+      ],
+      "usage": "Part 7 網路購物的多篇閱讀",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-scheduling-conflict-n",
+      "word": "scheduling conflict",
+      "pos": "n.",
+      "ipa": "/ˈskedʒuːlɪŋ ˌkɑːnflɪkt/",
+      "zh": "行程衝突",
+      "example": {
+        "en": "Because of a scheduling conflict, Leo can't attend both meetings.",
+        "zh": "因為行程衝突，Leo 沒辦法兩場會議都參加。"
+      },
+      "collocations": [
+        { "en": "have a scheduling conflict", "zh": "行程有衝突" },
+        { "en": "due to a scheduling conflict", "zh": "由於行程衝突" }
+      ],
+      "usage": "改期的電子郵件、無法出席會議的理由",
+      "category": "meeting",
+      "difficulty": 4
+    },
+    {
+      "id": "w-onboarding-n",
+      "word": "onboarding",
+      "pos": "n.",
+      "ipa": "/ˈɑːnˌbɔːrdɪŋ/",
+      "zh": "到職訓練",
+      "example": {
+        "en": "During onboarding, new staff learn the rules and get their passwords.",
+        "zh": "到職訓練期間，新員工會了解規定並拿到密碼。"
+      },
+      "collocations": [
+        { "en": "the onboarding process", "zh": "到職流程" },
+        { "en": "onboarding materials", "zh": "到職訓練資料" }
+      ],
+      "usage": "人事部門通知、新進員工的行程表",
+      "note": "不可數名詞，指幫助新人熟悉公司的整個過程。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-improvement-n",
+      "word": "improvement",
+      "pos": "n.",
+      "ipa": "/ɪmˈpruːvmənt/",
+      "zh": "改善、進步",
+      "example": {
+        "en": "Your English is much clearer now. What a big improvement!",
+        "zh": "你的英文現在清楚多了，真是很大的進步！"
+      },
+      "collocations": [
+        { "en": "a big improvement", "zh": "很大的進步" },
+        { "en": "room for improvement", "zh": "進步的空間" },
+        { "en": "quality improvement", "zh": "品質改善" }
+      ],
+      "usage": "員工考核、品質會議",
+      "note": "「在…方面的改善」用 improvement in。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-design-v",
+      "word": "design",
+      "pos": "v. / n.",
+      "ipa": "/dɪˈzaɪn/",
+      "zh": "設計",
+      "example": {
+        "en": "Could you design a logo for our new cafe?",
+        "zh": "你可以幫我們新開的咖啡廳設計標誌嗎？"
+      },
+      "collocations": [
+        { "en": "design a logo", "zh": "設計標誌" },
+        { "en": "a simple design", "zh": "簡單的設計" },
+        { "en": "be designed for children", "zh": "專為兒童設計" }
+      ],
+      "usage": "產品說明、請設計公司製作標誌或網站",
+      "note": "g 不發音。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-development-n",
+      "word": "development",
+      "pos": "n.",
+      "ipa": "/dɪˈveləpmənt/",
+      "zh": "開發、發展",
+      "example": {
+        "en": "The app is still in development and will be ready next year.",
+        "zh": "這個應用程式還在開發中，明年會完成。"
+      },
+      "collocations": [
+        { "en": "product development", "zh": "產品開發" },
+        { "en": "research and development", "zh": "研究與開發（研發）" }
+      ],
+      "usage": "部門名稱、新產品進度報告",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-durable-adj",
+      "word": "durable",
+      "pos": "adj.",
+      "ipa": "/ˈdʊrəbl/",
+      "zh": "耐用的",
+      "example": {
+        "en": "These boots are so durable that I've worn them for ten years.",
+        "zh": "這雙靴子非常耐用，我已經穿了十年。"
+      },
+      "collocations": [
+        { "en": "durable materials", "zh": "耐用的材料" },
+        { "en": "durable and lightweight", "zh": "耐用又輕便" }
+      ],
+      "usage": "商品廣告、產品評論",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-measure-v",
+      "word": "measure",
+      "pos": "v.",
+      "ipa": "/ˈmeʒɚ/",
+      "zh": "測量、衡量",
+      "example": {
+        "en": "Please measure the window before you buy the curtains.",
+        "zh": "買窗簾之前，請先量窗戶的尺寸。"
+      },
+      "collocations": [
+        { "en": "measure the length", "zh": "測量長度" },
+        { "en": "measure customer satisfaction", "zh": "衡量顧客滿意度" }
+      ],
+      "usage": "Part 1 量尺寸的照片、產品測試說明",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-opportunity-n",
+      "word": "opportunity",
+      "pos": "n.",
+      "ipa": "/ˌɑːpɚˈtuːnəti/",
+      "zh": "機會",
+      "example": {
+        "en": "Don't miss this opportunity to study abroad for free.",
+        "zh": "別錯過這個免費出國讀書的機會。"
+      },
+      "collocations": [
+        { "en": "job opportunity", "zh": "工作機會" },
+        { "en": "have an opportunity to learn", "zh": "有機會學習" }
+      ],
+      "usage": "徵才廣告、課程與活動宣傳",
+      "note": "「做某事的機會」用 opportunity to 加原形動詞。",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-useful-adj",
+      "word": "useful",
+      "pos": "adj.",
+      "ipa": "/ˈjuːsfəl/",
+      "zh": "有用的",
+      "example": {
+        "en": "A flashlight is useful when the power goes out.",
+        "zh": "停電的時候，手電筒很有用。"
+      },
+      "collocations": [
+        { "en": "useful information", "zh": "有用的資訊" },
+        { "en": "useful feedback", "zh": "有用的意見" }
+      ],
+      "usage": "產品評論、問卷與講座的回饋",
+      "note": "開頭的發音像 you，所以用 a useful tool，不用 an。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-creative-adj",
+      "word": "creative",
+      "pos": "adj.",
+      "ipa": "/kriˈeɪtɪv/",
+      "zh": "有創意的",
+      "example": {
+        "en": "Our creative chef makes cakes that look like shoes.",
+        "zh": "我們很有創意的主廚會做外型像鞋子的蛋糕。"
+      },
+      "collocations": [
+        { "en": "a creative idea", "zh": "有創意的點子" },
+        { "en": "creative thinking", "zh": "創意思考" }
+      ],
+      "usage": "設計和行銷職缺、廣告比賽",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-exceed-v",
+      "word": "exceed",
+      "pos": "v.",
+      "ipa": "/ɪkˈsiːd/",
+      "zh": "超過",
+      "example": {
+        "en": "Your bag must not exceed 20 kilograms, or you'll pay extra.",
+        "zh": "你的行李不能超過 20 公斤，否則要額外付費。"
+      },
+      "collocations": [
+        { "en": "exceed the limit", "zh": "超過限制" },
+        { "en": "exceed the budget", "zh": "超出預算" }
+      ],
+      "usage": "行李或重量限制、業績超過目標",
+      "note": "及物動詞，直接接受詞，不用再加 than。",
+      "category": "business",
+      "difficulty": 4
+    }
+  ],
+  "grammar": {
+    "title": "比較與數量綜合",
+    "points": [
+      {
+        "heading": "先找線索字：than、as、the",
+        "body": "看到 than，前面通常用比較級（faster、more useful）。as 和 as 中間用原級（as fast as）。看到 the，加上 of all、in the company 或 ever 這類範圍，用最高級（the fastest）。比較級前面可以加 much、far、even 或 a little，但不能加 very。",
+        "examples": [
+          {
+            "en": "This model is much lighter than the old one.",
+            "zh": "這個型號比舊的輕很多。"
+          },
+          {
+            "en": "The second test was as difficult as the first.",
+            "zh": "第二次測試和第一次一樣難。"
+          },
+          {
+            "en": "It is the most useful tool in the kitchen.",
+            "zh": "它是廚房裡最有用的工具。"
+          }
+        ]
+      },
+      {
+        "heading": "數量詞要看後面的名詞",
+        "body": "many、few、fewer 接複數名詞；much、little、less 接不可數名詞（口語中有人會說 less complaints，考試請選 fewer）；each 和 every 接單數名詞。時間、金額和距離當成一個總量時，習慣用 less than，例如 less than five minutes。另外，the number of（…的數量）當主詞時，動詞用單數；a number of（許多）加複數名詞時，動詞用複數。",
+        "examples": [
+          {
+            "en": "We had fewer complaints and less waste this month.",
+            "zh": "這個月我們的客訴和廢料都變少了。"
+          },
+          {
+            "en": "The number of orders is growing.",
+            "zh": "訂單的數量正在增加。"
+          },
+          {
+            "en": "A number of customers are waiting outside.",
+            "zh": "有許多顧客在外面等候。"
+          }
+        ]
+      },
+      {
+        "heading": "倍數和百分比放在比較的前面",
+        "body": "倍數放在 as…as 前面：twice as long as（兩倍長）、three times as many orders as（訂單數量是…的三倍）。百分比或數字放在比較級前面：20 percent cheaper（便宜百分之二十）、two hours longer（久兩個小時）。",
+        "examples": [
+          {
+            "en": "The new battery lasts twice as long as the old one.",
+            "zh": "新電池的續航時間是舊電池的兩倍。"
+          },
+          {
+            "en": "This printer uses 20 percent less ink.",
+            "zh": "這台印表機少用百分之二十的墨水。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d55-g1",
+        "stem": "The new battery lasts ___ than the old one.",
+        "options": ["long", "longer", "longest", "as long"],
+        "answer": 1,
+        "explain": "空格後面有 than，要用比較級 longer。long 是原級，不能直接接 than；longest 是最高級，用在三者以上的比較；as long 後面要接 as，不是 than。"
+      },
+      {
+        "id": "d55-g2",
+        "stem": "___ customers complained this month than last month.",
+        "options": ["Less", "Little", "Fewer", "Few"],
+        "answer": 2,
+        "explain": "customers 是可數複數名詞，句中又有 than，所以用 few 的比較級 Fewer。Less 和 Little 要接不可數名詞；Few 可以接複數名詞，但它是原級，不能和 than 搭配。"
+      },
+      {
+        "id": "d55-g3",
+        "stem": "Of all the chairs we tested, this one is the ___.",
+        "options": ["durable", "more durable", "as durable", "most durable"],
+        "answer": 3,
+        "explain": "Of all the chairs（在所有椅子當中）表示範圍，空格前又有 the，所以用最高級 most durable。durable 是原級，沒有比較的意思；more durable 是比較級，用來比較兩者；as durable 後面還要有 as，前面也不加 the。"
+      },
+      {
+        "id": "d55-g4",
+        "stem": "The new machine is ___ as fast as the old one.",
+        "options": ["twice", "very", "much", "more"],
+        "answer": 0,
+        "explain": "as fast as 前面可以放倍數，twice as fast as 是「兩倍快」。very 只能修飾原級，例如 very fast，不能放在 as…as 前面；much 修飾比較級，例如 much faster；more 是比較級，不能和 as…as 一起用。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d55-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Which sample is stronger, the steel one or the plastic one?"
+        }
+      ],
+      "scriptZh": "哪一個樣品比較堅固，鋼製的還是塑膠的？（A）在樣品室裡。（B）鋼製的，堅固得多。（C）是的，我們兩個都測試過了。",
+      "questions": [
+        {
+          "id": "d55-l1-q1",
+          "options": ["In the sample room.", "The steel one, by far.", "Yes, we tested them both."],
+          "answer": 1,
+          "explain": "問句要對方從兩個樣品中選一個，B 選了鋼製的，by far 表示差距很大。A 回答的是地點，並重複 sample 來混淆；Which 開頭的問句不能用 Yes 回答，而且 C 沒有說哪一個比較堅固。"
+        }
+      ]
+    },
+    {
+      "id": "d55-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Why was this batch of mugs sent back?"
+        }
+      ],
+      "scriptZh": "這批馬克杯為什麼被退回來？（A）大部分都有裂痕。（B）我中午回來。（C）請給我一杯咖啡。",
+      "questions": [
+        {
+          "id": "d55-l2-q1",
+          "options": ["Most of them were cracked.", "I'll be back at noon.", "A cup of coffee, please."],
+          "answer": 0,
+          "explain": "Why 問原因，A 說大部分的杯子有裂痕，就是退貨的理由。B 重複 back 這個字，但說的是自己回來的時間；C 用和 mugs 有關的咖啡來混淆，是在點飲料。"
+        }
+      ]
+    },
+    {
+      "id": "d55-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "How many customers filled out our survey?"
+        }
+      ],
+      "scriptZh": "有多少顧客填寫了我們的問卷？（A）大約一個月兩次。（B）請把它裝滿。（C）比我們預期的多。",
+      "questions": [
+        {
+          "id": "d55-l3-q1",
+          "options": ["About twice a month.", "Fill it to the top, please.", "More than we expected."],
+          "answer": 2,
+          "explain": "How many 問數量，C 沒有說出確切數字，但說人數比預期的多，是合理的回答。A 回答的是頻率，適合 How often；B 重複 fill 這個字，但意思是把容器裝滿。"
+        }
+      ]
+    },
+    {
+      "id": "d55-l4",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Omar, do you have the test results for our new cordless drill?"
+        },
+        {
+          "speaker": "M1",
+          "text": "Yes, I just finished the report. The battery lasted almost twice as long as the one in our current model."
+        },
+        {
+          "speaker": "W1",
+          "text": "That's a big improvement! What about durability?"
+        },
+        {
+          "speaker": "M1",
+          "text": "It's very strong. We dropped ten drills from a height of two meters, and all of them still worked. The only problem is the handle. Several testers said it was too big for their hands."
+        },
+        {
+          "speaker": "W1",
+          "text": "Hmm, comfort is important to our customers. Can the design team fix that before we launch the drill in March?"
+        },
+        {
+          "speaker": "M1",
+          "text": "I think so. They're already working on two smaller alternatives."
+        },
+        {
+          "speaker": "W1",
+          "text": "Good. Let's look at both of them with the team on Thursday."
+        },
+        {
+          "speaker": "M1",
+          "text": "Sounds good. I'll book a meeting room this afternoon."
+        }
+      ],
+      "scriptZh": "女：Omar，你有我們新款充電式電鑽的測試結果嗎？男：有，我剛寫完報告。電池的續航時間幾乎是我們現有型號的兩倍。女：真是很大的進步！那耐用性呢？男：非常堅固。我們把十支電鑽從兩公尺高的地方摔下來，全部都還能運作。唯一的問題是握把，有幾位測試人員說，握把對他們的手來說太大了。女：嗯，舒適度對我們的顧客很重要。設計團隊能在三月推出電鑽之前修正這一點嗎？男：我想可以。他們已經在做兩個比較小的替代方案了。女：很好。我們星期四和團隊一起看這兩個方案吧。男：好啊，我今天下午會去預約會議室。",
+      "questions": [
+        {
+          "id": "d55-l4-q1",
+          "stem": "What are the speakers mainly discussing?",
+          "options": ["A late delivery from a supplier", "A complaint from a customer", "The results of a product test", "The price of a new tool"],
+          "answer": 2,
+          "explain": "女子一開始就問新電鑽的測試結果，接著兩人談電池、耐用性和握把，所以選 C。A 的供應商延遲交貨和 D 的價格都沒有提到；B 的意見來自測試人員，不是顧客的客訴。"
+        },
+        {
+          "id": "d55-l4-q2",
+          "stem": "What problem does the man mention?",
+          "options": ["A battery is weak.", "A handle is too large.", "Some drills stopped working.", "Some testers were absent."],
+          "answer": 1,
+          "explain": "男子說 The only problem is the handle，測試人員覺得握把太大，所以選 B。A 和他說的相反，新電池的續航時間幾乎是兩倍；C 也相反，十支電鑽摔過之後全部都能運作；D 的測試人員缺席沒有提到。"
+        },
+        {
+          "id": "d55-l4-q3",
+          "stem": "What will the man do this afternoon?",
+          "options": ["Reserve a room", "Repeat a test", "Finish a report", "Design a handle"],
+          "answer": 0,
+          "explain": "男子最後說 I'll book a meeting room this afternoon，book 在這裡是「預約」，和 reserve 意思相同，所以選 A。B 的重新測試沒有提到；C 的報告他剛才已經寫完了；D 的握把是設計團隊在處理。"
+        }
+      ]
+    },
+    {
+      "id": "d55-l5",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Before we finish today's meeting, let me go over our quality improvement plan."
+        },
+        {
+          "speaker": "M2",
+          "text": "Last year, four percent of our lamps were returned, and that rate was twice as high as the year before."
+        },
+        {
+          "speaker": "M2",
+          "text": "Most of those lamps had defective switches, and all of the switches came from the same supplier."
+        },
+        {
+          "speaker": "M2",
+          "text": "Our first step, therefore, is to buy switches from a different company."
+        },
+        {
+          "speaker": "M2",
+          "text": "Second, starting on May 1, quality control will inspect every batch twice instead of once."
+        },
+        {
+          "speaker": "M2",
+          "text": "This will take a little more time, but fewer defective lamps will reach our customers."
+        },
+        {
+          "speaker": "M2",
+          "text": "Finally, all assembly workers will attend a two-hour training session in April."
+        },
+        {
+          "speaker": "M2",
+          "text": "Sofia will email you the sign-up sheet today, so please choose a training time by Friday."
+        }
+      ],
+      "scriptZh": "在結束今天的會議之前，我來說明一下我們的品質改善計畫。去年，我們有百分之四的檯燈被退回，這個比率是前一年的兩倍。那些檯燈大部分都有開關瑕疵，而所有的開關都來自同一家供應商。因此，我們的第一步是改向另一家公司購買開關。第二，從 5 月 1 日開始，品管部門每一批都會檢查兩次，而不是一次。這會多花一點時間，但送到顧客手上的瑕疵檯燈會變少。最後，所有組裝工人都要在四月參加兩小時的訓練課程。Sofia 今天會用電子郵件把報名表寄給你們，請在星期五以前選好訓練時間。",
+      "questions": [
+        {
+          "id": "d55-l5-q1",
+          "stem": "Why were most of the lamps returned?",
+          "options": ["They arrived late.", "They had faulty parts.", "They were too expensive.", "They were the wrong color."],
+          "answer": 1,
+          "explain": "說話者說 Most of those lamps had defective switches，也就是開關有瑕疵，faulty 和 defective 意思相同，所以選 B。A 的晚送達、C 的太貴和 D 的顏色錯誤都沒有提到。"
+        },
+        {
+          "id": "d55-l5-q2",
+          "stem": "What will change on May 1?",
+          "options": ["The price of the lamps", "The time of the meetings", "The length of the training", "The number of inspections"],
+          "answer": 3,
+          "explain": "從 5 月 1 日起，每一批會檢查兩次而不是一次，也就是檢查次數改變，所以選 D。A 的檯燈價格和 B 的會議時間都沒有提到要改變；C 的訓練是在四月，只說是兩小時，沒有說長度要改變。"
+        },
+        {
+          "id": "d55-l5-q3",
+          "stem": "What are the listeners asked to do by Friday?",
+          "options": ["Send an email to a supplier", "Return some lamps", "Choose a training time", "Test some switches"],
+          "answer": 2,
+          "explain": "最後一句說 please choose a training time by Friday，所以選 C。A 的電子郵件是 Sofia 要寄給聽眾的報名表，不是寄給供應商；B 的退回檯燈是顧客去年做的事；D 的測試開關沒有要求聽眾做。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d55-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "email",
+          "text": "To: Anil Kumar\nFrom: Greenfield Market Customer Service\nDate: October 10\nSubject: Tell us what you think\n\nDear Mr. Kumar,\n\nThank you for shopping at Greenfield Market. Last month, you bought a coffee maker from our online store, and we hope you are enjoying it. [1]\n\nPlease take a moment to complete our customer survey. It has only ten questions and takes [2] than five minutes. We will ask you about the quality of the product, the speed of the delivery, and the help you received from our staff.\n\nYour answers will be very [3] to us because they show us what we are doing well and what needs improvement. We will not share your personal information with any other company.\n\nAs a small gift, [4] customer who completes the survey by October 31 will receive a coupon for 15 percent off one order. To begin, just click the link below.\n\nWe look forward to hearing from you.\n\nSincerely,\nGrace Adeyemi\nCustomer Service Manager"
+        }
+      ],
+      "documentZh": "收件人：Anil Kumar。寄件人：Greenfield Market 客服部。日期：10 月 10 日。主旨：告訴我們您的想法。Kumar 先生您好，感謝您在 Greenfield Market 購物。上個月您在我們的網路商店買了一台咖啡機，希望您用得愉快。現在我們想聽聽您的使用經驗。請花一點時間填寫我們的顧客問卷。問卷只有十題，不到五分鐘就能完成。我們會詢問產品的品質、送貨的速度，以及我們的員工提供的協助。您的回答對我們非常有用，因為我們能從中知道哪些地方做得好、哪些地方需要改善。我們不會把您的個人資料提供給其他公司。為了表達小小的謝意，每位在 10 月 31 日以前完成問卷的顧客，都會收到一張單筆訂單八五折的優惠券。只要點選下方的連結就能開始。期待收到您的回覆。客服經理 Grace Adeyemi 敬上。",
+      "questions": [
+        {
+          "id": "d55-r1-q1",
+          "stem": "[1]",
+          "options": [
+            "Unfortunately, this item is no longer available.",
+            "Your new coffee maker will be shipped tomorrow.",
+            "We are sorry to hear about the broken machine.",
+            "Now we would like to hear about your experience."
+          ],
+          "answer": 3,
+          "explain": "前面說希望顧客用得愉快，後面請他填寫問卷，中間接「想聽聽您的使用經驗」最順。第一句說商品已經買不到，和已經買到的顧客無關；第二句說明天才出貨，但他上個月就買了，信中也當作他已經在使用；第三句說機器壞了，和前面希望他用得愉快矛盾。"
+        },
+        {
+          "id": "d55-r1-q2",
+          "stem": "[2]",
+          "options": ["less", "least", "little", "much"],
+          "answer": 0,
+          "explain": "空格後面有 than，要用比較級，less than five minutes 是「不到五分鐘」。least 是最高級，little 和 much 是原級，都不能接 than。"
+        },
+        {
+          "id": "d55-r1-q3",
+          "stem": "[3]",
+          "options": ["defective", "useful", "durable", "creative"],
+          "answer": 1,
+          "explain": "後面說明原因：回答能讓公司知道哪裡做得好、哪裡要改善，所以是 useful（有用的）。defective（有瑕疵的）和 durable（耐用的）用來形容產品，不能形容問卷的回答；creative（有創意的）和後面的原因接不上。"
+        },
+        {
+          "id": "d55-r1-q4",
+          "stem": "[4]",
+          "options": ["all", "several", "each", "most"],
+          "answer": 2,
+          "explain": "customer 是單數，後面的動詞 completes 也是單數形式，所以用 each（每一位）。all、several（幾個）和 most（大部分）後面都要接複數的 customers。"
+        }
+      ]
+    },
+    {
+      "id": "d55-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "product review",
+          "text": "Product: HT-30 Rolling Toolbox by Highland Tools\nReviewer: Ana Souza\nRating: 3 out of 5 stars\nDate: March 4\n\nI run a small repair business, so I need a toolbox that is both strong and easy to move. The HT-30 holds twice as many tools as my old toolbox, and the drawers open smoothly.\n\nHowever, there are two disadvantages. First, it is much heavier than I expected, so it is hard to carry up the stairs. Second, one of the wheels broke after only three weeks. The advertisement says that the wheels are made of durable materials, so I was disappointed."
+        },
+        {
+          "kind": "reply",
+          "text": "From: David Cho, Highland Tools Customer Service\nDate: March 6\n\nDear Ms. Souza,\n\nThank you for your product review. I am sorry about the broken wheel. We recently learned that one batch of HT-30 wheels was defective. We will mail you a free set of new wheels this week, and you do not need to return the old ones.\n\nYou also mentioned the weight. If you often use stairs, our lightest model may be a better alternative. You may exchange your toolbox until March 31. To do so, please reply to this message with your order number.\n\nDavid Cho"
+        },
+        {
+          "kind": "web page",
+          "text": "Highland Tools: Compare Our Rolling Toolboxes\n\nModel | Weight | Maximum load | Warranty | Price\nHT-20 | 6 kg | 25 kg | 1 year | $85\nHT-30 | 11 kg | 40 kg | 2 years | $120\nHT-40 | 9 kg | 45 kg | 3 years | $160\nHT-50 | 14 kg | 60 kg | 3 years | $210\n\nEvery model comes with a lock and four wheels.\nDelivery is free for orders over $100."
+        }
+      ],
+      "documentZh": "【產品評論】產品：Highland Tools 的 HT-30 滾輪工具箱。評論者：Ana Souza。評分：3 顆星（滿分 5 顆星）。日期：3 月 4 日。我經營一家小型維修公司，所以需要堅固又容易移動的工具箱。HT-30 能裝的工具是我舊工具箱的兩倍，抽屜開起來也很順。不過，它有兩個缺點。第一，它比我預期的重很多，所以很難搬上樓梯。第二，才過三個星期，就有一個輪子壞了。廣告說輪子是用耐用的材料做的，所以我很失望。\n\n【回覆】寄件人：Highland Tools 客服部 David Cho。日期：3 月 6 日。Souza 女士您好，感謝您的產品評論。很抱歉輪子壞了。我們最近得知有一批 HT-30 的輪子有瑕疵。我們這週會免費寄一組新輪子給您，舊輪子不需要退回。您也提到了重量。如果您經常走樓梯，我們最輕的型號可能是更好的選擇。您可以在 3 月 31 日以前更換工具箱。如果要更換，請回覆這則訊息並附上您的訂單編號。David Cho。\n\n【網頁】Highland Tools：比較我們的滾輪工具箱。型號｜重量｜最大承重｜保固｜價格。HT-20｜6 公斤｜25 公斤｜1 年｜85 美元。HT-30｜11 公斤｜40 公斤｜2 年｜120 美元。HT-40｜9 公斤｜45 公斤｜3 年｜160 美元。HT-50｜14 公斤｜60 公斤｜3 年｜210 美元。每個型號都附一個鎖和四個輪子。訂單超過 100 美元免運費。",
+      "questions": [
+        {
+          "id": "d55-r2-q1",
+          "stem": "What does Ms. Souza like about her new toolbox?",
+          "options": ["It is easy to carry.", "It holds many tools.", "It has strong wheels.", "It was inexpensive."],
+          "answer": 1,
+          "explain": "評論說 HT-30 holds twice as many tools as my old toolbox，所以她喜歡的是能裝很多工具。她說工具箱太重、很難搬上樓梯，所以不是容易搬；輪子三個星期就壞了，所以輪子不堅固；評論中沒有提到價格便宜。"
+        },
+        {
+          "id": "d55-r2-q2",
+          "stem": "What will Mr. Cho send to Ms. Souza?",
+          "options": ["A discount coupon", "A new lock", "An order form", "Replacement parts"],
+          "answer": 3,
+          "explain": "回覆中說 We will mail you a free set of new wheels，新輪子就是用來替換的零件。優惠券和訂購單都沒有提到，他只是請對方提供訂單編號；鎖是每個型號都附的配件，沒有要另外寄。"
+        },
+        {
+          "id": "d55-r2-q3",
+          "stem": "How much does the model that Mr. Cho suggests cost?",
+          "options": ["$85", "$120", "$160", "$210"],
+          "answer": 0,
+          "explain": "Mr. Cho 建議換成最輕的型號（our lightest model）。對照網頁的重量，最輕的是 6 公斤的 HT-20，價格是 85 美元。120 美元是她原本買的 HT-30；160 美元的 HT-40 是 9 公斤，不是最輕的；210 美元的 HT-50 是最重的。"
+        },
+        {
+          "id": "d55-r2-q4",
+          "stem": "What must Ms. Souza do to exchange her toolbox?",
+          "options": ["Return the broken wheel", "Write another review", "Provide her order number", "Visit a store in March"],
+          "answer": 2,
+          "explain": "回覆中說要更換的話，please reply to this message with your order number，所以要提供訂單編號。舊輪子不需要退回；沒有要求她再寫一篇評論；3 月 31 日是更換的期限，但只要回覆訊息，沒有說要去店裡。"
+        },
+        {
+          "id": "d55-r2-q5",
+          "stem": "What is true about the toolbox Ms. Souza bought?",
+          "options": ["It is the heaviest model.", "It comes with a two-year warranty.", "It can hold up to 25 kilograms of tools.", "It is more expensive than the HT-40."],
+          "answer": 1,
+          "explain": "評論說她買的是 HT-30，對照網頁，HT-30 的保固是 2 年。最重的型號是 14 公斤的 HT-50；最大承重 25 公斤的是 HT-20，HT-30 是 40 公斤；HT-30 是 120 美元，比 160 美元的 HT-40 便宜，不是更貴。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d55-p1",
+      "stem": "This is the ___ product line we have ever launched.",
+      "options": ["innovative", "more innovative", "most innovative", "innovatively"],
+      "answer": 2,
+      "explain": "空格前有 the，後面又有 we have ever launched（我們推出過的）表示範圍，所以用最高級 most innovative。innovative 是原級，沒有「最」的意思，和 ever 搭配不起來；more innovative 是比較級，用來比較兩者；innovatively 是副詞，不能修飾名詞 product line。"
+    },
+    {
+      "id": "d55-p2",
+      "stem": "The night team checks the parts as ___ as the day team does.",
+      "options": ["careful", "carefully", "more carefully", "most carefully"],
+      "answer": 1,
+      "explain": "as 和 as 中間用原級，而且空格修飾動詞 checks，所以用副詞 carefully。careful 是形容詞，不能修飾動詞；more carefully 是比較級，要搭配 than；most carefully 是最高級，也不能放在 as…as 中間。"
+    },
+    {
+      "id": "d55-p3",
+      "stem": "We have received ___ complaints since we improved our quality control.",
+      "options": ["fewer", "less", "much", "little"],
+      "answer": 0,
+      "explain": "complaints 是可數複數名詞，表示「比較少」要用 fewer。less 也是「比較少」，但接不可數名詞；much（很多）和 little（很少）也都接不可數名詞。"
+    },
+    {
+      "id": "d55-p4",
+      "stem": "The number of defective items ___ sharply since April.",
+      "options": ["drop", "have dropped", "are dropping", "has dropped"],
+      "answer": 3,
+      "explain": "主詞是 The number（數量），是單數，since April 又要搭配現在完成式，所以用 has dropped。drop、have dropped 和 are dropping 都搭配複數主詞；不要被靠近空格的 items 誤導。"
+    },
+    {
+      "id": "d55-p5",
+      "stem": "Because the material is so ___, you can use the bag for many years.",
+      "options": ["durable", "defective", "urgent", "temporary"],
+      "answer": 0,
+      "explain": "袋子能用很多年，是因為材料 durable（耐用的）。defective（有瑕疵的）和 temporary（暫時的）都和「能用很多年」矛盾；urgent（緊急的）形容事情，不能形容材料。"
+    },
+    {
+      "id": "d55-p6",
+      "stem": "Two years of factory experience is a ___ for this job, so people without it cannot apply.",
+      "options": ["batch", "prerequisite", "comparison", "shipment"],
+      "answer": 1,
+      "explain": "沒有經驗就不能應徵，表示經驗是 prerequisite（先決條件）。batch（一批）、comparison（比較）和 shipment（運送的貨物）都不能用來說明應徵的條件。"
+    },
+    {
+      "id": "d55-p7",
+      "stem": "The new packaging is ___ lighter than the old one.",
+      "options": ["very", "too", "so", "much"],
+      "answer": 3,
+      "explain": "lighter 是比較級，前面可以用 much 來加強，意思是「輕很多」。very（非常）、too（太）和 so（這麼）都只能修飾原級，例如 very light，不能放在比較級前面。"
+    },
+    {
+      "id": "d55-p8",
+      "stem": "The test results ___ our expectations, so the model will go on sale early.",
+      "options": ["repaired", "attended", "exceeded", "designed"],
+      "answer": 2,
+      "explain": "產品能提早上市，表示結果比預期好，exceed expectations 是「超出期望」。repaired（修理）、attended（出席）和 designed（設計）都不能接 expectations，意思不通。"
+    },
+    {
+      "id": "d55-p9",
+      "stem": "The new machine produces 30 percent ___ waste than the old one.",
+      "options": ["fewer", "less", "little", "least"],
+      "answer": 1,
+      "explain": "waste（廢料）不可數，後面又有 than，所以用 little 的比較級 less，表示少百分之三十。fewer 接可數複數名詞；little 是原級，least 是最高級，都不能和 than 搭配。"
+    },
+    {
+      "id": "d55-p10",
+      "stem": "___ batch of paint is tested before it is shipped to stores.",
+      "options": ["All", "Many", "Few", "Every"],
+      "answer": 3,
+      "explain": "batch 是單數，動詞也是單數的 is，所以用 Every（每一）。Many（很多）和 Few（很少）要接複數名詞 batches；All（所有）接可數名詞時，也要用複數的 batches。"
+    }
+  ]
+}

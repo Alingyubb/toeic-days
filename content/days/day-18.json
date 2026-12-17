@@ -1,0 +1,820 @@
+{
+  "day": 18,
+  "title": "求職與面試",
+  "goal": "能看懂徵才廣告、確認面試時間，並從位置和字尾認出形容詞。",
+  "words": [
+    {
+      "id": "w-apply-v",
+      "word": "apply",
+      "pos": "v.",
+      "ipa": "/əˈplaɪ/",
+      "zh": "申請、應徵",
+      "example": {
+        "en": "You can apply for a job on our website.",
+        "zh": "你可以在我們的網站上應徵工作。"
+      },
+      "collocations": [
+        { "en": "apply for a job", "zh": "應徵工作" },
+        { "en": "apply to a company", "zh": "向一家公司應徵" },
+        { "en": "apply online", "zh": "線上申請" }
+      ],
+      "usage": "徵才廣告最後說明應徵方式的段落",
+      "note": "說明應徵什麼職位用 apply for，說明向哪家公司應徵用 apply to。",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-application-n",
+      "word": "application",
+      "pos": "n.",
+      "ipa": "/ˌæplɪˈkeɪʃn/",
+      "zh": "申請、申請書",
+      "example": {
+        "en": "Fill out this application form and return it by Friday.",
+        "zh": "請填寫這張申請表，並在星期五前交回。"
+      },
+      "collocations": [
+        { "en": "an application form", "zh": "申請表" },
+        { "en": "submit an application", "zh": "提交申請" }
+      ],
+      "usage": "徵才廣告、申請表的標題",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-applicant-n",
+      "word": "applicant",
+      "pos": "n.",
+      "ipa": "/ˈæplɪkənt/",
+      "zh": "應徵者、申請人",
+      "example": {
+        "en": "Of the three applicants, only Nina had sales experience.",
+        "zh": "三位應徵者當中，只有 Nina 有業務經驗。"
+      },
+      "collocations": [
+        { "en": "three applicants", "zh": "三位應徵者" },
+        { "en": "a job applicant", "zh": "應徵工作的人" }
+      ],
+      "usage": "人事部門討論應徵者的對話和信件",
+      "note": "applicant 是人，application 是申請或申請書，考題常把兩個字放在一起比較。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-resume-n",
+      "word": "resume",
+      "pos": "n.",
+      "ipa": "/ˈrezəmeɪ/",
+      "zh": "履歷表",
+      "example": {
+        "en": "Please list all your past jobs on your resume.",
+        "zh": "請在履歷表上列出你過去所有的工作。"
+      },
+      "collocations": [
+        { "en": "send your resume", "zh": "寄出你的履歷" },
+        { "en": "update a resume", "zh": "更新履歷" }
+      ],
+      "usage": "徵才廣告要求應徵者附上的文件",
+      "note": "也寫成 résumé，重音在第一音節。動詞 resume（重新開始）的讀音不同，念 /rɪˈzuːm/。",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-position-n",
+      "word": "position",
+      "pos": "n.",
+      "ipa": "/pəˈzɪʃn/",
+      "zh": "職位；位置",
+      "example": {
+        "en": "After ten years here, Jorge got a manager position.",
+        "zh": "在這裡工作十年後，Jorge 得到了經理職位。"
+      },
+      "collocations": [
+        { "en": "a manager position", "zh": "經理職位" },
+        { "en": "a full-time position", "zh": "全職職位" }
+      ],
+      "usage": "徵才廣告的標題、面試對話",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-vacancy-n",
+      "word": "vacancy",
+      "pos": "n.",
+      "ipa": "/ˈveɪkənsi/",
+      "zh": "職缺、空缺；空房",
+      "example": {
+        "en": "We have a vacancy because our cashier left last week.",
+        "zh": "我們有一個職缺，因為收銀員上星期離職了。"
+      },
+      "collocations": [
+        { "en": "fill a vacancy", "zh": "補上職缺" },
+        { "en": "a job vacancy", "zh": "職缺" }
+      ],
+      "usage": "徵才公告；飯店告示中指空房",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-interview-n",
+      "word": "interview",
+      "pos": "n. / v.",
+      "ipa": "/ˈɪntɚvjuː/",
+      "zh": "面試；對……進行面試",
+      "example": {
+        "en": "At the interview, they asked about my last job.",
+        "zh": "面試時，他們問了我上一份工作的事。"
+      },
+      "collocations": [
+        { "en": "a job interview", "zh": "工作面試" },
+        { "en": "interview an applicant", "zh": "面試一位應徵者" }
+      ],
+      "usage": "打電話安排或確認面試時間的對話",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-hire-v",
+      "word": "hire",
+      "pos": "v.",
+      "ipa": "/ˈhaɪɚ/",
+      "zh": "雇用、聘請",
+      "example": {
+        "en": "The store is busy, so we must hire more workers.",
+        "zh": "店裡很忙，所以我們必須雇用更多員工。"
+      },
+      "collocations": [
+        { "en": "hire more workers", "zh": "雇用更多員工" },
+        { "en": "hire a driver", "zh": "聘請一位司機" }
+      ],
+      "usage": "討論人手不足、公司擴大的對話",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-recruit-v",
+      "word": "recruit",
+      "pos": "v.",
+      "ipa": "/rɪˈkruːt/",
+      "zh": "招募",
+      "example": {
+        "en": "Every spring, the bank recruits new staff from local colleges.",
+        "zh": "每年春天，這家銀行都會從當地的大學招募新員工。"
+      },
+      "collocations": [
+        { "en": "recruit new staff", "zh": "招募新員工" },
+        { "en": "recruit volunteers", "zh": "招募志工" }
+      ],
+      "usage": "公司新聞、人事部門的公告",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-qualified-adj",
+      "word": "qualified",
+      "pos": "adj.",
+      "ipa": "/ˈkwɑːlɪfaɪd/",
+      "zh": "符合資格的、合格的",
+      "example": {
+        "en": "Only a qualified engineer can fix this elevator.",
+        "zh": "只有合格的工程師才能修理這部電梯。"
+      },
+      "collocations": [
+        { "en": "a qualified engineer", "zh": "合格的工程師" },
+        { "en": "be qualified for the job", "zh": "符合這份工作的資格" }
+      ],
+      "usage": "徵才廣告說明想找什麼樣的人",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-experience-n",
+      "word": "experience",
+      "pos": "n.",
+      "ipa": "/ɪkˈspɪriəns/",
+      "zh": "經驗",
+      "example": {
+        "en": "Do you have any work experience in a restaurant?",
+        "zh": "你有在餐廳工作的經驗嗎？"
+      },
+      "collocations": [
+        { "en": "work experience", "zh": "工作經驗" },
+        { "en": "have experience in sales", "zh": "有業務方面的經驗" }
+      ],
+      "usage": "徵才條件、面試官的提問",
+      "note": "指工作累積的經驗時不可數，不加 s。",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-skill-n",
+      "word": "skill",
+      "pos": "n.",
+      "ipa": "/skɪl/",
+      "zh": "技能、技巧",
+      "example": {
+        "en": "This free class teaches computer skills, such as typing.",
+        "zh": "這門免費課程教電腦技能，例如打字。"
+      },
+      "collocations": [
+        { "en": "computer skills", "zh": "電腦技能" },
+        { "en": "improve your skills", "zh": "提升你的技能" }
+      ],
+      "usage": "徵才條件、員工訓練課程的介紹",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-career-n",
+      "word": "career",
+      "pos": "n.",
+      "ipa": "/kəˈrɪr/",
+      "zh": "職業生涯、事業",
+      "example": {
+        "en": "Laura started her career as a clerk and is now a director.",
+        "zh": "Laura 的職業生涯從店員開始，現在是總監。"
+      },
+      "collocations": [
+        { "en": "start a career", "zh": "開始職業生涯" },
+        { "en": "a career in banking", "zh": "銀行業的職業生涯" }
+      ],
+      "usage": "人物介紹、就業博覽會的宣傳",
+      "note": "重音在第二音節。job 是一份工作，career 是一個人長期的工作發展。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-candidate-n",
+      "word": "candidate",
+      "pos": "n.",
+      "ipa": "/ˈkændɪdeɪt/",
+      "zh": "候選人、應徵者",
+      "example": {
+        "en": "We met five people, and Ethan was the best candidate.",
+        "zh": "我們見了五個人，Ethan 是最佳人選。"
+      },
+      "collocations": [
+        { "en": "the best candidate", "zh": "最佳人選" },
+        { "en": "interview a candidate", "zh": "面試一位人選" }
+      ],
+      "usage": "面試後討論要錄取誰的對話",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-reference-n",
+      "word": "reference",
+      "pos": "n.",
+      "ipa": "/ˈrefrəns/",
+      "zh": "推薦人；參考",
+      "example": {
+        "en": "My references are two past bosses who know my work well.",
+        "zh": "我的推薦人是兩位很了解我工作表現的前主管。"
+      },
+      "collocations": [
+        { "en": "a list of references", "zh": "推薦人名單" },
+        { "en": "a reference letter", "zh": "推薦信" },
+        { "en": "for future reference", "zh": "供日後參考" }
+      ],
+      "usage": "徵才廣告要求提供的推薦人資料",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-recruitment-n",
+      "word": "recruitment",
+      "pos": "n.",
+      "ipa": "/rɪˈkruːtmənt/",
+      "zh": "招募工作、徵才",
+      "example": {
+        "en": "Recruitment is slow because few people want night work.",
+        "zh": "徵才進展得很慢，因為很少人想上夜班。"
+      },
+      "collocations": [
+        { "en": "staff recruitment", "zh": "員工招募" },
+        { "en": "a recruitment agency", "zh": "人力仲介公司" }
+      ],
+      "usage": "人事會議、人力仲介公司的廣告",
+      "note": "通常不可數，不加 s。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-qualification-n",
+      "word": "qualification",
+      "pos": "n.",
+      "ipa": "/ˌkwɑːlɪfɪˈkeɪʃn/",
+      "zh": "資格、條件",
+      "example": {
+        "en": "What qualifications do I need for the engineer position?",
+        "zh": "應徵工程師職位需要哪些資格？"
+      },
+      "collocations": [
+        { "en": "job qualifications", "zh": "工作資格" },
+        { "en": "have the right qualifications", "zh": "具備合適的資格" }
+      ],
+      "usage": "徵才廣告中列出條件的小標題",
+      "note": "徵才廣告列出多項條件時，常用複數 qualifications。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-interviewer-n",
+      "word": "interviewer",
+      "pos": "n.",
+      "ipa": "/ˈɪntɚvjuːɚ/",
+      "zh": "面試官",
+      "example": {
+        "en": "The interviewer smiled and asked me about my work experience.",
+        "zh": "面試官微笑著問我的工作經驗。"
+      },
+      "collocations": [
+        { "en": "the interviewer's questions", "zh": "面試官的問題" },
+        { "en": "thank the interviewer", "zh": "向面試官道謝" }
+      ],
+      "usage": "面試技巧的文章、面試前的說明",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-employment-n",
+      "word": "employment",
+      "pos": "n.",
+      "ipa": "/ɪmˈplɔɪmənt/",
+      "zh": "就業、受雇",
+      "example": {
+        "en": "She found employment at a hotel after months without work.",
+        "zh": "她好幾個月沒有工作，後來在一家飯店找到了工作。"
+      },
+      "collocations": [
+        { "en": "full-time employment", "zh": "全職工作" },
+        { "en": "look for employment", "zh": "找工作" }
+      ],
+      "usage": "申請表的工作經歷欄、雇用合約",
+      "note": "通常不可數，不加 s。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-internship-n",
+      "word": "internship",
+      "pos": "n.",
+      "ipa": "/ˈɪntɝːnʃɪp/",
+      "zh": "實習",
+      "example": {
+        "en": "During my summer internship, I learned how an office works.",
+        "zh": "暑期實習期間，我學到了辦公室是怎麼運作的。"
+      },
+      "collocations": [
+        { "en": "a summer internship", "zh": "暑期實習" },
+        { "en": "a paid internship", "zh": "有薪實習" }
+      ],
+      "usage": "大學徵才活動、實習計畫的公告",
+      "note": "internship 是實習這件事，intern 是實習生。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-job-seeker-n",
+      "word": "job seeker",
+      "pos": "n.",
+      "ipa": "/ˈdʒɑːb ˌsiːkɚ/",
+      "zh": "求職者",
+      "example": {
+        "en": "Many job seekers look for work on this website.",
+        "zh": "許多求職者在這個網站上找工作。"
+      },
+      "collocations": [
+        { "en": "advice for job seekers", "zh": "給求職者的建議" },
+        { "en": "help job seekers find work", "zh": "幫助求職者找到工作" }
+      ],
+      "usage": "就業博覽會的公告、求職網站的介紹",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-interviewee-n",
+      "word": "interviewee",
+      "pos": "n.",
+      "ipa": "/ˌɪntɚvjuːˈiː/",
+      "zh": "受訪者、接受面試的人",
+      "example": {
+        "en": "Each interviewee has thirty minutes to answer our questions.",
+        "zh": "每位接受面試的人有三十分鐘可以回答我們的問題。"
+      },
+      "collocations": [
+        { "en": "the next interviewee", "zh": "下一位接受面試的人" },
+        { "en": "a list of interviewees", "zh": "接受面試者的名單" }
+      ],
+      "usage": "面試當天的流程說明",
+      "note": "重音在最後。字尾 -ee 多半指接受動作的人，-er 多半指做動作的人，所以面試官是 interviewer。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-vacant-adj",
+      "word": "vacant",
+      "pos": "adj.",
+      "ipa": "/ˈveɪkənt/",
+      "zh": "空缺的、空著的",
+      "example": {
+        "en": "That seat is vacant, so you can sit there.",
+        "zh": "那個座位空著，你可以坐那裡。"
+      },
+      "collocations": [
+        { "en": "a vacant position", "zh": "空缺的職位" },
+        { "en": "a vacant seat", "zh": "空座位" }
+      ],
+      "usage": "職位空缺、房間或座位沒人使用的說明",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-employ-v",
+      "word": "employ",
+      "pos": "v.",
+      "ipa": "/ɪmˈplɔɪ/",
+      "zh": "聘用、雇用",
+      "example": {
+        "en": "This factory employs about two hundred local people.",
+        "zh": "這家工廠雇用了大約兩百名當地人。"
+      },
+      "collocations": [
+        { "en": "employ fifty people", "zh": "雇用五十人" },
+        { "en": "employ local workers", "zh": "雇用當地員工" }
+      ],
+      "usage": "公司介紹中說明員工人數",
+      "note": "hire 強調找人進來，employ 常用來說公司目前有多少員工。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-opening-n",
+      "word": "opening",
+      "pos": "n.",
+      "ipa": "/ˈoʊpənɪŋ/",
+      "zh": "職缺；開幕",
+      "example": {
+        "en": "Is the job opening for a night driver still available?",
+        "zh": "夜班司機的職缺還有嗎？"
+      },
+      "collocations": [
+        { "en": "a job opening", "zh": "職缺" },
+        { "en": "a grand opening", "zh": "盛大開幕" }
+      ],
+      "usage": "徵才廣告、詢問職缺的電話；商店開幕廣告",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-degree-n",
+      "word": "degree",
+      "pos": "n.",
+      "ipa": "/dɪˈɡriː/",
+      "zh": "學位；度數",
+      "example": {
+        "en": "You need a college degree to teach at this school.",
+        "zh": "在這所學校教書需要大學學位。"
+      },
+      "collocations": [
+        { "en": "a college degree", "zh": "大學學位" },
+        { "en": "a degree in business", "zh": "商學學位" },
+        { "en": "thirty degrees", "zh": "三十度" }
+      ],
+      "usage": "徵才條件的學歷要求；天氣預報的溫度",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-graduate-v",
+      "word": "graduate",
+      "pos": "v. / n.",
+      "ipa": "/ˈɡrædʒueɪt/",
+      "zh": "畢業；畢業生",
+      "example": {
+        "en": "My brother will graduate from college in June and start work.",
+        "zh": "我弟弟六月會從大學畢業，然後開始工作。"
+      },
+      "collocations": [
+        { "en": "graduate from college", "zh": "大學畢業" },
+        { "en": "a recent graduate", "zh": "剛畢業的人" }
+      ],
+      "usage": "履歷和人物介紹中的學歷說明",
+      "note": "動詞後面接學校要加 from。當名詞時最後一個音節較弱，念 /ˈɡrædʒuət/。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-background-n",
+      "word": "background",
+      "pos": "n.",
+      "ipa": "/ˈbækɡraʊnd/",
+      "zh": "背景、經歷",
+      "example": {
+        "en": "With a background in art, Isabel designs beautiful book covers.",
+        "zh": "Isabel 有藝術背景，她設計的書封很漂亮。"
+      },
+      "collocations": [
+        { "en": "a background in sales", "zh": "業務方面的背景" },
+        { "en": "educational background", "zh": "學歷" },
+        { "en": "in the background", "zh": "在背景中" }
+      ],
+      "usage": "面試時介紹學歷和經歷；Part 1 照片的背景",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-be-interested-in-phr",
+      "word": "be interested in",
+      "pos": "phr.",
+      "ipa": "/bi ˈɪntrəstɪd ɪn/",
+      "zh": "對……感興趣",
+      "example": {
+        "en": "If you are interested in the job, please call us today.",
+        "zh": "如果你對這份工作有興趣，請今天打電話給我們。"
+      },
+      "collocations": [
+        { "en": "be interested in the position", "zh": "對這個職位感興趣" },
+        { "en": "be interested in learning more", "zh": "想了解更多" }
+      ],
+      "usage": "徵才廣告的開頭、應徵信的第一句",
+      "note": "in 後面接名詞或動詞 -ing，例如 be interested in working here。",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-fluent-adj",
+      "word": "fluent",
+      "pos": "adj.",
+      "ipa": "/ˈfluːənt/",
+      "zh": "流利的",
+      "example": {
+        "en": "Peter lived in Tokyo for years, so he is fluent in Japanese.",
+        "zh": "Peter 在東京住了好幾年，所以日文很流利。"
+      },
+      "collocations": [
+        { "en": "be fluent in English", "zh": "英文流利" },
+        { "en": "a fluent speaker", "zh": "說得流利的人" }
+      ],
+      "usage": "徵才條件中的語言能力要求",
+      "note": "說明哪一種語言流利時用 fluent in。",
+      "category": "jobs",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "詞性判斷：形容詞字尾",
+    "points": [
+      {
+        "heading": "先看位置：名詞前面，或 be 動詞後面",
+        "body": "空格後面有名詞，要說明那是什麼樣的人或事物，通常選形容詞。空格在 be 動詞後面，要說明主詞的樣子或狀態，也常選形容詞。be 動詞後面也可以接名詞，用來說明主詞的身分，例如 She is a manager.",
+        "examples": [
+          { "en": "We need a careful driver.", "zh": "我們需要一位細心的司機。" },
+          { "en": "The working hours are flexible.", "zh": "工作時間很有彈性。" }
+        ]
+      },
+      {
+        "heading": "再看字尾：-ful、-able、-al、-ive、-ous、-ent",
+        "body": "這些字尾常常是形容詞：-ful（helpful）、-able 或 -ible（affordable、flexible）、-al（professional）、-ive（expensive）、-ous（various）、-ent 或 -ant（different、vacant）。字尾只是線索，也有例外，例如 applicant 是名詞。",
+        "examples": [
+          { "en": "The new website is helpful.", "zh": "新網站很有幫助。" },
+          { "en": "She wore an expensive suit to the interview.", "zh": "她穿了一套昂貴的套裝去面試。" },
+          { "en": "The manager position is still vacant.", "zh": "經理的職位還是空缺的。" }
+        ]
+      },
+      {
+        "heading": "-ed 和 -ing 結尾的字也可以當形容詞",
+        "body": "有些字看起來像動詞，其實是形容詞。說人有什麼感覺，常用 -ed，例如 interested（感興趣的）；說人或事物帶給別人什麼感覺，常用 -ing，例如 interesting（有趣的）。qualified（符合資格的）也是 -ed 結尾的形容詞。",
+        "examples": [
+          { "en": "I am interested in this job.", "zh": "我對這份工作感興趣。" },
+          { "en": "This job is interesting.", "zh": "這份工作很有趣。" },
+          { "en": "We have two qualified applicants.", "zh": "我們有兩位符合資格的應徵者。" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d18-g1",
+        "stem": "Ms. Petrova is a ___ interviewer. She reads every resume twice.",
+        "options": ["care", "carefully", "careful", "cares"],
+        "answer": 2,
+        "explain": "空格後面是名詞 interviewer，要用形容詞 careful（細心的），字尾是 -ful。care 是名詞或動詞，不能說明是什麼樣的面試官；carefully 是副詞，不能修飾名詞；cares 是動詞加 s，不能放在 a 和名詞中間。"
+      },
+      {
+        "id": "d18-g2",
+        "stem": "This course is ___ for most students because it costs only $20.",
+        "options": ["afford", "affordable", "affordably", "affords"],
+        "answer": 1,
+        "explain": "空格在 is 後面，說明課程的特色，要用形容詞 affordable（負擔得起的），字尾是 -able。afford 和 affords 都是動詞，不能直接接在 is 後面；affordably 是副詞，不能用來說明主詞 This course 的特色。"
+      },
+      {
+        "id": "d18-g3",
+        "stem": "We need someone with ___ experience in sales.",
+        "options": ["profession", "professions", "professionally", "professional"],
+        "answer": 3,
+        "explain": "空格後面是名詞 experience，要用形容詞 professional（專業的），字尾是 -al。profession 和 professions 是名詞「職業」的單複數，不能用來修飾 experience；professionally 是副詞，也不能修飾名詞。"
+      },
+      {
+        "id": "d18-g4",
+        "stem": "Jorge is ___ in the sales position at Oakridge Furniture.",
+        "options": ["interested", "interesting", "interest", "interestingly"],
+        "answer": 0,
+        "explain": "說人對某件事感興趣，用 be interested in。interesting 是「有趣的」，說的是帶給別人的感覺，不能接 in the position 來表示對職位有興趣；interest 是名詞或動詞，不能說明 Jorge 的感覺；interestingly 是副詞，不能放在 is 後面說明主詞。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d18-l1",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "When is your job interview?" }],
+      "scriptZh": "你的工作面試是什麼時候？（A）應徵業務職位。（B）星期四兩點。（C）是的，面試很順利。",
+      "questions": [
+        {
+          "id": "d18-l1-q1",
+          "options": ["For a sales position.", "On Thursday at two.", "Yes, it went well."],
+          "answer": 1,
+          "explain": "When 問時間，所以回答星期四兩點。A 說的是應徵什麼職位，沒有回答時間；When 問句不能用 C 的 Yes 回答，而且 C 說的是已經結束的面試。"
+        }
+      ]
+    },
+    {
+      "id": "d18-l2",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "Did you send your resume to the hotel?" }],
+      "scriptZh": "你把履歷寄給那家飯店了嗎？（A）房間非常乾淨。（B）飯店有十層樓。（C）有，今天早上用電子郵件寄了。",
+      "questions": [
+        {
+          "id": "d18-l2-q1",
+          "options": ["The room was very clean.", "It has ten floors.", "Yes, by email this morning."],
+          "answer": 2,
+          "explain": "Did you 開頭的問句可以用 Yes 回答，C 還補充用電子郵件寄出的時間。A 說房間很乾淨，B 說有十層樓，兩個都只是和 hotel 有關的內容，沒有回答履歷寄了沒有。"
+        }
+      ]
+    },
+    {
+      "id": "d18-l3",
+      "part": 2,
+      "script": [{ "speaker": "M2", "text": "Why did you apply for this job?" }],
+      "scriptZh": "你為什麼應徵這份工作？（A）因為我喜歡幫助別人。（B）是的，我在線上申請的。（C）下星期一早上。",
+      "questions": [
+        {
+          "id": "d18-l3-q1",
+          "options": ["Because I like helping people.", "Yes, I applied online.", "Next Monday morning."],
+          "answer": 0,
+          "explain": "Why 問原因，A 用 Because 說明應徵的理由。Why 問句不能用 B 的 Yes 回答，而且 B 說的是應徵方式，只是重複 apply 的過去式；C 回答的是時間。"
+        }
+      ]
+    },
+    {
+      "id": "d18-l4",
+      "part": 2,
+      "script": [{ "speaker": "W2", "text": "We need to hire another driver." }],
+      "scriptZh": "我們需要再雇用一位司機。（A）現在價格比較高。（B）我們在網站上刊登廣告吧。（C）她昨天搭了計程車。",
+      "questions": [
+        {
+          "id": "d18-l4-q1",
+          "options": ["The price is higher now.", "Let's put an ad on our website.", "She took a taxi yesterday."],
+          "answer": 1,
+          "explain": "對方說需要再雇一位司機，B 提議在網站刊登廣告來找人，是合理的回應。A 的 higher 和 hire 發音相近，但說的是價格；C 用 taxi 讓人聯想到 driver，和徵人無關，而且不知道 She 是誰。"
+        }
+      ]
+    },
+    {
+      "id": "d18-l5",
+      "part": 3,
+      "script": [
+        { "speaker": "W1", "text": "Hello, this is Olivia Martin. I'd like to confirm the time of my interview." },
+        { "speaker": "M1", "text": "Thanks for calling, Ms. Martin. It's on Tuesday, but we changed the time from ten to eleven." },
+        { "speaker": "W1", "text": "Eleven is fine. Should I bring another copy of my resume?" },
+        { "speaker": "M1", "text": "No, we already have it. But please bring a list of references." },
+        { "speaker": "W1", "text": "Sure. I'll print the list tonight. See you on Tuesday." }
+      ],
+      "scriptZh": "女：您好，我是 Olivia Martin。我想確認我的面試時間。男：謝謝您來電，Martin 女士。面試在星期二，但我們把時間從十點改到十一點了。女：十一點可以。我需要再帶一份履歷嗎？男：不用，我們已經有了。不過請帶一份推薦人名單。女：好的，我今晚會把名單印出來。星期二見。",
+      "questions": [
+        {
+          "id": "d18-l5-q1",
+          "stem": "Why is the woman calling?",
+          "options": ["To ask about a job opening", "To confirm an interview time", "To cancel an appointment", "To thank an interviewer"],
+          "answer": 1,
+          "explain": "女子一開始就說 I'd like to confirm the time of my interview，所以選 B。A，她已經有面試機會，不是來詢問職缺；C，她說十一點可以，沒有要取消；D，說謝謝的是男子，他感謝女子來電。"
+        },
+        {
+          "id": "d18-l5-q2",
+          "stem": "What time will the interview start?",
+          "options": ["At 9:00", "At 10:00", "At 11:00", "At 12:00"],
+          "answer": 2,
+          "explain": "男子說時間 from ten to eleven，也就是從十點改到十一點，女子也說 Eleven is fine，所以選 C。B 是原本的時間；A 和 D 的時間都沒有提到。"
+        },
+        {
+          "id": "d18-l5-q3",
+          "stem": "What will the woman do tonight?",
+          "options": ["Print a list", "Write a resume", "Call the man again", "Visit the office"],
+          "answer": 0,
+          "explain": "女子最後說 I'll print the list tonight，要列印推薦人名單，所以選 A。B，男子說公司已經有她的履歷；C，對話中沒有提到要再打電話；D，她是星期二才去公司，不是今晚。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d18-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "job advertisement",
+          "text": "Administrative Assistant Wanted\n\nAre you interested in travel? Our travel agency on Lake Street has an opening for an administrative assistant.\n\nThe assistant will:\n- Answer calls and emails\n- Keep customer records\n- Arrange schedules for our tour guides\n\nApplicants need:\n- A college degree\n- Good computer skills\n- Fluent English\n\nWork experience is helpful but not necessary. We will train you.\n\nTo apply, fill out the application form on our website by March 15. Please attach your resume. Interviews will be in the last week of March.\n\nQuestions? Call Laura Schmidt, our office manager, at 555-0142."
+        }
+      ],
+      "documentZh": "徵行政助理。你對旅遊感興趣嗎？我們位於 Lake Street 的旅行社有一個行政助理的職缺。助理的工作：接聽電話和回覆電子郵件、整理並保存顧客紀錄、為我們的導遊安排行程。應徵者需要：大學學位、良好的電腦技能、流利的英文。有工作經驗會有幫助，但不是必要條件，我們會訓練你。應徵方式：請在 3 月 15 日前到我們的網站填寫申請表，並附上履歷。面試會在 3 月的最後一週舉行。有問題嗎？請撥 555-0142 給我們的辦公室經理 Laura Schmidt。",
+      "questions": [
+        {
+          "id": "d18-r1-q1",
+          "stem": "What is the advertisement for?",
+          "options": ["An office job", "A trip for tourists", "A computer class", "A college program"],
+          "answer": 0,
+          "explain": "標題寫 Administrative Assistant Wanted，是在徵行政助理，屬於辦公室工作。刊登廣告的是旅行社，但內容不是在賣旅遊行程；電腦技能和大學學位都是應徵條件，不是在介紹課程或大學。"
+        },
+        {
+          "id": "d18-r1-q2",
+          "stem": "What must applicants have?",
+          "options": ["Experience as a tour guide", "A college degree", "A driver's license", "A list of customers"],
+          "answer": 1,
+          "explain": "Applicants need 下面第一項就是 A college degree。文中說工作經驗 not necessary，助理只是替導遊安排行程，不需要當過導遊；駕照沒有提到；顧客紀錄是進公司後要整理保存的資料，不是應徵條件。"
+        },
+        {
+          "id": "d18-r1-q3",
+          "stem": "How should people apply for the job?",
+          "options": ["By phone", "By mail", "In person", "Online"],
+          "answer": 3,
+          "explain": "文中寫 fill out the application form on our website，要在網站上填申請表，所以是 Online。打電話是有問題時才用的方式；郵寄和親自到場都沒有提到。"
+        },
+        {
+          "id": "d18-r1-q4",
+          "stem": "When will the interviews be?",
+          "options": ["In early March", "On March 15", "In late March", "In April"],
+          "answer": 2,
+          "explain": "文中寫 Interviews will be in the last week of March，是 3 月的最後一週，也就是 late March（三月下旬）。3 月 15 日是申請的截止日期；三月上旬和四月都沒有提到。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d18-p1",
+      "stem": "Your ___ should be one page and list your past jobs.",
+      "options": ["resume", "vacancy", "career", "interviewer"],
+      "answer": 0,
+      "explain": "一頁長、列出過去工作的文件是履歷表 resume。vacancy 是職缺，不會列出你過去的工作；career 是職業生涯，不能用頁數計算；interviewer 是面試官，是人，不會是一頁長。"
+    },
+    {
+      "id": "d18-p2",
+      "stem": "Willow Street Theater is looking for a ___ designer with new ideas.",
+      "options": ["create", "creative", "creatively", "creates"],
+      "answer": 1,
+      "explain": "空格後面是名詞 designer，要用形容詞 creative（有創意的），字尾是 -ive。create 和 creates 都是動詞，不能放在 a 和名詞中間；creatively 是副詞，不能修飾名詞。"
+    },
+    {
+      "id": "d18-p3",
+      "stem": "Harborview Hotel will ___ ten more workers for the busy summer season.",
+      "options": ["apply", "graduate", "attend", "hire"],
+      "answer": 3,
+      "explain": "夏季旺季很忙，飯店要雇用更多員工，所以用 hire。apply 是應徵，是求職者做的事，說應徵工作要用 apply for；graduate 是畢業，attend 是參加會議或活動，後面都不能接 ten more workers。"
+    },
+    {
+      "id": "d18-p4",
+      "stem": "Applicants must be ___ in both English and Japanese.",
+      "options": ["crowded", "weekly", "fluent", "vacant"],
+      "answer": 2,
+      "explain": "be fluent in 加語言，表示那種語言說得很流利。crowded 是擁擠的，用來說明地方；weekly 是每週的，用來說明會議或報告；vacant 是空缺的，用來說明職位或房間，都不能形容人的語言能力。"
+    },
+    {
+      "id": "d18-p5",
+      "stem": "Only ___ applicants will receive a call for an interview.",
+      "options": ["qualify", "qualified", "qualification", "qualifies"],
+      "answer": 1,
+      "explain": "空格後面是名詞 applicants，要用形容詞 qualified（符合資格的）。qualify 和 qualifies 是動詞，句中已經有動詞 will receive，不能再放一個；qualification 是名詞「資格」，不能用來說明是什麼樣的應徵者。"
+    },
+    {
+      "id": "d18-p6",
+      "stem": "The manager position is ___ because Mr. Lin left last week.",
+      "options": ["vacant", "vacancy", "vacancies", "vacantly"],
+      "answer": 0,
+      "explain": "空格在 is 後面，說明職位的狀態，要用形容詞 vacant（空缺的），字尾是 -ant。vacancy 和 vacancies 是名詞「職缺」的單複數，不能說明職位處於什麼狀態，而且單數 vacancy 前面還需要 a；vacantly 是副詞，不能用來說明主詞的狀態。"
+    },
+    {
+      "id": "d18-p7",
+      "stem": "To ___ for this position, please fill out the online form.",
+      "options": ["describe", "receive", "employ", "apply"],
+      "answer": 3,
+      "explain": "apply for a position 的意思是應徵職位，所以選 apply。describe 是描述，receive 是收到，employ 是雇用，這三個動詞後面都要直接接人或事物，不能接 for this position，意思也不通。"
+    },
+    {
+      "id": "d18-p8",
+      "stem": "The manager called two ___ to ask about Ms. Martin's past work.",
+      "options": ["careers", "openings", "references", "degrees"],
+      "answer": 2,
+      "explain": "經理打電話詢問 Martin 女士過去的工作表現，對象是推薦人，所以用 references。careers 是職業生涯，openings 是職缺，degrees 是學位，都不是人，不能打電話給它們。"
+    }
+  ]
+}

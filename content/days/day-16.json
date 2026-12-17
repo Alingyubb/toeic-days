@@ -1,0 +1,815 @@
+{
+  "day": 16,
+  "title": "工作行程與期限",
+  "goal": "能談論工作期限、更改會議時間，並讓動詞和主詞的單複數一致。",
+  "words": [
+    {
+      "id": "w-deadline-n",
+      "word": "deadline",
+      "pos": "n.",
+      "ipa": "/ˈdedlaɪn/",
+      "zh": "截止期限",
+      "example": {
+        "en": "The deadline for the report is noon, so please hurry.",
+        "zh": "報告的截止時間是中午，所以請快一點。"
+      },
+      "collocations": [
+        { "en": "meet the deadline", "zh": "趕上期限" },
+        { "en": "miss the deadline", "zh": "錯過期限" },
+        { "en": "a tight deadline", "zh": "很趕的期限" }
+      ],
+      "usage": "同事討論報告或專案要在什麼時候完成",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-arrange-v",
+      "word": "arrange",
+      "pos": "v.",
+      "ipa": "/əˈreɪndʒ/",
+      "zh": "安排；排列",
+      "example": {
+        "en": "I will arrange a meeting with the client for Tuesday.",
+        "zh": "我會安排星期二和客戶開會。"
+      },
+      "collocations": [
+        { "en": "arrange a meeting", "zh": "安排會議" },
+        { "en": "arrange the chairs", "zh": "排椅子" }
+      ],
+      "usage": "安排會議或接送；Part 1 照片中排列桌椅或商品",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-postpone-v",
+      "word": "postpone",
+      "pos": "v.",
+      "ipa": "/poʊstˈpoʊn/",
+      "zh": "延期、延後",
+      "example": {
+        "en": "Half the team is sick, so let's postpone the meeting.",
+        "zh": "團隊有一半的人生病，所以我們把會議延期吧。"
+      },
+      "collocations": [
+        { "en": "postpone the meeting", "zh": "把會議延期" },
+        { "en": "postpone the trip", "zh": "把旅行延後" }
+      ],
+      "usage": "通知會議或活動改到比較晚的日期",
+      "note": "常和 until 一起用：postpone the meeting until Friday（把會議延到星期五）。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-delay-n",
+      "word": "delay",
+      "pos": "n. / v.",
+      "ipa": "/dɪˈleɪ/",
+      "zh": "延誤；使延誤、耽擱",
+      "example": {
+        "en": "Heavy snow caused a two-hour delay at the airport.",
+        "zh": "大雪使機場的班機延誤了兩小時。"
+      },
+      "collocations": [
+        { "en": "a two-hour delay", "zh": "延誤兩小時" },
+        { "en": "without delay", "zh": "立刻、毫不耽擱" },
+        { "en": "delay a flight", "zh": "使班機延誤" }
+      ],
+      "usage": "機場和車站廣播、出貨延誤的道歉信",
+      "note": "two-hour 放在名詞前面當形容詞，hour 不加 s。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-reschedule-v",
+      "word": "reschedule",
+      "pos": "v.",
+      "ipa": "/ˌriːˈskedʒuːl/",
+      "zh": "更改時間、重新安排",
+      "example": {
+        "en": "Can we reschedule the interview from Monday to Wednesday?",
+        "zh": "我們可以把面試從星期一改到星期三嗎？"
+      },
+      "collocations": [
+        { "en": "reschedule the interview", "zh": "更改面試時間" },
+        { "en": "reschedule an appointment", "zh": "更改預約時間" }
+      ],
+      "usage": "打電話或寫信更改會議、面試或看診時間",
+      "note": "字首 re- 表示「再一次」，schedule 在這裡是動詞「排時間」。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-calendar-n",
+      "word": "calendar",
+      "pos": "n.",
+      "ipa": "/ˈkæləndɚ/",
+      "zh": "行事曆、日曆",
+      "example": {
+        "en": "She marks every staff birthday on the office calendar.",
+        "zh": "她把每位員工的生日都標在辦公室的行事曆上。"
+      },
+      "collocations": [
+        { "en": "check the calendar", "zh": "查看行事曆" },
+        { "en": "a wall calendar", "zh": "掛曆" }
+      ],
+      "usage": "約時間前先確認有沒有空",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-period-n",
+      "word": "period",
+      "pos": "n.",
+      "ipa": "/ˈpɪriəd/",
+      "zh": "期間、一段時間",
+      "example": {
+        "en": "You can use the app free for a three-month period.",
+        "zh": "你可以免費使用這個應用程式三個月。"
+      },
+      "collocations": [
+        { "en": "a three-month period", "zh": "三個月的期間" },
+        { "en": "a trial period", "zh": "試用期" }
+      ],
+      "usage": "說明試用期、優惠期間或合約期間",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-duration-n",
+      "word": "duration",
+      "pos": "n.",
+      "ipa": "/dʊˈreɪʃn/",
+      "zh": "持續時間",
+      "example": {
+        "en": "The duration of the flight is about two hours.",
+        "zh": "這趟飛行的時間大約是兩小時。"
+      },
+      "collocations": [
+        { "en": "the duration of the meeting", "zh": "會議的長度" },
+        { "en": "the duration of your stay", "zh": "您停留的期間" }
+      ],
+      "usage": "課程表、行程表中標示活動有多長",
+      "category": "travel",
+      "difficulty": 4
+    },
+    {
+      "id": "w-priority-n",
+      "word": "priority",
+      "pos": "n.",
+      "ipa": "/praɪˈɔːrəti/",
+      "zh": "優先事項",
+      "example": {
+        "en": "Safety is our top priority at this factory.",
+        "zh": "在這間工廠，安全是我們的第一優先。"
+      },
+      "collocations": [
+        { "en": "top priority", "zh": "最優先的事" },
+        { "en": "give priority to safety", "zh": "以安全為優先" }
+      ],
+      "usage": "主管說明哪一項工作要先做",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-urgent-adj",
+      "word": "urgent",
+      "pos": "adj.",
+      "ipa": "/ˈɝːdʒənt/",
+      "zh": "緊急的",
+      "example": {
+        "en": "This is an urgent message, so please read it now.",
+        "zh": "這是緊急訊息，請現在就看。"
+      },
+      "collocations": [
+        { "en": "an urgent message", "zh": "緊急訊息" },
+        { "en": "an urgent meeting", "zh": "緊急會議" }
+      ],
+      "usage": "郵件主旨、電話留言中要求馬上處理",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-promptly-adv",
+      "word": "promptly",
+      "pos": "adv.",
+      "ipa": "/ˈprɑːmptli/",
+      "zh": "迅速地；準時地",
+      "example": {
+        "en": "Ms. Kim always answers emails promptly, often within minutes.",
+        "zh": "Kim 女士總是很快就回信，常常幾分鐘內就回覆。"
+      },
+      "collocations": [
+        { "en": "reply promptly", "zh": "迅速回覆" },
+        { "en": "start promptly at nine", "zh": "九點準時開始" }
+      ],
+      "usage": "稱讚服務或回信很快；通知活動準時開始",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-advance-n",
+      "word": "advance",
+      "pos": "n.",
+      "ipa": "/ədˈvæns/",
+      "zh": "進展、進步；預付款",
+      "example": {
+        "en": "New advances in medicine help people live longer.",
+        "zh": "醫學上的新進展幫助人們活得更久。"
+      },
+      "collocations": [
+        { "en": "advances in technology", "zh": "科技的進步" },
+        { "en": "an advance on your salary", "zh": "預支的薪水" }
+      ],
+      "usage": "科技或醫療的新聞報導、薪資預支的說明",
+      "note": "表示「事先、提前」時要說 in advance。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-occasion-n",
+      "word": "occasion",
+      "pos": "n.",
+      "ipa": "/əˈkeɪʒn/",
+      "zh": "場合、時刻",
+      "example": {
+        "en": "He only wears that suit on special occasions like weddings.",
+        "zh": "他只有在婚禮這類特別的場合才穿那套西裝。"
+      },
+      "collocations": [
+        { "en": "a special occasion", "zh": "特別的場合" },
+        { "en": "on several occasions", "zh": "好幾次" }
+      ],
+      "usage": "餐廳、禮品店和場地出租的廣告",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-regular-adj",
+      "word": "regular",
+      "pos": "adj.",
+      "ipa": "/ˈreɡjəlɚ/",
+      "zh": "定期的、規律的",
+      "example": {
+        "en": "Regular exercise, such as walking every day, keeps you healthy.",
+        "zh": "規律的運動，例如每天走路，能讓你保持健康。"
+      },
+      "collocations": [
+        { "en": "a regular meeting", "zh": "例行會議" },
+        { "en": "on a regular basis", "zh": "定期地" }
+      ],
+      "usage": "說明例會、定期檢查；也會用在 regular customer（常客）",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-immediate-adj",
+      "word": "immediate",
+      "pos": "adj.",
+      "ipa": "/ɪˈmiːdiət/",
+      "zh": "立即的",
+      "example": {
+        "en": "Water is coming through the roof, so we need immediate help.",
+        "zh": "水正從屋頂滲進來，所以我們需要立即的協助。"
+      },
+      "collocations": [
+        { "en": "take immediate action", "zh": "立即採取行動" },
+        { "en": "an immediate reply", "zh": "立即的回覆" }
+      ],
+      "usage": "維修要求、急需處理的客戶問題",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-pending-adj",
+      "word": "pending",
+      "pos": "adj.",
+      "ipa": "/ˈpendɪŋ/",
+      "zh": "待處理的、尚未決定的",
+      "example": {
+        "en": "Your order is still pending because we haven't received the payment.",
+        "zh": "因為我們還沒收到款項，您的訂單仍在等待處理。"
+      },
+      "collocations": [
+        { "en": "a pending order", "zh": "待處理的訂單" },
+        { "en": "still pending", "zh": "仍待處理" }
+      ],
+      "usage": "網路訂單或申請案的處理狀態",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-weekly-adj",
+      "word": "weekly",
+      "pos": "adj. / adv.",
+      "ipa": "/ˈwiːkli/",
+      "zh": "每週的；每週一次",
+      "example": {
+        "en": "Every Friday, Anil writes a weekly report for his manager.",
+        "zh": "Anil 每個星期五都會為經理寫一份週報。"
+      },
+      "collocations": [
+        { "en": "a weekly report", "zh": "週報" },
+        { "en": "a weekly meeting", "zh": "週會" },
+        { "en": "meet weekly", "zh": "每週開會一次" }
+      ],
+      "usage": "說明報告、會議或課程的頻率",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-monthly-adj",
+      "word": "monthly",
+      "pos": "adj. / adv.",
+      "ipa": "/ˈmʌnθli/",
+      "zh": "每月的；每月一次",
+      "example": {
+        "en": "Riverside Fitness charges a monthly fee of thirty dollars.",
+        "zh": "Riverside Fitness 每個月收費三十美元。"
+      },
+      "collocations": [
+        { "en": "a monthly fee", "zh": "月費" },
+        { "en": "monthly sales", "zh": "每月銷售額" },
+        { "en": "pay monthly", "zh": "按月付款" }
+      ],
+      "usage": "健身房會費、每月帳單和銷售報告",
+      "category": "finance",
+      "difficulty": 2
+    },
+    {
+      "id": "w-flexible-adj",
+      "word": "flexible",
+      "pos": "adj.",
+      "ipa": "/ˈfleksəbl/",
+      "zh": "有彈性的",
+      "example": {
+        "en": "With flexible hours, parents can start work at eight or ten.",
+        "zh": "有了彈性工時，家長可以八點或十點開始上班。"
+      },
+      "collocations": [
+        { "en": "flexible working hours", "zh": "彈性工時" },
+        { "en": "a flexible schedule", "zh": "有彈性的行程" }
+      ],
+      "usage": "徵才廣告中介紹工作時間",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-scheduling-n",
+      "word": "scheduling",
+      "pos": "n.",
+      "ipa": "/ˈskedʒuːlɪŋ/",
+      "zh": "排程、時間安排",
+      "example": {
+        "en": "Because of a scheduling mistake, two classes used the same room.",
+        "zh": "因為排程出錯，兩個班用了同一間教室。"
+      },
+      "collocations": [
+        { "en": "a scheduling conflict", "zh": "時間衝突" },
+        { "en": "scheduling software", "zh": "排程軟體" }
+      ],
+      "usage": "說明時間衝突、排班問題",
+      "note": "不可數名詞，常放在另一個名詞前面，例如 scheduling problem。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-punctual-adj",
+      "word": "punctual",
+      "pos": "adj.",
+      "ipa": "/ˈpʌŋktʃuəl/",
+      "zh": "準時的、守時的",
+      "example": {
+        "en": "Our trains are punctual and almost never leave late.",
+        "zh": "我們的火車很準時，幾乎從不晚開。"
+      },
+      "collocations": [
+        { "en": "a punctual employee", "zh": "守時的員工" },
+        { "en": "always punctual", "zh": "總是很準時" }
+      ],
+      "usage": "徵才條件、稱讚員工或交通服務",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-timely-adj",
+      "word": "timely",
+      "pos": "adj.",
+      "ipa": "/ˈtaɪmli/",
+      "zh": "及時的",
+      "example": {
+        "en": "Thanks to your timely reply, we fixed the problem before lunch.",
+        "zh": "多虧你及時回覆，我們在午餐前就解決了問題。"
+      },
+      "collocations": [
+        { "en": "in a timely manner", "zh": "及時地" },
+        { "en": "a timely reply", "zh": "及時的回覆" }
+      ],
+      "usage": "感謝信、客服對回覆速度的承諾",
+      "note": "字尾雖然是 -ly，但它是形容詞，不是副詞。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-time-frame-n",
+      "word": "time frame",
+      "pos": "n.",
+      "ipa": "/ˈtaɪm freɪm/",
+      "zh": "時間範圍、時程",
+      "example": {
+        "en": "Can you finish this big project within a two-week time frame?",
+        "zh": "你能在兩週的時程內完成這個大專案嗎？"
+      },
+      "collocations": [
+        { "en": "set a time frame", "zh": "訂出時程" },
+        { "en": "within the time frame", "zh": "在時間範圍內" }
+      ],
+      "usage": "討論專案或工程需要多久",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-interval-n",
+      "word": "interval",
+      "pos": "n.",
+      "ipa": "/ˈɪntɚvl/",
+      "zh": "間隔時間",
+      "example": {
+        "en": "Buses leave at ten-minute intervals, so you won't wait long.",
+        "zh": "公車每隔十分鐘發一班，所以你不會等很久。"
+      },
+      "collocations": [
+        { "en": "at regular intervals", "zh": "每隔固定的時間" },
+        { "en": "a short interval", "zh": "短暫的間隔" }
+      ],
+      "usage": "說明公車或接駁車多久一班",
+      "category": "transport",
+      "difficulty": 4
+    },
+    {
+      "id": "w-sequence-n",
+      "word": "sequence",
+      "pos": "n.",
+      "ipa": "/ˈsiːkwəns/",
+      "zh": "順序",
+      "example": {
+        "en": "Please press the buttons in this sequence: red, blue, then green.",
+        "zh": "請照這個順序按按鈕：紅色、藍色，然後綠色。"
+      },
+      "collocations": [
+        { "en": "in sequence", "zh": "依序" },
+        { "en": "the sequence of events", "zh": "事情發生的順序" }
+      ],
+      "usage": "機器操作步驟、活動流程的說明",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-immediately-adv",
+      "word": "immediately",
+      "pos": "adv.",
+      "ipa": "/ɪˈmiːdiətli/",
+      "zh": "立刻、馬上",
+      "example": {
+        "en": "If you smell gas, call me immediately and leave the building.",
+        "zh": "如果你聞到瓦斯味，立刻打給我並離開大樓。"
+      },
+      "collocations": [
+        { "en": "call me immediately", "zh": "立刻打給我" },
+        { "en": "start immediately", "zh": "馬上開始" }
+      ],
+      "usage": "安全公告、電話留言中要求馬上行動",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-previous-adj",
+      "word": "previous",
+      "pos": "adj.",
+      "ipa": "/ˈpriːviəs/",
+      "zh": "先前的、上一個的",
+      "example": {
+        "en": "At my previous job, I worked at night, but now I don't.",
+        "zh": "我上一份工作要在晚上上班，現在不用了。"
+      },
+      "collocations": [
+        { "en": "my previous job", "zh": "我上一份工作" },
+        { "en": "previous experience", "zh": "過去的經驗" }
+      ],
+      "usage": "面試時談以前的工作、徵才廣告要求的經驗",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-in-advance-phr",
+      "word": "in advance",
+      "pos": "phr.",
+      "ipa": "/ɪn ədˈvæns/",
+      "zh": "事先、提前",
+      "example": {
+        "en": "This hotel fills up fast, so please book in advance.",
+        "zh": "這家飯店很快就會客滿，所以請提前預訂。"
+      },
+      "collocations": [
+        { "en": "book in advance", "zh": "提前預訂" },
+        { "en": "two weeks in advance", "zh": "提前兩週" }
+      ],
+      "usage": "訂房、訂票和報名的提醒",
+      "note": "時間放在前面：three days in advance（提前三天）。",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-ahead-of-schedule-phr",
+      "word": "ahead of schedule",
+      "pos": "phr.",
+      "ipa": "/əˌhed əv ˈskedʒuːl/",
+      "zh": "進度超前、比預定時間早",
+      "example": {
+        "en": "The team finished ahead of schedule, two days before the deadline.",
+        "zh": "團隊進度超前，在期限前兩天就完成了。"
+      },
+      "collocations": [
+        { "en": "finish ahead of schedule", "zh": "提前完成" },
+        { "en": "arrive ahead of schedule", "zh": "比預定時間早到" }
+      ],
+      "usage": "報告專案或工程的進度",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-behind-schedule-phr",
+      "word": "behind schedule",
+      "pos": "phr.",
+      "ipa": "/bɪˌhaɪnd ˈskedʒuːl/",
+      "zh": "進度落後、比預定時間晚",
+      "example": {
+        "en": "After a week of rain, the new road is behind schedule.",
+        "zh": "下了一週的雨之後，新道路的工程進度落後了。"
+      },
+      "collocations": [
+        { "en": "fall behind schedule", "zh": "進度開始落後" },
+        { "en": "two days behind schedule", "zh": "進度落後兩天" }
+      ],
+      "usage": "說明專案、工程或班機為什麼晚了",
+      "note": "按照進度是 on schedule，進度超前是 ahead of schedule。",
+      "category": "business",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "主詞與動詞一致",
+    "points": [
+      {
+        "heading": "先找主詞，再看是一個還是很多個",
+        "body": "主詞是單數或不可數名詞，用 is、was、has，一般動詞在現在式要加 s 或 es。主詞是複數，用 are、were、have，一般動詞用原形。I 和 you 比較特別：I 用 am、was，you 用 are、were，兩者的一般動詞都用原形。",
+        "examples": [
+          { "en": "The report is ready.", "zh": "報告準備好了。" },
+          { "en": "The reports are ready.", "zh": "那些報告準備好了。" },
+          { "en": "Mr. Larsen arrives early every day.", "zh": "Larsen 先生每天都很早到。" }
+        ]
+      },
+      {
+        "heading": "主詞後面有 of、for、in 等片語時，先把片語遮起來",
+        "body": "動詞通常要配合片語前面的名詞，不是離動詞最近的名詞。The price of the tickets 的主詞是 price，所以用 is。a lot of、some of、most of 這類表示數量的說法是例外，要看 of 後面的名詞。",
+        "examples": [
+          { "en": "The price of the tickets is high.", "zh": "這些票的價格很高。" },
+          { "en": "The deadlines for this project are flexible.", "zh": "這個專案的各個期限都有彈性。" },
+          { "en": "A lot of people are waiting outside.", "zh": "很多人在外面等。" }
+        ]
+      },
+      {
+        "heading": "every、each 當單數，A and B 通常當複數",
+        "body": "主詞是 every 或 each 加單數名詞，或是 everyone、someone 這類字時，都當單數，用單數動詞。用 and 連接兩個人或兩件事物時，通常用複數動詞。",
+        "examples": [
+          { "en": "Everyone on the team knows the deadline.", "zh": "團隊裡每個人都知道期限。" },
+          { "en": "Every meeting starts on time.", "zh": "每場會議都準時開始。" },
+          { "en": "Grace and Kenji are behind schedule.", "zh": "Grace 和 Kenji 的進度落後了。" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d16-g1",
+        "stem": "Our manager ___ the calendar every morning.",
+        "options": ["check", "checks", "checking", "to check"],
+        "answer": 1,
+        "explain": "Our manager 是單數，every morning 表示習慣，現在式動詞要加 s，所以用 checks。check 要配 I、you 或複數主詞；checking 前面需要 be 動詞；to check 不能單獨當句子的動詞。"
+      },
+      {
+        "id": "d16-g2",
+        "stem": "The weekly reports ___ on your desk now.",
+        "options": ["are", "is", "was", "has"],
+        "answer": 0,
+        "explain": "reports 有 s，是複數，所以用 are。is 和 was 都配單數，而且 was 是過去式，和 now 不合；has 也配單數，意思是「有」，不能用來說東西在哪裡。"
+      },
+      {
+        "id": "d16-g3",
+        "stem": "The list of new clients ___ in the blue folder.",
+        "options": ["are", "were", "is", "have"],
+        "answer": 2,
+        "explain": "先遮住 of new clients，主詞是 The list，是單數，所以用 is。are、were 和 have 都配複數，是被靠近空格的 clients 誤導了；have 的意思是「有」，在這裡也不通。"
+      },
+      {
+        "id": "d16-g4",
+        "stem": "Every member of the two teams ___ a new calendar.",
+        "options": ["have", "are", "need", "has"],
+        "answer": 3,
+        "explain": "主詞是 Every member，every 當單數，所以用 has。have 和 need 都是配複數主詞的形式，need 要寫成 needs 才對；are 也配複數，而且意思會變成「成員是行事曆」。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d16-l1",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "When is the deadline for the report?" }],
+      "scriptZh": "報告的截止期限是什麼時候？（A）它有十頁。（B）這個星期五下午。（C）是的，是我寫的。",
+      "questions": [
+        {
+          "id": "d16-l1-q1",
+          "options": ["It's ten pages long.", "This Friday afternoon.", "Yes, I wrote it."],
+          "answer": 1,
+          "explain": "When 問時間，所以回答這個星期五下午。A 說的是報告的長度，沒有回答時間；When 問句不能用 C 的 Yes 回答。"
+        }
+      ]
+    },
+    {
+      "id": "d16-l2",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "Can we postpone the meeting until Thursday?" }],
+      "scriptZh": "我們可以把會議延到星期四嗎？（A）當然，我星期四可以。（B）那場會議很長。（C）在郵局。",
+      "questions": [
+        {
+          "id": "d16-l2-q1",
+          "options": ["Sure, Thursday works for me.", "It was a long meeting.", "At the post office."],
+          "answer": 0,
+          "explain": "對方問能不能延到星期四，A 表示同意，works for me 的意思是「我可以」。B 重複 meeting，但說的是已經開完的會；C 用 post 和 postpone 的相近發音混淆，而且回答的是地點。"
+        }
+      ]
+    },
+    {
+      "id": "d16-l3",
+      "part": 2,
+      "script": [{ "speaker": "M2", "text": "Why is the project behind schedule?" }],
+      "scriptZh": "這個專案的進度為什麼落後？（A）時間表在牆上。（B）是的，那是個大專案。（C）有兩名員工生病了。",
+      "questions": [
+        {
+          "id": "d16-l3-q1",
+          "options": ["The schedule is on the wall.", "Yes, it's a big project.", "Two workers are sick."],
+          "answer": 2,
+          "explain": "Why 問原因，C 說有兩名員工生病，正好說明進度落後的理由。A 重複 schedule，但回答的是地點；Why 問句不能用 B 的 Yes 回答，B 也只是重複 project。"
+        }
+      ]
+    },
+    {
+      "id": "d16-l4",
+      "part": 2,
+      "script": [{ "speaker": "W2", "text": "How often do we have a staff meeting?" }],
+      "scriptZh": "我們多久開一次員工會議？（A）在五號會議室。（B）一週一次。（C）大約一小時。",
+      "questions": [
+        {
+          "id": "d16-l4-q1",
+          "options": ["In Meeting Room 5.", "Once a week.", "For about an hour."],
+          "answer": 1,
+          "explain": "How often 問多久一次，所以回答一週一次。A 回答的是地點；C 回答的是會議開多久，問句要用 How long 才對。"
+        }
+      ]
+    },
+    {
+      "id": "d16-l5",
+      "part": 3,
+      "script": [
+        { "speaker": "W1", "text": "Hi, Kenji. Can we reschedule today's two o'clock meeting?" },
+        { "speaker": "M1", "text": "Sure, Priya. Is there a problem?" },
+        { "speaker": "W1", "text": "Yes. A client has an urgent question, and I need to call him." },
+        { "speaker": "M1", "text": "That's fine. I'm free at four today, or tomorrow morning." },
+        { "speaker": "W1", "text": "Today at four is good. I'll change the time on the office calendar." }
+      ],
+      "scriptZh": "女：嗨，Kenji。我們今天兩點的會議可以改時間嗎？男：當然可以，Priya。有什麼問題嗎？女：對，有一位客戶有緊急的問題，我需要打電話給他。男：沒關係。我今天四點有空，或是明天早上。女：今天四點可以。我會在辦公室的行事曆上更改時間。",
+      "questions": [
+        {
+          "id": "d16-l5-q1",
+          "stem": "What does the woman want to do?",
+          "options": ["Buy a new calendar", "Visit an important client", "Take a day off", "Change a meeting time"],
+          "answer": 3,
+          "explain": "女子一開始就問 Can we reschedule today's two o'clock meeting，想更改會議時間，所以選 D。A，行事曆是她要更新的，不是要買的；B，她要打電話給客戶，不是去拜訪；C，對話中沒有提到請假。"
+        },
+        {
+          "id": "d16-l5-q2",
+          "stem": "When will the speakers meet?",
+          "options": ["Today at two o'clock", "Today at four o'clock", "Tomorrow morning", "Tomorrow at noon"],
+          "answer": 1,
+          "explain": "女子最後說 Today at four is good，所以選 B。A 是原本的會議時間；C 是男子提出的另一個選擇，女子沒有選；D 沒有提到。"
+        },
+        {
+          "id": "d16-l5-q3",
+          "stem": "What will the woman probably do next?",
+          "options": ["Update a calendar", "Call a restaurant", "Print a report", "Book a room"],
+          "answer": 0,
+          "explain": "女子說 I'll change the time on the office calendar，也就是更新行事曆，所以選 A。B，她要打給客戶，不是餐廳；C 的列印報告和 D 的預訂房間都沒有提到。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d16-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "text message",
+          "text": "Karen Olsen (10:02 A.M.): Hi, Lucas. How is the monthly sales report going? The deadline is 3:00 P.M. today.\nLucas Silva (10:04 A.M.): I'm a little behind schedule. The sales numbers from our two downtown stores are not here yet.\nKaren Olsen (10:05 A.M.): Everyone at headquarters needs the report for the four o'clock meeting. Can I help?\nLucas Silva (10:07 A.M.): Yes, please. Can you call the stores? I'll finish the other pages now.\nKaren Olsen (10:08 A.M.): Of course. I'll do it immediately.\nKaren Olsen (10:20 A.M.): Good news. Both stores will send their numbers by noon.\nLucas Silva (10:21 A.M.): Thanks! Then I can meet the deadline."
+        }
+      ],
+      "documentZh": "Karen Olsen（上午 10:02）：嗨，Lucas。每月銷售報告進行得如何？截止時間是今天下午 3:00。Lucas Silva（上午 10:04）：我的進度有點落後。我們兩家市中心分店的銷售數字還沒送來。Karen Olsen（上午 10:05）：總公司的每個人都需要這份報告，四點的會議要用。我可以幫忙嗎？Lucas Silva（上午 10:07）：好，麻煩你了。你可以打電話給那兩家店嗎？我現在把其他頁寫完。Karen Olsen（上午 10:08）：當然，我馬上做。Karen Olsen（上午 10:20）：好消息。兩家店都會在中午前把數字送來。Lucas Silva（上午 10:21）：謝謝！這樣我就能趕上期限了。",
+      "questions": [
+        {
+          "id": "d16-r1-q1",
+          "stem": "Why does Ms. Olsen first write to Mr. Silva?",
+          "options": ["To postpone a meeting", "To ask about a report", "To order some supplies", "To thank him for his help"],
+          "answer": 1,
+          "explain": "她第一則訊息就問 How is the monthly sales report going，是在詢問報告的進度。文中沒有說要把會議延期，也沒有提到訂購用品；最後道謝的是 Mr. Silva，不是 Ms. Olsen。"
+        },
+        {
+          "id": "d16-r1-q2",
+          "stem": "Why is Mr. Silva behind schedule?",
+          "options": ["His computer is broken.", "He is visiting a store.", "He was in a long meeting.", "Some numbers are missing."],
+          "answer": 3,
+          "explain": "他說兩家市中心分店的銷售數字 are not here yet，所以是缺少一些數字。電腦壞掉沒有提到；他沒有去店裡，只是請 Ms. Olsen 打電話過去；文中的會議是四點才開，他還沒有參加。"
+        },
+        {
+          "id": "d16-r1-q3",
+          "stem": "By what time does Mr. Silva need to finish the report?",
+          "options": ["10:20 A.M.", "12:00 P.M.", "3:00 P.M.", "4:00 P.M."],
+          "answer": 2,
+          "explain": "第一則訊息寫 The deadline is 3:00 P.M. today。10:20 A.M. 是其中一則訊息的時間，12:00 P.M. 是兩家店送來數字的期限，4:00 P.M. 是會議開始的時間。"
+        },
+        {
+          "id": "d16-r1-q4",
+          "stem": "At 10:08 A.M., what does Ms. Olsen mean when she writes, \"I'll do it immediately\"?",
+          "options": ["She will call the stores.", "She will write the other pages.", "She will go to a meeting.", "She will check the numbers."],
+          "answer": 0,
+          "explain": "前一則訊息 Mr. Silva 問 Can you call the stores，所以 do it 指的是打電話給那兩家店。寫其他頁是 Mr. Silva 自己要做的事；會議四點才開，不是馬上去；文中也沒有人請她檢查數字。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d16-p1",
+      "stem": "We worked late last night to ___ the deadline.",
+      "options": ["arrive", "join", "meet", "visit"],
+      "answer": 2,
+      "explain": "meet the deadline 是固定說法，意思是趕上期限。arrive 是抵達，後面不能直接接名詞；join 是加入團體或活動，visit 是拜訪人或地方，都不能搭配 deadline。"
+    },
+    {
+      "id": "d16-p2",
+      "stem": "Ms. Patel and Mr. Larsen ___ a meeting every Tuesday.",
+      "options": ["have", "has", "is having", "having"],
+      "answer": 0,
+      "explain": "主詞用 and 連接兩個人，是複數，所以用 have。has 和 is having 都配單數主詞；having 前面沒有 be 動詞，不能單獨當句子的動詞。"
+    },
+    {
+      "id": "d16-p3",
+      "stem": "Please call me ___ if there is an urgent problem.",
+      "options": ["immediate", "previous", "pending", "immediately"],
+      "answer": 3,
+      "explain": "空格要說明怎麼打電話，修飾動詞 call 要用副詞 immediately（立刻）。immediate（立即的）、previous（先前的）和 pending（待處理的）都是形容詞，不能修飾動詞。"
+    },
+    {
+      "id": "d16-p4",
+      "stem": "The emails from the sales department ___ very urgent today.",
+      "options": ["is", "are", "was", "has"],
+      "answer": 1,
+      "explain": "先遮住 from the sales department，主詞是 The emails，是複數，所以用 are。is 和 was 都配單數，是被靠近空格的 department 誤導了；has 也配單數，而且後面不能直接接形容詞 urgent。"
+    },
+    {
+      "id": "d16-p5",
+      "stem": "The manager is sick, so we will ___ the meeting until next week.",
+      "options": ["postpone", "attend", "start", "finish"],
+      "answer": 0,
+      "explain": "經理生病，會議要延到下週，所以用 postpone（延期），它常和 until 一起用。attend 是參加，start 是開始，finish 是結束，接上 until next week 意思都不通，也和經理生病的原因連不起來。"
+    },
+    {
+      "id": "d16-p6",
+      "stem": "Tickets sell very quickly, so please book them ___.",
+      "options": ["last week", "so far", "behind schedule", "in advance"],
+      "answer": 3,
+      "explain": "票賣得很快，所以要提前訂，用 in advance。last week 是過去的時間，不能用來請人現在去做；so far 是「到目前為止」，不能搭配請求；behind schedule 是進度落後，用來說明工作或班機的進度，不能用來說明什麼時候訂票。"
+    },
+    {
+      "id": "d16-p7",
+      "stem": "Each employee in our two offices ___ flexible hours.",
+      "options": ["have", "has", "are", "were"],
+      "answer": 1,
+      "explain": "主詞是 Each employee，each 當單數，所以用 has。have、are 和 were 都配複數，是被靠近空格的 offices 誤導了；are 和 were 還會讓意思變成「員工是彈性工時」。"
+    },
+    {
+      "id": "d16-p8",
+      "stem": "The building is still not ready because the work is ___.",
+      "options": ["in advance", "on foot", "behind schedule", "ahead of schedule"],
+      "answer": 2,
+      "explain": "大樓還沒準備好，原因是工程進度落後，所以用 behind schedule。ahead of schedule 是進度超前，和前半句矛盾；in advance 是事先做某件事，不能說明進度；on foot 是步行。"
+    }
+  ]
+}

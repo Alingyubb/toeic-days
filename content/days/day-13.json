@@ -1,0 +1,811 @@
+{
+  "day": 13,
+  "title": "會議與討論",
+  "goal": "能看懂會議議程、談論會議上的事，並用 can、should、must 說明能力、建議和規定。",
+  "words": [
+    {
+      "id": "w-agenda-n",
+      "word": "agenda",
+      "pos": "n.",
+      "ipa": "/əˈdʒendə/",
+      "zh": "議程",
+      "example": {
+        "en": "Check the agenda to see what we will talk about first.",
+        "zh": "看一下議程，就知道我們會先談什麼。"
+      },
+      "collocations": [
+        { "en": "the first item on the agenda", "zh": "議程的第一項" },
+        { "en": "send out the agenda", "zh": "寄出議程" }
+      ],
+      "usage": "Part 7 的會議議程表，列出時間、主題和報告人",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-attend-v",
+      "word": "attend",
+      "pos": "v.",
+      "ipa": "/əˈtend/",
+      "zh": "參加、出席",
+      "example": {
+        "en": "Thirty people will attend the meeting in Room 5.",
+        "zh": "有三十個人會參加 5 號會議室的那場會議。"
+      },
+      "collocations": [
+        { "en": "attend a meeting", "zh": "參加會議" },
+        { "en": "attend a class", "zh": "上課" }
+      ],
+      "usage": "詢問誰會去開會、上訓練課程或參加活動",
+      "note": "後面直接接活動，不加 to：attend the meeting。",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-discuss-v",
+      "word": "discuss",
+      "pos": "v.",
+      "ipa": "/dɪˈskʌs/",
+      "zh": "討論（動詞）",
+      "example": {
+        "en": "Let's sit down and discuss the plan together.",
+        "zh": "我們坐下來一起討論計畫吧。"
+      },
+      "collocations": [
+        { "en": "discuss the plan", "zh": "討論計畫" },
+        { "en": "discuss a problem", "zh": "討論問題" }
+      ],
+      "usage": "說明開會的目的，或約同事談事情",
+      "note": "後面直接接討論的事，不加 about：discuss the plan。",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-present-v",
+      "word": "present",
+      "pos": "v.",
+      "ipa": "/prɪˈzent/",
+      "zh": "報告、呈現",
+      "example": {
+        "en": "At tomorrow's meeting, Daniel will present his sales report to us.",
+        "zh": "在明天的會議上，Daniel 會向我們報告業績。"
+      },
+      "collocations": [
+        { "en": "present a report", "zh": "發表報告" },
+        { "en": "present the results", "zh": "報告結果" }
+      ],
+      "usage": "議程或通知中說明誰要上台報告什麼內容",
+      "note": "動詞的重音在後面；當名詞「禮物」時重音在前面，念 /ˈprezənt/。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-presentation-n",
+      "word": "presentation",
+      "pos": "n.",
+      "ipa": "/ˌpriːzenˈteɪʃn/",
+      "zh": "簡報",
+      "example": {
+        "en": "Her presentation had twenty slides and lasted half an hour.",
+        "zh": "她的簡報有二十張投影片，講了半小時。"
+      },
+      "collocations": [
+        { "en": "give a presentation", "zh": "做簡報" },
+        { "en": "a sales presentation", "zh": "銷售簡報" }
+      ],
+      "usage": "Part 3 同事談論準備簡報，或請人幫忙看投影片",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-conference-n",
+      "word": "conference",
+      "pos": "n.",
+      "ipa": "/ˈkɑːnfərəns/",
+      "zh": "大型會議、研討會",
+      "example": {
+        "en": "Over five hundred doctors came to the conference in Boston.",
+        "zh": "有超過五百位醫生到波士頓參加這場研討會。"
+      },
+      "collocations": [
+        { "en": "a conference room", "zh": "會議室" },
+        { "en": "an annual conference", "zh": "年度大會" }
+      ],
+      "usage": "出差、報名和訂飯店的信件，常說要去參加研討會",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-participant-n",
+      "word": "participant",
+      "pos": "n.",
+      "ipa": "/pɑːrˈtɪsɪpənt/",
+      "zh": "參加者",
+      "example": {
+        "en": "Every participant in the race got a free T-shirt.",
+        "zh": "每位參加賽跑的人都拿到一件免費 T 恤。"
+      },
+      "collocations": [
+        { "en": "all participants", "zh": "所有參加者" },
+        { "en": "conference participants", "zh": "研討會參加者" }
+      ],
+      "usage": "活動通知中，說明參加的人要帶什麼、幾點報到",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-topic-n",
+      "word": "topic",
+      "pos": "n.",
+      "ipa": "/ˈtɑːpɪk/",
+      "zh": "主題",
+      "example": {
+        "en": "Today's topic is how to save money at home.",
+        "zh": "今天的主題是怎麼在家省錢。"
+      },
+      "collocations": [
+        { "en": "today's topic", "zh": "今天的主題" },
+        { "en": "change the topic", "zh": "換話題" }
+      ],
+      "usage": "演講開場時介紹要談的內容，也常見於議程表",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-question-n",
+      "word": "question",
+      "pos": "n.",
+      "ipa": "/ˈkwestʃən/",
+      "zh": "問題",
+      "example": {
+        "en": "If you have a question, please raise your hand.",
+        "zh": "如果有問題，請舉手。"
+      },
+      "collocations": [
+        { "en": "ask a question", "zh": "提問" },
+        { "en": "answer a question", "zh": "回答問題" }
+      ],
+      "usage": "信件結尾請對方有問題就聯絡，也是題目說明常見的字",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-answer-n",
+      "word": "answer",
+      "pos": "n.",
+      "ipa": "/ˈænsɚ/",
+      "zh": "答案、回答",
+      "example": {
+        "en": "I asked him twice, but he gave me no answer.",
+        "zh": "我問了他兩次，但他都沒有給我答案。"
+      },
+      "collocations": [
+        { "en": "the answer to the question", "zh": "問題的答案" },
+        { "en": "the wrong answer", "zh": "錯誤的答案" }
+      ],
+      "usage": "考試說明請你選出答案；同事之間等對方回覆",
+      "note": "「問題的答案」用 to，不用 of：the answer to the question。字中的 w 不念出來。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-opinion-n",
+      "word": "opinion",
+      "pos": "n.",
+      "ipa": "/əˈpɪnjən/",
+      "zh": "意見、看法",
+      "example": {
+        "en": "In my opinion, this restaurant is better than that one.",
+        "zh": "依我看，這家餐廳比那家好。"
+      },
+      "collocations": [
+        { "en": "in my opinion", "zh": "依我看" },
+        { "en": "give your opinion", "zh": "說出你的看法" }
+      ],
+      "usage": "開會時表達看法，或問卷請顧客寫下意見",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-suggest-v",
+      "word": "suggest",
+      "pos": "v.",
+      "ipa": "/səɡˈdʒest/",
+      "zh": "建議（動詞）",
+      "example": {
+        "en": "What do you suggest for dinner, fish or chicken?",
+        "zh": "晚餐你建議吃什麼，魚還是雞肉？"
+      },
+      "collocations": [
+        { "en": "suggest a new idea", "zh": "提出新點子" },
+        { "en": "suggest a restaurant", "zh": "推薦一家餐廳" }
+      ],
+      "usage": "Part 3 常考題目 What does the man suggest?（男子建議什麼？）",
+      "note": "後面接動作時用 -ing，不用 to：suggest going by train（建議搭火車去）。",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-decide-v",
+      "word": "decide",
+      "pos": "v.",
+      "ipa": "/dɪˈsaɪd/",
+      "zh": "決定（動詞）",
+      "example": {
+        "en": "We can't decide between the red car and the blue one.",
+        "zh": "我們無法決定要選紅色還是藍色的車。"
+      },
+      "collocations": [
+        { "en": "decide to stay", "zh": "決定留下" },
+        { "en": "decide on a date", "zh": "選定日期" }
+      ],
+      "usage": "對話中選擇日期、地點或要買哪一種商品",
+      "note": "後面接動作時用 to 加原形動詞：decide to stay。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-agree-v",
+      "word": "agree",
+      "pos": "v.",
+      "ipa": "/əˈɡriː/",
+      "zh": "同意",
+      "example": {
+        "en": "I agree with you. This hotel is too expensive.",
+        "zh": "我同意你的看法。這家飯店太貴了。"
+      },
+      "collocations": [
+        { "en": "agree with someone", "zh": "同意某人的看法" },
+        { "en": "agree to a plan", "zh": "答應一項計畫" }
+      ],
+      "usage": "對話中回應別人的想法，或合約中同意條件",
+      "note": "agree 本身就是動詞，不要說 I am agree。",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-minutes-n",
+      "word": "minutes",
+      "pos": "n.",
+      "ipa": "/ˈmɪnɪts/",
+      "zh": "會議紀錄",
+      "example": {
+        "en": "Read the minutes if you missed last week's meeting.",
+        "zh": "如果你錯過上週的會議，請看會議紀錄。"
+      },
+      "collocations": [
+        { "en": "take the minutes", "zh": "做會議紀錄" },
+        { "en": "the minutes of the meeting", "zh": "這場會議的紀錄" }
+      ],
+      "usage": "會後寄給同事的信件，說明會議上談了什麼",
+      "note": "表示「會議紀錄」時固定用複數，和「分鐘」的複數拼法相同，要看前後文判斷。",
+      "category": "meeting",
+      "difficulty": 4
+    },
+    {
+      "id": "w-disagree-v",
+      "word": "disagree",
+      "pos": "v.",
+      "ipa": "/ˌdɪsəˈɡriː/",
+      "zh": "不同意",
+      "example": {
+        "en": "Omar likes the plan, but Emma disagrees with him.",
+        "zh": "Omar 喜歡這個計畫，但 Emma 不同意他的看法。"
+      },
+      "collocations": [
+        { "en": "disagree with someone", "zh": "不同意某人的看法" },
+        { "en": "strongly disagree", "zh": "非常不同意" }
+      ],
+      "usage": "會議中意見不同，以及問卷中的選項",
+      "note": "字首 dis- 表示「不」，disagree 就是 agree 的相反。",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-summarize-v",
+      "word": "summarize",
+      "pos": "v.",
+      "ipa": "/ˈsʌməraɪz/",
+      "zh": "摘要、總結",
+      "example": {
+        "en": "Can you summarize this ten-page report in three sentences?",
+        "zh": "你可以用三句話總結這份十頁的報告嗎？"
+      },
+      "collocations": [
+        { "en": "summarize the main points", "zh": "總結重點" },
+        { "en": "summarize a report", "zh": "把報告寫成摘要" }
+      ],
+      "usage": "主管請人把報告或會議內容濃縮成重點",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-conclusion-n",
+      "word": "conclusion",
+      "pos": "n.",
+      "ipa": "/kənˈkluːʒn/",
+      "zh": "結論",
+      "example": {
+        "en": "After many tests, their conclusion was that the water is safe.",
+        "zh": "經過多次檢測，他們的結論是水很安全。"
+      },
+      "collocations": [
+        { "en": "come to a conclusion", "zh": "得出結論" },
+        { "en": "in conclusion", "zh": "總之、最後" }
+      ],
+      "usage": "報告或演講的最後一段，說明最後的看法",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-committee-n",
+      "word": "committee",
+      "pos": "n.",
+      "ipa": "/kəˈmɪti/",
+      "zh": "委員會",
+      "example": {
+        "en": "A committee of six people is planning the company picnic.",
+        "zh": "由六個人組成的委員會正在規劃公司的野餐活動。"
+      },
+      "collocations": [
+        { "en": "a committee member", "zh": "委員會成員" },
+        { "en": "a planning committee", "zh": "籌備委員會" }
+      ],
+      "usage": "公告中說明由哪個小組負責活動或做決定",
+      "note": "拼字有三組重複的字母：mm、tt、ee。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-consensus-n",
+      "word": "consensus",
+      "pos": "n.",
+      "ipa": "/kənˈsensəs/",
+      "zh": "共識",
+      "example": {
+        "en": "There is no consensus yet because two members still disagree.",
+        "zh": "因為有兩位成員仍然不同意，所以還沒有共識。"
+      },
+      "collocations": [
+        { "en": "reach a consensus", "zh": "達成共識" },
+        { "en": "a general consensus", "zh": "普遍的共識" }
+      ],
+      "usage": "會議紀錄或商業文章中，說明大家的意見是否一致",
+      "category": "meeting",
+      "difficulty": 5
+    },
+    {
+      "id": "w-resolution-n",
+      "word": "resolution",
+      "pos": "n.",
+      "ipa": "/ˌrezəˈluːʃn/",
+      "zh": "決議",
+      "example": {
+        "en": "The members voted on a resolution to build a new library.",
+        "zh": "成員們投票表決一項興建新圖書館的決議案。"
+      },
+      "collocations": [
+        { "en": "pass a resolution", "zh": "通過決議" },
+        { "en": "vote on a resolution", "zh": "表決決議案" }
+      ],
+      "usage": "委員會或市議會投票的新聞和會議紀錄",
+      "note": "也可以指新年立下的決心：a New Year's resolution。",
+      "category": "meeting",
+      "difficulty": 5
+    },
+    {
+      "id": "w-attendance-n",
+      "word": "attendance",
+      "pos": "n.",
+      "ipa": "/əˈtendəns/",
+      "zh": "出席情形、出席人數",
+      "example": {
+        "en": "Attendance was low because of the heavy snow.",
+        "zh": "因為下大雪，出席的人很少。"
+      },
+      "collocations": [
+        { "en": "take attendance", "zh": "點名" },
+        { "en": "high attendance", "zh": "出席人數多" }
+      ],
+      "usage": "活動報告中說明來了多少人，或課程規定中說明出席要求",
+      "note": "是 attend 的名詞，通常不加 s；人數多少用 high 或 low。",
+      "category": "meeting",
+      "difficulty": 4
+    },
+    {
+      "id": "w-clarify-v",
+      "word": "clarify",
+      "pos": "v.",
+      "ipa": "/ˈklærəfaɪ/",
+      "zh": "釐清、說明清楚",
+      "example": {
+        "en": "This part isn't clear to me. Could you clarify it?",
+        "zh": "這部分我不太清楚，你可以說得更清楚一點嗎？"
+      },
+      "collocations": [
+        { "en": "clarify a point", "zh": "把某一點說清楚" },
+        { "en": "clarify the rules", "zh": "釐清規則" }
+      ],
+      "usage": "寫信請對方把不清楚的日期、金額或規定說明白",
+      "category": "meeting",
+      "difficulty": 4
+    },
+    {
+      "id": "w-discussion-n",
+      "word": "discussion",
+      "pos": "n.",
+      "ipa": "/dɪˈskʌʃn/",
+      "zh": "討論（名詞）",
+      "example": {
+        "en": "We chose the second design after a short discussion.",
+        "zh": "經過簡短的討論，我們選了第二個設計。"
+      },
+      "collocations": [
+        { "en": "a short discussion", "zh": "簡短的討論" },
+        { "en": "have a discussion", "zh": "進行討論" }
+      ],
+      "usage": "議程中讓大家交換意見的時段",
+      "note": "是 discuss 的名詞，後面可以接 about：a discussion about the plan。",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-suggestion-n",
+      "word": "suggestion",
+      "pos": "n.",
+      "ipa": "/səɡˈdʒestʃən/",
+      "zh": "建議（名詞）",
+      "example": {
+        "en": "Put your suggestions for a better office in this box.",
+        "zh": "請把你對改善辦公室的建議放進這個箱子。"
+      },
+      "collocations": [
+        { "en": "make a suggestion", "zh": "提出建議" },
+        { "en": "a suggestion box", "zh": "意見箱" }
+      ],
+      "usage": "公司或商店請員工、顧客提供建議的公告",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-decision-n",
+      "word": "decision",
+      "pos": "n.",
+      "ipa": "/dɪˈsɪʒn/",
+      "zh": "決定（名詞）",
+      "example": {
+        "en": "Buying a house is a big decision, so take your time.",
+        "zh": "買房子是重大的決定，所以慢慢來。"
+      },
+      "collocations": [
+        { "en": "make a decision", "zh": "做決定" },
+        { "en": "a final decision", "zh": "最後的決定" }
+      ],
+      "usage": "Part 5 常考 make a decision 這個固定搭配",
+      "note": "是 decide 的名詞，「做決定」的動詞用 make。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-screen-n",
+      "word": "screen",
+      "pos": "n.",
+      "ipa": "/skriːn/",
+      "zh": "螢幕",
+      "example": {
+        "en": "Nobody in the back row could see the screen.",
+        "zh": "坐在後排的人都看不到螢幕。"
+      },
+      "collocations": [
+        { "en": "a large screen", "zh": "大螢幕" },
+        { "en": "a computer screen", "zh": "電腦螢幕" }
+      ],
+      "usage": "Part 1 照片中，人們看著電腦螢幕或會議室的螢幕",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-projector-n",
+      "word": "projector",
+      "pos": "n.",
+      "ipa": "/prəˈdʒektɚ/",
+      "zh": "投影機",
+      "example": {
+        "en": "Please turn off the lights and turn on the projector.",
+        "zh": "請關燈，然後打開投影機。"
+      },
+      "collocations": [
+        { "en": "turn on the projector", "zh": "打開投影機" },
+        { "en": "set up the projector", "zh": "架設投影機" }
+      ],
+      "usage": "Part 3 會議前設備故障，請人來檢查投影機",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-handout-n",
+      "word": "handout",
+      "pos": "n.",
+      "ipa": "/ˈhændaʊt/",
+      "zh": "講義",
+      "example": {
+        "en": "Everyone gets a two-page handout at the start of class.",
+        "zh": "一開始上課，每個人都會拿到一份兩頁的講義。"
+      },
+      "collocations": [
+        { "en": "pass out handouts", "zh": "發講義" },
+        { "en": "print the handouts", "zh": "印講義" }
+      ],
+      "usage": "Part 4 講者開場時請聽眾看手上的講義",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-explain-v",
+      "word": "explain",
+      "pos": "v.",
+      "ipa": "/ɪkˈspleɪn/",
+      "zh": "解釋、說明",
+      "example": {
+        "en": "Our teacher used pictures to explain the hard words.",
+        "zh": "我們老師用圖片來解釋困難的字。"
+      },
+      "collocations": [
+        { "en": "explain the problem", "zh": "解釋問題" },
+        { "en": "explain how it works", "zh": "說明它怎麼運作" }
+      ],
+      "usage": "客服信件說明原因，或同事教人使用設備",
+      "note": "「向某人解釋」要加 to：explain the problem to me，不說 explain me。",
+      "category": "daily",
+      "difficulty": 2
+    }
+  ],
+  "grammar": {
+    "title": "助動詞 can／should／must",
+    "points": [
+      {
+        "heading": "看到 can、should、must，後面的動詞用原形",
+        "body": "不管主詞是誰，can、should、must 都不加 s，後面的動詞也不加 s、-ed、-ing，中間不加 to。be 動詞的原形是 be。這類放在動詞前面、補充意思的字叫做助動詞。",
+        "examples": [
+          { "en": "She can attend the meeting.", "zh": "她可以參加會議。" },
+          { "en": "Every participant must sign in.", "zh": "每位參加者都必須簽到。" },
+          { "en": "Your presentation should be short.", "zh": "你的簡報應該簡短一點。" }
+        ]
+      },
+      {
+        "heading": "依意思選字：能不能、該不該、一定要",
+        "body": "can 表示「會、能、可以」，說的是能力或允許。should 表示「應該」，是給人建議。must 表示「必須」，常用在規定，語氣比 should 強。",
+        "examples": [
+          { "en": "Daniel can speak three languages.", "zh": "Daniel 會說三種語言。" },
+          { "en": "You look tired. You should go home early.", "zh": "你看起來很累，應該早點回家。" },
+          { "en": "All visitors must wear a badge.", "zh": "所有訪客都必須配戴識別證。" }
+        ]
+      },
+      {
+        "heading": "否定在後面加 not，疑問句移到主詞前面",
+        "body": "否定是 cannot（縮寫 can't）、should not（縮寫 shouldn't）和 must not，不要再加 don't 或 doesn't。疑問句把助動詞移到主詞前面。要注意 must not 是「禁止」；「不必」通常說 don't have to。",
+        "examples": [
+          { "en": "I can't attend the meeting tomorrow.", "zh": "我明天不能參加會議。" },
+          { "en": "You must not use your phone in this room.", "zh": "你不可以在這個房間用手機。" },
+          { "en": "Should we start the discussion now?", "zh": "我們應該現在開始討論嗎？" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d13-g1",
+        "stem": "You should ___ your supervisor first.",
+        "options": ["asks", "ask", "asking", "to ask"],
+        "answer": 1,
+        "explain": "should 後面接原形動詞，所以用 ask。asks 多了 s，asking 是 -ing 形，都不是原形；should 和動詞中間也不加 to，所以不選 to ask。"
+      },
+      {
+        "id": "d13-g2",
+        "stem": "___ Jorge attend the conference tomorrow?",
+        "options": ["Can", "Is", "Are", "Has"],
+        "answer": 0,
+        "explain": "主詞 Jorge 後面是原形動詞 attend，所以用助動詞 Can 開頭。Is 和 Are 是 be 動詞，後面不能直接接原形動詞 attend，而且 Are 也不搭配單數的 Jorge；Has 後面也不能直接接原形動詞。"
+      },
+      {
+        "id": "d13-g3",
+        "stem": "You ___ bring food into this room. It is not allowed.",
+        "options": ["can", "should", "must", "must not"],
+        "answer": 3,
+        "explain": "後句說這是不允許的，所以用表示禁止的 must not。can 是「可以」、should 是「應該」、must 是「必須」，都表示可以或要帶食物進來，和後句矛盾。"
+      },
+      {
+        "id": "d13-g4",
+        "stem": "The projector is broken, so we ___ use it today.",
+        "options": ["can", "must", "can't", "don't can"],
+        "answer": 2,
+        "explain": "投影機壞了，所以今天「不能」用，選 can't。can 是「可以用」、must 是「必須用」，都和壞掉矛盾；助動詞的否定是直接加 not，沒有 don't can 這種說法。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d13-l1",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "Can you turn on the projector?" }],
+      "scriptZh": "你可以打開投影機嗎？（A）當然，沒問題。（B）這個專案完成了。（C）在十點鐘。",
+      "questions": [
+        {
+          "id": "d13-l1-q1",
+          "options": ["Sure, no problem.", "The project is finished.", "At ten o'clock."],
+          "answer": 0,
+          "explain": "Can you 在這裡是請人幫忙，A 用 Sure 答應。B 的 project（專案）和 projector 發音相近，但意思不同；C 回答的是時間。"
+        }
+      ]
+    },
+    {
+      "id": "d13-l2",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "What's the first item on the agenda?" }],
+      "scriptZh": "議程的第一項是什麼？（A）在一樓。（B）新的休假規定。（C）是的，我參加了。",
+      "questions": [
+        {
+          "id": "d13-l2-q1",
+          "options": ["On the first floor.", "The new vacation policy.", "Yes, I attended it."],
+          "answer": 1,
+          "explain": "What 問議程第一項的內容，B 說出要談的主題。A 回答的是地點，只是重複了 first；What 問句不能用 C 的 Yes 回答。"
+        }
+      ]
+    },
+    {
+      "id": "d13-l3",
+      "part": 2,
+      "script": [{ "speaker": "W2", "text": "Who is giving the presentation this afternoon?" }],
+      "scriptZh": "今天下午誰要做簡報？（A）一份生日禮物。（B）大約一小時。（C）業務部的 David。",
+      "questions": [
+        {
+          "id": "d13-l3-q1",
+          "options": ["A birthday present.", "For about an hour.", "David from sales."],
+          "answer": 2,
+          "explain": "Who 問的是人，C 說出是業務部的 David。A 的 present（禮物）和 presentation 發音相近，但意思不同；B 回答的是時間長度。"
+        }
+      ]
+    },
+    {
+      "id": "d13-l4",
+      "part": 2,
+      "script": [{ "speaker": "M2", "text": "Should we discuss this now or after lunch?" }],
+      "scriptZh": "我們應該現在討論這件事，還是午餐後？（A）是的，食物很棒。（B）午餐後比較好。（C）在員工餐廳。",
+      "questions": [
+        {
+          "id": "d13-l4-q1",
+          "options": ["Yes, the food was great.", "After lunch is better.", "In the cafeteria."],
+          "answer": 1,
+          "explain": "問句用 or 給了兩個時間，B 選了午餐後。二選一的問句不適合用 A 的 Yes 回答，而且 A 談的是食物；C 回答的是地點，只是從 lunch 聯想到餐廳。"
+        }
+      ]
+    },
+    {
+      "id": "d13-l5",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "I can't see the screen from here." }],
+      "scriptZh": "我從這裡看不到螢幕。（A）你可以坐前排。（B）請給我綠色的那個。（C）不，那是一部老電影。",
+      "questions": [
+        {
+          "id": "d13-l5-q1",
+          "options": ["You can sit in the front row.", "The green one, please.", "No, it's an old movie."],
+          "answer": 0,
+          "explain": "對方說看不到螢幕，A 建議坐到前排，解決了問題。B 的 green 和 screen 發音相近，但內容是在選顏色；C 從 screen 聯想到電影，對方並沒有談到電影。"
+        }
+      ]
+    },
+    {
+      "id": "d13-l6",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "When should I send out the minutes?" }],
+      "scriptZh": "我應該什麼時候寄出會議紀錄？（A）只要五分鐘。（B）寄給所有成員。（C）明天中午以前。",
+      "questions": [
+        {
+          "id": "d13-l6-q1",
+          "options": ["Only five minutes.", "To all the members.", "Before noon tomorrow."],
+          "answer": 2,
+          "explain": "When 問什麼時候寄，C 回答明天中午以前。A 的 minutes 是「分鐘」，說的是需要多久，和問句中的「會議紀錄」意思不同；B 回答的是寄給誰。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d13-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "agenda",
+          "text": "Summit Electronics\nSales Department Monthly Meeting\n\nDate: October 8\nTime: 2:00 P.M. to 3:30 P.M.\nPlace: Conference Room B, third floor\n\nTime | Topic | Speaker\n2:00 | Minutes of the September meeting | Emma Clark\n2:10 | Sales report | Jorge Ramos\n2:40 | New product presentation | Sofia Rossi\n3:10 | Group discussion: ideas for the holiday sale | Daniel Ortiz\n\nNotes\n- All sales staff must attend. If you can't come, please email Ms. Clark by October 6.\n- Ms. Rossi will pass out handouts. You can take them home.\n- You can bring a drink, but you must not bring food."
+        }
+      ],
+      "documentZh": "Summit Electronics 業務部月會。日期：10 月 8 日。時間：下午 2:00 到 3:30。地點：三樓 B 會議室。議程：2:00 九月會議的紀錄，報告人 Emma Clark；2:10 業績報告，報告人 Jorge Ramos；2:40 新產品簡報，報告人 Sofia Rossi；3:10 小組討論：節慶特賣的點子，主持人 Daniel Ortiz。備註：所有業務部員工都必須參加。如果不能來，請在 10 月 6 日以前寄電子郵件給 Clark 女士。Rossi 女士會發講義，你可以帶回家。你可以帶飲料，但不可以帶食物。",
+      "questions": [
+        {
+          "id": "d13-r1-q1",
+          "stem": "What is the agenda for?",
+          "options": ["A holiday party", "A department meeting", "A job interview", "A computer class"],
+          "answer": 1,
+          "explain": "標題寫 Sales Department Monthly Meeting，是業務部的月會。文中的 holiday sale 指的是節慶特賣，不是派對；面試和電腦課都沒有提到。"
+        },
+        {
+          "id": "d13-r1-q2",
+          "stem": "Who will talk about a new product?",
+          "options": ["Emma Clark", "Jorge Ramos", "Daniel Ortiz", "Sofia Rossi"],
+          "answer": 3,
+          "explain": "表格中 New product presentation 那一列的報告人是 Sofia Rossi。Emma Clark 談九月的會議紀錄，Jorge Ramos 報告業績，Daniel Ortiz 負責小組討論。"
+        },
+        {
+          "id": "d13-r1-q3",
+          "stem": "What will the group do at 3:10?",
+          "options": ["Share ideas for a sale", "Listen to a sales report", "Watch a product presentation", "Eat lunch together"],
+          "answer": 0,
+          "explain": "3:10 是 Group discussion: ideas for the holiday sale，也就是一起分享特賣的點子。業績報告在 2:10；新產品簡報在 2:40；會議不能帶食物，也沒有提到一起吃午餐。"
+        },
+        {
+          "id": "d13-r1-q4",
+          "stem": "What should staff do if they can't attend?",
+          "options": ["Call Mr. Ramos", "Read the handouts", "Send an email to Ms. Clark", "Choose a different date"],
+          "answer": 2,
+          "explain": "備註寫 If you can't come, please email Ms. Clark，所以要寄電子郵件給 Clark 女士。文中沒有請人打電話給 Ramos 先生，也沒有說可以改選日期；講義是在會議上發的，和請假無關。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d13-p1",
+      "stem": "Each speaker must ___ the slides to Ms. Kim by Friday.",
+      "options": ["sends", "sent", "send", "sending"],
+      "answer": 2,
+      "explain": "must 後面接原形動詞，所以用 send。sends 多了 s，雖然主詞 Each speaker 是單數，但有 must 就不加 s；sent 是過去式，sending 是 -ing 形，都不能直接接在 must 後面。"
+    },
+    {
+      "id": "d13-p2",
+      "stem": "Ms. Torres will ___ a presentation to our clients on Thursday.",
+      "options": ["give", "speak", "agree", "decide"],
+      "answer": 0,
+      "explain": "「做簡報」的固定說法是 give a presentation。speak 是說話，通常接語言，不搭配 presentation；agree 是同意，後面不能直接接 a presentation；decide 是決定，也不能說「決定一場簡報給客戶」。"
+    },
+    {
+      "id": "d13-p3",
+      "stem": "Let's ___ the new plan at tomorrow's meeting.",
+      "options": ["discuss about", "discuss", "discussion", "talk"],
+      "answer": 1,
+      "explain": "Let's 後面接原形動詞，而且 discuss 後面直接接討論的事。discuss about 多了 about；discussion 是名詞，不能接在 Let's 後面當動詞；talk 要加 about 才能接 the new plan。"
+    },
+    {
+      "id": "d13-p4",
+      "stem": "This report is very important. You ___ check it again.",
+      "options": ["are", "have", "should", "were"],
+      "answer": 2,
+      "explain": "報告很重要，所以建議對方「應該」再檢查一次，用 should 加原形動詞 check。are 和 were 是 be 動詞，後面不能直接接原形 check；have 要說成 have to check 才通。"
+    },
+    {
+      "id": "d13-p5",
+      "stem": "The committee will make a ___ this afternoon.",
+      "options": ["decide", "decision", "decided", "deciding"],
+      "answer": 1,
+      "explain": "a 後面需要名詞，make a decision 是「做決定」。decide 是動詞原形，decided 是過去式，deciding 是 -ing 形，都不能放在 a 後面當「決定」這個名詞。"
+    },
+    {
+      "id": "d13-p6",
+      "stem": "I missed the meeting, so I need to read the ___.",
+      "options": ["projector", "committee", "elevator", "minutes"],
+      "answer": 3,
+      "explain": "沒參加會議，就要看會議紀錄 minutes 才知道談了什麼。projector 是投影機，committee 是委員會，elevator 是電梯，都不是可以閱讀的東西。"
+    },
+    {
+      "id": "d13-p7",
+      "stem": "Mr. Cho doesn't agree ___ my opinion.",
+      "options": ["with", "at", "by", "from"],
+      "answer": 0,
+      "explain": "「同意某人或某個看法」要說 agree with。at 常接時間或地點，by 常表示「在某時以前」或交通方式，from 表示「從」，都不能和 agree 搭配來表示同意看法。"
+    },
+    {
+      "id": "d13-p8",
+      "stem": "Interns ___ open this file. Only managers can see it.",
+      "options": ["can", "must", "should", "can't"],
+      "answer": 3,
+      "explain": "後句說只有經理可以看這個檔案，所以實習生「不可以」打開，選 can't。can 是「可以」、must 是「必須」、should 是「應該」，都表示實習生能或要打開檔案，和後句矛盾。"
+    }
+  ]
+}

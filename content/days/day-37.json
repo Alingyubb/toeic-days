@@ -1,0 +1,945 @@
+{
+  "day": 37,
+  "title": "銷售與行銷",
+  "goal": "能看懂廣告和行銷對話，並正確選擇 -ed 與 -ing 結尾的形容詞。",
+  "words": [
+    {
+      "id": "w-marketing-n",
+      "word": "marketing",
+      "pos": "n.",
+      "ipa": "/ˈmɑːrkɪtɪŋ/",
+      "zh": "行銷",
+      "example": {
+        "en": "Our marketing team tells people about new products.",
+        "zh": "我們的行銷團隊負責向大眾介紹新產品。"
+      },
+      "collocations": [
+        { "en": "marketing department", "zh": "行銷部" },
+        { "en": "online marketing", "zh": "網路行銷" }
+      ],
+      "usage": "部門名稱、職稱和徵才廣告",
+      "note": "不可數名詞，單獨使用時前面不加 a，字尾不加 s。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-advertisement-n",
+      "word": "advertisement",
+      "pos": "n.",
+      "ipa": "/ˌædvɚˈtaɪzmənt/",
+      "zh": "廣告",
+      "example": {
+        "en": "That advertisement made me want to buy the car.",
+        "zh": "那支廣告讓我想買那輛車。"
+      },
+      "collocations": [
+        { "en": "a TV advertisement", "zh": "電視廣告" },
+        { "en": "put an advertisement in a newspaper", "zh": "在報紙上登廣告" }
+      ],
+      "usage": "Part 7 的文章類型之一，題目說明會寫 advertisement",
+      "note": "口語和標題常縮寫成 ad。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-advertise-v",
+      "word": "advertise",
+      "pos": "v.",
+      "ipa": "/ˈædvɚtaɪz/",
+      "zh": "打廣告、刊登廣告",
+      "example": {
+        "en": "If we advertise on the radio, more people will hear about us.",
+        "zh": "如果我們在廣播上打廣告，就會有更多人知道我們。"
+      },
+      "collocations": [
+        { "en": "advertise online", "zh": "在網路上打廣告" },
+        { "en": "advertise a job opening", "zh": "刊登職缺" }
+      ],
+      "usage": "討論要在哪裡宣傳商品或刊登職缺",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-campaign-n",
+      "word": "campaign",
+      "pos": "n.",
+      "ipa": "/kæmˈpeɪn/",
+      "zh": "（宣傳）活動",
+      "example": {
+        "en": "The ad campaign will run on TV and buses until May.",
+        "zh": "這波廣告活動會在電視和公車上持續到五月。"
+      },
+      "collocations": [
+        { "en": "an ad campaign", "zh": "廣告活動" },
+        { "en": "launch a campaign", "zh": "展開宣傳活動" }
+      ],
+      "usage": "行銷會議、說明新產品的宣傳計畫",
+      "note": "字尾 gn 的 g 不發音。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-sales-n",
+      "word": "sales",
+      "pos": "n.",
+      "ipa": "/seɪlz/",
+      "zh": "銷售額、業務",
+      "example": {
+        "en": "Sales increased by 20 percent after we cut our prices.",
+        "zh": "我們降價之後，銷售額增加了百分之二十。"
+      },
+      "collocations": [
+        { "en": "annual sales", "zh": "年度銷售額" },
+        { "en": "sales representative", "zh": "業務代表" }
+      ],
+      "usage": "業績報告、圖表題中的銷售數字",
+      "note": "表示「銷售額」時用複數 sales；單數 sale 常指特賣或一筆買賣。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-market-n",
+      "word": "market",
+      "pos": "n. / v.",
+      "ipa": "/ˈmɑːrkɪt/",
+      "zh": "市場；推銷",
+      "example": {
+        "en": "Is there a market for electric bicycles in this city?",
+        "zh": "電動腳踏車在這座城市有市場嗎？"
+      },
+      "collocations": [
+        { "en": "the Asian market", "zh": "亞洲市場" },
+        { "en": "enter a new market", "zh": "進入新市場" },
+        { "en": "market a product", "zh": "推銷產品" }
+      ],
+      "usage": "公司進軍國外、評估產品有沒有人買",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-consumer-n",
+      "word": "consumer",
+      "pos": "n.",
+      "ipa": "/kənˈsuːmɚ/",
+      "zh": "消費者",
+      "example": {
+        "en": "Most consumers compare prices before they buy something.",
+        "zh": "大多數消費者買東西之前都會比價。"
+      },
+      "collocations": [
+        { "en": "consumer demand", "zh": "消費者需求" },
+        { "en": "consumer products", "zh": "消費性產品" }
+      ],
+      "usage": "市場調查報告、商業新聞",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-demand-n",
+      "word": "demand",
+      "pos": "n.",
+      "ipa": "/dɪˈmænd/",
+      "zh": "需求",
+      "example": {
+        "en": "Demand for umbrellas is high in the rainy season.",
+        "zh": "雨季時，雨傘的需求量很高。"
+      },
+      "collocations": [
+        { "en": "meet demand", "zh": "滿足需求" },
+        { "en": "be in high demand", "zh": "需求量很大" }
+      ],
+      "usage": "說明為什麼要增產、加班或漲價",
+      "note": "「對某樣東西的需求」用 demand for。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-competitor-n",
+      "word": "competitor",
+      "pos": "n.",
+      "ipa": "/kəmˈpetɪtɚ/",
+      "zh": "競爭對手",
+      "example": {
+        "en": "We lowered our prices because a competitor opened next door.",
+        "zh": "因為有競爭對手在隔壁開店，我們調降了價格。"
+      },
+      "collocations": [
+        { "en": "our main competitor", "zh": "我們的主要對手" },
+        { "en": "a competitor's product", "zh": "競爭對手的產品" }
+      ],
+      "usage": "行銷會議中比較價格、產品和市占率",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-strategy-n",
+      "word": "strategy",
+      "pos": "n.",
+      "ipa": "/ˈstrætədʒi/",
+      "zh": "策略",
+      "example": {
+        "en": "Giving free samples is a good strategy for winning new customers.",
+        "zh": "送免費試用品是贏得新顧客的好策略。"
+      },
+      "collocations": [
+        { "en": "a marketing strategy", "zh": "行銷策略" },
+        { "en": "develop a strategy", "zh": "擬定策略" }
+      ],
+      "usage": "會議討論、主管說明明年的做法",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-launch-v",
+      "word": "launch",
+      "pos": "v. / n.",
+      "ipa": "/lɔːntʃ/",
+      "zh": "推出、上市",
+      "example": {
+        "en": "The company will launch its new phone in stores next month.",
+        "zh": "這家公司下個月會在門市推出新手機。"
+      },
+      "collocations": [
+        { "en": "launch a new product", "zh": "推出新產品" },
+        { "en": "a product launch", "zh": "產品上市（活動）" }
+      ],
+      "usage": "新品發表、說明上市日期或上市延後",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-expand-v",
+      "word": "expand",
+      "pos": "v.",
+      "ipa": "/ɪkˈspænd/",
+      "zh": "擴大、擴展",
+      "example": {
+        "en": "This café is expanding and will open two more shops.",
+        "zh": "這家咖啡館正在擴大規模，會再開兩家店。"
+      },
+      "collocations": [
+        { "en": "expand the business", "zh": "擴大事業" },
+        { "en": "expand into Asia", "zh": "擴展到亞洲" }
+      ],
+      "usage": "商業新聞中公司開新分店、增加員工",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-target-n",
+      "word": "target",
+      "pos": "n. / v.",
+      "ipa": "/ˈtɑːrɡɪt/",
+      "zh": "目標；鎖定",
+      "example": {
+        "en": "Last month's target was 500 bags, but we sold only 300.",
+        "zh": "上個月的目標是 500 個包包，但我們只賣出 300 個。"
+      },
+      "collocations": [
+        { "en": "a sales target", "zh": "銷售目標" },
+        { "en": "meet a target", "zh": "達成目標" },
+        { "en": "target young people", "zh": "鎖定年輕人" }
+      ],
+      "usage": "業績檢討、說明廣告要給誰看",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-survey-n",
+      "word": "survey",
+      "pos": "n.",
+      "ipa": "/ˈsɝːveɪ/",
+      "zh": "問卷調查",
+      "example": {
+        "en": "Please answer all five questions in this short survey.",
+        "zh": "請回答這份簡短問卷裡的全部五個問題。"
+      },
+      "collocations": [
+        { "en": "a customer survey", "zh": "顧客問卷" },
+        { "en": "fill out a survey", "zh": "填寫問卷" }
+      ],
+      "usage": "購物或住宿後收到的意見調查、Part 7 的表格",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-trend-n",
+      "word": "trend",
+      "pos": "n.",
+      "ipa": "/trend/",
+      "zh": "趨勢",
+      "example": {
+        "en": "More people are working from home, and this trend may continue.",
+        "zh": "愈來愈多人在家工作，這股趨勢可能會持續下去。"
+      },
+      "collocations": [
+        { "en": "a market trend", "zh": "市場趨勢" },
+        { "en": "follow a trend", "zh": "跟隨潮流" }
+      ],
+      "usage": "產業報導、研討會的演講主題",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-promote-v",
+      "word": "promote",
+      "pos": "v.",
+      "ipa": "/prəˈmoʊt/",
+      "zh": "使升職；推廣、促銷",
+      "example": {
+        "en": "She was promoted from sales clerk to store manager.",
+        "zh": "她從店員升職成為店經理。"
+      },
+      "collocations": [
+        { "en": "be promoted to manager", "zh": "升為經理" },
+        { "en": "promote a new product", "zh": "推廣新產品" }
+      ],
+      "usage": "人事公告中的升遷、行銷活動中的產品推廣",
+      "note": "說某人「升職了」要用被動的 be promoted。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-advertiser-n",
+      "word": "advertiser",
+      "pos": "n.",
+      "ipa": "/ˈædvɚtaɪzɚ/",
+      "zh": "廣告主",
+      "example": {
+        "en": "Advertisers pay the magazine to show pictures of their products.",
+        "zh": "廣告主付錢給雜誌，刊登自家產品的照片。"
+      },
+      "collocations": [
+        { "en": "a major advertiser", "zh": "大廣告主" },
+        { "en": "attract advertisers", "zh": "吸引廣告主" }
+      ],
+      "usage": "報紙、雜誌和網站談廣告收入時",
+      "note": "指出錢刊登廣告的人或公司，不是廣告本身。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-target-audience-n",
+      "word": "target audience",
+      "pos": "n.",
+      "ipa": "/ˌtɑːrɡɪt ˈɔːdiəns/",
+      "zh": "目標受眾",
+      "example": {
+        "en": "Parents with babies are the target audience for this website.",
+        "zh": "這個網站的目標受眾是有小寶寶的父母。"
+      },
+      "collocations": [
+        { "en": "reach a target audience", "zh": "接觸到目標受眾" },
+        { "en": "identify the target audience", "zh": "找出目標受眾" }
+      ],
+      "usage": "討論廣告要做給哪一群人看",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-market-share-n",
+      "word": "market share",
+      "pos": "n.",
+      "ipa": "/ˌmɑːrkɪt ˈʃer/",
+      "zh": "市占率",
+      "example": {
+        "en": "With a 40 percent market share, this brand leads its competitors.",
+        "zh": "這個品牌的市占率有百分之四十，領先競爭對手。"
+      },
+      "collocations": [
+        { "en": "increase market share", "zh": "提高市占率" },
+        { "en": "lose market share", "zh": "流失市占率" }
+      ],
+      "usage": "商業新聞、比較各家公司的圖表",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-customer-loyalty-n",
+      "word": "customer loyalty",
+      "pos": "n.",
+      "ipa": "/ˌkʌstəmɚ ˈlɔɪəlti/",
+      "zh": "顧客忠誠度",
+      "example": {
+        "en": "To build customer loyalty, the store gives points to regular shoppers.",
+        "zh": "為了培養顧客忠誠度，這家店會送點數給常客。"
+      },
+      "collocations": [
+        { "en": "build customer loyalty", "zh": "培養顧客忠誠度" },
+        { "en": "a customer loyalty program", "zh": "顧客忠誠計畫、會員集點計畫" }
+      ],
+      "usage": "會員集點、老顧客優惠的說明",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-publicity-n",
+      "word": "publicity",
+      "pos": "n.",
+      "ipa": "/pʌbˈlɪsəti/",
+      "zh": "宣傳、媒體關注",
+      "example": {
+        "en": "A news story about the bakery brought it free publicity.",
+        "zh": "一則關於這家麵包店的新聞替它帶來免費宣傳。"
+      },
+      "collocations": [
+        { "en": "free publicity", "zh": "免費宣傳" },
+        { "en": "good publicity", "zh": "正面宣傳" }
+      ],
+      "usage": "活動曝光、媒體報導公司或新產品",
+      "note": "不可數名詞，不加 s。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-introduce-v",
+      "word": "introduce",
+      "pos": "v.",
+      "ipa": "/ˌɪntrəˈduːs/",
+      "zh": "介紹；引進、推出",
+      "example": {
+        "en": "Two new ice cream flavors were introduced this summer.",
+        "zh": "今年夏天推出了兩種新的冰淇淋口味。"
+      },
+      "collocations": [
+        { "en": "introduce a new service", "zh": "推出新服務" },
+        { "en": "introduce yourself", "zh": "自我介紹" }
+      ],
+      "usage": "新產品或新制度上路、介紹新同事或講者",
+      "note": "介紹某人給別人認識，說 introduce A to B。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-slogan-n",
+      "word": "slogan",
+      "pos": "n.",
+      "ipa": "/ˈsloʊɡən/",
+      "zh": "標語、口號",
+      "example": {
+        "en": "Everyone remembers the slogan because it has only three words.",
+        "zh": "大家都記得那句標語，因為它只有三個字。"
+      },
+      "collocations": [
+        { "en": "an advertising slogan", "zh": "廣告標語" },
+        { "en": "write a slogan", "zh": "寫標語" }
+      ],
+      "usage": "討論廣告文案、標語徵選活動",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-brand-awareness-n",
+      "word": "brand awareness",
+      "pos": "n.",
+      "ipa": "/ˌbrænd əˈwernəs/",
+      "zh": "品牌知名度",
+      "example": {
+        "en": "Few people know our name, so we must raise brand awareness.",
+        "zh": "很少人知道我們的名字，所以我們必須提高品牌知名度。"
+      },
+      "collocations": [
+        { "en": "raise brand awareness", "zh": "提高品牌知名度" },
+        { "en": "build brand awareness", "zh": "建立品牌知名度" }
+      ],
+      "usage": "說明廣告或贊助活動的目的",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-research-n",
+      "word": "research",
+      "pos": "n. / v.",
+      "ipa": "/ˈriːsɝːtʃ/",
+      "zh": "研究",
+      "example": {
+        "en": "Before opening a store, do some research on the area.",
+        "zh": "開店之前，先對那個地區做一些研究。"
+      },
+      "collocations": [
+        { "en": "market research", "zh": "市場研究" },
+        { "en": "do research", "zh": "做研究" }
+      ],
+      "usage": "新產品上市前的市場研究、部門名稱",
+      "note": "當名詞時不可數，不加 s；當動詞時，重音也常放在第二音節。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-competition-n",
+      "word": "competition",
+      "pos": "n.",
+      "ipa": "/ˌkɑːmpəˈtɪʃn/",
+      "zh": "競爭；比賽",
+      "example": {
+        "en": "There is strong competition among the ten hotels on this street.",
+        "zh": "這條街上的十家飯店競爭很激烈。"
+      },
+      "collocations": [
+        { "en": "strong competition", "zh": "激烈的競爭" },
+        { "en": "enter a competition", "zh": "參加比賽" }
+      ],
+      "usage": "說明市場狀況，或公告比賽活動",
+      "note": "表示「競爭」時不可數；表示「比賽」時可數。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-reputation-n",
+      "word": "reputation",
+      "pos": "n.",
+      "ipa": "/ˌrepjəˈteɪʃn/",
+      "zh": "名聲、信譽",
+      "example": {
+        "en": "Customers trust this repair shop because of its good reputation.",
+        "zh": "因為這家維修店名聲好，所以顧客信任它。"
+      },
+      "collocations": [
+        { "en": "a good reputation", "zh": "好名聲" },
+        { "en": "a reputation for quality", "zh": "以品質聞名" }
+      ],
+      "usage": "公司介紹、推薦廠商的信件",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-social-media-n",
+      "word": "social media",
+      "pos": "n.",
+      "ipa": "/ˌsoʊʃl ˈmiːdiə/",
+      "zh": "社群媒體",
+      "example": {
+        "en": "Did you see the photos we posted on social media?",
+        "zh": "你有看到我們貼在社群媒體上的照片嗎？"
+      },
+      "collocations": [
+        { "en": "on social media", "zh": "在社群媒體上" },
+        { "en": "a social media account", "zh": "社群媒體帳號" }
+      ],
+      "usage": "網路行銷、店家請顧客追蹤帳號",
+      "note": "說「在社群媒體上」用 on social media，前面不加 the。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-logo-n",
+      "word": "logo",
+      "pos": "n.",
+      "ipa": "/ˈloʊɡoʊ/",
+      "zh": "標誌、商標圖案",
+      "example": {
+        "en": "The logo on the bag is a small red apple.",
+        "zh": "包包上的標誌是一顆小紅蘋果。"
+      },
+      "collocations": [
+        { "en": "a company logo", "zh": "公司標誌" },
+        { "en": "design a logo", "zh": "設計標誌" }
+      ],
+      "usage": "印製名片、制服和紀念品的訂單",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-attract-v",
+      "word": "attract",
+      "pos": "v.",
+      "ipa": "/əˈtrækt/",
+      "zh": "吸引",
+      "example": {
+        "en": "Bright window displays attract people walking past the store.",
+        "zh": "明亮的櫥窗陳列會吸引路過店家的人。"
+      },
+      "collocations": [
+        { "en": "attract customers", "zh": "吸引顧客" },
+        { "en": "attract attention", "zh": "引起注意" }
+      ],
+      "usage": "說明廣告、特價或活動的目的",
+      "category": "business",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "分詞當形容詞：-ed 與 -ing",
+    "points": [
+      {
+        "heading": "感受類：「感到」用 -ed，「令人」用 -ing",
+        "body": "先問這個形容詞是「感到…」還是「令人…」。說某人心裡的感受，用 -ed，例如 excited（感到興奮）；說人事物帶給別人的感受，用 -ing，例如 exciting（令人興奮）。不要只看主詞是不是人：一個人讓別人覺得無聊，也可以說 a boring speaker。",
+        "examples": [
+          {
+            "en": "The customers were surprised by the low price.",
+            "zh": "顧客對這麼低的價格感到驚訝。"
+          },
+          {
+            "en": "The survey results are surprising.",
+            "zh": "問卷結果令人驚訝。"
+          },
+          {
+            "en": "He is a boring speaker, so everyone is bored.",
+            "zh": "他是個無趣的講者，所以大家都覺得無聊。"
+          }
+        ]
+      },
+      {
+        "heading": "其他動作：「被做、已完成」用 -ed，「正在進行」用 -ing",
+        "body": "看形容詞和後面名詞的關係。名詞是「被」做這個動作，或動作已經完成，用過去分詞，多半是 -ed，例如 an attached file（被附上的檔案）；不規則動詞有自己的形式，例如 a broken chair。名詞自己正在做這個動作，用 -ing，例如 a growing market（正在成長的市場）。",
+        "examples": [
+          {
+            "en": "Please read the attached file before the meeting.",
+            "zh": "開會前請先閱讀附加的檔案。"
+          },
+          {
+            "en": "We sell our products in a growing market.",
+            "zh": "我們在一個成長中的市場銷售產品。"
+          }
+        ]
+      },
+      {
+        "heading": "感受類 -ed 常和固定的介系詞一起出現",
+        "body": "這類形容詞可以放在 be 動詞後面，也可以放在名詞前面。放在 be 動詞後面時，看到介系詞就能更快判斷：interested in（對…有興趣）、satisfied with（對…滿意）、excited about（對…感到興奮）、disappointed with（對…失望）。這些都是說人的感受，所以用 -ed。",
+        "examples": [
+          {
+            "en": "Are you interested in this marketing course?",
+            "zh": "你對這門行銷課程有興趣嗎？"
+          },
+          {
+            "en": "We are excited about the new campaign.",
+            "zh": "我們對新的宣傳活動感到很興奮。"
+          },
+          {
+            "en": "The director was satisfied with the sales report.",
+            "zh": "總監對銷售報告很滿意。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d37-g1",
+        "stem": "We are ___ about the new product.",
+        "options": ["excite", "excited", "exciting", "excitement"],
+        "answer": 1,
+        "explain": "主詞 We 是感到興奮的人，而且後面有 about，所以用 excited。exciting 是「令人興奮的」，用來形容產品或活動，不能表達「我們感到興奮」；excite 是原形動詞，不能接在 are 後面；excitement 是名詞「興奮」，我們不等於「興奮」這件事。"
+      },
+      {
+        "id": "d37-g2",
+        "stem": "The survey results were ___: nobody liked our logo.",
+        "options": ["surprise", "surprised", "surprisingly", "surprising"],
+        "answer": 3,
+        "explain": "問卷結果「令人驚訝」，所以用 surprising。surprised 是「感到驚訝的」，結果沒有感覺，不能用；surprise 是動詞原形或名詞，單獨放在 were 後面不能形容 results；surprisingly 是副詞，不能放在 be 動詞後面說明主詞的樣子。"
+      },
+      {
+        "id": "d37-g3",
+        "stem": "Many customers were ___ with the slow delivery.",
+        "options": ["disappointed", "disappointing", "disappoint", "disappointment"],
+        "answer": 0,
+        "explain": "顧客對送貨太慢「感到失望」，用 disappointed，後面常接 with。disappointing 是「令人失望的」，可以形容送貨服務，但這裡說的是顧客的感受；disappoint 是原形動詞，不能接在 were 後面；disappointment 是名詞，不能說明顧客的感受。"
+      },
+      {
+        "id": "d37-g4",
+        "stem": "Our company wants to enter the ___ market for electric cars.",
+        "options": ["grow", "grown", "growing", "grows"],
+        "answer": 2,
+        "explain": "市場自己正在成長，所以用 growing，意思是「成長中的市場」。grown 當形容詞通常是「長大成人的」，例如 a grown man，不用來形容市場；grow 和 grows 都是動詞，不能放在 the 和名詞 market 中間。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d37-l1",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "Who designed our new logo?" }],
+      "scriptZh": "我們的新標誌是誰設計的？（A）在盒子上。（B）設計團隊的 Lucas。（C）是的，我很喜歡。",
+      "questions": [
+        {
+          "id": "d37-l1-q1",
+          "options": ["It's on the box.", "Lucas from the design team.", "Yes, I like it a lot."],
+          "answer": 1,
+          "explain": "Who 問的是人，B 說出是設計團隊的 Lucas。A 回答的是標誌的位置，適合回答 Where；Who 問句不能用 Yes 回答，C 說的是自己的喜好，沒有說是誰設計的。"
+        }
+      ]
+    },
+    {
+      "id": "d37-l2",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "How did customers hear about the sale?" }],
+      "scriptZh": "顧客是怎麼知道這次特賣的？（A）大約五十美元。（B）不，我聽不到你的聲音。（C）我們貼在社群媒體上。",
+      "questions": [
+        {
+          "id": "d37-l2-q1",
+          "options": ["About fifty dollars.", "No, I can't hear you.", "We posted it on social media."],
+          "answer": 2,
+          "explain": "How did… hear about 問顧客從什麼管道得知消息，C 說貼在社群媒體上。A 回答的是價格，並重複 about 來混淆；B 重複了 hear，但意思是「聽不到聲音」，而且 How 問句不能用 No 回答。"
+        }
+      ]
+    },
+    {
+      "id": "d37-l3",
+      "part": 2,
+      "script": [{ "speaker": "W2", "text": "Are you interested in working on the new campaign?" }],
+      "scriptZh": "你有興趣參與新的宣傳活動嗎？（A）有啊，聽起來很令人期待。（B）公司在大街上。（C）他們工作到六點。",
+      "questions": [
+        {
+          "id": "d37-l3-q1",
+          "options": ["Yes, it sounds exciting.", "The company is on Main Street.", "They worked until six."],
+          "answer": 0,
+          "explain": "對方問有沒有興趣，A 說有，並用 exciting 說明活動令人期待。B 回答的是地點，company 和 campaign 開頭的發音相近，是用來混淆的；C 重複了 work，但 They 沒有對應的人，說的也是下班時間。"
+        }
+      ]
+    },
+    {
+      "id": "d37-l4",
+      "part": 3,
+      "script": [
+        { "speaker": "M1", "text": "Hannah, do you have any ideas for advertising our new orange drink?" },
+        { "speaker": "W1", "text": "Yes. Our target audience is office workers, so let's show a tired worker after lunch." },
+        { "speaker": "M1", "text": "I see. He has our drink, and then he feels ready to work again." },
+        { "speaker": "W1", "text": "Exactly. I think we should make short videos for social media, not a TV advertisement." },
+        { "speaker": "M1", "text": "I agree. TV is too expensive for our budget." },
+        { "speaker": "W1", "text": "Now we just need a good slogan. Can anyone on your team help?" },
+        { "speaker": "M1", "text": "Priya is great at writing slogans. I'll call her right now." }
+      ],
+      "scriptZh": "男：Hannah，要宣傳我們新的柳橙飲料，你有什麼點子嗎？女：有。我們的目標受眾是上班族，所以就拍一個午餐後很疲倦的上班族吧。男：我懂了。他喝了我們的飲料，然後又有精神工作了。女：沒錯。我覺得我們應該製作社群媒體用的短影片，而不是電視廣告。男：我同意。以我們的預算來說，電視太貴了。女：現在我們只缺一句好標語。你的團隊有人能幫忙嗎？男：Priya 很會寫標語。我現在就打電話給她。",
+      "questions": [
+        {
+          "id": "d37-l4-q1",
+          "stem": "What are the speakers mainly discussing?",
+          "options": ["A new lunch menu", "A job opening", "A TV program", "An ad for a drink"],
+          "answer": 3,
+          "explain": "男生一開始就問新柳橙飲料的廣告點子，後面談的也都是廣告內容，所以選 D。A 的午餐只是廣告畫面的時間點，沒有談到菜單；B 的職缺沒有提到；C 的電視只是他們決定不用的廣告管道，不是在談電視節目。"
+        },
+        {
+          "id": "d37-l4-q2",
+          "stem": "Why does the man agree not to use TV?",
+          "options": ["It takes too much time.", "It costs too much.", "Office workers do not watch it.", "The video is not ready."],
+          "answer": 1,
+          "explain": "男生說 TV is too expensive for our budget，B 用 costs too much 換句話說。A 的太花時間沒有提到；C 的上班族是目標受眾，但沒有人說他們不看電視；D 也不對，影片還在構想階段，沒有說因為影片還沒做好才不用電視。"
+        },
+        {
+          "id": "d37-l4-q3",
+          "stem": "What will the man probably do next?",
+          "options": ["Write a slogan", "Film a short video", "Call Priya", "Check the budget"],
+          "answer": 2,
+          "explain": "男生最後說 I'll call her right now，her 指的是 Priya，所以選 C。A 的標語是要請 Priya 幫忙寫，不是他自己寫；B 的短影片是之後才要製作的；D 的預算只是他不選電視的理由，他沒有說要去確認。"
+        }
+      ]
+    },
+    {
+      "id": "d37-l5",
+      "part": 4,
+      "script": [
+        { "speaker": "W2", "text": "Are your old running shoes hurting your feet?" },
+        { "speaker": "W2", "text": "Then come to Bluebird Sports this weekend for our biggest shoe sale of the year." },
+        { "speaker": "W2", "text": "On Saturday and Sunday, all running shoes are thirty percent off." },
+        { "speaker": "W2", "text": "Spend more than one hundred dollars, and you will also get a free pair of socks." },
+        { "speaker": "W2", "text": "Our trained staff will help you find the right size." },
+        { "speaker": "W2", "text": "These low prices are not available on our website, so please visit us in person." },
+        { "speaker": "W2", "text": "We are on Main Street, next to Harborview Hotel." }
+      ],
+      "scriptZh": "你的舊跑鞋讓你的腳不舒服嗎？那就在這個週末來 Bluebird Sports，參加我們今年最大的鞋類特賣。星期六和星期日，所有跑鞋一律七折。消費超過一百美元，還可以免費得到一雙襪子。我們受過訓練的店員會幫你找到合適的尺寸。網站上沒有這樣的低價，所以請親自來店裡。我們在大街上，就在 Harborview 飯店旁邊。",
+      "questions": [
+        {
+          "id": "d37-l5-q1",
+          "stem": "What is being advertised?",
+          "options": ["A shoe sale", "A running event", "A hotel opening", "A staff training course"],
+          "answer": 0,
+          "explain": "廣告說這個週末有 our biggest shoe sale of the year，所以選 A。B 的 running 只出現在 running shoes（跑鞋），沒有提到跑步活動；C 的飯店只是用來說明店家位置；D 的 trained staff 是受過訓練的店員，不是在宣傳訓練課程。"
+        },
+        {
+          "id": "d37-l5-q2",
+          "stem": "How can customers get free socks?",
+          "options": ["By arriving early on Saturday", "By answering a short survey", "By spending over $100", "By signing up online"],
+          "answer": 2,
+          "explain": "廣告說 Spend more than one hundred dollars 就送一雙襪子，C 用 over $100 換句話說。A 的星期六是特賣的日子，但沒有說要早到；B 的問卷沒有提到；D 的網路只提到網站上沒有這些低價，沒有說要上網登記。"
+        },
+        {
+          "id": "d37-l5-q3",
+          "stem": "What does the speaker say about the low prices?",
+          "options": ["They are for members only.", "They are not offered online.", "They end on Friday night.", "They include free delivery."],
+          "answer": 1,
+          "explain": "廣告說 These low prices are not available on our website，也就是網路上沒有，所以選 B。A 的會員限定沒有提到；C 的星期五不對，特賣是星期六和星期日；D 的免費送貨沒有提到，免費的是襪子。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d37-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "advertisement",
+          "text": "Online Marketing for Small Businesses\n\nDo you own a small business? Are you [1] in finding more customers without spending a lot of money? Our six-week online course can help.\n\nYou will learn how to write clear advertisements, choose a target audience, and [2] your products on social media. [3] You can watch them at any time, so the course fits any schedule.\n\nOur instructor, Fatima Hassan, [4] in marketing since 2010. She has helped many companies, such as Willow Street Theater and Oakridge Furniture, to attract more customers.\n\nThe next course begins on March 2 and costs $150. If you sign up by February 20, you will pay only $120. To register, visit our website or call 555-0163."
+        }
+      ],
+      "documentZh": "小型企業的網路行銷課程。你經營一家小公司嗎？你有興趣在不花大錢的情況下找到更多顧客嗎？我們為期六週的線上課程可以幫助你。你會學到如何撰寫清楚的廣告、選擇目標受眾，以及在社群媒體上推廣你的產品。所有課程都是短影片。你可以隨時觀看，所以這門課能配合任何人的行程。我們的講師 Fatima Hassan 從 2010 年起就從事行銷工作。她幫助過許多公司吸引更多顧客，例如 Willow Street Theater 和 Oakridge Furniture。下一期課程於 3 月 2 日開始，費用是 150 美元。如果在 2 月 20 日以前報名，只要付 120 美元。報名請上我們的網站，或撥打 555-0163。",
+      "questions": [
+        {
+          "id": "d37-r1-q1",
+          "stem": "[1]",
+          "options": ["interest", "interesting", "interested", "interests"],
+          "answer": 2,
+          "explain": "主詞 you 是感到有興趣的人，後面又有 in，所以用 interested。interesting 是「有趣的、令人感興趣的」，不能表達「你感到有興趣」；interest 和 interests 是名詞或動詞，放在 Are you 後面都不能說明你的感受。"
+        },
+        {
+          "id": "d37-r1-q2",
+          "stem": "[2]",
+          "options": ["promote", "repair", "borrow", "commute"],
+          "answer": 0,
+          "explain": "這是行銷課程，在社群媒體上對產品做的事是「推廣」，所以用 promote。repair 是修理，社群媒體上不能修理產品；borrow 是借入，自己的產品不需要借；commute 是通勤，後面也不能直接接產品。"
+        },
+        {
+          "id": "d37-r1-q3",
+          "stem": "[3]",
+          "options": [
+            "The classroom is on the second floor.",
+            "Thank you for your order last week.",
+            "Most of our customers live nearby.",
+            "All of the lessons are short videos."
+          ],
+          "answer": 3,
+          "explain": "下一句說 You can watch them at any time，them 必須是可以觀看的東西，所以前面要先提到 videos。教室在二樓和「線上課程」互相矛盾；謝謝訂購是寫給已經下單的顧客，和課程內容無關；如果選顧客住在附近，下一句的 them 就會變成指顧客，意思不通。"
+        },
+        {
+          "id": "d37-r1-q4",
+          "stem": "[4]",
+          "options": ["works", "has worked", "will work", "working"],
+          "answer": 1,
+          "explain": "since 2010 表示從過去持續到現在，要用現在完成式 has worked。works 是現在簡單式，不能和 since 2010 一起表示持續的時間；will work 說的是未來；working 前面沒有 be 動詞，不能單獨當這句的動詞。"
+        }
+      ]
+    },
+    {
+      "id": "d37-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "article",
+          "text": "Small Company Finds Big Success Online\n\nThree years ago, Sunrise Cleaning had only four employees and very few customers. The company did not have enough money for a TV advertisement, so the owner, Karen Olsen, tried something different. She started posting short videos on social media.\n\nEach video shows a dirty room before and after cleaning. Ms. Olsen thought that the videos were a little boring, but many people found them relaxing and shared them with their friends. One video of a kitchen became very popular and attracted customers from all over the city.\n\nToday, Sunrise Cleaning has thirty employees and a good reputation. Last month, the company did a customer survey, and the results were surprising. Eight out of ten new customers first heard about the company on social media.\n\nNext spring, Ms. Olsen plans to expand the business and open a second office near the airport."
+        }
+      ],
+      "documentZh": "小公司在網路上大獲成功。三年前，Sunrise Cleaning 只有四名員工，顧客也非常少。公司沒有足夠的錢拍電視廣告，所以老闆 Karen Olsen 嘗試了不同的做法。她開始在社群媒體上發布短影片。每支影片都呈現一個髒房間打掃前後的樣子。Olsen 女士覺得這些影片有點無聊，但許多人覺得看了很放鬆，還分享給朋友。其中一支廚房的影片變得很受歡迎，吸引了來自全市各地的顧客。如今，Sunrise Cleaning 有三十名員工，名聲也很好。上個月，公司做了一份顧客問卷，結果令人驚訝：每十位新顧客中，就有八位是在社群媒體上第一次聽說這家公司。明年春天，Olsen 女士打算擴大事業，在機場附近開設第二間辦公室。",
+      "questions": [
+        {
+          "id": "d37-r2-q1",
+          "stem": "What is the article mainly about?",
+          "options": [
+            "Easy ways to clean a kitchen",
+            "How a company found customers online",
+            "Why a company changed its name",
+            "Problems with posting videos online"
+          ],
+          "answer": 1,
+          "explain": "標題是 Small Company Finds Big Success Online，全文說明這家公司靠社群媒體找到顧客，所以選 How a company found customers online。廚房只是其中一支影片的內容，文中沒有教打掃方法；公司改名沒有提到；影片帶來的是成功，文中沒有談發布影片的問題。"
+        },
+        {
+          "id": "d37-r2-q2",
+          "stem": "Why did Ms. Olsen start posting videos?",
+          "options": [
+            "She could not afford a TV ad.",
+            "A customer asked her to do it.",
+            "She wanted to train her employees.",
+            "Her friends enjoyed making videos."
+          ],
+          "answer": 0,
+          "explain": "文中寫公司 did not have enough money for a TV advertisement，所以她才改試社群媒體，could not afford 就是「負擔不起」。文中沒有提到顧客要求她拍影片，也沒有說影片是用來訓練員工；friends 指的是觀眾分享影片的對象，不是喜歡拍影片的朋友。"
+        },
+        {
+          "id": "d37-r2-q3",
+          "stem": "What did the company learn from the survey?",
+          "options": [
+            "Its prices were too high for most new customers.",
+            "Its videos were too long.",
+            "People wanted faster service.",
+            "Many new customers found it on social media."
+          ],
+          "answer": 3,
+          "explain": "問卷結果是 Eight out of ten new customers first heard about the company on social media，也就是許多新顧客是在社群媒體上認識這家公司。價格太高、影片太長和希望服務更快，問卷結果裡都沒有提到，而且文中說影片是短的。"
+        },
+        {
+          "id": "d37-r2-q4",
+          "stem": "What does Ms. Olsen plan to do next spring?",
+          "options": [
+            "Make a TV advertisement",
+            "Sell her company",
+            "Open another office",
+            "Do a customer survey"
+          ],
+          "answer": 2,
+          "explain": "最後一段說她打算 open a second office near the airport，second office 就是另一間辦公室。電視廣告是三年前沒錢做的事，沒有說之後要做；她要擴大事業，不是賣掉公司；顧客問卷上個月已經做完了。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d37-p1",
+      "stem": "The ___ file contains the results of last month's customer survey.",
+      "options": ["attach", "attached", "attaching", "attaches"],
+      "answer": 1,
+      "explain": "檔案是「被附上」的，所以用過去分詞 attached 形容 file。attaching 表示檔案自己在附加別的東西，意思不通；attach 和 attaches 都是動詞，不能放在 The 和名詞 file 中間。"
+    },
+    {
+      "id": "d37-p2",
+      "stem": "Harborview Hotel will ___ a new mobile app next month to make booking easier.",
+      "options": ["launch", "attract", "borrow", "hire"],
+      "answer": 0,
+      "explain": "推出新的應用程式用 launch。attract 是吸引，對象通常是顧客或注意力，不是自己的新應用程式；borrow 是借入，新推出的應用程式不是借來的；hire 是雇用，對象是人。"
+    },
+    {
+      "id": "d37-p3",
+      "stem": "Many shoppers were ___ in the free samples near the store entrance.",
+      "options": ["interest", "interesting", "interested", "interests"],
+      "answer": 2,
+      "explain": "shoppers 是感到有興趣的人，後面又有 in，所以用 interested。interesting 是「令人感興趣的」，可以形容試用品，但不能表達購物的人感到有興趣；interest 和 interests 是名詞或動詞，接在 were 後面都不能說明人的感受。"
+    },
+    {
+      "id": "d37-p4",
+      "stem": "Oakridge Furniture sent its customers a short ___ to find out what they think of its chairs.",
+      "options": ["logo", "trend", "competitor", "survey"],
+      "answer": 3,
+      "explain": "寄給顧客、用來了解他們想法的是問卷 survey。logo 是標誌，只是圖案，不能用來蒐集意見；trend 是趨勢，不是能寄出的東西；competitor 是競爭對手，是公司或人，也不能寄給顧客。"
+    },
+    {
+      "id": "d37-p5",
+      "stem": "The company is spending more money on ___ to reach younger consumers.",
+      "options": ["advertise", "advertiser", "advertisements", "advertised"],
+      "answer": 2,
+      "explain": "介系詞 on 後面要接名詞，錢花在「廣告」上，所以用 advertisements。advertiser 雖然也是名詞，但意思是廣告主，而且是單數可數名詞，前面要有 an 或 the；advertise 是原形動詞，不能直接放在 on 後面；advertised 是過去式或過去分詞，也不能單獨當 on 的受詞。"
+    },
+    {
+      "id": "d37-p6",
+      "stem": "The presentation was so ___ that two people fell asleep.",
+      "options": ["boring", "bored", "bore", "bores"],
+      "answer": 0,
+      "explain": "簡報「令人覺得無聊」，所以用 boring。bored 是「感到無聊的」，會感到無聊的是聽的人，不是簡報；bore 和 bores 是動詞，不能放在 was so 後面當形容詞。"
+    },
+    {
+      "id": "d37-p7",
+      "stem": "People trust Sunrise Cleaning because it has a good ___ for careful work.",
+      "options": ["competition", "reputation", "percentage", "deadline"],
+      "answer": 1,
+      "explain": "大家信任這家公司，是因為它以細心聞名，所以用 reputation（名聲）。competition 是競爭或比賽，不能說明公司為什麼值得信任；percentage 是百分比，deadline 是截止期限，都不能和 for careful work 搭配來表示評價。"
+    },
+    {
+      "id": "d37-p8",
+      "stem": "Ms. Patel was very satisfied ___ the results of the advertising campaign.",
+      "options": ["to", "for", "from", "with"],
+      "answer": 3,
+      "explain": "「對…感到滿意」的固定搭配是 satisfied with。to 常表示方向或對象，for 常表示目的或用途，from 表示來源，這三個字都不能接在 satisfied 後面表示「對結果滿意」。"
+    },
+    {
+      "id": "d37-p9",
+      "stem": "The bakery plans to ___ its business by opening stores in three more cities.",
+      "options": ["expand", "arrive", "reserve", "invite"],
+      "answer": 0,
+      "explain": "在另外三座城市開店，就是「擴大」事業，所以用 expand。arrive 是抵達，後面不能直接接受詞 its business；reserve 是預訂，對象是座位或房間；invite 是邀請，對象是人，不是自己的事業。"
+    },
+    {
+      "id": "d37-p10",
+      "stem": "The manager showed the clients the ___ design, which will be printed tomorrow.",
+      "options": ["finishing", "finished", "finish", "finishes"],
+      "answer": 1,
+      "explain": "設計圖是由人完成的，而且明天就要印，表示已經「被完成」，所以用過去分詞 finished 形容 design。finishing 表示設計圖自己正在完成某件事，但設計圖不會自己做事，意思不通；finish 和 finishes 是動詞或名詞，放在 the 和 design 中間不能表示「已完成的」。"
+    }
+  ]
+}

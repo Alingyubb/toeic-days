@@ -1,0 +1,1316 @@
+{
+  "day": 45,
+  "title": "常考副詞",
+  "goal": "能說明一件事多常發生、做到什麼程度，並把副詞放在正確的位置。",
+  "words": [
+    {
+      "id": "w-recent-adj",
+      "word": "recent",
+      "pos": "adj.",
+      "ipa": "/ˈriːsnt/",
+      "zh": "最近的",
+      "example": {
+        "en": "This isn't a recent photo, so he looks much younger here.",
+        "zh": "這不是最近的照片，所以他在上面看起來年輕很多。"
+      },
+      "collocations": [
+        {
+          "en": "a recent change",
+          "zh": "最近的變動"
+        },
+        {
+          "en": "in recent years",
+          "zh": "近年來"
+        }
+      ],
+      "usage": "新聞報導、公司公告中說明最近的調查或變動",
+      "note": "recent 是形容詞，放在名詞前面；副詞是 recently。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-currently-adv",
+      "word": "currently",
+      "pos": "adv.",
+      "ipa": "/ˈkɝːəntli/",
+      "zh": "目前",
+      "example": {
+        "en": "The gym is currently closed, but it will reopen next week.",
+        "zh": "健身房目前關閉中，不過下週會重新開放。"
+      },
+      "collocations": [
+        {
+          "en": "currently closed",
+          "zh": "目前關閉中"
+        },
+        {
+          "en": "currently out of stock",
+          "zh": "目前缺貨"
+        }
+      ],
+      "usage": "設施關閉公告、商品缺貨通知",
+      "note": "常和現在式或現在進行式一起用。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-usually-adv",
+      "word": "usually",
+      "pos": "adv.",
+      "ipa": "/ˈjuːʒuəli/",
+      "zh": "通常",
+      "example": {
+        "en": "She usually takes the bus, but today she drove.",
+        "zh": "她通常搭公車，但今天她開車。"
+      },
+      "collocations": [
+        {
+          "en": "usually arrive early",
+          "zh": "通常很早到"
+        },
+        {
+          "en": "usually open on weekdays",
+          "zh": "平日通常有營業"
+        }
+      ],
+      "usage": "Part 3 同事聊通勤、午餐等日常習慣",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-particularly-adv",
+      "word": "particularly",
+      "pos": "adv.",
+      "ipa": "/pɚˈtɪkjəlɚli/",
+      "zh": "特別、格外",
+      "example": {
+        "en": "This math question is particularly hard, so take your time.",
+        "zh": "這題數學特別難，所以你慢慢來。"
+      },
+      "collocations": [
+        {
+          "en": "particularly useful",
+          "zh": "特別有用"
+        },
+        {
+          "en": "not particularly busy",
+          "zh": "不是特別忙"
+        }
+      ],
+      "usage": "產品評論、推薦信中強調某個優點",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-approximately-adv",
+      "word": "approximately",
+      "pos": "adv.",
+      "ipa": "/əˈprɑːksɪmətli/",
+      "zh": "大約",
+      "example": {
+        "en": "The trip takes approximately three hours by car.",
+        "zh": "這趟路開車大約要三個小時。"
+      },
+      "collocations": [
+        {
+          "en": "approximately fifty people",
+          "zh": "大約五十人"
+        },
+        {
+          "en": "approximately 10 percent",
+          "zh": "大約百分之十"
+        }
+      ],
+      "usage": "Part 5 數字前面的空格，以及活動人數、交通時間的說明",
+      "note": "放在數字前面，比 about 正式。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-nearly-adv",
+      "word": "nearly",
+      "pos": "adv.",
+      "ipa": "/ˈnɪrli/",
+      "zh": "將近、幾乎",
+      "example": {
+        "en": "Nearly everyone came, and only one person was absent.",
+        "zh": "幾乎每個人都來了，只有一個人缺席。"
+      },
+      "collocations": [
+        {
+          "en": "nearly two hours",
+          "zh": "將近兩小時"
+        },
+        {
+          "en": "nearly full",
+          "zh": "快滿了"
+        }
+      ],
+      "usage": "說明等待時間、工作進度快要完成",
+      "note": "表示「快到了，但還差一點」，和 near（在…附近）意思不同。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-already-adv",
+      "word": "already",
+      "pos": "adv.",
+      "ipa": "/ɔːlˈredi/",
+      "zh": "已經",
+      "example": {
+        "en": "Don't worry about the report. It's already done.",
+        "zh": "別擔心報告的事，已經完成了。"
+      },
+      "collocations": [
+        {
+          "en": "have already left",
+          "zh": "已經離開了"
+        },
+        {
+          "en": "already know",
+          "zh": "早就知道"
+        }
+      ],
+      "usage": "Part 3 回報進度、說明事情已經處理好",
+      "note": "常放在 have／has 和過去分詞中間。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-yet-adv",
+      "word": "yet",
+      "pos": "adv.",
+      "ipa": "/jet/",
+      "zh": "還（沒）、尚（未）",
+      "example": {
+        "en": "The cake is not ready yet and needs ten more minutes.",
+        "zh": "蛋糕還沒好，還需要十分鐘。"
+      },
+      "collocations": [
+        {
+          "en": "not ready yet",
+          "zh": "還沒準備好"
+        },
+        {
+          "en": "have not arrived yet",
+          "zh": "還沒到達"
+        }
+      ],
+      "usage": "Part 2 詢問進度的問句和回答",
+      "note": "用在否定句和疑問句，通常放在句尾。疑問句裡的意思是「…了沒」。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-probably-adv",
+      "word": "probably",
+      "pos": "adv.",
+      "ipa": "/ˈprɑːbəbli/",
+      "zh": "很可能、大概",
+      "example": {
+        "en": "Take an umbrella because it will probably rain this afternoon.",
+        "zh": "帶把傘吧，因為今天下午很可能會下雨。"
+      },
+      "collocations": [
+        {
+          "en": "will probably be late",
+          "zh": "很可能會遲到"
+        },
+        {
+          "en": "probably not",
+          "zh": "大概不會"
+        }
+      ],
+      "usage": "Part 3 推測行程變動，意思接近題目裡常見的 most likely",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-exactly-adv",
+      "word": "exactly",
+      "pos": "adv.",
+      "ipa": "/ɪɡˈzæktli/",
+      "zh": "確切地、剛好",
+      "example": {
+        "en": "Each box weighs exactly five kilograms, no more, no less.",
+        "zh": "每個箱子剛好五公斤，不多也不少。"
+      },
+      "collocations": [
+        {
+          "en": "exactly the same",
+          "zh": "完全一樣"
+        },
+        {
+          "en": "at exactly nine o'clock",
+          "zh": "九點整"
+        }
+      ],
+      "usage": "確認數量、時間或地點時要求精確的答案",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-properly-adv",
+      "word": "properly",
+      "pos": "adv.",
+      "ipa": "/ˈprɑːpɚli/",
+      "zh": "正確地、妥當地",
+      "example": {
+        "en": "The door won't close properly because it is broken.",
+        "zh": "這扇門壞了，所以沒辦法好好關上。"
+      },
+      "collocations": [
+        {
+          "en": "work properly",
+          "zh": "正常運作"
+        },
+        {
+          "en": "be properly installed",
+          "zh": "安裝妥當"
+        }
+      ],
+      "usage": "維修對話、設備使用說明",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-carefully-adv",
+      "word": "carefully",
+      "pos": "adv.",
+      "ipa": "/ˈkerfəli/",
+      "zh": "仔細地、小心地",
+      "example": {
+        "en": "Read the contract carefully before you sign it.",
+        "zh": "簽合約之前，請先仔細閱讀。"
+      },
+      "collocations": [
+        {
+          "en": "check carefully",
+          "zh": "仔細檢查"
+        },
+        {
+          "en": "drive carefully",
+          "zh": "小心開車"
+        }
+      ],
+      "usage": "說明書、安全公告中提醒讀者注意",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-significant-adj",
+      "word": "significant",
+      "pos": "adj.",
+      "ipa": "/sɪɡˈnɪfɪkənt/",
+      "zh": "重大的、顯著的",
+      "example": {
+        "en": "Sales doubled this year, which is a significant increase.",
+        "zh": "今年的銷售額變成兩倍，這是很顯著的成長。"
+      },
+      "collocations": [
+        {
+          "en": "a significant increase",
+          "zh": "顯著的增加"
+        },
+        {
+          "en": "a significant change",
+          "zh": "重大的改變"
+        }
+      ],
+      "usage": "業績報告、財經新聞中描述數字大幅變動",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-necessary-adj",
+      "word": "necessary",
+      "pos": "adj.",
+      "ipa": "/ˈnesəseri/",
+      "zh": "必要的",
+      "example": {
+        "en": "A ticket is not necessary because the show is free.",
+        "zh": "這場表演是免費的，所以不必有門票。"
+      },
+      "collocations": [
+        {
+          "en": "if necessary",
+          "zh": "如果有必要"
+        },
+        {
+          "en": "the necessary documents",
+          "zh": "必要的文件"
+        }
+      ],
+      "usage": "申請說明、公司規定中列出需要的文件或步驟",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-suitable-adj",
+      "word": "suitable",
+      "pos": "adj.",
+      "ipa": "/ˈsuːtəbl/",
+      "zh": "適合的",
+      "example": {
+        "en": "These thin shoes are not suitable for walking in snow.",
+        "zh": "這雙薄鞋子不適合在雪地裡走路。"
+      },
+      "collocations": [
+        {
+          "en": "suitable for children",
+          "zh": "適合兒童"
+        },
+        {
+          "en": "a suitable time",
+          "zh": "合適的時間"
+        }
+      ],
+      "usage": "徵才廣告找合適人選、約定雙方方便的時間",
+      "note": "後面常用 for 接人或用途。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-effective-adj",
+      "word": "effective",
+      "pos": "adj.",
+      "ipa": "/ɪˈfektɪv/",
+      "zh": "有效的；生效的",
+      "example": {
+        "en": "The new ads were effective, and sales went up quickly.",
+        "zh": "新廣告很有效，銷售額很快就上升了。"
+      },
+      "collocations": [
+        {
+          "en": "an effective method",
+          "zh": "有效的方法"
+        },
+        {
+          "en": "effective May 1",
+          "zh": "自 5 月 1 日起生效"
+        }
+      ],
+      "usage": "行銷會議討論成效，以及公告中規定開始生效的日期",
+      "note": "effective 是「有效果」，efficient 是「有效率、不浪費時間」。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-efficiently-adv",
+      "word": "efficiently",
+      "pos": "adv.",
+      "ipa": "/ɪˈfɪʃntli/",
+      "zh": "有效率地",
+      "example": {
+        "en": "With the new software, we work more efficiently and finish earlier.",
+        "zh": "有了新軟體，我們工作更有效率，也更早做完。"
+      },
+      "collocations": [
+        {
+          "en": "work efficiently",
+          "zh": "有效率地工作"
+        },
+        {
+          "en": "use time efficiently",
+          "zh": "有效率地運用時間"
+        }
+      ],
+      "usage": "徵才條件、介紹新系統或新設備的好處",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-rarely-adv",
+      "word": "rarely",
+      "pos": "adv.",
+      "ipa": "/ˈrerli/",
+      "zh": "很少、不常",
+      "example": {
+        "en": "He rarely eats out because he loves cooking at home.",
+        "zh": "他很少外食，因為他喜歡在家做飯。"
+      },
+      "collocations": [
+        {
+          "en": "rarely happen",
+          "zh": "很少發生"
+        },
+        {
+          "en": "rarely use cash",
+          "zh": "很少用現金"
+        }
+      ],
+      "usage": "Part 5 頻率副詞題，要看前後句意判斷",
+      "note": "本身就有否定的意思，同一個動詞不再加 not。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-recently-adv",
+      "word": "recently",
+      "pos": "adv.",
+      "ipa": "/ˈriːsntli/",
+      "zh": "最近、不久前",
+      "example": {
+        "en": "I recently moved, so my address has changed.",
+        "zh": "我最近搬家了，所以我的地址變了。"
+      },
+      "collocations": [
+        {
+          "en": "until recently",
+          "zh": "直到最近"
+        },
+        {
+          "en": "a recently opened store",
+          "zh": "最近開幕的商店"
+        }
+      ],
+      "usage": "Part 5 時態題的線索字，公司新聞中說明剛發生的事",
+      "note": "常和過去式或現在完成式一起用，不用來說現在的習慣。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-previously-adv",
+      "word": "previously",
+      "pos": "adv.",
+      "ipa": "/ˈpriːviəsli/",
+      "zh": "先前、以前",
+      "example": {
+        "en": "She is our manager now, but she was previously a clerk.",
+        "zh": "她現在是我們的經理，但她以前是店員。"
+      },
+      "collocations": [
+        {
+          "en": "as previously mentioned",
+          "zh": "如先前所述"
+        },
+        {
+          "en": "previously known as",
+          "zh": "以前叫做"
+        }
+      ],
+      "usage": "人事公告中介紹新主管以前的職位",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-completely-adv",
+      "word": "completely",
+      "pos": "adv.",
+      "ipa": "/kəmˈpliːtli/",
+      "zh": "完全地",
+      "example": {
+        "en": "The hall was completely empty, without a single person inside.",
+        "zh": "大廳完全是空的，裡面一個人也沒有。"
+      },
+      "collocations": [
+        {
+          "en": "completely different",
+          "zh": "完全不同"
+        },
+        {
+          "en": "completely free",
+          "zh": "完全免費"
+        }
+      ],
+      "usage": "廣告強調免費，或說明工程全部完成",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-occasionally-adv",
+      "word": "occasionally",
+      "pos": "adv.",
+      "ipa": "/əˈkeɪʒənəli/",
+      "zh": "偶爾",
+      "example": {
+        "en": "We occasionally order pizza, maybe once or twice a month.",
+        "zh": "我們偶爾會訂披薩，大概一個月一兩次。"
+      },
+      "collocations": [
+        {
+          "en": "occasionally work from home",
+          "zh": "偶爾在家工作"
+        },
+        {
+          "en": "occasionally travel for work",
+          "zh": "偶爾出差"
+        }
+      ],
+      "usage": "徵才廣告說明偶爾需要出差或加班",
+      "category": "daily",
+      "difficulty": 4
+    },
+    {
+      "id": "w-regularly-adv",
+      "word": "regularly",
+      "pos": "adv.",
+      "ipa": "/ˈreɡjəlɚli/",
+      "zh": "定期地、規律地",
+      "example": {
+        "en": "Water the plants regularly, at least twice a week.",
+        "zh": "要定期給植物澆水，一週至少兩次。"
+      },
+      "collocations": [
+        {
+          "en": "exercise regularly",
+          "zh": "規律運動"
+        },
+        {
+          "en": "be regularly updated",
+          "zh": "定期更新"
+        }
+      ],
+      "usage": "設備保養說明、網站資訊更新公告",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-independently-adv",
+      "word": "independently",
+      "pos": "adv.",
+      "ipa": "/ˌɪndɪˈpendəntli/",
+      "zh": "獨立地、靠自己",
+      "example": {
+        "en": "After two weeks of training, he can work independently without help.",
+        "zh": "經過兩週的訓練，他不用別人幫忙就能獨立工作。"
+      },
+      "collocations": [
+        {
+          "en": "work independently",
+          "zh": "獨立工作"
+        },
+        {
+          "en": "live independently",
+          "zh": "獨立生活"
+        }
+      ],
+      "usage": "徵才廣告的條件，例如 able to work independently",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-finally-adv",
+      "word": "finally",
+      "pos": "adv.",
+      "ipa": "/ˈfaɪnəli/",
+      "zh": "終於；最後",
+      "example": {
+        "en": "We finally finished after ten long hours of work.",
+        "zh": "經過漫長的十個小時，我們終於完成了。"
+      },
+      "collocations": [
+        {
+          "en": "finally arrive",
+          "zh": "終於抵達"
+        },
+        {
+          "en": "finally decide",
+          "zh": "終於決定"
+        }
+      ],
+      "usage": "Part 4 說話者用 Finally 帶出最後一項重點",
+      "note": "放在句首加逗號時，常表示「最後一點」。",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-especially-adv",
+      "word": "especially",
+      "pos": "adv.",
+      "ipa": "/ɪˈspeʃəli/",
+      "zh": "尤其是",
+      "example": {
+        "en": "The beach gets very crowded, especially in summer.",
+        "zh": "海灘會變得非常擁擠，尤其是在夏天。"
+      },
+      "collocations": [
+        {
+          "en": "especially in summer",
+          "zh": "尤其在夏天"
+        },
+        {
+          "en": "especially important",
+          "zh": "尤其重要"
+        }
+      ],
+      "usage": "旅遊文章、餐廳評論中特別點出一個例子",
+      "note": "先說一般情況，再用 especially 接特別的例子，通常不放在句首。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-directly-adv",
+      "word": "directly",
+      "pos": "adv.",
+      "ipa": "/dəˈrektli/",
+      "zh": "直接地",
+      "example": {
+        "en": "You can call me directly instead of asking my assistant.",
+        "zh": "你可以直接打給我，不用問我的助理。"
+      },
+      "collocations": [
+        {
+          "en": "contact us directly",
+          "zh": "直接聯絡我們"
+        },
+        {
+          "en": "directly across from the bank",
+          "zh": "在銀行正對面"
+        }
+      ],
+      "usage": "客服信件請顧客直接聯絡，或說明地點在正對面",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-clearly-adv",
+      "word": "clearly",
+      "pos": "adv.",
+      "ipa": "/ˈklɪrli/",
+      "zh": "清楚地",
+      "example": {
+        "en": "Please speak clearly so that everyone in the back can hear.",
+        "zh": "請說清楚一點，讓後面的人都聽得到。"
+      },
+      "collocations": [
+        {
+          "en": "explain clearly",
+          "zh": "清楚說明"
+        },
+        {
+          "en": "be clearly marked",
+          "zh": "標示清楚"
+        }
+      ],
+      "usage": "簡報建議、包裹標籤和出口標示的說明",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-slightly-adv",
+      "word": "slightly",
+      "pos": "adv.",
+      "ipa": "/ˈslaɪtli/",
+      "zh": "稍微、略微",
+      "example": {
+        "en": "The price went up slightly, from $50 to $51.",
+        "zh": "價格稍微上漲，從 50 美元變成 51 美元。"
+      },
+      "collocations": [
+        {
+          "en": "slightly different",
+          "zh": "稍微不同"
+        },
+        {
+          "en": "slightly higher",
+          "zh": "略高一點"
+        }
+      ],
+      "usage": "報告中描述數字小幅變動，常和比較級一起出現",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-hardly-adv",
+      "word": "hardly",
+      "pos": "adv.",
+      "ipa": "/ˈhɑːrdli/",
+      "zh": "幾乎不",
+      "example": {
+        "en": "It was so dark that I could hardly see my hand.",
+        "zh": "當時暗到我幾乎看不見自己的手。"
+      },
+      "collocations": [
+        {
+          "en": "hardly ever",
+          "zh": "幾乎從不"
+        },
+        {
+          "en": "hardly any money",
+          "zh": "幾乎沒有錢"
+        }
+      ],
+      "usage": "Part 5 常和 hard 放在一起考意思的差別",
+      "note": "不是「努力地」。「努力工作」是 work hard；hardly work 是「幾乎不工作」。",
+      "category": "daily",
+      "difficulty": 4
+    }
+  ],
+  "grammar": {
+    "title": "副詞的位置與頻率",
+    "points": [
+      {
+        "heading": "頻率副詞：一般動詞前，be 動詞和助動詞後",
+        "body": "頻率副詞說明一件事多常發生。句子只有一般動詞時，放在動詞前面，例如 usually takes。有 be 動詞或 can、will、have 這類助動詞時，放在它們後面，例如 is usually、can usually。usually、sometimes、occasionally 有時也會放在句首，先記住上面兩個最常見的位置就好。",
+        "examples": [
+          {
+            "en": "She usually takes the bus.",
+            "zh": "她通常搭公車。"
+          },
+          {
+            "en": "The store is often busy on Sunday.",
+            "zh": "這家店星期天經常很忙。"
+          },
+          {
+            "en": "We can usually finish by five.",
+            "zh": "我們通常能在五點以前做完。"
+          }
+        ]
+      },
+      {
+        "heading": "從句意判斷多常發生",
+        "body": "從多到少依序是：always（總是）、usually（通常）、often（經常）、sometimes（有時）、occasionally（偶爾）、rarely（很少）、never（從不）。hardly 是「幾乎不」，hardly ever 是「幾乎從不」。rarely、hardly、never 本身就有否定的意思，同一個動詞不要再加 not。",
+        "examples": [
+          {
+            "en": "He rarely drinks coffee. He likes tea.",
+            "zh": "他很少喝咖啡，他喜歡喝茶。"
+          },
+          {
+            "en": "I can hardly hear you.",
+            "zh": "我幾乎聽不到你說話。"
+          }
+        ]
+      },
+      {
+        "heading": "其他副詞：看它在說明哪個字",
+        "body": "說明「怎麼做」的副詞，通常放在動詞和受詞後面，例如 read the form carefully，不會插在 read 和 the form 中間。被動式裡，這類副詞常放在 be 動詞和過去分詞中間，例如 are carefully cleaned；也可以放在過去分詞後面，例如 was installed properly。說明程度或大約的副詞，放在形容詞或數字前面，例如 slightly different、nearly two hours。",
+        "examples": [
+          {
+            "en": "Please read the form carefully.",
+            "zh": "請仔細閱讀這份表格。"
+          },
+          {
+            "en": "The rooms are carefully cleaned every day.",
+            "zh": "這些房間每天都經過仔細打掃。"
+          },
+          {
+            "en": "The trip takes nearly two hours.",
+            "zh": "這趟路要將近兩個小時。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d45-g1",
+        "stem": "Our manager ___ to work by train.",
+        "options": [
+          "goes usually",
+          "usually goes",
+          "usually go",
+          "is usually go"
+        ],
+        "answer": 1,
+        "explain": "goes 是一般動詞，頻率副詞 usually 放在它前面。goes usually 的順序不對；主詞 Our manager 是單數，usually go 的動詞少了 es；is usually go 多了 be 動詞，is 後面不能直接接原形 go。"
+      },
+      {
+        "id": "d45-g2",
+        "stem": "The restaurant is ___ full on weekends, so you should book a table early.",
+        "options": [
+          "never",
+          "hardly",
+          "rarely",
+          "usually"
+        ],
+        "answer": 3,
+        "explain": "後面說要提早訂位，表示週末「通常」客滿，所以選 usually。never（從不）、hardly（幾乎不）、rarely（很少）都表示餐廳有空位，就不需要提早訂位，句意相反。"
+      },
+      {
+        "id": "d45-g3",
+        "stem": "The music was so loud that we could ___ hear each other.",
+        "options": [
+          "hardly",
+          "hard",
+          "clearly",
+          "not hardly"
+        ],
+        "answer": 0,
+        "explain": "音樂太大聲，所以「幾乎聽不到」彼此說話，用 hardly。hard 當副詞是「努力地」，而且不放在 hear 前面；clearly 是「清楚地」，和音樂太大聲矛盾；hardly 已經有否定的意思，not hardly 重複否定了。"
+      },
+      {
+        "id": "d45-g4",
+        "stem": "The machines in the factory ___ by a technician every month.",
+        "options": [
+          "regularly checked are",
+          "are regularly check",
+          "are regularly checked",
+          "regularly checking"
+        ],
+        "answer": 2,
+        "explain": "機器是「被檢查」，用被動式 be＋過去分詞，副詞放在中間，所以是 are regularly checked。regularly checked are 把 are 放到最後，順序不對；are regularly check 的 check 沒有變成過去分詞；regularly checking 少了 be 動詞，不能當這句的動詞。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d45-l1",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "You're here early, Lucas. Don't you usually take the number 12 bus?"
+        },
+        {
+          "speaker": "M1",
+          "text": "Not anymore. The road work on Hill Street made it really slow, so I recently switched to the subway. It takes only twenty-five minutes."
+        },
+        {
+          "speaker": "W1",
+          "text": "Lucky you. I was stuck in traffic for nearly an hour this morning."
+        },
+        {
+          "speaker": "M1",
+          "text": "Why don't you try the subway, too, Hannah? There's a station near your apartment."
+        },
+        {
+          "speaker": "W1",
+          "text": "I'd like to, but I occasionally visit clients after work, and I need my car for that."
+        },
+        {
+          "speaker": "M1",
+          "text": "Then just take the subway on the other days. You can check the fares and buy tickets on the subway app."
+        },
+        {
+          "speaker": "W1",
+          "text": "That makes sense. I'll download the app at lunch."
+        }
+      ],
+      "scriptZh": "女：Lucas，你今天來得真早。你不是通常搭 12 號公車嗎？男：現在不搭了。Hill Street 的道路施工讓公車變得很慢，所以我最近改搭地鐵，只要二十五分鐘。女：你真幸運。我今天早上塞車塞了將近一個小時。男：Hannah，你要不要也試試地鐵？你的公寓附近就有一站。女：我也想，但我偶爾下班後要去拜訪客戶，那時候需要開車。男：那就在其他日子搭地鐵吧。你可以在地鐵的應用程式上查票價和買票。女：有道理。我午餐時間就來下載那個應用程式。",
+      "questions": [
+        {
+          "id": "d45-l1-q1",
+          "stem": "What are the speakers mainly discussing?",
+          "options": [
+            "Plans for a client visit",
+            "Ways to get to work",
+            "Repairs to a car",
+            "Places to eat lunch"
+          ],
+          "answer": 1,
+          "explain": "兩人談的是搭公車、搭地鐵和開車上班，所以選 B。A 的拜訪客戶只是女子偶爾需要開車的原因；C 的 repairs 沒有提到，施工的是道路，不是車子；D 的午餐只是女子要下載應用程式的時間。"
+        },
+        {
+          "id": "d45-l1-q2",
+          "stem": "Why did the man stop taking the bus?",
+          "options": [
+            "The fare went up.",
+            "He bought a car.",
+            "It became too slow.",
+            "He moved to a new home."
+          ],
+          "answer": 2,
+          "explain": "男子說 The road work on Hill Street made it really slow，公車變得很慢，所以選 C。A 的票價只在介紹地鐵應用程式時提到，沒有說公車漲價；B 開車的是女子；D 的公寓是女子的，男子沒有說自己搬家。"
+        },
+        {
+          "id": "d45-l1-q3",
+          "stem": "What does the woman say she will do at lunch?",
+          "options": [
+            "Download an app",
+            "Meet with a client",
+            "Go to a subway station",
+            "Pick up her car"
+          ],
+          "answer": 0,
+          "explain": "女子最後說 I'll download the app at lunch，所以選 A。B 的拜訪客戶是偶爾下班後的事；C 的地鐵站只是說在她公寓附近，她沒有說中午要去；D 取車完全沒有提到。"
+        }
+      ]
+    },
+    {
+      "id": "d45-l2",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Ryan, how is the customer survey report coming along? I have to show it to the directors on Thursday."
+        },
+        {
+          "speaker": "M2",
+          "text": "It's nearly finished. I've already written the summary, and the charts are done, too."
+        },
+        {
+          "speaker": "W2",
+          "text": "Great. So what's left?"
+        },
+        {
+          "speaker": "M2",
+          "text": "I need the numbers from our Boston branch. Marco promised to send them yesterday, but I haven't received them yet."
+        },
+        {
+          "speaker": "W2",
+          "text": "He's probably busy with the exhibition this week. Don't send another email. Just call him directly."
+        },
+        {
+          "speaker": "M2",
+          "text": "OK, I'll do that right now. If I get the numbers today, you'll have the full report by tomorrow afternoon."
+        },
+        {
+          "speaker": "W2",
+          "text": "Perfect. Then I can read it carefully before the meeting."
+        }
+      ],
+      "scriptZh": "女：Ryan，顧客調查報告進行得怎麼樣？我星期四要給董事們看。男：快完成了。我已經寫好摘要，圖表也做好了。女：太好了。那還剩下什麼？男：我需要波士頓分公司的數字。Marco 答應昨天要寄來，但我還沒收到。女：他這週很可能在忙展覽。不要再寄電子郵件了，直接打給他吧。男：好，我現在就打。如果我今天拿到數字，你明天下午以前就會有完整的報告。女：太好了，這樣我就可以在會議前仔細讀一遍。",
+      "questions": [
+        {
+          "id": "d45-l2-q1",
+          "stem": "What does the woman ask the man about?",
+          "options": [
+            "The date of an exhibition",
+            "The address of a branch",
+            "The cost of a survey",
+            "The progress of a report"
+          ],
+          "answer": 3,
+          "explain": "女子一開始問 how is the customer survey report coming along，就是問報告的進度，所以選 D。A 的展覽是 Marco 在忙的事；B 的分公司有提到，但沒有問地址；C 的調查是報告的主題，沒有談到費用。"
+        },
+        {
+          "id": "d45-l2-q2",
+          "stem": "What is the man waiting for?",
+          "options": [
+            "Questions from a director",
+            "Numbers from a branch",
+            "Charts from a designer",
+            "Comments from a customer"
+          ],
+          "answer": 1,
+          "explain": "男子說 I need the numbers from our Boston branch，而且還沒收到，所以選 B。A 的董事是星期四要看報告的人，沒有說要提問；C 的圖表他說已經做好了；D 的顧客只出現在報告名稱裡，他不是在等顧客的意見。"
+        },
+        {
+          "id": "d45-l2-q3",
+          "stem": "What will the man most likely do next?",
+          "options": [
+            "Visit another branch",
+            "Write a summary",
+            "Call a coworker",
+            "Send an email"
+          ],
+          "answer": 2,
+          "explain": "女子要他直接打電話給 Marco，他回答 I'll do that right now，所以選 C。A 他沒有說要去波士頓；B 的摘要他已經寫好了；D 女子特別說不要再寄電子郵件。"
+        }
+      ]
+    },
+    {
+      "id": "d45-l3",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Hello, Ms. Hassan. This is Paul Fischer from the real estate office."
+        },
+        {
+          "speaker": "M1",
+          "text": "I'm calling about the new house on Maple Road that you asked about last week."
+        },
+        {
+          "speaker": "M1",
+          "text": "The builders have finally finished it, and we can start showing it to buyers this weekend."
+        },
+        {
+          "speaker": "M1",
+          "text": "It has three bedrooms, and the kitchen is slightly larger than the one you saw on Oak Street."
+        },
+        {
+          "speaker": "M1",
+          "text": "I can take you there on Saturday at ten or on Sunday at two."
+        },
+        {
+          "speaker": "M1",
+          "text": "Several other people are interested, so I suggest that you see it soon."
+        },
+        {
+          "speaker": "M1",
+          "text": "Please call me back by Thursday and tell me which time is suitable for you."
+        },
+        {
+          "speaker": "M1",
+          "text": "Thank you, and I hope to see you this weekend."
+        }
+      ],
+      "scriptZh": "Hassan 女士您好，我是不動產公司的 Paul Fischer。我打來是為了您上週詢問的 Maple Road 那間新房子。建商終於完工了，我們這個週末就可以開始帶買家看房。房子有三間臥室，廚房比您在 Oak Street 看過的那間稍微大一點。我可以在星期六的十點，或是星期日的兩點帶您過去。還有幾個人也有興趣，所以我建議您早點去看。請在星期四以前回電，告訴我哪個時間適合您。謝謝，希望這個週末能見到您。",
+      "questions": [
+        {
+          "id": "d45-l3-q1",
+          "stem": "Why is the speaker calling?",
+          "options": [
+            "To arrange a house viewing",
+            "To explain a rental contract",
+            "To report a building problem",
+            "To confirm a moving date"
+          ],
+          "answer": 0,
+          "explain": "說話者介紹新房子，並提供星期六和星期日兩個看房時間，所以選 A。B 的租約沒有提到，對象是買家，不是租客；C 房子已經完工，沒有說有問題；D 還在看房階段，沒有談到搬家日期。"
+        },
+        {
+          "id": "d45-l3-q2",
+          "stem": "What does the speaker say about the house on Maple Road?",
+          "options": [
+            "It is near a train station.",
+            "It has four bedrooms.",
+            "It has already been sold.",
+            "It has just been completed."
+          ],
+          "answer": 3,
+          "explain": "說話者說 The builders have finally finished it，房子剛完工，所以選 D。A 的車站沒有提到；B 說的是三間臥室，不是四間；C 只說還有其他人有興趣，房子還沒賣掉。"
+        },
+        {
+          "id": "d45-l3-q3",
+          "stem": "What is Ms. Hassan asked to do by Thursday?",
+          "options": [
+            "Sign a form",
+            "Make a payment",
+            "Return a phone call",
+            "Visit Oak Street"
+          ],
+          "answer": 2,
+          "explain": "說話者說 Please call me back by Thursday，所以選 C。A 的簽文件和 B 的付款都沒有提到；D 的 Oak Street 是她以前看過的房子所在地，不是要再去的地方。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d45-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "article",
+          "text": "More Workers Choose Two Wheels\n\nThe number of people who ride a bicycle to work is growing quickly. According to a recent survey by the city, [1] 12,000 residents now cycle to work, up from 7,500 three years ago.\n\nOne reason for the increase is the new bicycle path along the river, which [2] last spring. It connects the north side of the city directly to the business area.\n\n\"I used to drive for nearly an hour, and I was tired every morning,\" says Marco Bianchi, an engineer at Eastgate Motors. \"Now I ride for thirty minutes, and I [3] feel tired anymore.\"\n\nLocal companies are helping, too. Some have added showers and safe parking for bicycles. [4] Because of these benefits, the city expects even more people to start cycling this year.\n\nCity officials plan to extend the path to the train station next year. They also remind riders to wear a helmet and to check their brakes regularly."
+        }
+      ],
+      "documentZh": "越來越多上班族選擇兩輪代步。騎單車上班的人數正在快速增加。根據市政府最近的一項調查，現在大約有 12,000 位居民騎單車上班，三年前則是 7,500 位。人數增加的原因之一，是去年春天開放的河岸單車道。它把城市北邊直接連到商業區。「我以前要開將近一個小時的車，每天早上都很累，」Eastgate Motors 的工程師 Marco Bianchi 說，「現在我騎三十分鐘，而且很少再覺得累了。」當地的公司也在幫忙。有些公司增設了淋浴間和安全的單車停車處。其他公司則每個月發一小筆獎金給騎單車的員工。因為這些福利，市政府預期今年會有更多人開始騎單車。市府官員計畫明年把車道延長到火車站。他們也提醒騎士要戴安全帽，並定期檢查煞車。",
+      "questions": [
+        {
+          "id": "d45-r1-q1",
+          "stem": "[1]",
+          "options": [
+            "approximate",
+            "approximation",
+            "approximately",
+            "approximated"
+          ],
+          "answer": 2,
+          "explain": "空格在數字 12,000 前面，要用副詞 approximately，意思是「大約」。approximate 是形容詞或動詞，不能放在數字前面表示「大約」；approximation（估計值）是名詞；approximated 是動詞的過去式或過去分詞，這兩個字也都不能這樣用。"
+        },
+        {
+          "id": "d45-r1-q2",
+          "stem": "[2]",
+          "options": [
+            "opened",
+            "opens",
+            "will open",
+            "is opening"
+          ],
+          "answer": 0,
+          "explain": "last spring（去年春天）是過去的時間，所以用過去式 opened。opens 是現在式，will open 是未來式，is opening 是現在進行式，都不能和 last spring 一起用。"
+        },
+        {
+          "id": "d45-r1-q3",
+          "stem": "[3]",
+          "options": [
+            "usually",
+            "always",
+            "already",
+            "rarely"
+          ],
+          "answer": 3,
+          "explain": "他以前開車每天早上都很累，現在情況變好了，而且句尾的 anymore（再也）在直述句裡通常要搭配有否定意思的字，所以選 rarely（很少）。usually（通常）和 always（總是）表示他現在還是常常覺得累，和前文相反；already（已經）沒有否定的意思，也不能和 anymore 一起用。"
+        },
+        {
+          "id": "d45-r1-q4",
+          "stem": "[4]",
+          "options": [
+            "The survey was sent to drivers by mail.",
+            "Others give a small monthly bonus to employees who cycle.",
+            "However, the river path is completely closed this month.",
+            "Bicycle sales have fallen slightly since the spring."
+          ],
+          "answer": 1,
+          "explain": "前一句說 Some（有些公司）增設淋浴間和停車處，後一句說 these benefits（這些福利），所以中間接 Others（其他公司）發獎金最通順。調查用郵寄的方式和公司的福利無關；車道關閉和越來越多人騎車矛盾，也不是福利；單車銷量下滑和文章說人數增加的方向相反。"
+        }
+      ]
+    },
+    {
+      "id": "d45-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "text message",
+          "text": "Chloe Dubois (9:05 A.M.): Good morning. The clients from Silverline Travel just called. Their train is delayed, so they will probably get here at 11:00 instead of 10:00.\n\nLucas Silva (9:07 A.M.): Thanks for telling us. I reserved the large conference room, but we can only use it until noon. Another team needs it after that.\n\nChloe Dubois (9:09 A.M.): That isn't enough time. The presentation takes approximately forty minutes, and they usually have a lot of questions.\n\nLinda Walsh (9:10 A.M.): Room 5B is free all day. It's slightly smaller, but only four clients are coming.\n\nLucas Silva (9:12 A.M.): That works. I'll move the projector there now.\n\nChloe Dubois (9:13 A.M.): Great. Linda, have you ordered lunch yet?\n\nLinda Walsh (9:14 A.M.): Yes, I already did. It will arrive at 12:15.\n\nChloe Dubois (9:15 A.M.): Perfect. I'll leave at 10:30 to pick up the clients at the station. Could someone print the new price lists?\n\nLinda Walsh (9:17 A.M.): I'll do it. They'll be on the table in 5B before you get back."
+        }
+      ],
+      "documentZh": "Chloe Dubois（上午 9:05）：早安。Silverline Travel 的客戶剛才打電話來。他們的火車誤點了，所以很可能 11:00 才會到，而不是 10:00。\nLucas Silva（上午 9:07）：謝謝你告訴我們。我預約了大會議室，但我們只能用到中午，之後另一個團隊要用。\nChloe Dubois（上午 9:09）：那樣時間不夠。簡報大約要四十分鐘，而且他們通常會有很多問題。\nLinda Walsh（上午 9:10）：5B 室整天都空著。它稍微小一點，不過只有四位客戶要來。\nLucas Silva（上午 9:12）：這樣可以。我現在就把投影機搬過去。\nChloe Dubois（上午 9:13）：太好了。Linda，你訂午餐了嗎？\nLinda Walsh（上午 9:14）：訂了，我已經訂好了。12:15 會送到。\nChloe Dubois（上午 9:15）：太好了。我 10:30 會出發去車站接客戶。有人可以印新的價目表嗎？\nLinda Walsh（上午 9:17）：我來印。你回來之前，價目表就會放在 5B 的桌上。",
+      "questions": [
+        {
+          "id": "d45-r2-q1",
+          "stem": "Why will the clients arrive later than planned?",
+          "options": [
+            "They went to the wrong station.",
+            "Their train is delayed.",
+            "They are having lunch first.",
+            "Their flight was canceled."
+          ],
+          "answer": 1,
+          "explain": "Ms. Dubois 在 9:05 寫 Their train is delayed，所以是火車誤點。文中的車站是 Ms. Dubois 要去接人的地方，沒有說客戶走錯站；午餐會在 12:15 送到辦公室，不是客戶先去吃；他們搭的是火車，沒有提到班機。"
+        },
+        {
+          "id": "d45-r2-q2",
+          "stem": "What problem does Mr. Silva mention?",
+          "options": [
+            "A projector is not working properly.",
+            "A presentation has not been finished.",
+            "A team member cannot attend the meeting.",
+            "A room is not available after noon."
+          ],
+          "answer": 3,
+          "explain": "Mr. Silva 在 9:07 說大會議室 we can only use it until noon，中午以後不能用。投影機只是要搬到另一個房間，沒有故障；簡報只提到長度大約四十分鐘，沒有說還沒做完；也沒有人說不能參加會議。"
+        },
+        {
+          "id": "d45-r2-q3",
+          "stem": "At 9:12 A.M., what does Mr. Silva most likely mean when he writes, “That works”?",
+          "options": [
+            "Room 5B is a good choice.",
+            "The projector has been repaired.",
+            "The clients should come tomorrow.",
+            "Lunch will be delivered on time."
+          ],
+          "answer": 0,
+          "explain": "前一則訊息是 Ms. Walsh 建議改用 5B 室，Mr. Silva 回答 That works，並說要把投影機搬過去，表示他同意用 5B。這裡的 work 是「可行」，不是機器能運作，所以不是投影機修好了；客戶今天就會到，沒有要改天；午餐是在這則訊息之後才談到的。"
+        },
+        {
+          "id": "d45-r2-q4",
+          "stem": "What will Ms. Walsh most likely do next?",
+          "options": [
+            "Order some food",
+            "Go to the station",
+            "Print some price lists",
+            "Move a projector"
+          ],
+          "answer": 2,
+          "explain": "Ms. Dubois 請人印新的價目表，Ms. Walsh 在 9:17 回答 I'll do it，所以選印價目表。午餐她已經訂好了；去車站接客戶的是 Ms. Dubois；搬投影機的是 Mr. Silva。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d45-p1",
+      "stem": "The museum is ___ closed for repairs and will reopen in June.",
+      "options": [
+        "previously",
+        "rarely",
+        "exactly",
+        "currently"
+      ],
+      "answer": 3,
+      "explain": "動詞 is 是現在式，後面又說六月會重新開放，所以是「目前」關閉中，用 currently。previously（以前）說的是過去的狀況，和現在式 is 以及「六月重新開放」不合；rarely（很少）表示通常有開，和「六月重新開放」矛盾；exactly（確切地）常用來說明數字或時間，不會用來說明 closed for repairs。"
+    },
+    {
+      "id": "d45-p2",
+      "stem": "Please check the figures ___ before you send the report to the client.",
+      "options": [
+        "careful",
+        "care",
+        "carefully",
+        "careless"
+      ],
+      "answer": 2,
+      "explain": "句子已經有動詞 check 和受詞 the figures，空格說明「怎麼檢查」，要用副詞 carefully。careful（仔細的）和 careless（粗心的）是形容詞，不能說明動詞 check；care 是名詞或動詞，放在這裡文法不通。"
+    },
+    {
+      "id": "d45-p3",
+      "stem": "The technician has not arrived ___, so we cannot use the scanner.",
+      "options": [
+        "already",
+        "yet",
+        "soon",
+        "ago"
+      ],
+      "answer": 1,
+      "explain": "has not arrived 是否定句，句尾用 yet 表示「還沒」。already（已經）通常用在肯定句；soon（很快）說的是不久之後的事，不和 has not arrived 搭配；ago（…以前）前面要有一段時間，例如 two days ago，而且用過去式。"
+    },
+    {
+      "id": "d45-p4",
+      "stem": "___ two hundred people attended the opening ceremony on Saturday.",
+      "options": [
+        "Approximately",
+        "Properly",
+        "Completely",
+        "Slightly"
+      ],
+      "answer": 0,
+      "explain": "空格在數字 two hundred 前面，用 Approximately 表示「大約兩百人」。Properly（正確地）說明做事的方式，Completely（完全地）說明程度，都不能直接放在數字前面；Slightly（稍微）要再加 over、under 這類字才能接數字，例如 slightly over two hundred。"
+    },
+    {
+      "id": "d45-p5",
+      "stem": "Short videos are an ___ way to introduce new products to young customers.",
+      "options": [
+        "effectively",
+        "effective",
+        "effect",
+        "effects"
+      ],
+      "answer": 1,
+      "explain": "空格在 an 和名詞 way 中間，要用形容詞 effective，意思是「有效的方法」。effectively 是副詞，不能說明名詞；effect（效果）是名詞，沒有 effect way 這種說法；effects 是複數，也不能接在 an 後面。"
+    },
+    {
+      "id": "d45-p6",
+      "stem": "Ms. Hassan ___ from home because she needs to meet clients in person.",
+      "options": [
+        "rarely works",
+        "rarely work",
+        "rarely working",
+        "is rarely work"
+      ],
+      "answer": 0,
+      "explain": "主詞 Ms. Hassan 是單數，動詞用 works，頻率副詞 rarely 放在一般動詞前面。rarely work 的動詞少了 s；rarely working 前面沒有 be 動詞，不能當句子的動詞；is rarely work 的 is 後面不能直接接原形動詞。"
+    },
+    {
+      "id": "d45-p7",
+      "stem": "The elevator is very slow, so employees on the second floor ___ ever use it.",
+      "options": [
+        "nearly",
+        "usually",
+        "hardly",
+        "already"
+      ],
+      "answer": 2,
+      "explain": "電梯很慢，所以二樓的員工「幾乎從不」搭，固定說法是 hardly ever。nearly（將近）、usually（通常）、already（已經）都不和 ever 一起用；而且 usually 表示常常搭電梯，也和「電梯很慢」的結果不合。"
+    },
+    {
+      "id": "d45-p8",
+      "stem": "Sandals are not ___ for the factory floor, so please wear safety shoes.",
+      "options": [
+        "recent",
+        "significant",
+        "temporary",
+        "suitable"
+      ],
+      "answer": 3,
+      "explain": "後面要求穿安全鞋，表示涼鞋「不適合」工廠，be suitable for 是「適合…」。recent（最近的）說明時間，significant（重大的）說明影響或變化的大小，temporary（暫時的）說明持續多久，都不能表示鞋子適不適合某個地方。"
+    },
+    {
+      "id": "d45-p9",
+      "stem": "Metro Print ___ moved its head office to a larger building near the station.",
+      "options": [
+        "currently",
+        "approximately",
+        "slightly",
+        "recently"
+      ],
+      "answer": 3,
+      "explain": "moved 是過去式，表示不久前發生的事，用 recently。currently（目前）說的是現在的狀況，和過去式 moved 不合；approximately（大約）要放在數字前面；slightly（稍微）說明程度小，但公司已經搬到另一棟大樓，不會是「稍微搬」。"
+    },
+    {
+      "id": "d45-p10",
+      "stem": "The copier started working again once the new part was installed ___.",
+      "options": [
+        "probably",
+        "nearly",
+        "properly",
+        "hardly"
+      ],
+      "answer": 2,
+      "explain": "空格說明零件「怎麼安裝」，用 properly 表示「正確地裝好」之後，影印機又能用了。probably（很可能）和 nearly（幾乎）不會放在 installed 後面說明安裝的方式；hardly（幾乎不）表示幾乎沒有裝，也不放在句尾，而且和影印機恢復正常矛盾。"
+    }
+  ]
+}

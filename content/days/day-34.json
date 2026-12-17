@@ -1,0 +1,843 @@
+{
+  "day": 34,
+  "title": "付款與發票",
+  "goal": "能看懂請款單和付款提醒，並正確使用 will be＋p.p. 和 has／have been＋p.p.。",
+  "words": [
+    {
+      "id": "w-invoice-n",
+      "word": "invoice",
+      "pos": "n.",
+      "ipa": "/ˈɪnvɔɪs/",
+      "zh": "請款單、商業發票",
+      "example": { "en": "The supplier sent us an invoice for fifty desks.", "zh": "供應商寄給我們一張五十張辦公桌的請款單。" },
+      "collocations": [
+        { "en": "send an invoice", "zh": "寄出請款單" },
+        { "en": "pay an invoice", "zh": "支付請款單的款項" },
+        { "en": "invoice number", "zh": "請款單編號" }
+      ],
+      "usage": "Part 7 的請款單文章、詢問金額的電話和信件",
+      "note": "invoice 是要求對方付款的單據，receipt 是付完錢後拿到的收據。",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-payment-n",
+      "word": "payment",
+      "pos": "n.",
+      "ipa": "/ˈpeɪmənt/",
+      "zh": "付款、款項",
+      "example": { "en": "We will ship your order after we receive your payment.", "zh": "我們收到您的款項後就會出貨。" },
+      "collocations": [
+        { "en": "make a payment", "zh": "付款" },
+        { "en": "receive a payment", "zh": "收到款項" },
+        { "en": "monthly payment", "zh": "每月付款金額" }
+      ],
+      "usage": "付款提醒信、訂單確認信",
+      "category": "finance",
+      "difficulty": 2
+    },
+    {
+      "id": "w-account-n",
+      "word": "account",
+      "pos": "n.",
+      "ipa": "/əˈkaʊnt/",
+      "zh": "帳戶",
+      "example": { "en": "Her salary goes straight into her bank account.", "zh": "她的薪水直接匯入她的銀行帳戶。" },
+      "collocations": [
+        { "en": "a bank account", "zh": "銀行帳戶" },
+        { "en": "open an account", "zh": "開立帳戶" },
+        { "en": "account number", "zh": "帳號" }
+      ],
+      "usage": "銀行開戶對話、網站會員登入說明",
+      "category": "finance",
+      "difficulty": 2
+    },
+    {
+      "id": "w-balance-n",
+      "word": "balance",
+      "pos": "n.",
+      "ipa": "/ˈbæləns/",
+      "zh": "餘額；平衡",
+      "example": { "en": "After I paid the rent, my bank balance was only fifty dollars.", "zh": "我付完房租後，銀行餘額只剩五十美元。" },
+      "collocations": [
+        { "en": "check your balance", "zh": "查詢餘額" },
+        { "en": "account balance", "zh": "帳戶餘額" },
+        { "en": "work-life balance", "zh": "工作與生活的平衡" }
+      ],
+      "usage": "銀行語音服務、請款單最下方的應付金額",
+      "note": "在銀行帳戶裡是「剩下的錢」，在請款單上是「還沒付的錢」。",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-charge-v",
+      "word": "charge",
+      "pos": "v. / n.",
+      "ipa": "/tʃɑːrdʒ/",
+      "zh": "收費、充電；費用",
+      "example": { "en": "The hotel charges ten dollars a night for parking.", "zh": "這家飯店停車一晚收費十美元。" },
+      "collocations": [
+        { "en": "free of charge", "zh": "免費" },
+        { "en": "charge a fee", "zh": "收取費用" },
+        { "en": "charge a phone", "zh": "幫手機充電" }
+      ],
+      "usage": "飯店與商店的收費說明、帳單金額有誤的對話",
+      "note": "free of charge 的 charge 是名詞，意思是「費用」。",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-fee-n",
+      "word": "fee",
+      "pos": "n.",
+      "ipa": "/fiː/",
+      "zh": "（入場、入會或服務的）費用",
+      "example": { "en": "Members pay a yearly fee to use the gym.", "zh": "會員每年付一筆費用來使用健身房。" },
+      "collocations": [
+        { "en": "an entrance fee", "zh": "入場費" },
+        { "en": "membership fee", "zh": "會費" },
+        { "en": "service fee", "zh": "服務費" }
+      ],
+      "usage": "活動報名表、會員方案廣告",
+      "category": "finance",
+      "difficulty": 2
+    },
+    {
+      "id": "w-deposit-n",
+      "word": "deposit",
+      "pos": "n. / v.",
+      "ipa": "/dɪˈpɑːzɪt/",
+      "zh": "押金、訂金、存款；存入",
+      "example": { "en": "You will get your deposit back when you return the car.", "zh": "您還車時會拿回押金。" },
+      "collocations": [
+        { "en": "pay a deposit", "zh": "付押金" },
+        { "en": "security deposit", "zh": "保證金、押金" },
+        { "en": "deposit a check", "zh": "存入支票" }
+      ],
+      "usage": "租車、租屋和場地預約的付款規定",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-transaction-n",
+      "word": "transaction",
+      "pos": "n.",
+      "ipa": "/trænˈzækʃn/",
+      "zh": "交易",
+      "example": { "en": "The app shows every transaction, even a one-dollar coffee.", "zh": "這個應用程式會顯示每一筆交易，連一美元的咖啡也不例外。" },
+      "collocations": [
+        { "en": "a cash transaction", "zh": "現金交易" },
+        { "en": "complete a transaction", "zh": "完成交易" },
+        { "en": "transaction history", "zh": "交易紀錄" }
+      ],
+      "usage": "銀行通知、信用卡帳單的明細",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-credit-n",
+      "word": "credit",
+      "pos": "n.",
+      "ipa": "/ˈkredɪt/",
+      "zh": "信用、賒帳",
+      "example": { "en": "She bought the sofa on credit and will pay later.", "zh": "她賒帳買了那張沙發，之後才付款。" },
+      "collocations": [
+        { "en": "buy on credit", "zh": "賒帳購買" },
+        { "en": "a good credit history", "zh": "良好的信用紀錄" },
+        { "en": "store credit", "zh": "商店抵用金" }
+      ],
+      "usage": "商店的退貨規定、銀行貸款說明",
+      "note": "在銀行帳戶的紀錄裡，credit 是存進來的錢，和 debit 相反。",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-debit-n",
+      "word": "debit",
+      "pos": "n.",
+      "ipa": "/ˈdebɪt/",
+      "zh": "扣款、借記",
+      "example": { "en": "There is a $50 debit on my account for the phone bill.", "zh": "我的帳戶有一筆五十美元的扣款，是用來付電話費的。" },
+      "collocations": [
+        { "en": "debit card", "zh": "簽帳金融卡" },
+        { "en": "automatic debit", "zh": "自動扣款" }
+      ],
+      "usage": "銀行對帳單、自動扣款的申請表",
+      "note": "b 要發音，唸 /ˈdebɪt/；debt（債務）的 b 才不發音。",
+      "category": "finance",
+      "difficulty": 4
+    },
+    {
+      "id": "w-budget-n",
+      "word": "budget",
+      "pos": "n.",
+      "ipa": "/ˈbʌdʒɪt/",
+      "zh": "預算",
+      "example": { "en": "We can spend only $500, so our budget is tight.", "zh": "我們只能花五百美元，所以預算很緊。" },
+      "collocations": [
+        { "en": "a small budget", "zh": "有限的預算" },
+        { "en": "within budget", "zh": "在預算之內" },
+        { "en": "over budget", "zh": "超出預算" }
+      ],
+      "usage": "部門會議、討論要不要採購的對話",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-expense-n",
+      "word": "expense",
+      "pos": "n.",
+      "ipa": "/ɪkˈspens/",
+      "zh": "開銷、支出",
+      "example": { "en": "Rent is our biggest monthly expense.", "zh": "房租是我們每個月最大的開銷。" },
+      "collocations": [
+        { "en": "travel expenses", "zh": "差旅費" },
+        { "en": "expense report", "zh": "報帳單" },
+        { "en": "reduce expenses", "zh": "減少開銷" }
+      ],
+      "usage": "出差後報帳的規定、公司節省成本的公告",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-quotation-n",
+      "word": "quotation",
+      "pos": "n.",
+      "ipa": "/kwoʊˈteɪʃn/",
+      "zh": "報價單、報價",
+      "example": { "en": "Ask three painters for a quotation before you choose one.", "zh": "先請三位油漆師傅報價，再選一位。" },
+      "collocations": [
+        { "en": "request a quotation", "zh": "索取報價單" },
+        { "en": "a price quotation", "zh": "報價單" }
+      ],
+      "usage": "向廠商詢價的電子郵件",
+      "note": "口語和信件中也常簡稱 quote。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-overdue-adj",
+      "word": "overdue",
+      "pos": "adj.",
+      "ipa": "/ˌoʊvɚˈduː/",
+      "zh": "逾期未付的、過期的",
+      "example": { "en": "Your payment was due last week and is now overdue.", "zh": "您的款項上週到期，現在已經逾期了。" },
+      "collocations": [
+        { "en": "an overdue invoice", "zh": "逾期未付的請款單" },
+        { "en": "an overdue payment", "zh": "逾期款項" },
+        { "en": "two weeks overdue", "zh": "逾期兩週" }
+      ],
+      "usage": "催款信、帳款提醒的語音留言",
+      "category": "finance",
+      "difficulty": 4
+    },
+    {
+      "id": "w-billing-n",
+      "word": "billing",
+      "pos": "n.",
+      "ipa": "/ˈbɪlɪŋ/",
+      "zh": "帳單處理、開立帳單",
+      "example": { "en": "Because of a billing error, I was asked to pay twice.", "zh": "因為帳單處理出錯，我被要求付兩次錢。" },
+      "collocations": [
+        { "en": "billing department", "zh": "帳務部門" },
+        { "en": "billing address", "zh": "帳單地址" },
+        { "en": "billing error", "zh": "帳單錯誤" }
+      ],
+      "usage": "客服電話轉接、網路購物的結帳頁面",
+      "category": "finance",
+      "difficulty": 4
+    },
+    {
+      "id": "w-installment-n",
+      "word": "installment",
+      "pos": "n.",
+      "ipa": "/ɪnˈstɔːlmənt/",
+      "zh": "分期付款（的一期）",
+      "example": { "en": "He paid for the laptop in six monthly installments.", "zh": "他分六期、每月付款，買了這台筆電。" },
+      "collocations": [
+        { "en": "pay in installments", "zh": "分期付款" },
+        { "en": "monthly installment", "zh": "每月分期款" },
+        { "en": "the first installment", "zh": "第一期款項" }
+      ],
+      "usage": "家電與家具廣告、顧客詢問付款方案",
+      "note": "表示「分期」時用 in installments，要加 s。",
+      "category": "finance",
+      "difficulty": 4
+    },
+    {
+      "id": "w-purchase-order-n",
+      "word": "purchase order",
+      "pos": "n.",
+      "ipa": "/ˈpɝːtʃəs ˌɔːrdɚ/",
+      "zh": "採購訂單",
+      "example": { "en": "Check the purchase order to see how many chairs we ordered.", "zh": "查一下採購訂單，看我們訂了幾張椅子。" },
+      "collocations": [
+        { "en": "issue a purchase order", "zh": "開立採購訂單" },
+        { "en": "purchase order number", "zh": "採購訂單編號" }
+      ],
+      "usage": "核對訂購數量和請款單金額是否一致",
+      "note": "常縮寫成 PO。買方開 purchase order，賣方開 invoice。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-payment-method-n",
+      "word": "payment method",
+      "pos": "n.",
+      "ipa": "/ˈpeɪmənt ˌmeθəd/",
+      "zh": "付款方式",
+      "example": { "en": "Which payment method do you prefer, cash or card?", "zh": "您偏好哪一種付款方式，現金還是刷卡？" },
+      "collocations": [
+        { "en": "choose a payment method", "zh": "選擇付款方式" },
+        { "en": "accepted payment methods", "zh": "可接受的付款方式" }
+      ],
+      "usage": "網站結帳頁面、請款單下方的說明",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-late-fee-n",
+      "word": "late fee",
+      "pos": "n.",
+      "ipa": "/ˈleɪt ˌfiː/",
+      "zh": "滯納金",
+      "example": { "en": "Pay by Friday, or a ten-dollar late fee will be added.", "zh": "請在星期五以前付款，否則會加收十美元的滯納金。" },
+      "collocations": [
+        { "en": "charge a late fee", "zh": "收取滯納金" },
+        { "en": "avoid a late fee", "zh": "避免產生滯納金" }
+      ],
+      "usage": "請款單和催款信中說明晚付款的後果",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-bank-transfer-n",
+      "word": "bank transfer",
+      "pos": "n.",
+      "ipa": "/ˈbæŋk ˌtrænsfɝː/",
+      "zh": "銀行轉帳",
+      "example": { "en": "Sending the money by bank transfer takes about two days.", "zh": "用銀行轉帳匯這筆錢大約需要兩天。" },
+      "collocations": [
+        { "en": "pay by bank transfer", "zh": "用銀行轉帳付款" },
+        { "en": "an international bank transfer", "zh": "國際匯款" }
+      ],
+      "usage": "請款單上列出的付款方式",
+      "note": "transfer 當名詞時重音在前面，當動詞時美式發音重音常在後面。",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-outstanding-balance-n",
+      "word": "outstanding balance",
+      "pos": "n.",
+      "ipa": "/aʊtˌstændɪŋ ˈbæləns/",
+      "zh": "未付餘額",
+      "example": { "en": "You paid $80 of the $100, so your outstanding balance is $20.", "zh": "您付了一百美元中的八十美元，所以未付餘額是二十美元。" },
+      "collocations": [
+        { "en": "pay the outstanding balance", "zh": "付清未付餘額" },
+        { "en": "an outstanding balance of $200", "zh": "兩百美元的未付餘額" }
+      ],
+      "usage": "帳款提醒、請款單最後一行的金額",
+      "note": "outstanding 在這裡是「還沒付清的」，不是「傑出的」。",
+      "category": "finance",
+      "difficulty": 5
+    },
+    {
+      "id": "w-credit-card-n",
+      "word": "credit card",
+      "pos": "n.",
+      "ipa": "/ˈkredɪt ˌkɑːrd/",
+      "zh": "信用卡",
+      "example": { "en": "My credit card was stolen, so I called the bank.", "zh": "我的信用卡被偷了，所以我打電話給銀行。" },
+      "collocations": [
+        { "en": "pay by credit card", "zh": "刷信用卡付款" },
+        { "en": "credit card number", "zh": "信用卡卡號" }
+      ],
+      "usage": "商店結帳、飯店訂房的對話",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-afford-v",
+      "word": "afford",
+      "pos": "v.",
+      "ipa": "/əˈfɔːrd/",
+      "zh": "負擔得起",
+      "example": { "en": "This watch is too expensive. I can't afford it.", "zh": "這支手錶太貴了，我負擔不起。" },
+      "collocations": [
+        { "en": "afford to buy a house", "zh": "買得起房子" },
+        { "en": "cannot afford the rent", "zh": "付不起房租" }
+      ],
+      "usage": "討論價格和預算的對話",
+      "note": "常和 can、can't 一起用，後面接名詞或 to＋原形動詞。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-due-adj",
+      "word": "due",
+      "pos": "adj.",
+      "ipa": "/duː/",
+      "zh": "到期的、應付的",
+      "example": { "en": "The bill is due today, so please pay it now.", "zh": "帳單今天到期，所以請現在付款。" },
+      "collocations": [
+        { "en": "due on Friday", "zh": "星期五到期" },
+        { "en": "the amount due", "zh": "應付金額" }
+      ],
+      "usage": "帳單期限、報告繳交日期",
+      "note": "due 是形容詞，說「某物到期」時要加 be 動詞：The bill is due today.",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-owe-v",
+      "word": "owe",
+      "pos": "v.",
+      "ipa": "/oʊ/",
+      "zh": "欠（錢、人情）",
+      "example": { "en": "Thanks for buying my lunch. I owe you ten dollars.", "zh": "謝謝你幫我買午餐，我欠你十美元。" },
+      "collocations": [
+        { "en": "owe money to the bank", "zh": "欠銀行錢" },
+        { "en": "the amount you owe", "zh": "您應付的金額" }
+      ],
+      "usage": "同事之間還錢、帳單上說明應付金額",
+      "note": "用法是 owe＋人＋錢，或 owe＋錢＋to＋人。",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-value-n",
+      "word": "value",
+      "pos": "n.",
+      "ipa": "/ˈvæljuː/",
+      "zh": "價值",
+      "example": { "en": "Old houses near the park have gone up in value.", "zh": "公園附近的老房子價值上漲了。" },
+      "collocations": [
+        { "en": "good value", "zh": "很划算" },
+        { "en": "the total value", "zh": "總價值" },
+        { "en": "good value for money", "zh": "物超所值" }
+      ],
+      "usage": "商品評價、房地產新聞",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-statement-n",
+      "word": "statement",
+      "pos": "n.",
+      "ipa": "/ˈsteɪtmənt/",
+      "zh": "對帳單、聲明",
+      "example": { "en": "Every month, the bank sends a statement of all my transactions.", "zh": "銀行每個月都會寄一份列出我所有交易的對帳單。" },
+      "collocations": [
+        { "en": "a bank statement", "zh": "銀行對帳單" },
+        { "en": "a monthly statement", "zh": "每月對帳單" },
+        { "en": "make a statement", "zh": "發表聲明" }
+      ],
+      "usage": "銀行寄來的帳務通知、公司對外說明",
+      "category": "finance",
+      "difficulty": 4
+    },
+    {
+      "id": "w-due-date-n",
+      "word": "due date",
+      "pos": "n.",
+      "ipa": "/ˈduː ˌdeɪt/",
+      "zh": "到期日、截止日",
+      "example": { "en": "If you pay after the due date, it will cost more.", "zh": "如果您在到期日之後才付款，金額會比較高。" },
+      "collocations": [
+        { "en": "payment due date", "zh": "付款到期日" },
+        { "en": "before the due date", "zh": "在到期日之前" },
+        { "en": "miss the due date", "zh": "錯過到期日" }
+      ],
+      "usage": "請款單上方的日期欄位、圖書館還書通知",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-calculate-v",
+      "word": "calculate",
+      "pos": "v.",
+      "ipa": "/ˈkælkjəleɪt/",
+      "zh": "計算",
+      "example": { "en": "Can you calculate the total cost, including tax?", "zh": "你可以計算含稅的總費用嗎？" },
+      "collocations": [
+        { "en": "calculate the cost", "zh": "計算費用" },
+        { "en": "calculate the total", "zh": "計算總額" }
+      ],
+      "usage": "核對請款單金額、規劃預算的對話",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-in-full-phr",
+      "word": "in full",
+      "pos": "phr.",
+      "ipa": "/ɪn ˈfʊl/",
+      "zh": "全額地",
+      "example": { "en": "I paid the bill in full, so I owe nothing.", "zh": "我把帳單全額付清了，所以沒有欠款。" },
+      "collocations": [
+        { "en": "pay in full", "zh": "全額付清" },
+        { "en": "be paid in full", "zh": "（款項）全額付清" }
+      ],
+      "usage": "催款信、請款單上的付款條件",
+      "note": "放在動詞或受詞後面，和 in installments（分期）意思相對。",
+      "category": "finance",
+      "difficulty": 4
+    }
+  ],
+  "grammar": {
+    "title": "被動式進階：will be／has been＋p.p.",
+    "points": [
+      {
+        "heading": "未來會「被」做：will be＋p.p.",
+        "body": "主詞自己不會做這個動作，而是別人對它做，就用被動式。如果事情還沒發生，常用 will be＋過去分詞（p.p.）。看到 tomorrow、next week、by the end of this month 這類未來的時間，可以先考慮它。will 後面用原形，所以不管主詞是誰，都用 be。",
+        "examples": [
+          { "en": "The invoice will be sent tomorrow.", "zh": "請款單明天會寄出。" },
+          { "en": "Your card will be charged next week.", "zh": "您的卡片下週會被扣款。" },
+          { "en": "The deposit will not be returned.", "zh": "押金不會退還。" }
+        ]
+      },
+      {
+        "heading": "到現在已經「被」做了：has／have been＋p.p.",
+        "body": "單數主詞用 has been，複數主詞用 have been，後面都接 p.p.。常見的線索有 already（已經）、yet（還沒）、since（自從）。如果句子寫出已經結束的時間，例如 yesterday、last week，就要用 Day 25 學過的 was／were＋p.p.。",
+        "examples": [
+          { "en": "The bill has already been paid.", "zh": "帳單已經付清了。" },
+          { "en": "The payments have not been received yet.", "zh": "款項還沒有收到。" },
+          { "en": "The bill was paid yesterday.", "zh": "帳單昨天付清了。" }
+        ]
+      },
+      {
+        "heading": "先分辨主動還是被動",
+        "body": "先問：主詞是做動作的人，還是被處理的東西？再看空格後面：多數情況下，後面直接有受詞（名詞）就用主動，沒有受詞就用被動。少數動詞例外，例如 charge、send、give 可以有兩個受詞，所以改成被動後，後面可能還有一個名詞：You will be charged a late fee.（您會被收取滯納金。）",
+        "examples": [
+          { "en": "We will send the invoice today.", "zh": "我們今天會寄出請款單。" },
+          { "en": "The invoice will be sent today.", "zh": "請款單今天會寄出。" },
+          { "en": "The bank has closed his account.", "zh": "銀行已經關閉他的帳戶。" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d34-g1",
+        "stem": "The invoice ___ next Monday.",
+        "options": ["will send", "will be sent", "has been sent", "was sent"],
+        "answer": 1,
+        "explain": "請款單是「被寄出」的，而且時間是 next Monday（下星期一），所以用 will be sent。will send 是主動，變成請款單自己去寄東西；has been sent 表示已經寄出，was sent 是過去式，都不能搭配未來的 next Monday。"
+      },
+      {
+        "id": "d34-g2",
+        "stem": "The bill has already ___ in full.",
+        "options": ["pay", "paying", "been paid", "be paid"],
+        "answer": 2,
+        "explain": "帳單是「被付清」的，has 後面要接 been＋p.p.，所以選 been paid。pay 和 be paid 都是原形開頭，不能接在 has 後面；paying 是 V-ing，has 後面也不能直接接 V-ing。"
+      },
+      {
+        "id": "d34-g3",
+        "stem": "Two payments ___ since last Friday.",
+        "options": ["have been received", "has been received", "have received", "will be received"],
+        "answer": 0,
+        "explain": "款項是「被收到」的，主詞 Two payments 是複數，又有 since（自從），所以用 have been received。has been received 搭配單數主詞；have received 是主動，變成款項去收東西；will be received 是未來，不能搭配 since last Friday。"
+      },
+      {
+        "id": "d34-g4",
+        "stem": "We ___ your deposit, so your room is now reserved.",
+        "options": ["have been received", "will be received", "are received", "have received"],
+        "answer": 3,
+        "explain": "主詞 We 是收押金的人，後面又有受詞 your deposit，所以用主動的 have received。have been received、will be received 和 are received 都是被動，意思會變成「我們被收到」，後面也不能再接 your deposit。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d34-l1",
+      "part": 3,
+      "script": [
+        { "speaker": "M1", "text": "Summit Electronics, billing department. This is Daniel speaking. How can I help you?" },
+        { "speaker": "W1", "text": "Hi, this is Emma Clark from Pinewood Clinic. I have a question about the invoice that was sent to us yesterday." },
+        { "speaker": "M1", "text": "Sure. What seems to be the problem?" },
+        { "speaker": "W1", "text": "We ordered ten monitors, but we've been charged for twelve." },
+        { "speaker": "M1", "text": "Let me check. Yes, your purchase order says ten, so this is our mistake. I'm very sorry." },
+        { "speaker": "W1", "text": "That's all right. Should I still pay this invoice by the due date?" },
+        { "speaker": "M1", "text": "No, please don't. A new one will be sent to you by email this afternoon, and you'll have thirty days to pay it." },
+        { "speaker": "W1", "text": "Great. I'll look for it. Thanks for your help." }
+      ],
+      "scriptZh": "男：Summit Electronics 帳務部門，我是 Daniel。有什麼可以為您服務的嗎？女：你好，我是 Pinewood Clinic 的 Emma Clark。我想詢問昨天寄給我們的請款單。男：好的，請問有什麼問題呢？女：我們訂了十台螢幕，卻被收了十二台的錢。男：我查一下。對，您的採購訂單上寫的是十台，所以這是我們的錯。非常抱歉。女：沒關係。我還需要在到期日前付這張請款單嗎？男：不用，請先不要付。今天下午會用電子郵件寄一張新的給您，您會有三十天的時間付款。女：太好了，我會留意。謝謝你的幫忙。",
+      "questions": [
+        {
+          "id": "d34-l1-q1",
+          "stem": "Why is the woman calling?",
+          "options": ["To order some monitors", "To change a delivery date", "To report a billing error", "To ask for a repair"],
+          "answer": 2,
+          "explain": "女子說訂了十台螢幕，卻被收了十二台的錢，是要反映帳單錯誤，所以選 C。A 的螢幕已經訂過了，她不是要下新訂單；B 的送貨日期和 D 的維修都沒有提到。"
+        },
+        {
+          "id": "d34-l1-q2",
+          "stem": "How many monitors did the woman's company order?",
+          "options": ["Two", "Ten", "Twelve", "Thirty"],
+          "answer": 1,
+          "explain": "女子說 We ordered ten monitors，男子也說採購訂單上是十台，所以選 B。A 的兩台是多收的數量；C 的十二台是請款單上寫錯的數量；D 的三十是付款期限的天數。"
+        },
+        {
+          "id": "d34-l1-q3",
+          "stem": "According to the man, what will happen this afternoon?",
+          "options": ["A new invoice will be sent.", "Two monitors will be delivered.", "A payment will be returned.", "An order will be canceled."],
+          "answer": 0,
+          "explain": "男子說 A new one will be sent to you by email this afternoon，new one 指的是新的請款單，所以選 A。B 錯在沒有要再送兩台螢幕；C 錯在女子還沒付款，沒有錢要退；D 錯在只是重開請款單，訂單沒有取消。"
+        }
+      ]
+    },
+    {
+      "id": "d34-l2",
+      "part": 3,
+      "script": [
+        { "speaker": "M2", "text": "Hi, I'd like to buy this laptop, but I can't afford to pay twelve hundred dollars all at once. Can I pay in installments?" },
+        { "speaker": "W2", "text": "Yes, you can. Here's a list of our payment plans. There's no extra fee for the first two, but a fee is included in the longer ones." },
+        { "speaker": "M2", "text": "I see. I don't want to pay any extra fees." },
+        { "speaker": "W2", "text": "Then one of the first two plans would be best for you." },
+        { "speaker": "M2", "text": "Well, Plan A is over my monthly budget, so I'll take the other one." },
+        { "speaker": "W2", "text": "Good choice. The first payment will be charged to your credit card today, and you can take the laptop home with you." },
+        { "speaker": "M2", "text": "Perfect. What do I need to do?" },
+        { "speaker": "W2", "text": "Just fill out this form, please. Here's a pen." }
+      ],
+      "scriptZh": "男：你好，我想買這台筆電，但我沒辦法一次付一千兩百美元。可以分期付款嗎？女：可以。這是我們的付款方案表。前兩個方案沒有額外費用，但比較長的方案會包含一筆手續費。男：了解。我不想付任何額外的費用。女：那前兩個方案的其中一個最適合您。男：嗯，A 方案超出我每個月的預算，所以我選另一個。女：很好的選擇。第一期款項今天會從您的信用卡扣款，您可以直接把筆電帶回家。男：太好了。我需要做什麼呢？女：請填這張表格就可以了。筆給您。",
+      "graphic": "Plan | Number of Payments | Monthly Payment\nPlan A | 3 | $400\nPlan B | 6 | $200\nPlan C | 12 | $105\nPlan D | 24 | $55",
+      "questions": [
+        {
+          "id": "d34-l2-q1",
+          "stem": "What does the man ask about?",
+          "options": ["Returning a laptop", "Getting a discount", "Repairing a computer", "Paying in installments"],
+          "answer": 3,
+          "explain": "男子說無法一次付清，並問 Can I pay in installments?，所以選 D。A 錯在他是要買筆電，不是退貨；B 的折扣和 C 的修理電腦都沒有提到。"
+        },
+        {
+          "id": "d34-l2-q2",
+          "stem": "Look at the graphic. How much will the man pay each month?",
+          "options": ["$55", "$105", "$200", "$400"],
+          "answer": 2,
+          "explain": "男子不想付額外費用，所以只能選前兩個方案；他又說 A 方案超出預算，要選另一個，也就是 Plan B，每月 200 美元，所以選 C。A 的 55 美元（Plan D）和 B 的 105 美元（Plan C）是較長的方案，含有手續費；D 的 400 美元是超出他預算的 Plan A。"
+        },
+        {
+          "id": "d34-l2-q3",
+          "stem": "What will the man probably do next?",
+          "options": ["Complete a form", "Call his bank", "Choose another laptop", "Wait for a delivery"],
+          "answer": 0,
+          "explain": "女子最後請他填表格（fill out this form），complete a form 是同樣的意思，所以選 A。B 的打電話給銀行沒有提到；C 錯在他已經決定買這台；D 錯在他可以直接把筆電帶回家，不用等送貨。"
+        }
+      ]
+    },
+    {
+      "id": "d34-l3",
+      "part": 4,
+      "script": [
+        { "speaker": "W1", "text": "Hello, this message is for David Cho. This is Ana Souza from the billing department at Highland Tools." },
+        { "speaker": "W1", "text": "I'm calling about the two electric drills that were delivered to your shop in March." },
+        { "speaker": "W1", "text": "The payment was due on April fifteenth, but it has not been received yet." },
+        { "speaker": "W1", "text": "Your outstanding balance is three hundred and forty dollars." },
+        { "speaker": "W1", "text": "If it is paid in full by the end of this week, no late fee will be charged." },
+        { "speaker": "W1", "text": "You can pay by credit card on our website or by bank transfer." },
+        { "speaker": "W1", "text": "If your payment has already been sent, please ignore this message." },
+        { "speaker": "W1", "text": "For any questions, call me at 555-0142. Thank you." }
+      ],
+      "scriptZh": "您好，這是給 David Cho 的留言。我是 Highland Tools 帳務部門的 Ana Souza。我打來是關於三月送到您店裡的兩把電鑽。款項在 4 月 15 日到期，但我們還沒有收到。您的未付餘額是三百四十美元。如果在本週結束前全額付清，就不會收取滯納金。您可以在我們的網站上用信用卡付款，或是用銀行轉帳。如果您已經付款，請忽略這則留言。如有任何問題，請撥 555-0142 與我聯絡。謝謝。",
+      "questions": [
+        {
+          "id": "d34-l3-q1",
+          "stem": "Why is the speaker calling?",
+          "options": ["To confirm a delivery date", "To ask for a payment", "To offer a discount", "To explain a repair"],
+          "answer": 1,
+          "explain": "說話者說款項已經到期，但還沒有收到，打來是為了請對方付款，所以選 B。A 錯在電鑽三月就送到了，不需要再確認送貨日期；C 的折扣和 D 的維修都沒有提到。"
+        },
+        {
+          "id": "d34-l3-q2",
+          "stem": "What will happen if the balance is paid this week?",
+          "options": ["A discount will be given.", "Another drill will be sent.", "An account will be closed.", "No late fee will be added."],
+          "answer": 3,
+          "explain": "說話者說本週結束前全額付清，就不會收滯納金（no late fee will be charged），所以選 D。A 的折扣、B 的再送一把電鑽和 C 的關閉帳戶都沒有提到。"
+        },
+        {
+          "id": "d34-l3-q3",
+          "stem": "What should Mr. Cho do if he has already paid?",
+          "options": ["Send a receipt", "Visit the website", "Ignore the message", "Return the call"],
+          "answer": 2,
+          "explain": "說話者說如果已經付款，please ignore this message，所以選 C。A 的寄收據沒有提到；B 的網站是給還沒付款的人付款用的；D 的回電是有問題時才需要。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d34-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "letter",
+          "text": "Brightway Foods\nBilling Department\n\nMay 20\n\nDear Ms. Rossi,\n\nThank you for being a customer of Brightway Foods. Our records show that invoice 3065, which was sent to your restaurant on April 2, [1] yet. The total of $640 was due on May 2, so your payment is now [2].\n\nWe understand that a bill can sometimes be missed. [3] If we receive the full amount by June 1, no late fee will be added. After that date, a fee of $25 [4] to your account every month until the balance is paid.\n\nYou can pay by credit card or bank transfer. If you cannot pay in full right now, we also accept monthly installments. Please call our office at 555-0163 so that we can find the best plan for you.\n\nIf your payment has already been sent, please ignore this letter.\n\nSincerely,\n\nSamuel Okafor\nBilling Manager"
+        }
+      ],
+      "documentZh": "Brightway Foods 帳務部門。5 月 20 日。Rossi 女士您好：感謝您一直以來惠顧 Brightway Foods。我們的紀錄顯示，4 月 2 日寄到您餐廳的 3065 號請款單尚未付款。總額 640 美元的到期日是 5 月 2 日，因此您的款項現在已經逾期。我們了解帳單有時會被遺漏。因此，我們會多給您一些付款時間。如果我們在 6 月 1 日以前收到全額，就不會加收滯納金。在那之後，每個月會在您的帳戶加收 25 美元的費用，直到餘額付清為止。您可以用信用卡或銀行轉帳付款。如果您現在無法全額付清，我們也接受每月分期付款。請撥 555-0163 與我們辦公室聯絡，讓我們為您找到最合適的方案。如果您已經付款，請忽略這封信。帳務經理 Samuel Okafor 敬上。",
+      "questions": [
+        {
+          "id": "d34-r1-q1",
+          "stem": "[1]",
+          "options": ["was not paying", "has not paid", "have not been paid", "has not been paid"],
+          "answer": 3,
+          "explain": "主詞是 invoice 3065，單數，而且請款單是「被付款」的，又有 yet（還沒），所以用 has not been paid。was not paying 和 has not paid 都是主動，變成請款單自己去付錢；have not been paid 要搭配複數主詞。"
+        },
+        {
+          "id": "d34-r1-q2",
+          "stem": "[2]",
+          "options": ["overdue", "affordable", "complete", "free"],
+          "answer": 0,
+          "explain": "款項 5 月 2 日到期，信是 5 月 20 日寫的，而且還沒付款，所以款項已經 overdue（逾期）。affordable 是「負擔得起的」，和前面說的到期日沒有因果關係；complete 是「完成的」，和還沒付款矛盾；free 是「免費的」，但總額是 640 美元。"
+        },
+        {
+          "id": "d34-r1-q3",
+          "stem": "[3]",
+          "options": [
+            "Therefore, your account has been closed.",
+            "For this reason, we are giving you more time.",
+            "For example, our vegetables are delivered daily.",
+            "However, our prices will go up next month."
+          ],
+          "answer": 1,
+          "explain": "前一句說能理解帳單有時會漏掉，後一句說 6 月 1 日前付清就不收滯納金，中間接「因此多給您一些時間」最通順。帳戶已關閉和後面還會在帳戶加收費用矛盾；每天送蔬菜不是帳單漏掉的例子；漲價也和付款期限無關。"
+        },
+        {
+          "id": "d34-r1-q4",
+          "stem": "[4]",
+          "options": ["will charge", "has been charged", "will be charged", "was charging"],
+          "answer": 2,
+          "explain": "費用是「被收取」的，而且 After that date 指 6 月 1 日以後，是未來，所以用 will be charged。will charge 和 was charging 都是主動，變成費用自己去收錢；has been charged 表示已經收了，和未來的時間不符。"
+        }
+      ]
+    },
+    {
+      "id": "d34-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "invoice",
+          "text": "City Print Shop\nINVOICE No. 2750\n\nInvoice date: September 5\nDue date: October 5\nBill to: Mei-Ling Chou, Pinewood Clinic\nPurchase order: PC-118\n\nItem | Quantity | Unit Price | Amount\nBusiness cards | 500 | $0.20 | $100\nColor posters | 20 | $6.00 | $120\nClinic brochures | 400 | $0.50 | $200\nDelivery | 1 | Free | $0\nTotal | - | - | $420\nDeposit paid on August 28 | - | - | -$120\nOutstanding balance | - | - | $300\n\nNotes:\nThe business cards were delivered to your clinic on September 3. The posters and brochures will be delivered on September 12.\n\nYou can pay by bank transfer, or by credit card on our website. A late fee of $15 will be charged if the balance has not been paid in full by the due date.\n\nIf you have any questions about this invoice, please call Omar Farouk at 555-0187. Thank you for your business!"
+        }
+      ],
+      "documentZh": "City Print Shop，請款單編號 2750。開立日期：9 月 5 日。到期日：10 月 5 日。付款方：Pinewood Clinic，Mei-Ling Chou。採購訂單：PC-118。品項、數量、單價、金額：名片 500 張，每張 0.20 美元，共 100 美元；彩色海報 20 張，每張 6 美元，共 120 美元；診所手冊 400 本，每本 0.50 美元，共 200 美元；運送 1 次，免費，0 美元。總額 420 美元。8 月 28 日已付訂金 120 美元。未付餘額 300 美元。備註：名片已於 9 月 3 日送到貴診所。海報和手冊將於 9 月 12 日送達。您可以用銀行轉帳，或在我們的網站上用信用卡付款。如果餘額沒有在到期日前全額付清，將收取 15 美元的滯納金。如果您對這張請款單有任何問題，請撥 555-0187 與 Omar Farouk 聯絡。感謝您的惠顧！",
+      "questions": [
+        {
+          "id": "d34-r2-q1",
+          "stem": "How much does Pinewood Clinic still have to pay?",
+          "options": ["$120", "$200", "$300", "$420"],
+          "answer": 2,
+          "explain": "Outstanding balance（未付餘額）是 $300，也就是總額 420 美元減掉已付的訂金 120 美元。$120 是已經付過的訂金，$200 只是手冊的金額，$420 是還沒扣掉訂金的總額。"
+        },
+        {
+          "id": "d34-r2-q2",
+          "stem": "What is indicated about the business cards?",
+          "options": [
+            "They have already been delivered.",
+            "They will arrive on September 12.",
+            "They cost more than the posters.",
+            "They were printed for free."
+          ],
+          "answer": 0,
+          "explain": "備註寫名片 were delivered to your clinic on September 3，而請款單是 9 月 5 日開的，所以名片已經送到。9 月 12 日送達的是海報和手冊；名片的單價和金額（100 美元）都比海報（120 美元）低；名片要付 100 美元，免費的是運送。"
+        },
+        {
+          "id": "d34-r2-q3",
+          "stem": "When will an extra fee be charged?",
+          "options": [
+            "When the order is delivered",
+            "When the payment is late",
+            "When a credit card is used",
+            "When the order is changed"
+          ],
+          "answer": 1,
+          "explain": "文中寫餘額沒有在到期日前全額付清，會收 15 美元的滯納金，也就是付款遲了才收。運送是免費的；信用卡是可以使用的付款方式，沒有說要加收費用；更改訂單則沒有提到。"
+        },
+        {
+          "id": "d34-r2-q4",
+          "stem": "Why would Ms. Chou call Mr. Farouk?",
+          "options": [
+            "To pay by credit card",
+            "To order more brochures",
+            "To return some posters",
+            "To ask about the invoice"
+          ],
+          "answer": 3,
+          "explain": "文中寫對這張請款單有問題時，請打電話給 Omar Farouk，所以選 To ask about the invoice。信用卡付款是在網站上進行，不是打電話給他；加訂手冊沒有提到；海報 9 月 12 日才會送到，文中也沒有提到退貨。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d34-p1",
+      "stem": "The outstanding balance ___ in full by the end of next month.",
+      "options": ["will pay", "will be paid", "has paid", "paying"],
+      "answer": 1,
+      "explain": "餘額是「被付清」的，時間 by the end of next month 是未來，所以用 will be paid。will pay 和 has paid 都是主動，變成餘額自己去付錢；paying 只是 V-ing，不能單獨當句子的動詞。"
+    },
+    {
+      "id": "d34-p2",
+      "stem": "Three invoices ___ to Highland Tools since Monday.",
+      "options": ["has been sent", "were sending", "will be sent", "have been sent"],
+      "answer": 3,
+      "explain": "主詞 Three invoices 是複數，而且是「被寄出」，又有 since Monday（從星期一到現在），所以用 have been sent。has been sent 搭配單數主詞；were sending 是主動；will be sent 是未來，不能搭配 since Monday。"
+    },
+    {
+      "id": "d34-p3",
+      "stem": "Customers who pay after the due date will be charged a ___.",
+      "options": ["late fee", "bank transfer", "quotation", "purchase order"],
+      "answer": 0,
+      "explain": "在到期日之後才付款，會被收取滯納金，所以選 late fee。bank transfer 是銀行轉帳，是付款的方式；quotation 是報價單，purchase order 是採購訂單，這三個都不是可以向顧客收取的費用。"
+    },
+    {
+      "id": "d34-p4",
+      "stem": "The payment is two weeks ___, so the supplier has stopped all deliveries.",
+      "options": ["available", "correct", "overdue", "complete"],
+      "answer": 2,
+      "explain": "供應商停止送貨，是因為款項逾期兩週，two weeks overdue 就是「逾期兩週」。available（可取得的）、correct（正確的）和 complete（完成的）都不能和 two weeks 連用來表示晚了多久，也無法說明供應商為什麼停止送貨。"
+    },
+    {
+      "id": "d34-p5",
+      "stem": "The company cannot ___ to rent a larger office because its budget is small.",
+      "options": ["afford", "owe", "calculate", "deposit"],
+      "answer": 0,
+      "explain": "預算很少，所以「負擔不起」租更大的辦公室，用 afford to＋原形動詞。owe 是「欠」，後面接錢或人；calculate 是「計算」，deposit 是「存入」，後面接金額等名詞。這三個字都不能接 to rent 來表達「負擔得起」。"
+    },
+    {
+      "id": "d34-p6",
+      "stem": "A 20 percent deposit must ___ before the work begins.",
+      "options": ["pay", "been paid", "be paid", "paying"],
+      "answer": 2,
+      "explain": "訂金是「被支付」的。must 和 will 一樣是助動詞，後面接原形，所以被動式是 must be paid。pay 是主動，變成訂金自己去付錢；been paid 要接在 has 或 have 後面；paying 不是原形，不能接在 must 後面。"
+    },
+    {
+      "id": "d34-p7",
+      "stem": "The accounting software ___ the total cost automatically.",
+      "options": ["calculation", "calculating", "to calculate", "calculates"],
+      "answer": 3,
+      "explain": "句子有主詞 The accounting software 和受詞 the total cost，中間缺動詞；software 是不可數名詞，動詞要用單數形，所以用 calculates。calculation 是名詞「計算」；calculating 和 to calculate 都不能單獨當句子的主要動詞。"
+    },
+    {
+      "id": "d34-p8",
+      "stem": "Your deposit ___ to your credit card yesterday, so please check your account.",
+      "options": ["has been refunded", "was refunded", "will be refunded", "refunds"],
+      "answer": 1,
+      "explain": "押金是「被退還」的，yesterday 是已經結束的過去時間，所以用 was refunded。has been refunded 是現在完成式，不和 yesterday 一起用；will be refunded 是未來；refunds 是現在式的主動，時間和意思都不對。"
+    },
+    {
+      "id": "d34-p9",
+      "stem": "For ___ by bank transfer, please include your invoice number.",
+      "options": ["pay", "payments", "paid", "payable"],
+      "answer": 1,
+      "explain": "介系詞 For 後面要接名詞，所以用 payments，意思是「用銀行轉帳的付款」。pay 是動詞「付款」，當名詞時意思是「薪水」，意思不通；paid 是動詞的過去式或過去分詞，payable 是形容詞「應付的」，這兩個字都不能直接放在 For 後面當名詞用。"
+    },
+    {
+      "id": "d34-p10",
+      "stem": "Every transaction is listed on the monthly ___ from your bank.",
+      "options": ["budget", "installment", "statement", "value"],
+      "answer": 2,
+      "explain": "銀行每個月寄來、列出每筆交易的是對帳單，所以選 statement。budget 是預算，是自己規劃要花多少錢；installment 是分期款，是一筆要付的錢，不會列出交易；value 是價值，不是文件。"
+    }
+  ]
+}

@@ -1,0 +1,756 @@
+{
+  "day": 56,
+  "title": "第六次階段測驗",
+  "goal": "檢查 Day 50～55 學過的單字、文法和題型，找出需要加強的地方。",
+  "listening": [
+    {
+      "id": "t56-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Where should I send this claim form?"
+        }
+      ],
+      "scriptZh": "這份理賠申請表我應該寄到哪裡？（A）六月底以前。（B）寄給保險公司。（C）那場表演很精彩。",
+      "questions": [
+        {
+          "id": "t56-l1-q1",
+          "options": [
+            "Before the end of June.",
+            "To the insurance company.",
+            "It was a great performance."
+          ],
+          "answer": 1,
+          "explain": "Where 問要寄到哪裡，claim form 是理賠申請表，所以回答寄給保險公司。A 回答的是期限，不是地點；C 用 performance（表演）混淆 form（表格），和寄送地點無關。"
+        }
+      ]
+    },
+    {
+      "id": "t56-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "When did you last have your eyes checked?"
+        }
+      ],
+      "scriptZh": "你上一次檢查眼睛是什麼時候？（A）大約兩年前。（B）我的眼鏡在桌上。（C）廚房裡還有冰塊。",
+      "questions": [
+        {
+          "id": "t56-l2-q1",
+          "options": [
+            "About two years ago.",
+            "My glasses are on the desk.",
+            "There's more ice in the kitchen."
+          ],
+          "answer": 0,
+          "explain": "When did you last 問上一次是什麼時候，所以回答大約兩年前。B 讓人從 eyes（眼睛）聯想到 glasses（眼鏡），但說的是眼鏡放在哪裡；C 用發音相近的 ice（冰塊）混淆 eyes。"
+        }
+      ]
+    },
+    {
+      "id": "t56-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Who's going to show our overseas clients around the city?"
+        }
+      ],
+      "scriptZh": "誰要帶我們的海外客戶參觀這座城市？（A）為期三小時的觀光行程。（B）他們來自德國和法國。（C）我已經請了一位導遊。",
+      "questions": [
+        {
+          "id": "t56-l3-q1",
+          "options": [
+            "A three-hour sightseeing tour.",
+            "They're from Germany and France.",
+            "I've already hired a tour guide."
+          ],
+          "answer": 2,
+          "explain": "Who 問由誰帶客戶參觀，C 說已經請了導遊，意思就是由導遊帶。A 說的是行程的長度，沒有說是誰；B 說的是客戶來自哪裡，不是誰要帶他們。"
+        }
+      ]
+    },
+    {
+      "id": "t56-l4",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Would you rather take the morning flight or the evening one?"
+        }
+      ],
+      "scriptZh": "你比較想搭早上的班機還是晚上的班機？（A）比較早的那班，麻煩了。（B）我早餐吃得很少。（C）對，班機很準時。",
+      "questions": [
+        {
+          "id": "t56-l4-q1",
+          "options": [
+            "The earlier one, please.",
+            "I had a very light breakfast.",
+            "Yes, the flight was on time."
+          ],
+          "answer": 0,
+          "explain": "對方請你在早上和晚上的班機中選一班，A 的 the earlier one 就是早上那班。B 用 light（少量的）混淆 flight（班機），並讓人從 morning 聯想到早餐；C 說的是班機準不準時，而且二選一的問句通常不用 Yes 回答。"
+        }
+      ]
+    },
+    {
+      "id": "t56-l5",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "The air conditioner in the lobby uses too much electricity."
+        }
+      ],
+      "scriptZh": "大廳的冷氣太耗電了。（A）那輛二手車狀況很好。（B）大廳在一樓。（C）我們換一台比較節能的吧。",
+      "questions": [
+        {
+          "id": "t56-l5-q1",
+          "options": [
+            "The used car is in good condition.",
+            "The lobby is on the first floor.",
+            "Let's get a more energy-efficient one."
+          ],
+          "answer": 2,
+          "explain": "對方說冷氣太耗電，C 提出解決辦法，one 就是指 air conditioner。A 用 condition（狀況）混淆 conditioner，used 在這裡也是「二手的」，說的是車子；B 重複 lobby，但說的是大廳的位置，沒有回應耗電的問題。"
+        }
+      ]
+    },
+    {
+      "id": "t56-l6",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Haven't the new safety gloves arrived yet?"
+        }
+      ],
+      "scriptZh": "新的安全手套還沒送到嗎？（A）這一帶非常安全。（B）貨車塞在車陣中。（C）我們很早就到機場了。",
+      "questions": [
+        {
+          "id": "t56-l6-q1",
+          "options": [
+            "It's a very safe neighborhood.",
+            "The truck is stuck in traffic.",
+            "We arrived at the airport early."
+          ],
+          "answer": 1,
+          "explain": "對方問手套是不是還沒到，B 說貨車塞在路上，意思就是還沒送到，並說明了原因，這是間接回答。A 用 safe 混淆 safety，說的是某個地區；C 重複 arrived，但說的是自己到機場的時間。"
+        }
+      ]
+    },
+    {
+      "id": "t56-l7",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Samuel, have you signed up for the company health checkup yet? The nurses will be here all next week."
+        },
+        {
+          "speaker": "M2",
+          "text": "Not yet. I'm meeting a client on Tuesday, but I'm free on Wednesday. How long does it take?"
+        },
+        {
+          "speaker": "W1",
+          "text": "About forty minutes. It's in the training room, where we had our vaccinations last year. But you should choose a time soon because there aren't many left."
+        },
+        {
+          "speaker": "M2",
+          "text": "What time did you choose?"
+        },
+        {
+          "speaker": "W1",
+          "text": "Eight o'clock, the earliest one. We can't eat anything before the checkup, and I don't want to be hungry all morning."
+        },
+        {
+          "speaker": "M2",
+          "text": "Good idea. I'll do the same. I can't find the link to sign up, though. I think I deleted the email by mistake."
+        },
+        {
+          "speaker": "W1",
+          "text": "No problem. I'll forward it to you right now."
+        },
+        {
+          "speaker": "M2",
+          "text": "Thanks, Priya."
+        }
+      ],
+      "scriptZh": "女：Samuel，你報名公司的健康檢查了嗎？護理師下星期整個星期都會在這裡。男：還沒。我星期二要和客戶見面，不過星期三有空。檢查要多久？女：大約四十分鐘。地點在訓練室，就是我們去年打疫苗的地方。不過你應該快點選時間，因為剩下的不多了。男：你選了幾點？女：八點，最早的那個時段。檢查前不能吃任何東西，我不想整個早上都餓肚子。男：好主意，我也要這樣做。不過我找不到報名的連結，我想我不小心把那封郵件刪掉了。女：沒問題，我現在就轉寄給你。男：謝謝你，Priya。",
+      "questions": [
+        {
+          "id": "t56-l7-q1",
+          "stem": "What are the speakers mainly discussing?",
+          "options": [
+            "A meeting with a client",
+            "A training course for nurses",
+            "A medical checkup for employees",
+            "A change in office hours"
+          ],
+          "answer": 2,
+          "explain": "女子一開始就問 have you signed up for the company health checkup yet，後面也都在談檢查的時間和報名方式，所以選 C。A，男子只是提到星期二要見客戶，不是主要話題；B，對話中有 training room 和 nurses，但沒有護理師的訓練課程；D，沒有提到上班時間要改變。"
+        },
+        {
+          "id": "t56-l7-q2",
+          "stem": "Why did the woman choose the earliest time?",
+          "options": [
+            "She has to meet someone later that day.",
+            "She cannot eat before the checkup.",
+            "All of the other times were taken.",
+            "She leaves work early on Wednesdays."
+          ],
+          "answer": 1,
+          "explain": "女子說 We can't eat anything before the checkup，她不想整個早上都餓肚子，所以選最早的時段，答案是 B。A，要和客戶見面的是男子，不是女子；C，她說剩下的時段不多，表示還有其他時段；D，星期三是男子有空的日子，她沒有說自己會提早下班。"
+        },
+        {
+          "id": "t56-l7-q3",
+          "stem": "What will the woman most likely do next?",
+          "options": [
+            "Call a nurse",
+            "Clean the training room",
+            "Cancel her appointment",
+            "Forward an email"
+          ],
+          "answer": 3,
+          "explain": "男子說不小心把郵件刪掉了，女子回答 I'll forward it to you right now，it 就是指那封郵件，所以選 D。A，護理師下星期才會來，她沒有說要打電話；B，訓練室是檢查的地點，沒有說要打掃；C，她已經選好八點，沒有要取消。"
+        }
+      ]
+    },
+    {
+      "id": "t56-l8",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Mei-Ling, I'm planning our trip to Boston on Monday. Which flight do you think we should take?"
+        },
+        {
+          "speaker": "W2",
+          "text": "Well, our meeting at Summit Electronics starts at two, so the afternoon flights won't work."
+        },
+        {
+          "speaker": "M1",
+          "text": "Right. There are two in the morning. The first one leaves at six thirty, but I live more than an hour from the airport. I'd have to get up at four!"
+        },
+        {
+          "speaker": "W2",
+          "text": "Then let's take the second one. It arrives just before noon, so we'll even have time for lunch."
+        },
+        {
+          "speaker": "M1",
+          "text": "Great. We're also free on Tuesday morning. Would you like to do some sightseeing?"
+        },
+        {
+          "speaker": "W2",
+          "text": "Actually, I'd rather visit our branch office there. I've never met the design team in person."
+        },
+        {
+          "speaker": "M1",
+          "text": "Good idea. I'll call them after lunch today and ask if they have time."
+        },
+        {
+          "speaker": "W2",
+          "text": "Thanks, Daniel. And I'll book the flights this afternoon."
+        }
+      ],
+      "scriptZh": "男：Mei-Ling，我正在規劃我們星期一去波士頓的行程。你覺得我們應該搭哪一班飛機？女：嗯，我們在 Summit Electronics 的會議兩點開始，所以下午的班機都不行。男：對。早上有兩班。第一班六點半起飛，可是我住的地方離機場超過一個小時，那樣我四點就得起床！女：那我們搭第二班吧。它快中午的時候抵達，我們甚至還有時間吃午餐。男：太好了。我們星期二早上也有空，你想去觀光一下嗎？女：其實我比較想去拜訪我們在那裡的分公司。我從來沒有當面見過設計團隊。男：好主意。我今天午餐後會打電話給他們，問問他們有沒有時間。女：謝謝你，Daniel。那我今天下午來訂機票。",
+      "questions": [
+        {
+          "id": "t56-l8-q1",
+          "stem": "Why are the speakers going to Boston?",
+          "options": [
+            "To attend a meeting",
+            "To open a new branch office",
+            "To take a vacation",
+            "To interview some designers"
+          ],
+          "answer": 0,
+          "explain": "女子說 our meeting at Summit Electronics starts at two，他們是去開會，所以選 A。B，波士頓已經有分公司，他們只是想順便去拜訪，不是去開設新的；C，男子提過觀光，但這是出差，女子也沒有選擇觀光；D，女子想見設計團隊，但他們已經是同事，不是要面試。"
+        },
+        {
+          "id": "t56-l8-q2",
+          "stem": "What does the man say about the first flight?",
+          "options": [
+            "It is sold out.",
+            "It leaves too early for him.",
+            "It costs more than the others.",
+            "It arrives after the meeting starts."
+          ],
+          "answer": 1,
+          "explain": "男子說第一班六點半起飛，他住得離機場很遠，四點就得起床，意思是對他來說太早了，所以選 B。A，沒有說機票賣完了；C，對話中沒有提到票價；D，會趕不上會議的是下午的班機，不是第一班。"
+        },
+        {
+          "id": "t56-l8-q3",
+          "stem": "What does the man say he will do after lunch?",
+          "options": [
+            "Book two plane tickets",
+            "Go sightseeing in the city",
+            "Pick up a client at the airport",
+            "Contact the team at a branch office"
+          ],
+          "answer": 3,
+          "explain": "男子說 I'll call them after lunch today，them 是指波士頓分公司的設計團隊，所以選 D。A，要訂機票的是女子；B，觀光是他提過的星期二活動，後來改成拜訪分公司；C，對話中沒有提到要去機場接客戶。"
+        }
+      ]
+    },
+    {
+      "id": "t56-l9",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Good morning, everyone. Before we open, I'd like to talk about Lakeside Café's new environmental goals."
+        },
+        {
+          "speaker": "M2",
+          "text": "Right now, we use thousands of plastic cups every month, and most of them are thrown away after ten minutes."
+        },
+        {
+          "speaker": "M2",
+          "text": "So, starting next Monday, we'll use glass cups for customers who have their drinks here."
+        },
+        {
+          "speaker": "M2",
+          "text": "Customers who take their drinks to go will get fifty cents off if they bring a reusable cup."
+        },
+        {
+          "speaker": "M2",
+          "text": "We also want to cut down on food waste, so every evening, volunteers from a local charity will pick up the sandwiches we haven't sold."
+        },
+        {
+          "speaker": "M2",
+          "text": "Finally, we need a creative sign for the front counter to tell people about these changes."
+        },
+        {
+          "speaker": "M2",
+          "text": "If you're good at drawing and would like to make it, please talk to me after this meeting."
+        }
+      ],
+      "scriptZh": "大家早安。在開始營業之前，我想談談 Lakeside Café 新的環保目標。我們現在每個月要用掉好幾千個塑膠杯，其中大部分用了十分鐘就被丟掉。所以從下星期一開始，我們會用玻璃杯招待在店內喝飲料的顧客。外帶飲料的顧客如果自備可重複使用的杯子，可以折五十美分。我們也想減少食物浪費，所以每天晚上會有當地慈善機構的志工來拿我們沒賣完的三明治。最後，我們需要一個有創意的告示牌放在前面的櫃檯，讓大家知道這些改變。如果你擅長畫畫，而且願意製作這個告示牌，請在會議結束後來找我。",
+      "questions": [
+        {
+          "id": "t56-l9-q1",
+          "stem": "Who most likely are the listeners?",
+          "options": [
+            "Charity volunteers",
+            "Café employees",
+            "Regular customers",
+            "Glass factory workers"
+          ],
+          "answer": 1,
+          "explain": "說話者說 Before we open，又用 we 說明店裡要怎麼改變，並請聽眾幫忙做告示牌，所以聽眾是咖啡店的員工，選 B。A，志工是晚上來拿三明治的人，說話者用第三人稱提到他們；C，顧客也是被提到的對象，不會在開店前開會；D，glass 只是指玻璃杯，和玻璃工廠無關。"
+        },
+        {
+          "id": "t56-l9-q2",
+          "stem": "How can customers get a discount?",
+          "options": [
+            "By coming in the evening",
+            "By making a small donation",
+            "By bringing their own cup",
+            "By staying to eat in the café"
+          ],
+          "answer": 2,
+          "explain": "說話者說外帶的顧客 will get fifty cents off if they bring a reusable cup，也就是自備杯子可以折五十美分，所以選 C。A，晚上來的是拿三明治的志工；B，有提到慈善機構，但沒有請顧客捐款；D，在店內喝飲料的顧客會拿到玻璃杯，沒有說有折扣。"
+        },
+        {
+          "id": "t56-l9-q3",
+          "stem": "Why should some listeners talk to the speaker after the meeting?",
+          "options": [
+            "To offer to make a sign",
+            "To order some new glass cups",
+            "To sign up to work for a charity",
+            "To report a problem at the counter"
+          ],
+          "answer": 0,
+          "explain": "說話者說擅長畫畫又願意製作告示牌的人，please talk to me after this meeting，所以選 A。B，換成玻璃杯已經決定了，沒有請聽眾訂購；C，慈善機構已經有志工，沒有要員工報名；D，counter 是告示牌要放的地方，沒有說櫃檯有問題。"
+        }
+      ]
+    },
+    {
+      "id": "t56-l10",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Good evening. I'm Hannah Kim with tonight's business report."
+        },
+        {
+          "speaker": "W1",
+          "text": "Crestview Books announced this morning that its profits grew by twelve percent last year, although sales in its stores went down slightly."
+        },
+        {
+          "speaker": "W1",
+          "text": "The company says the growth came from its website, where the number of orders was twice as high as the year before."
+        },
+        {
+          "speaker": "W1",
+          "text": "To handle these orders, Crestview plans to build a second warehouse in Milton."
+        },
+        {
+          "speaker": "W1",
+          "text": "The building should be completed by November, and about one hundred fifty people will be hired to work there."
+        },
+        {
+          "speaker": "W1",
+          "text": "The company's founder, Lucas Silva, also said that none of its thirty stores will be closed."
+        },
+        {
+          "speaker": "W1",
+          "text": "After a short break, we'll explain a new tax law and what it means for small businesses."
+        }
+      ],
+      "scriptZh": "晚安，我是 Hannah Kim，為您帶來今晚的商業報導。Crestview Books 今天早上宣布，雖然實體店面的銷售額略微下滑，公司去年的利潤仍成長了百分之十二。公司表示，成長來自公司的網站，網站上的訂單數量是前一年的兩倍。為了處理這些訂單，Crestview 計畫在 Milton 興建第二座倉庫。建築預計在十一月以前完工，並會僱用大約一百五十人在那裡工作。公司創辦人 Lucas Silva 也表示，旗下三十家門市都不會關閉。短暫休息之後，我們會說明一項新的稅法，以及它對小型企業的影響。",
+      "questions": [
+        {
+          "id": "t56-l10-q1",
+          "stem": "What is the report mainly about?",
+          "options": [
+            "The closing of several bookstores",
+            "The sale of an old warehouse",
+            "A new book by a local author",
+            "A company's growth"
+          ],
+          "answer": 3,
+          "explain": "報導說 Crestview Books 的利潤成長，還要蓋新倉庫、僱用新員工，所以主要在談一家公司的成長，選 D。A，創辦人說門市都不會關閉；B，倉庫是要新建的，不是要賣掉；C，Crestview Books 是賣書的公司，報導沒有介紹哪一本新書。"
+        },
+        {
+          "id": "t56-l10-q2",
+          "stem": "According to the report, what happened last year?",
+          "options": [
+            "Online orders doubled.",
+            "Store sales grew quickly.",
+            "The company got a new owner.",
+            "A second warehouse was completed."
+          ],
+          "answer": 0,
+          "explain": "報導說網站的訂單數量 was twice as high as the year before，也就是變成兩倍，doubled 就是「加倍」，所以選 A。B，門市的銷售額其實略微下滑；C，只提到創辦人說的話，沒有說公司換了老闆；D，第二座倉庫還在計畫中，預計十一月以前完工，不是去年就蓋好。"
+        },
+        {
+          "id": "t56-l10-q3",
+          "stem": "What will listeners hear about after the break?",
+          "options": [
+            "A traffic problem",
+            "The weather in Milton",
+            "A new law",
+            "Some job openings"
+          ],
+          "answer": 2,
+          "explain": "說話者最後說 After a short break, we'll explain a new tax law，所以選 C。A，報導沒有提到交通；B，Milton 是新倉庫的地點，沒有說要報天氣；D，新倉庫會僱用大約一百五十人，但那是剛才報導的內容，不是休息後的主題。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "t56-p1",
+      "stem": "The park ___ the charity walk is held every year will be repaired in May.",
+      "options": [
+        "when",
+        "which",
+        "who",
+        "where"
+      ],
+      "answer": 3,
+      "explain": "前面的 The park 是地點，空格後面的 the charity walk is held every year 又是完整的句子，所以用 where；整句的動詞是後面的 will be repaired。when 要接在時間名詞後面；which 後面的句子要缺主詞或受詞，這裡沒有缺；who 用來說明人，不能說明公園。"
+    },
+    {
+      "id": "t56-p2",
+      "stem": "The dental clinic ___ Mr. Mori recommended does not open on Mondays.",
+      "options": [
+        "when",
+        "that",
+        "where",
+        "who"
+      ],
+      "answer": 1,
+      "explain": "recommended（推薦）後面沒有受詞，他推薦的就是這家診所，所以用 that 代替 the dental clinic。where 看起來配地點，但後面的句子要完整，這裡缺受詞，所以不能用；when 要接在時間名詞後面；who 用來說明人，不能說明診所。"
+    },
+    {
+      "id": "t56-p3",
+      "stem": "The company hopes to find a more ___ source of energy for its factories.",
+      "options": [
+        "sustainable",
+        "sustainably",
+        "sustainability",
+        "sustains"
+      ],
+      "answer": 0,
+      "explain": "空格前面有 a more，後面有名詞 source，中間要用形容詞 sustainable 來說明這種能源來源是永續的。sustainably 是副詞，不能修飾名詞 source；sustainability 是名詞，不能放在 more 後面表示「更永續的」；sustains 是動詞，不能放在 a more 和名詞中間。"
+    },
+    {
+      "id": "t56-p4",
+      "stem": "The water in the lake is tested ___ to make sure that it is clean.",
+      "options": [
+        "regular",
+        "regularity",
+        "regularly",
+        "more regular"
+      ],
+      "answer": 2,
+      "explain": "The water in the lake is tested 已經是完整的句子，空格要用副詞 regularly 說明「定期」檢測。regular 是形容詞，不能修飾動詞 is tested；regularity 是名詞，放在這裡沒有作用；more regular 是形容詞的比較級，同樣不能修飾動詞。"
+    },
+    {
+      "id": "t56-p5",
+      "stem": "By the time Ms. Rossi bought the hotel, its swimming pool ___.",
+      "options": [
+        "removes",
+        "has removed",
+        "will be removed",
+        "had been removed"
+      ],
+      "answer": 3,
+      "explain": "By the time 後面用過去式 bought，表示游泳池在她買下飯店以前就拆掉了，要用過去完成式；游泳池是「被拆掉」，所以用被動的 had been removed。removes 是現在式，has removed 是現在完成式，兩者也都是主動，意思會變成游泳池自己去拆東西；will be removed 雖然是被動，但說的是未來，和 bought 的時間不合。"
+    },
+    {
+      "id": "t56-p6",
+      "stem": "The company's profits ___ steadily over the past three years.",
+      "options": [
+        "have grown",
+        "grow",
+        "will grow",
+        "have been grown"
+      ],
+      "answer": 0,
+      "explain": "over the past three years 表示從三年前到現在，所以用現在完成式 have grown。grow 是現在式，will grow 是未來式，都不能搭配這個時間；grow 表示「成長」時不接受詞，沒有被動式，所以不能用 have been grown。"
+    },
+    {
+      "id": "t56-p7",
+      "stem": "___ her flight was delayed, Ms. Patel arrived in time for the conference.",
+      "options": [
+        "Despite",
+        "Although",
+        "Because",
+        "Unless"
+      ],
+      "answer": 1,
+      "explain": "班機延誤卻還是趕上會議，前後意思相反，空格後面又有主詞 her flight 和動詞 was delayed，所以用連接詞 Although。Despite 的意思也是「儘管」，但它是介系詞，後面只能接名詞或 V-ing；Because 表示原因，但班機延誤不會是趕上會議的原因；Unless 是「除非」，意思不通。"
+    },
+    {
+      "id": "t56-p8",
+      "stem": "The art museum will stay closed ___ the end of June because of repairs.",
+      "options": [
+        "by",
+        "while",
+        "until",
+        "within"
+      ],
+      "answer": 2,
+      "explain": "stay closed 表示一直關閉，這個狀態會持續到六月底，所以用 until。by 表示最晚在某個時間以前完成，不能表示持續；while 是連接詞，後面要接主詞和動詞，不能只接 the end of June；within 後面要接一段時間，例如 within two weeks，不接某個時間點。"
+    },
+    {
+      "id": "t56-p9",
+      "stem": "The new assembly line produces twice as ___ parts as the old one.",
+      "options": [
+        "many",
+        "more",
+        "much",
+        "most"
+      ],
+      "answer": 0,
+      "explain": "twice as…as 表示「是…的兩倍」，兩個 as 中間用原級；parts 是複數名詞，所以用 many。more 是比較級，要和 than 一起用；much 是原級，但後面要接不可數名詞；most 是最高級，也不能放在 as…as 中間。"
+    },
+    {
+      "id": "t56-p10",
+      "stem": "A number of customers ___ about the defective batteries since Monday.",
+      "options": [
+        "has complained",
+        "have complained",
+        "complains",
+        "is complaining"
+      ],
+      "answer": 1,
+      "explain": "A number of 表示「許多」，後面的 customers 是複數，動詞也用複數；since Monday 表示從星期一到現在，用現在完成式，所以選 have complained。has complained 的時態對，但 has 要配單數主詞；complains 和 is complaining 也都配單數主詞，而且不能搭配 since Monday。"
+    }
+  ],
+  "reading": [
+    {
+      "id": "t56-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "email",
+          "text": "To: Emma Clark\nFrom: Henrik Larsen, Oakridge Furniture\nSubject: Thank you for your feedback\n\nDear Ms. Clark,\n\nThank you for completing our product quality survey last month. We received more than 800 [1], and we have read every one of them carefully.\n\nOverall, the results exceeded our expectations. Nine out of ten customers said that our tables and chairs are more durable than similar products from other stores. [2] Many of you told us that your orders arrived several days late.\n\nWe have already started working on this problem. A second delivery company [3] last week, so future orders should reach our customers much faster.\n\nTo show our thanks, we would like to offer you 20 percent off your next purchase. Please note that this discount is only available online. You will need to use our website [4] calling our store. Just enter the code THANKS20 when you check out.\n\nWe hope to serve you again soon.\n\nSincerely,\n\nHenrik Larsen\nQuality Control Manager"
+        }
+      ],
+      "documentZh": "收件人：Emma Clark。寄件人：Oakridge Furniture 的 Henrik Larsen。主旨：感謝您的意見。親愛的 Clark 女士：感謝您上個月完成我們的產品品質調查。我們收到了 800 多份回覆，每一份都仔細讀過了。整體來說，調查結果超出我們的預期。十位顧客中有九位表示，我們的桌椅比其他商店的類似產品更耐用。不過，有一項關於我們服務的抱怨很常見。許多顧客告訴我們，訂購的商品晚了好幾天才送到。我們已經開始處理這個問題。上星期已經聘請了第二家貨運公司，所以以後的訂單應該會更快送到顧客手中。為了表達謝意，我們想提供您下次購物八折的優惠。請注意，這項優惠只限線上使用。您需要使用我們的網站，而不是打電話到店裡。結帳時輸入優惠碼 THANKS20 就可以了。希望很快能再次為您服務。品質控管經理 Henrik Larsen 敬上。",
+      "questions": [
+        {
+          "id": "t56-r1-q1",
+          "stem": "[1]",
+          "options": [
+            "respond",
+            "responsive",
+            "responses",
+            "responding"
+          ],
+          "answer": 2,
+          "explain": "空格前面有數量 800，又是 received（收到）的受詞，所以要用複數名詞 responses（回覆）。respond 是動詞，不能接在數量後面當受詞；responsive 是形容詞，後面少了名詞；responding 是 V-ing，不能用 800 來計算數量。"
+        },
+        {
+          "id": "t56-r1-q2",
+          "stem": "[2]",
+          "options": [
+            "However, there was one common complaint about our service.",
+            "Our furniture is made by hand in a small factory near the lake.",
+            "Unfortunately, the chairs you ordered are no longer available.",
+            "The survey has ten questions and takes about five minutes."
+          ],
+          "answer": 0,
+          "explain": "前一句說產品受到好評，後一句說許多訂單晚送到，所以中間要轉折，帶出顧客抱怨的服務問題，用 However 開頭的句子最通順。Our furniture is made by hand 談製作方式，和晚送到無關；Unfortunately, the chairs you ordered 說某張椅子沒貨，但這封信沒有談到她訂的椅子，後一句說的也是晚送到，不是缺貨；The survey has ten questions 是邀請別人填調查時才會說的，她上個月已經填完了。"
+        },
+        {
+          "id": "t56-r1-q3",
+          "stem": "[3]",
+          "options": [
+            "hires",
+            "was hired",
+            "has hired",
+            "will be hired"
+          ],
+          "answer": 1,
+          "explain": "last week 表示過去，貨運公司是「被聘請」的，空格後面也沒有受詞，所以用過去式的被動 was hired。hires 是現在式的主動，has hired 是現在完成式的主動，都不能搭配 last week，後面也缺少受詞；will be hired 雖然是被動，但說的是未來。"
+        },
+        {
+          "id": "t56-r1-q4",
+          "stem": "[4]",
+          "options": [
+            "because",
+            "so that",
+            "unless",
+            "instead of"
+          ],
+          "answer": 3,
+          "explain": "前一句說優惠只限線上使用，所以要用網站，「而不是」打電話到店裡；空格後面是 V-ing 的 calling，所以用介系詞 instead of。because、so that 和 unless 都是連接詞，後面要接主詞和動詞，不能直接接 calling our store；它們的意思「因為」、「以便」和「除非」也和前一句接不起來。"
+        }
+      ]
+    },
+    {
+      "id": "t56-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "article",
+          "text": "New Life for Old Shoe Factory\n\nASHTON, October 4 - For more than sixty years, the brick building on River Street was the place where many Ashton residents worked. The shoe factory closed in 2009, and the building has been empty since then. Next April, however, it will open again, but not as a factory.\n\nThe city bought the property two years ago and asked architect Grace Adeyemi to turn it into a community center. The first floor will have a medical clinic and a small theater. On the second floor, residents can take exercise and computer classes.\n\nMs. Adeyemi wanted to keep as much of the old building as possible, so the brick walls and the tall windows will not be changed. However, the roof was leaking in several places. It has already been replaced with a new one that is covered with solar panels. They will provide about half of the center's electricity.\n\nOne of the factory's old machines will be displayed near the entrance. It was donated by Omar Farouk, who made shoes there for thirty years. \"I never expected to come back here to exercise,\" he said with a smile.\n\nThe city is still looking for volunteers to teach classes."
+        }
+      ],
+      "documentZh": "老鞋廠的新生命。ASHTON，10 月 4 日：六十多年來，River Street 上的磚造建築一直是許多 Ashton 居民工作的地方。這家鞋廠在 2009 年關閉，從那時起，建築就一直空著。不過到了明年四月，它會再次開放，但不再是工廠。市政府在兩年前買下這處房地產，並請建築師 Grace Adeyemi 把它改建成社區中心。一樓會有一間醫療診所和一座小劇院。在二樓，居民可以上運動課和電腦課。Adeyemi 女士希望盡可能保留老建築，所以磚牆和高大的窗戶都不會改變。不過，屋頂有好幾個地方漏水，已經換成鋪有太陽能板的新屋頂。這些太陽能板會供應中心所需的大約一半電力。工廠的一台舊機器會展示在入口附近。它是由 Omar Farouk 捐贈的，他在那裡做了三十年的鞋子。他笑著說：「我從沒想過會回到這裡運動。」市政府還在尋找教課的志工。",
+      "questions": [
+        {
+          "id": "t56-r2-q1",
+          "stem": "What is the article mainly about?",
+          "options": [
+            "The history of a famous theater",
+            "A new use for an old building",
+            "The closing of a shoe factory",
+            "A plan to build new apartments"
+          ],
+          "answer": 1,
+          "explain": "文章說老鞋廠會改建成社區中心（turn it into a community center），也就是老建築的新用途，所以選 A new use for an old building。The history of a famous theater 不對，小劇院只是新中心的一部分；The closing of a shoe factory 不對，鞋廠 2009 年關閉只是背景，文章主要在談建築接下來怎麼使用；A plan to build new apartments 不對，文中沒有提到公寓。"
+        },
+        {
+          "id": "t56-r2-q2",
+          "stem": "What part of the building has already been replaced?",
+          "options": [
+            "The walls",
+            "The windows",
+            "The entrance",
+            "The roof"
+          ],
+          "answer": 3,
+          "explain": "文中說屋頂漏水，It has already been replaced with a new one，It 就是指 the roof，所以選 The roof。The walls 和 The windows 都不會改變（will not be changed）；The entrance 是之後要展示舊機器的地方，沒有說換過。"
+        },
+        {
+          "id": "t56-r2-q3",
+          "stem": "What is indicated about Mr. Farouk?",
+          "options": [
+            "He is a former factory worker.",
+            "He designed the community center.",
+            "He will teach an exercise class.",
+            "He sold a machine to the city."
+          ],
+          "answer": 0,
+          "explain": "文中說他 made shoes there for thirty years，而工廠已經關閉，所以他以前是工廠工人，former 是「以前的」。He designed the community center 不對，設計中心的是 Grace Adeyemi；He will teach an exercise class 不對，他是要回去運動，教課的志工市政府還在找；He sold a machine to the city 不對，機器是他捐贈的（was donated），不是賣的。"
+        }
+      ]
+    },
+    {
+      "id": "t56-r3",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "web page",
+          "text": "Green Living Exhibition\nJune 12 to 14, 10:00 A.M. to 5:00 P.M.\nRiverside Hall\n\nWould you like to save energy and cut down on waste? Come to our fifth annual exhibition, where more than 90 companies will display their newest environmental products.\n\nDaily Talks\nTime | Topic\n10:30 A.M. | Creative Ways to Use Old Plastic\n11:30 A.M. | Solar Panels for Small Businesses\n1:30 P.M. | Are Electric Cars Right for You?\n3:00 P.M. | Growing Vegetables on Your Balcony\n\nTickets (one day)\nChild under 12 | $4\nStudent | $6\nGroup of ten or more | $9 per person\nAdult | $12\n\nTickets are sold only on this website. The talks are free for all ticket holders, but there are only 40 seats for each one. If you plan to attend a talk, please reserve your seat by June 5.\n\nA free shuttle bus will run between Central Station and the hall every fifteen minutes."
+        },
+        {
+          "kind": "email",
+          "text": "To: David Cho\nFrom: Karen Olsen\nDate: June 3\nSubject: An idea for our hotel\n\nHi David,\n\nAt our last meeting, you asked us to find ways to lower the hotel's electricity costs. I think the Green Living Exhibition could help. One of the talks is about how companies like ours can produce their own electricity. Would you like to attend it with me on June 13?\n\nNine members of the housekeeping team have already told me that they want to come, too. They will not go to the talk, but they would like to look for cleaning products that come in reusable bottles.\n\nI went to the exhibition last year, and I spent almost an hour looking for a parking space. This time, I suggest that we use the shuttle bus instead.\n\nPlease let me know by tomorrow if you can join us. I would like to buy all of our tickets together.\n\nThanks,\n\nKaren Olsen\nAssistant Manager, Harborview Hotel"
+        }
+      ],
+      "documentZh": "【網頁】綠色生活展覽。6 月 12 日至 14 日，上午 10:00 至下午 5:00。Riverside Hall。您想節省能源、減少浪費嗎？歡迎參加我們的第五屆年度展覽，會場上有 90 多家公司展示最新的環保產品。每日講座。時間｜主題。上午 10:30｜利用舊塑膠的創意方法。上午 11:30｜適合小型企業的太陽能板。下午 1:30｜電動車適合您嗎？下午 3:00｜在陽台種菜。門票（一日）。12 歲以下兒童｜4 美元。學生｜6 美元。十人以上團體｜每人 9 美元。成人｜12 美元。門票只在本網站販售。所有持票者都可以免費聽講座，但每場只有 40 個座位。如果您打算參加講座，請在 6 月 5 日以前預約座位。Central Station 和會場之間有免費接駁巴士，每十五分鐘一班。\n\n【電子郵件】收件人：David Cho。寄件人：Karen Olsen。日期：6 月 3 日。主旨：一個對我們飯店有幫助的想法。嗨，David：上次開會時，你請我們想辦法降低飯店的電費。我覺得綠色生活展覽可能會有幫助。其中一場講座談的是像我們這樣的公司要怎麼自己發電。你想在 6 月 13 日和我一起去聽嗎？已經有九位房務團隊的成員告訴我，他們也想去。他們不會去聽講座，但是想找用可重複使用的瓶子包裝的清潔用品。我去年去過這個展覽，花了將近一個小時找停車位。這次我建議改搭接駁巴士。請在明天以前告訴我你能不能和我們一起去，我想把我們所有人的票一起買。謝謝。Harborview Hotel 副理 Karen Olsen。",
+      "questions": [
+        {
+          "id": "t56-r3-q1",
+          "stem": "What is indicated about the exhibition on the web page?",
+          "options": [
+            "It is free for students.",
+            "It will last for one week.",
+            "It takes place once every year.",
+            "It sells tickets at the door."
+          ],
+          "answer": 2,
+          "explain": "網頁說 our fifth annual exhibition，annual 是「一年一次的」，所以選 It takes place once every year。It is free for students 不對，學生票是 6 美元；It will last for one week 不對，展期是 6 月 12 日到 14 日，只有三天；It sells tickets at the door 不對，門票只在網站上販售。"
+        },
+        {
+          "id": "t56-r3-q2",
+          "stem": "What should people who want to hear a talk do by June 5?",
+          "options": [
+            "Reserve a seat",
+            "Pay an extra fee",
+            "Choose a shuttle bus",
+            "Call Riverside Hall"
+          ],
+          "answer": 0,
+          "explain": "網頁說 If you plan to attend a talk, please reserve your seat by June 5，所以要預約座位，選 Reserve a seat。Pay an extra fee 不對，有票的人都可以免費聽講座；Choose a shuttle bus 不對，巴士每十五分鐘一班，沒有說要先選；Call Riverside Hall 不對，那是展覽地點，沒有請大家打電話過去。"
+        },
+        {
+          "id": "t56-r3-q3",
+          "stem": "Why did Ms. Olsen write the email?",
+          "options": [
+            "To report a mistake on an electricity bill",
+            "To apologize for missing a staff meeting",
+            "To order some cleaning products",
+            "To invite Mr. Cho to an event"
+          ],
+          "answer": 3,
+          "explain": "她介紹展覽後問 Would you like to attend it with me on June 13，最後又請他回覆能不能一起去，所以目的是邀請 Cho 先生參加活動。To report a mistake on an electricity bill 不對，她談的是降低電費，沒有說帳單有錯；To apologize for missing a staff meeting 不對，她提到上次會議，但沒有缺席；To order some cleaning products 不對，是房務團隊想在展覽中找清潔用品，這封信不是訂單。"
+        },
+        {
+          "id": "t56-r3-q4",
+          "stem": "When does the talk that Ms. Olsen wants to attend begin?",
+          "options": [
+            "At 10:30 A.M.",
+            "At 11:30 A.M.",
+            "At 1:30 P.M.",
+            "At 3:00 P.M."
+          ],
+          "answer": 1,
+          "explain": "要對照兩篇文章。電子郵件說她想聽的講座談公司怎麼自己發電（produce their own electricity），對照網頁就是 Solar Panels for Small Businesses，時間是 11:30 A.M.。10:30 A.M. 談的是怎麼利用舊塑膠；1:30 P.M. 談的是電動車，電動車是用電，不是發電；3:00 P.M. 談的是在陽台種菜。"
+        },
+        {
+          "id": "t56-r3-q5",
+          "stem": "How much will Ms. Olsen's group most likely pay for each ticket?",
+          "options": [
+            "$4",
+            "$6",
+            "$9",
+            "$12"
+          ],
+          "answer": 2,
+          "explain": "要對照兩篇文章。電子郵件說有九位房務人員要去，加上 Olsen 女士至少有十個人，而且她想一起買票；網頁說十人以上的團體每人 $9。$4 是 12 歲以下兒童的票價；$6 是學生票價，但他們是飯店員工；$12 是成人單獨買票的價格，他們人數夠多，可以買團體票。"
+        }
+      ]
+    }
+  ]
+}

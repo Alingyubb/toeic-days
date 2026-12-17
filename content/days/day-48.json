@@ -1,0 +1,1025 @@
+{
+  "day": 48,
+  "title": "資訊科技",
+  "goal": "能用過去進行式和過去完成式說明事情發生的先後，並看懂系統維護公告、聽懂登入問題的對話。",
+  "words": [
+    {
+      "id": "w-database-n",
+      "word": "database",
+      "pos": "n.",
+      "ipa": "/ˈdeɪtəbeɪs/",
+      "zh": "資料庫",
+      "example": {
+        "en": "All customer records are kept in our database.",
+        "zh": "所有顧客紀錄都存放在我們的資料庫裡。"
+      },
+      "collocations": [
+        { "en": "customer database", "zh": "顧客資料庫" },
+        { "en": "update the database", "zh": "更新資料庫" }
+      ],
+      "usage": "客服查詢顧客資料、資訊部門的系統公告",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-server-n",
+      "word": "server",
+      "pos": "n.",
+      "ipa": "/ˈsɝːvɚ/",
+      "zh": "伺服器；服務生",
+      "example": {
+        "en": "Nobody could open the files because the server was down.",
+        "zh": "因為伺服器停擺，沒有人能打開檔案。"
+      },
+      "collocations": [
+        { "en": "ask the server", "zh": "詢問服務生" },
+        { "en": "email server", "zh": "電子郵件伺服器" },
+        { "en": "server room", "zh": "伺服器機房" }
+      ],
+      "usage": "系統維護公告中指伺服器，餐廳對話中指服務生",
+      "note": "看情境判斷意思：談電腦時是伺服器，在餐廳時是服務生。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-network-n",
+      "word": "network",
+      "pos": "n.",
+      "ipa": "/ˈnetwɝːk/",
+      "zh": "網路",
+      "example": {
+        "en": "This computer is not connected to the office network.",
+        "zh": "這台電腦沒有連上辦公室的網路。"
+      },
+      "collocations": [
+        { "en": "wireless network", "zh": "無線網路" },
+        { "en": "network problem", "zh": "網路問題" }
+      ],
+      "usage": "向資訊部門回報無法連線的問題",
+      "note": "network 是把電腦連在一起的網路，也可以指人脈；上網用的網際網路是 the Internet。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-program-n",
+      "word": "program",
+      "pos": "n.",
+      "ipa": "/ˈproʊɡræm/",
+      "zh": "程式；計畫",
+      "example": {
+        "en": "With this program, you can draw pictures on your computer.",
+        "zh": "有了這個程式，你可以在電腦上畫圖。"
+      },
+      "collocations": [
+        { "en": "computer program", "zh": "電腦程式" },
+        { "en": "install a program", "zh": "安裝程式" },
+        { "en": "training program", "zh": "訓練計畫" }
+      ],
+      "usage": "安裝軟體的說明，或介紹員工訓練計畫",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-processor-n",
+      "word": "processor",
+      "pos": "n.",
+      "ipa": "/ˈprɑːsesɚ/",
+      "zh": "處理器",
+      "example": {
+        "en": "The laptop is slow because its processor is old.",
+        "zh": "這台筆電很慢，因為它的處理器很舊了。"
+      },
+      "collocations": [
+        { "en": "a fast processor", "zh": "速度快的處理器" },
+        { "en": "computer processor", "zh": "電腦處理器" }
+      ],
+      "usage": "筆電廣告、產品規格表",
+      "category": "shopping",
+      "difficulty": 4
+    },
+    {
+      "id": "w-app-n",
+      "word": "app",
+      "pos": "n.",
+      "ipa": "/æp/",
+      "zh": "應用程式",
+      "example": {
+        "en": "I use an app on my phone to pay for parking.",
+        "zh": "我用手機上的應用程式付停車費。"
+      },
+      "collocations": [
+        { "en": "banking app", "zh": "銀行應用程式" },
+        { "en": "open the app", "zh": "打開應用程式" }
+      ],
+      "usage": "廣告或公告中介紹用手機訂購、預約的服務",
+      "note": "app 是 application 的簡寫，要當成一個字唸，不是三個字母分開唸。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-username-n",
+      "word": "username",
+      "pos": "n.",
+      "ipa": "/ˈjuːzɚneɪm/",
+      "zh": "使用者名稱",
+      "example": {
+        "en": "Your username is the first part of your email address.",
+        "zh": "你的使用者名稱就是電子郵件地址的前半部分。"
+      },
+      "collocations": [
+        { "en": "enter your username", "zh": "輸入使用者名稱" },
+        { "en": "username and password", "zh": "使用者名稱和密碼" }
+      ],
+      "usage": "新員工報到通知、網站註冊說明",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-password-reset-n",
+      "word": "password reset",
+      "pos": "n.",
+      "ipa": "/ˈpæswɝːd ˌriːset/",
+      "zh": "密碼重設",
+      "example": {
+        "en": "He couldn't get into his account, so he requested a password reset.",
+        "zh": "他進不去自己的帳戶，所以要求重設密碼。"
+      },
+      "collocations": [
+        { "en": "request a password reset", "zh": "申請重設密碼" },
+        { "en": "a password reset link", "zh": "密碼重設連結" }
+      ],
+      "usage": "打電話給資訊部門解決登入問題",
+      "note": "這裡的 reset 是名詞，重音在前；當動詞時重音在後，例如 reset your password。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-authorization-n",
+      "word": "authorization",
+      "pos": "n.",
+      "ipa": "/ˌɔːθərəˈzeɪʃn/",
+      "zh": "授權、許可",
+      "example": {
+        "en": "Only staff with authorization may enter the server room.",
+        "zh": "只有獲得授權的員工才可以進入伺服器機房。"
+      },
+      "collocations": [
+        { "en": "written authorization", "zh": "書面授權" },
+        { "en": "without authorization", "zh": "未經授權" }
+      ],
+      "usage": "安全規定、費用核准的相關說明",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-backup-n",
+      "word": "backup",
+      "pos": "n.",
+      "ipa": "/ˈbækʌp/",
+      "zh": "備份",
+      "example": {
+        "en": "Keep a backup of your photos in case your phone breaks.",
+        "zh": "留一份照片的備份，以防手機壞掉。"
+      },
+      "collocations": [
+        { "en": "make a backup", "zh": "製作備份" },
+        { "en": "backup file", "zh": "備份檔案" }
+      ],
+      "usage": "系統更新前，提醒員工先保存檔案",
+      "note": "名詞連寫成 backup；動詞要分開寫成 back up，例如 back up your files。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-recovery-n",
+      "word": "recovery",
+      "pos": "n.",
+      "ipa": "/rɪˈkʌvəri/",
+      "zh": "復原、恢復",
+      "example": {
+        "en": "Her recovery was quick, and she returned to work in a week.",
+        "zh": "她復原得很快，一週後就回去上班了。"
+      },
+      "collocations": [
+        { "en": "data recovery", "zh": "資料復原" },
+        { "en": "make a full recovery", "zh": "完全康復" }
+      ],
+      "usage": "找回遺失的電腦資料，或談身體、景氣好轉",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-outage-n",
+      "word": "outage",
+      "pos": "n.",
+      "ipa": "/ˈaʊtɪdʒ/",
+      "zh": "服務中斷、停電",
+      "example": {
+        "en": "We sat in the dark for two hours during the outage.",
+        "zh": "停電期間，我們在黑暗中坐了兩個小時。"
+      },
+      "collocations": [
+        { "en": "power outage", "zh": "停電" },
+        { "en": "network outage", "zh": "網路中斷" }
+      ],
+      "usage": "停電通知、網路或系統中斷的公告",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-connection-n",
+      "word": "connection",
+      "pos": "n.",
+      "ipa": "/kəˈnekʃn/",
+      "zh": "連線；關聯",
+      "example": {
+        "en": "A bad connection made it hard to hear him on the phone.",
+        "zh": "連線不好，在電話裡很難聽清楚他說的話。"
+      },
+      "collocations": [
+        { "en": "a slow connection", "zh": "緩慢的連線" },
+        { "en": "Internet connection", "zh": "網路連線" }
+      ],
+      "usage": "視訊會議或電話中說明聽不清楚的原因",
+      "note": "在機場或車站，connection 常指要轉乘的班次，例如 miss a connection（沒趕上轉乘的班次）。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-automate-v",
+      "word": "automate",
+      "pos": "v.",
+      "ipa": "/ˈɔːtəmeɪt/",
+      "zh": "使自動化",
+      "example": {
+        "en": "The factory plans to automate packing by using robots.",
+        "zh": "這家工廠打算使用機器人，讓包裝作業自動化。"
+      },
+      "collocations": [
+        { "en": "automate a process", "zh": "使流程自動化" },
+        { "en": "automate daily tasks", "zh": "使日常工作自動化" }
+      ],
+      "usage": "介紹新軟體或新設備如何節省人力",
+      "note": "形容詞是 automatic（自動的），副詞是 automatically（自動地）。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-reboot-v",
+      "word": "reboot",
+      "pos": "v.",
+      "ipa": "/ˌriːˈbuːt/",
+      "zh": "重新啟動",
+      "example": {
+        "en": "My computer stopped responding, so I had to reboot it.",
+        "zh": "我的電腦沒有反應了，所以我只好重新啟動它。"
+      },
+      "collocations": [
+        { "en": "reboot the computer", "zh": "重新啟動電腦" },
+        { "en": "reboot the system", "zh": "重新啟動系統" }
+      ],
+      "usage": "技術人員教使用者排除電腦問題",
+      "note": "用在電腦上時，意思和 restart 相同。",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-password-n",
+      "word": "password",
+      "pos": "n.",
+      "ipa": "/ˈpæswɝːd/",
+      "zh": "密碼",
+      "example": {
+        "en": "Don't tell anyone the password to your bank account.",
+        "zh": "不要告訴任何人你銀行帳戶的密碼。"
+      },
+      "collocations": [
+        { "en": "change your password", "zh": "更改密碼" },
+        { "en": "forget a password", "zh": "忘記密碼" }
+      ],
+      "usage": "登入問題的對話、帳戶安全提醒",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-technology-n",
+      "word": "technology",
+      "pos": "n.",
+      "ipa": "/tekˈnɑːlədʒi/",
+      "zh": "科技",
+      "example": {
+        "en": "Thanks to technology, doctors can now talk to patients online.",
+        "zh": "多虧科技，醫生現在可以在網路上和病人談話。"
+      },
+      "collocations": [
+        { "en": "new technology", "zh": "新科技" },
+        { "en": "information technology", "zh": "資訊科技（簡稱 IT）" }
+      ],
+      "usage": "公司介紹、產業新聞、研討會主題",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-create-v",
+      "word": "create",
+      "pos": "v.",
+      "ipa": "/kriˈeɪt/",
+      "zh": "創造、建立",
+      "example": {
+        "en": "It took the artist two months to create this painting.",
+        "zh": "這位藝術家花了兩個月創作這幅畫。"
+      },
+      "collocations": [
+        { "en": "create a new file", "zh": "建立新檔案" },
+        { "en": "create an account", "zh": "建立帳戶" },
+        { "en": "create jobs", "zh": "創造就業機會" }
+      ],
+      "usage": "網站註冊步驟、說明新專案的內容",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-download-v",
+      "word": "download",
+      "pos": "v.",
+      "ipa": "/ˈdaʊnloʊd/",
+      "zh": "下載",
+      "example": {
+        "en": "You can download the map and use it without an Internet connection.",
+        "zh": "你可以下載這張地圖，沒有網路連線時也能使用。"
+      },
+      "collocations": [
+        { "en": "download a file", "zh": "下載檔案" },
+        { "en": "download the app", "zh": "下載應用程式" }
+      ],
+      "usage": "網頁或廣告中請讀者下載表格、應用程式",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-upload-v",
+      "word": "upload",
+      "pos": "v.",
+      "ipa": "/ˈʌploʊd/",
+      "zh": "上傳",
+      "example": {
+        "en": "She uploads a cooking video to her channel every Sunday.",
+        "zh": "她每個星期天都會上傳一支烹飪影片到自己的頻道。"
+      },
+      "collocations": [
+        { "en": "upload a photo", "zh": "上傳照片" },
+        { "en": "upload your resume", "zh": "上傳履歷" }
+      ],
+      "usage": "線上應徵說明、分享檔案給同事",
+      "note": "說明傳到哪裡時用 to，例如 upload a file to the website。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-click-v",
+      "word": "click",
+      "pos": "v.",
+      "ipa": "/klɪk/",
+      "zh": "點擊",
+      "example": {
+        "en": "To see the next page, click the arrow.",
+        "zh": "想看下一頁，請點箭頭。"
+      },
+      "collocations": [
+        { "en": "click the button", "zh": "點擊按鈕" },
+        { "en": "click on the link", "zh": "點擊連結" }
+      ],
+      "usage": "網站操作步驟、電子郵件中的連結說明",
+      "note": "後面可以直接接東西，也可以加 on，意思一樣。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-search-v",
+      "word": "search",
+      "pos": "v.",
+      "ipa": "/sɝːtʃ/",
+      "zh": "搜尋、尋找",
+      "example": {
+        "en": "We searched the whole house for the missing keys.",
+        "zh": "為了找那些不見的鑰匙，我們把整間房子都找遍了。"
+      },
+      "collocations": [
+        { "en": "search for a file", "zh": "搜尋檔案" },
+        { "en": "search the website", "zh": "在網站上搜尋" }
+      ],
+      "usage": "在網站上找商品、在系統中找紀錄",
+      "note": "search 後面接找的地方，search for 後面接要找的東西。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-digital-adj",
+      "word": "digital",
+      "pos": "adj.",
+      "ipa": "/ˈdɪdʒɪtl/",
+      "zh": "數位的",
+      "example": {
+        "en": "Our office now keeps digital copies instead of paper files.",
+        "zh": "我們辦公室現在保存數位檔案，不再保存紙本文件。"
+      },
+      "collocations": [
+        { "en": "digital camera", "zh": "數位相機" },
+        { "en": "digital marketing", "zh": "數位行銷" }
+      ],
+      "usage": "電子產品介紹、公司改用無紙化作業",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-user-n",
+      "word": "user",
+      "pos": "n.",
+      "ipa": "/ˈjuːzɚ/",
+      "zh": "使用者",
+      "example": {
+        "en": "New users can try the service free for a month.",
+        "zh": "新的使用者可以免費試用這項服務一個月。"
+      },
+      "collocations": [
+        { "en": "user guide", "zh": "使用手冊" },
+        { "en": "registered user", "zh": "已註冊的使用者" }
+      ],
+      "usage": "軟體廣告、網站公告、產品說明書",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-virus-n",
+      "word": "virus",
+      "pos": "n.",
+      "ipa": "/ˈvaɪrəs/",
+      "zh": "病毒",
+      "example": {
+        "en": "A virus in that email damaged my computer.",
+        "zh": "那封電子郵件裡的病毒破壞了我的電腦。"
+      },
+      "collocations": [
+        { "en": "computer virus", "zh": "電腦病毒" },
+        { "en": "check for viruses", "zh": "檢查有沒有病毒" }
+      ],
+      "usage": "資訊部門提醒員工不要打開可疑的附件",
+      "note": "可以指電腦病毒，也可以指讓人生病的病毒。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-technical-adj",
+      "word": "technical",
+      "pos": "adj.",
+      "ipa": "/ˈteknɪkl/",
+      "zh": "技術上的",
+      "example": {
+        "en": "The concert stopped for ten minutes because of technical problems.",
+        "zh": "音樂會因為技術問題中斷了十分鐘。"
+      },
+      "collocations": [
+        { "en": "technical support", "zh": "技術支援" },
+        { "en": "technical skills", "zh": "專業技術能力" }
+      ],
+      "usage": "說明設備出問題、徵才廣告的技能要求",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-log-in-phr",
+      "word": "log in",
+      "pos": "phr.",
+      "ipa": "/ˌlɔːɡ ˈɪn/",
+      "zh": "登入",
+      "example": {
+        "en": "I can't log in to my email on this phone.",
+        "zh": "我沒辦法在這支手機上登入我的電子郵件。"
+      },
+      "collocations": [
+        { "en": "log in to your account", "zh": "登入帳戶" },
+        { "en": "log in with a password", "zh": "用密碼登入" }
+      ],
+      "usage": "Part 3 打電話給資訊部門求助的對話",
+      "note": "動詞分開寫成 log in，名詞連寫成 login；「登出」是 log out。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-link-n",
+      "word": "link",
+      "pos": "n.",
+      "ipa": "/lɪŋk/",
+      "zh": "連結",
+      "example": {
+        "en": "The link in her message opens a page of hotel photos.",
+        "zh": "她訊息裡的連結會打開一個有飯店照片的網頁。"
+      },
+      "collocations": [
+        { "en": "click the link", "zh": "點擊連結" },
+        { "en": "a link to the website", "zh": "網站的連結" }
+      ],
+      "usage": "電子郵件中請收件人點連結填表或付款",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-crash-v",
+      "word": "crash",
+      "pos": "v.",
+      "ipa": "/kræʃ/",
+      "zh": "當機；撞毀",
+      "example": {
+        "en": "Save your work often in case the computer crashes.",
+        "zh": "要常常存檔，以防電腦當機。"
+      },
+      "collocations": [
+        { "en": "The system crashed.", "zh": "系統當機了。" },
+        { "en": "crash into a wall", "zh": "撞上牆壁" }
+      ],
+      "usage": "回報電腦問題，或新聞中的交通事故",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-mobile-adj",
+      "word": "mobile",
+      "pos": "adj.",
+      "ipa": "/ˈmoʊbl/",
+      "zh": "行動的、可攜帶的",
+      "example": {
+        "en": "Mobile phones are not allowed in the exam room.",
+        "zh": "考場內不可以使用手機。"
+      },
+      "collocations": [
+        { "en": "mobile phone", "zh": "手機" },
+        { "en": "mobile app", "zh": "手機應用程式" }
+      ],
+      "usage": "介紹手機付款、手機版網站等服務",
+      "note": "英式發音的第二音節唸成 /baɪl/。多益聽力有英國口音，兩種都要認得。",
+      "category": "daily",
+      "difficulty": 2
+    }
+  ],
+  "grammar": {
+    "title": "過去進行式與過去完成式",
+    "points": [
+      {
+        "heading": "過去進行式：過去那個時間點，事情正在進行",
+        "body": "看到過去的某個時間點，例如 at nine last night，而且事情當時還在進行，就用 was／were＋V-ing。I、he、she、it 和單數名詞用 was；you、we、they 和複數名詞用 were。know、want、need 這類表示狀態的動詞，通常不用進行式。",
+        "examples": [
+          {
+            "en": "I was working at nine last night.",
+            "zh": "昨晚九點我正在工作。"
+          },
+          {
+            "en": "They were testing the new app at that time.",
+            "zh": "那時候他們正在測試新的應用程式。"
+          }
+        ]
+      },
+      {
+        "heading": "一件事做到一半，另一件事發生",
+        "body": "持續比較久的動作用過去進行式，突然發生的短動作用過去簡單式。while 後面常接進行中的動作，when 後面常接突然發生的事。",
+        "examples": [
+          {
+            "en": "We were having a meeting when the lights went out.",
+            "zh": "燈熄掉的時候，我們正在開會。"
+          },
+          {
+            "en": "While I was uploading the photos, my computer crashed.",
+            "zh": "我正在上傳照片的時候，電腦當機了。"
+          }
+        ]
+      },
+      {
+        "heading": "過去完成式：兩件過去的事，先發生的用 had＋p.p.",
+        "body": "句中有兩件過去的事時，先問哪一件先發生。比較早的用 had＋過去分詞（p.p.），比較晚的用過去簡單式。常見線索是 by the time＋過去簡單式，還有 already。所有主詞都用 had。如果句中的 before 或 after 已經把先後說清楚，兩邊都用過去簡單式也可以。",
+        "examples": [
+          {
+            "en": "By the time we arrived, the train had left.",
+            "zh": "我們到的時候，火車已經開走了。"
+          },
+          {
+            "en": "He couldn't log in because he had forgotten his password.",
+            "zh": "他沒辦法登入，因為他忘了密碼。"
+          },
+          {
+            "en": "She had already saved the file when the power went out.",
+            "zh": "停電的時候，她已經把檔案存好了。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d48-g1",
+        "stem": "The engineers ___ the server at ten o'clock last night.",
+        "options": ["are checking", "was checking", "were checking", "have checked"],
+        "answer": 2,
+        "explain": "at ten o'clock last night 是過去的時間點，主詞 engineers 是複數，所以用 were checking。are checking 是現在進行式；was 要搭配單數主詞；have checked 是現在完成式，不能和 last night 這種明確的過去時間一起用。"
+      },
+      {
+        "id": "d48-g2",
+        "stem": "I was downloading a file when my computer ___.",
+        "options": ["crashed", "crashes", "crashing", "has crashed"],
+        "answer": 0,
+        "explain": "下載到一半時突然當機，when 後面的短動作用過去簡單式 crashed。crashes 是現在式，和前面的 was downloading 時間不合；crashing 前面少了 be 動詞；has crashed 是現在完成式，不能用來說過去某個時間點發生的事。"
+      },
+      {
+        "id": "d48-g3",
+        "stem": "By the time I got to the office, the meeting ___.",
+        "options": ["already starts", "had already started", "is already starting", "has already started"],
+        "answer": 1,
+        "explain": "By the time 後面的 got 是過去式，會議在我到達之前就開始了，比較早發生，所以用 had already started。already starts 和 is already starting 都是現在的時態；has already started 是以現在為準的完成式，不能搭配過去的 got。"
+      },
+      {
+        "id": "d48-g4",
+        "stem": "The files were safe because Ethan ___ a backup before the server crashed.",
+        "options": ["makes", "was made", "has made", "had made"],
+        "answer": 3,
+        "explain": "先做備份，伺服器後來才當機，比較早發生的事用 had made。makes 是現在式；was made 是被動式，但 Ethan 是做備份的人，後面又有受詞 a backup；has made 以現在為準，不能和過去的 crashed 搭配。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d48-l1",
+      "part": 2,
+      "script": [
+        { "speaker": "M1", "text": "Were you still working when the power went out?" }
+      ],
+      "scriptZh": "停電的時候你還在工作嗎？（A）它運作得很好。（B）他出去吃午餐了。（C）沒有，我那時已經回家了。",
+      "questions": [
+        {
+          "id": "d48-l1-q1",
+          "options": [
+            "It works very well.",
+            "He went out for lunch.",
+            "No, I'd already gone home."
+          ],
+          "answer": 2,
+          "explain": "問的是停電時你是不是還在工作，C 說沒有，那時已經回家了（I'd 是 I had 的縮寫）。A 用發音相近的 works 混淆 working，但說的是東西運作正常；B 重複 went out，但題目沒有提到任何一位男性，he 沒有對應的人。"
+        }
+      ]
+    },
+    {
+      "id": "d48-l2",
+      "part": 2,
+      "script": [
+        { "speaker": "W1", "text": "Who should I call about a password reset?" }
+      ],
+      "scriptZh": "密碼重設的事我應該打給誰？（A）大約十分鐘前。（B）這通常由 Ethan 處理。（C）好的，請晚點回電給我。",
+      "questions": [
+        {
+          "id": "d48-l2-q1",
+          "options": [
+            "About ten minutes ago.",
+            "Ethan usually handles that.",
+            "Yes, please call me back later."
+          ],
+          "answer": 1,
+          "explain": "Who 問的是人，B 說這種事通常由 Ethan 處理，意思就是可以找他。A 回答的是時間，只是重複 about；C 重複 call，而且 Who 問句不能用 Yes 回答。"
+        }
+      ]
+    },
+    {
+      "id": "d48-l3",
+      "part": 2,
+      "script": [
+        { "speaker": "W2", "text": "I can't open the link you sent me." }
+      ],
+      "scriptZh": "我打不開你傳給我的連結。（A）抱歉，我再傳一個新的給你。（B）辦公室明天九點開門。（C）那只花了幾分錢。",
+      "questions": [
+        {
+          "id": "d48-l3-q1",
+          "options": [
+            "Sorry, let me send a new one.",
+            "The office opens at nine tomorrow.",
+            "It only cost a few cents."
+          ],
+          "answer": 0,
+          "explain": "對方說連結打不開，A 道歉並表示會再傳一個新的，回應最合理。B 用 opens 重複 open，但說的是辦公室開門的時間；C 用發音相近的 cents（分錢）混淆 sent，回答的是價錢。"
+        }
+      ]
+    },
+    {
+      "id": "d48-l4",
+      "part": 3,
+      "script": [
+        { "speaker": "M1", "text": "IT help desk, this is Ethan. How can I help you?" },
+        { "speaker": "W1", "text": "Hi, Ethan. It's Laura Schmidt in accounting. I can't log in to the customer database." },
+        { "speaker": "M1", "text": "Did you see an error message?" },
+        { "speaker": "W1", "text": "Yes, it said my password had expired. I clicked the password reset link, but I never got the email." },
+        { "speaker": "M1", "text": "I see. We were changing email servers this morning, so some messages were lost. Everything is working now, so I'll send you another link." },
+        { "speaker": "W1", "text": "Thank you. I was preparing a report for a client when this happened, and it's due at three." },
+        { "speaker": "M1", "text": "Don't worry. You'll get the link in a minute, but it only works for a short time. Please create a new password right away." },
+        { "speaker": "W1", "text": "All right. I'll check my inbox now." }
+      ],
+      "scriptZh": "男：資訊服務台您好，我是 Ethan。有什麼需要幫忙的嗎？女：嗨，Ethan。我是會計部的 Laura Schmidt。我沒辦法登入顧客資料庫。男：你有看到錯誤訊息嗎？女：有，它說我的密碼已經過期了。我點了密碼重設的連結，但是一直沒收到電子郵件。男：我了解了。我們今天早上正在更換電子郵件伺服器，所以有些郵件遺失了。現在一切都正常了，我再寄一個連結給你。女：謝謝。發生這件事的時候，我正在準備一份給客戶的報告，三點就要交了。男：別擔心。你很快就會收到連結，但它只在短時間內有效。請馬上建立新密碼。女：好的，我現在就去看收件匣。",
+      "questions": [
+        {
+          "id": "d48-l4-q1",
+          "stem": "Why is the woman calling?",
+          "options": [
+            "She sent a report to the wrong client.",
+            "She wants to install a new program.",
+            "She cannot access a database.",
+            "She has a question about an invoice."
+          ],
+          "answer": 2,
+          "explain": "女子說 I can't log in to the customer database，也就是無法進入資料庫，所以選 C。A 的報告還在準備，沒有寄錯人；B 的安裝程式和 D 的發票都沒有提到。"
+        },
+        {
+          "id": "d48-l4-q2",
+          "stem": "What was the man's team doing this morning?",
+          "options": [
+            "Training new employees",
+            "Changing email servers",
+            "Preparing a client report",
+            "Updating customer records"
+          ],
+          "answer": 1,
+          "explain": "男子說 We were changing email servers this morning，所以選 B。A 的新人訓練沒有提到；C 的客戶報告是女子正在準備的；D 只是利用前面提到的 customer database，男子沒有說他們在更新顧客紀錄。"
+        },
+        {
+          "id": "d48-l4-q3",
+          "stem": "What does the man tell the woman to do right away?",
+          "options": [
+            "Create a new password",
+            "Reboot her computer",
+            "Call the client",
+            "Visit the help desk"
+          ],
+          "answer": 0,
+          "explain": "男子說連結只在短時間內有效，請她 create a new password right away，所以選 A。B 的重新啟動電腦沒有提到；C 的客戶是報告的對象，沒有說要打電話；D 的服務台是她現在打電話聯絡的單位，不需要過去。"
+        }
+      ]
+    },
+    {
+      "id": "d48-l5",
+      "part": 4,
+      "script": [
+        { "speaker": "W2", "text": "Hello, this is Nina Petrova from the IT department at Highland Tools." },
+        { "speaker": "W2", "text": "I'm calling to let everyone know about our network maintenance." },
+        { "speaker": "W2", "text": "We had planned to do the work on Thursday night, but a part we had ordered did not arrive in time." },
+        { "speaker": "W2", "text": "The work will now begin at 9 P.M. on Friday and finish by 6 A.M. on Saturday." },
+        { "speaker": "W2", "text": "During that time, you will not be able to use email or the customer database." },
+        { "speaker": "W2", "text": "The mobile app will work as usual, so you can still see your work schedule." },
+        { "speaker": "W2", "text": "Before you go home on Friday, please save your files and turn off your computer." },
+        { "speaker": "W2", "text": "If you have trouble logging in on Monday, call the help desk at extension 40." }
+      ],
+      "scriptZh": "大家好，我是 Highland Tools 資訊部的 Nina Petrova。我打這通電話是要通知大家網路維護的事。我們原本計畫在星期四晚上進行，但是訂購的一個零件沒有及時送到。作業改為從星期五晚上 9 點開始，在星期六早上 6 點以前完成。那段時間，你們將無法使用電子郵件和顧客資料庫。手機應用程式會照常運作，所以你們還是可以看自己的班表。星期五下班回家之前，請把檔案存好，並關掉電腦。如果星期一登入時有困難，請撥分機 40 聯絡服務台。",
+      "questions": [
+        {
+          "id": "d48-l5-q1",
+          "stem": "What is the message mainly about?",
+          "options": [
+            "A new mobile app",
+            "A change in office hours",
+            "Missing customer data",
+            "Planned network maintenance"
+          ],
+          "answer": 3,
+          "explain": "說話者說要通知大家 our network maintenance，後面都在說明時間和注意事項，所以選 D。A 的手機應用程式只說會照常運作，沒有說是新的；B 的上班時間沒有改變；C 的顧客資料庫是暫時不能使用，不是資料遺失。"
+        },
+        {
+          "id": "d48-l5-q2",
+          "stem": "Why was the work moved to Friday?",
+          "options": [
+            "The staff needed more training.",
+            "A part was not delivered on time.",
+            "A computer virus was found.",
+            "The office was closed on Thursday."
+          ],
+          "answer": 1,
+          "explain": "說話者說 a part we had ordered did not arrive in time，也就是零件沒有準時送到，所以選 B。A 的訓練和 C 的電腦病毒都沒有提到；D 的星期四是原本計畫的日期，沒有說公司那天休息。"
+        },
+        {
+          "id": "d48-l5-q3",
+          "stem": "What are listeners asked to do before they leave on Friday?",
+          "options": [
+            "Call the help desk",
+            "Change their work schedules",
+            "Turn off their computers",
+            "Download an app"
+          ],
+          "answer": 2,
+          "explain": "說話者請大家星期五回家前 save your files and turn off your computer，所以選 C。A 是星期一登入有困難時才要做；B 的班表只說可以用手機查看，沒有要更改；D 的應用程式只說會照常運作，沒有請大家下載。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d48-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "notice",
+          "text": "NOTICE: System Maintenance\nTo all Clearwater Design employees\n\nThe IT department will move all shared files to a new server this Saturday, from 8:00 A.M. to 4:00 P.M. The current server is eight years old, and it crashed twice last month while employees were working on client projects. The new one is faster and has more space.\n\nDuring the work\n- You will not be able to open, upload, or download shared files.\n- Email and the mobile app will work as usual.\n\nBefore 6:00 P.M. on Friday\n- Close all shared files.\n- If you need a file over the weekend, save a copy on your laptop.\n- Do not turn off your desktop computer. It must stay on so that it can connect to the new server.\n\nOn Monday morning\nLog in with your usual username and password. If you cannot find a file, please do not create a new one. Contact Wei-Chen Lin at the help desk (extension 215), and he will look for it in the backup.\n\nThank you for your cooperation."
+        }
+      ],
+      "documentZh": "公告：系統維護。致 Clearwater Design 全體員工：資訊部將在本週六早上 8:00 到下午 4:00，把所有共用檔案移到新的伺服器。目前的伺服器已經用了八年，上個月員工在處理客戶專案時，它當機了兩次。新的伺服器速度更快，空間也更大。作業期間：你將無法打開、上傳或下載共用檔案。電子郵件和手機應用程式會照常運作。星期五下午 6:00 以前：請關閉所有共用檔案。如果週末需要某個檔案，請在筆電上存一份副本。請不要關掉桌上型電腦，電腦必須開著，才能連上新的伺服器。星期一早上：請用平常的使用者名稱和密碼登入。如果找不到某個檔案，請不要建立新的檔案。請聯絡服務台的 Wei-Chen Lin（分機 215），他會在備份中尋找。謝謝大家的配合。",
+      "questions": [
+        {
+          "id": "d48-r1-q1",
+          "stem": "Why is the company moving its files?",
+          "options": [
+            "The office is going to relocate.",
+            "The current server has had problems.",
+            "A client asked for faster service.",
+            "Some employees lost their passwords."
+          ],
+          "answer": 1,
+          "explain": "文中說目前的伺服器用了八年，it crashed twice last month，也就是出過問題，所以要換新的。公司搬遷和員工遺失密碼都沒有提到；客戶專案只是當機時員工正在做的工作，客戶沒有提出要求。"
+        },
+        {
+          "id": "d48-r1-q2",
+          "stem": "What will employees be able to do during the work on Saturday?",
+          "options": [
+            "Open shared files",
+            "Upload photos to the server",
+            "Check their email",
+            "Download client projects"
+          ],
+          "answer": 2,
+          "explain": "文中寫 Email and the mobile app will work as usual，所以星期六可以查看電子郵件。打開、上傳和下載共用檔案在作業期間都不能做，所以其他三個選項都不對。"
+        },
+        {
+          "id": "d48-r1-q3",
+          "stem": "What are employees asked to do by Friday evening?",
+          "options": [
+            "Turn off their desktop computers",
+            "Change their usernames",
+            "Delete old files",
+            "Close all shared files"
+          ],
+          "answer": 3,
+          "explain": "在 Before 6:00 P.M. on Friday 的部分，第一項就是 Close all shared files。桌上型電腦要開著，不可以關；使用者名稱和平常一樣，不用更改；文中沒有請員工刪除舊檔案。"
+        },
+        {
+          "id": "d48-r1-q4",
+          "stem": "What should employees do if a file is missing on Monday?",
+          "options": [
+            "Contact Mr. Lin",
+            "Create a new file",
+            "Reboot their laptops",
+            "Use a different password"
+          ],
+          "answer": 0,
+          "explain": "文中說找不到檔案時，請聯絡 Wei-Chen Lin，他會在備份中尋找。文中明確請大家不要建立新檔案；重新啟動筆電沒有提到；登入時用的是平常的密碼，不是另一組密碼。"
+        }
+      ]
+    },
+    {
+      "id": "d48-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "memo",
+          "text": "MEMO\nTo: All department managers, Brightway Foods\nFrom: Thomas Weber, IT Director\nDate: June 3\nSubject: New order system\n\nOur order program crashed on May 26. By the time our team fixed it, the company had lost almost five hours of sales. We had already decided to replace the program in the fall, but because of this outage, we will start using the new system on July 1.\n\nThe new system, FreshTrack, will automate many tasks that we do by hand, such as sending invoices and checking stock. Every user needs two hours of training. Each department will have its own training day:\n\nSales | June 10\nWarehouse | June 12\nAccounting | June 17\nCustomer service | June 19\n\nAll sessions will be held from 10:00 A.M. to noon in Room 204. By June 6, please send us a list of the employees in your department who will use FreshTrack. I will create a username for each of them before the training.\n\nIf your department cannot attend on its training day, please contact my assistant, Yuki Tanaka."
+        },
+        {
+          "kind": "email",
+          "text": "To: Yuki Tanaka\nFrom: Peter Novak\nDate: June 4\nSubject: FreshTrack training\n\nHi Yuki,\n\nI have just read Thomas's memo about FreshTrack. Unfortunately, my team cannot attend the training on June 12. We are expecting three large deliveries that morning, and I had already asked everyone to help unload the trucks before the memo came out.\n\nCould we join the accounting team on their training day instead? There are only six of us, so I think there will be enough seats in the room.\n\nI have attached the list of my team members. Two of them do not have company email addresses yet. Please let me know if that will be a problem.\n\nI also have a question about the new system. On May 26, we were loading trucks when the old program stopped working, and we had to write every order on paper. Can we use the FreshTrack mobile app without a network connection? That would help us a lot if there is another outage.\n\nThanks for your help,\nPeter"
+        }
+      ],
+      "documentZh": "【備忘錄】收件人：Brightway Foods 各部門經理。寄件人：資訊總監 Thomas Weber。日期：6 月 3 日。主旨：新的訂單系統。我們的訂單程式在 5 月 26 日當機。等到我們團隊修好的時候，公司已經損失了將近五個小時的銷售業績。我們原本就已經決定在秋天更換這個程式，但因為這次中斷，我們會從 7 月 1 日就開始使用新系統。新系統 FreshTrack 會把許多我們現在用人工處理的工作自動化，例如寄發票和檢查庫存。每位使用者都需要接受兩個小時的訓練。各部門有自己的訓練日：業務部｜6 月 10 日。倉儲部｜6 月 12 日。會計部｜6 月 17 日。客服部｜6 月 19 日。所有場次都是早上 10:00 到中午，在 204 室舉行。請在 6 月 6 日以前，把部門中會使用 FreshTrack 的員工名單寄給我們。我會在訓練之前為每個人建立使用者名稱。如果你的部門無法在訓練日出席，請聯絡我的助理 Yuki Tanaka。\n\n【電子郵件】收件人：Yuki Tanaka。寄件人：Peter Novak。日期：6 月 4 日。主旨：FreshTrack 訓練。嗨，Yuki：我剛看完 Thomas 關於 FreshTrack 的備忘錄。很可惜，我的團隊無法參加 6 月 12 日的訓練。那天早上會有三大批貨送到，而且在備忘錄發出之前，我就已經請大家幫忙從卡車上卸貨了。我們可以改在會計部的訓練日和他們一起上課嗎？我們只有六個人，所以我想教室裡的座位會夠。我附上了團隊成員的名單。其中兩個人還沒有公司的電子郵件地址。如果這會造成問題，請告訴我。關於新系統，我也有一個問題。5 月 26 日舊程式停止運作時，我們正在把貨裝上卡車，只好把每一筆訂單寫在紙上。沒有網路連線時，我們可以使用 FreshTrack 的手機應用程式嗎？如果再發生中斷，這會幫我們很大的忙。謝謝你的幫忙，Peter。",
+      "questions": [
+        {
+          "id": "d48-r2-q1",
+          "stem": "Why will the company start using the new system earlier than planned?",
+          "options": [
+            "The old program stopped working in May.",
+            "The training finished ahead of schedule.",
+            "The price of the system will go up in the fall.",
+            "The company has hired many new employees."
+          ],
+          "answer": 0,
+          "explain": "備忘錄說訂單程式在 5 月 26 日當機，原本秋天才要更換，because of this outage 才改成 7 月 1 日開始使用。訓練 6 月才要進行，還沒有結束；系統價格和招募新員工都沒有提到。"
+        },
+        {
+          "id": "d48-r2-q2",
+          "stem": "According to the memo, what will FreshTrack do?",
+          "options": [
+            "Create usernames",
+            "Plan training sessions",
+            "Send invoices",
+            "Unload trucks"
+          ],
+          "answer": 2,
+          "explain": "備忘錄說 FreshTrack 會把人工處理的工作自動化，例如 sending invoices and checking stock，所以選寄發票。使用者名稱由 Thomas Weber 建立；訓練的日期是公司安排的，不是系統的功能；從卡車上卸貨是 Peter 的團隊要做的事。"
+        },
+        {
+          "id": "d48-r2-q3",
+          "stem": "Which department does Mr. Novak most likely work in?",
+          "options": [
+            "Sales",
+            "Warehouse",
+            "Accounting",
+            "Customer service"
+          ],
+          "answer": 1,
+          "explain": "要對照兩篇文章。Peter 在電子郵件中說他的團隊無法參加 6 月 12 日的訓練，備忘錄的時間表上，6 月 12 日是 Warehouse（倉儲部）；他提到的裝貨和卸貨也符合。Sales 是 6 月 10 日，Accounting 是他想一起上課的部門，Customer service 是 6 月 19 日。"
+        },
+        {
+          "id": "d48-r2-q4",
+          "stem": "When would Mr. Novak like his team to attend the training?",
+          "options": [
+            "On June 10",
+            "On June 12",
+            "On June 17",
+            "On June 19"
+          ],
+          "answer": 2,
+          "explain": "要對照兩篇文章。Peter 問能不能在會計部的訓練日一起上課，備忘錄上 Accounting 的日期是 6 月 17 日。6 月 10 日是業務部的日期，6 月 12 日是他的團隊不能參加的日期，6 月 19 日是客服部的日期。"
+        },
+        {
+          "id": "d48-r2-q5",
+          "stem": "What does Mr. Novak want to know about the new system?",
+          "options": [
+            "If it can print orders on paper",
+            "If it will be ready by July 1",
+            "If it costs more than the old one",
+            "If its app works during an outage"
+          ],
+          "answer": 3,
+          "explain": "Peter 問沒有網路連線時能不能使用手機應用程式，並說再發生中斷時會很有幫助，所以選最後一項。把訂單寫在紙上是他們上次的應變方式，他沒有問列印功能；7 月 1 日是備忘錄中已經確定的日期；費用沒有提到。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d48-p1",
+      "stem": "When the lights went out, we ___ the monthly sales figures.",
+      "options": ["discuss", "are discussing", "were discussing", "have discussed"],
+      "answer": 2,
+      "explain": "燈熄掉（went out）是過去突然發生的事，當時討論正在進行，所以用過去進行式 were discussing。discuss 是現在簡單式，are discussing 是現在進行式，have discussed 是現在完成式，都不能搭配過去的 went out。"
+    },
+    {
+      "id": "d48-p2",
+      "stem": "Please enter your ___ and password to log in to your account.",
+      "options": ["username", "processor", "outage", "recovery"],
+      "answer": 0,
+      "explain": "登入帳戶時要輸入的是使用者名稱和密碼，所以選 username。processor 是處理器，outage 是服務中斷，recovery 是復原，都不是可以輸入的個人資料。"
+    },
+    {
+      "id": "d48-p3",
+      "stem": "By the time the technician arrived, Ms. Tanaka ___ the printer herself.",
+      "options": ["fixes", "had fixed", "has fixed", "will fix"],
+      "answer": 1,
+      "explain": "技術人員到達（arrived）是過去的事，Ms. Tanaka 在那之前就修好了，比較早發生，所以用 had fixed。fixes 是現在式；has fixed 以現在為準，不能搭配過去的 arrived；will fix 說的是未來。"
+    },
+    {
+      "id": "d48-p4",
+      "stem": "The help desk received more than fifty calls during the network ___.",
+      "options": ["username", "link", "processor", "outage"],
+      "answer": 3,
+      "explain": "during 後面要接一段時間或一件事，網路「中斷」期間才會有很多人打電話求助，所以選 outage。username 是使用者名稱，link 是連結，processor 是處理器，都不是一段時間或一件事。"
+    },
+    {
+      "id": "d48-p5",
+      "stem": "To save time, the company plans to ___ its billing process.",
+      "options": ["automate", "automatic", "automatically", "automation"],
+      "answer": 0,
+      "explain": "plans to 後面要接原形動詞，而且空格後面有受詞 its billing process，所以選動詞 automate。automatic 是形容詞，automatically 是副詞，automation 是名詞，都不能放在這裡當動詞。"
+    },
+    {
+      "id": "d48-p6",
+      "stem": "While Mr. Weber ___ a large file, his laptop suddenly crashed.",
+      "options": ["downloads", "was downloading", "is downloading", "has downloaded"],
+      "answer": 1,
+      "explain": "筆電當機（crashed）時，下載正在進行，while 後面用過去進行式 was downloading。downloads 是現在簡單式，is downloading 是現在進行式，has downloaded 是現在完成式，時間都和過去的 crashed 不合。"
+    },
+    {
+      "id": "d48-p7",
+      "stem": "You need written ___ from your manager to access the database.",
+      "options": ["authorize", "authorized", "authorization", "authorizes"],
+      "answer": 2,
+      "explain": "空格是 need 的受詞，前面又有形容詞 written 修飾，所以要用名詞 authorization（書面授權）。authorize 和 authorizes 是動詞，不能當受詞；authorized 是動詞過去式或形容詞，後面沒有名詞，不能當受詞。"
+    },
+    {
+      "id": "d48-p8",
+      "stem": "Always keep a ___ of important files in case your computer crashes.",
+      "options": ["virus", "user", "processor", "backup"],
+      "answer": 3,
+      "explain": "為了防止電腦當機造成損失，要保留檔案的「備份」，所以選 backup。virus 是病毒，會破壞檔案；user 是使用者，指的是人；processor 是處理器，是電腦裡的零件，不能說 a processor of files。"
+    },
+    {
+      "id": "d48-p9",
+      "stem": "Mr. Lin missed the client's call because he ___ his phone at home.",
+      "options": ["leaves", "will leave", "had left", "is leaving"],
+      "answer": 2,
+      "explain": "先把手機留在家裡，後來才漏接電話（missed），比較早發生的事用過去完成式 had left。leaves 是現在式，will leave 是未來式，is leaving 是現在進行式，都不能說明過去漏接電話的原因。"
+    },
+    {
+      "id": "d48-p10",
+      "stem": "If the screen stops responding, hold the power button for ten seconds to ___ the device.",
+      "options": ["remind", "reboot", "participate", "upload"],
+      "answer": 1,
+      "explain": "畫面沒有反應時，長按電源鍵是為了「重新啟動」裝置，所以選 reboot。remind 是提醒，受詞通常是人；participate 是參加，後面要用 in，不能直接接受詞；upload 是上傳，對象是檔案，不是裝置。"
+    }
+  ]
+}

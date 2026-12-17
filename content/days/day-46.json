@@ -1,0 +1,1014 @@
+{
+  "day": 46,
+  "title": "高頻動詞與形容詞",
+  "goal": "能判斷常考動詞後面要接 to V、V-ing 還是固定的介系詞，並看懂資格和規定的說明。",
+  "words": [
+    {
+      "id": "w-conduct-v",
+      "word": "conduct",
+      "pos": "v.",
+      "ipa": "/kənˈdʌkt/",
+      "zh": "進行、執行",
+      "example": {
+        "en": "We conduct a short survey after every class.",
+        "zh": "我們每堂課結束後都會進行簡短的問卷調查。"
+      },
+      "collocations": [
+        { "en": "conduct a survey", "zh": "進行問卷調查" },
+        { "en": "conduct an interview", "zh": "進行面試" },
+        { "en": "conduct research", "zh": "做研究" }
+      ],
+      "usage": "Part 5 考和 survey、inspection、research 的搭配",
+      "note": "當動詞時重音在後面。當名詞時意思是「行為」，重音在前面。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-participate-v",
+      "word": "participate",
+      "pos": "v.",
+      "ipa": "/pɑːrˈtɪsəpeɪt/",
+      "zh": "參與",
+      "example": {
+        "en": "Over fifty runners will participate in Sunday's race.",
+        "zh": "有五十多位跑者會參加星期日的賽跑。"
+      },
+      "collocations": [
+        { "en": "participate in a workshop", "zh": "參加工作坊" },
+        { "en": "participate in a survey", "zh": "參與問卷調查" }
+      ],
+      "usage": "活動公告、員工訓練通知中邀請大家參加",
+      "note": "後面要加 in 才能接活動，意思和 take part in 相同。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-require-v",
+      "word": "require",
+      "pos": "v.",
+      "ipa": "/rɪˈkwaɪɚ/",
+      "zh": "需要、要求",
+      "example": {
+        "en": "Some jobs require you to wear a uniform.",
+        "zh": "有些工作會要求你穿制服。"
+      },
+      "collocations": [
+        { "en": "require experience", "zh": "需要經驗" },
+        { "en": "be required to attend", "zh": "必須出席" }
+      ],
+      "usage": "徵才廣告的應徵條件、公司規定",
+      "note": "要求某人做某事用「require＋人＋to V」。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-include-v",
+      "word": "include",
+      "pos": "v.",
+      "ipa": "/ɪnˈkluːd/",
+      "zh": "包含、包括",
+      "example": {
+        "en": "Breakfast is included in the room price.",
+        "zh": "房價包含早餐。"
+      },
+      "collocations": [
+        { "en": "include tax", "zh": "含稅" },
+        { "en": "be included in the fee", "zh": "包含在費用裡" }
+      ],
+      "usage": "飯店、旅遊行程和課程廣告中說明費用包含什麼",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-consider-v",
+      "word": "consider",
+      "pos": "v.",
+      "ipa": "/kənˈsɪdɚ/",
+      "zh": "考慮",
+      "example": {
+        "en": "Would you consider working on Saturdays for extra pay?",
+        "zh": "如果有額外的薪水，你會考慮星期六上班嗎？"
+      },
+      "collocations": [
+        { "en": "consider moving", "zh": "考慮搬家" },
+        { "en": "consider a proposal", "zh": "考慮一項提案" }
+      ],
+      "usage": "Part 5 考後面的動詞要用 V-ing",
+      "note": "後面的動作用 V-ing，不用 to V，也不加 about。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-expect-v",
+      "word": "expect",
+      "pos": "v.",
+      "ipa": "/ɪkˈspekt/",
+      "zh": "預期、期待",
+      "example": {
+        "en": "I didn't expect so many people at the party.",
+        "zh": "我沒想到派對上會有這麼多人。"
+      },
+      "collocations": [
+        { "en": "expect a delay", "zh": "預期會延誤" },
+        { "en": "expect him to call", "zh": "預期他會打電話來" },
+        { "en": "be expected to arrive", "zh": "預計會抵達" }
+      ],
+      "usage": "機場廣播的延誤消息、銷售預測",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-offer-v",
+      "word": "offer",
+      "pos": "v. / n.",
+      "ipa": "/ˈɔːfɚ/",
+      "zh": "提供；優惠、提議",
+      "example": {
+        "en": "That café offers free coffee to customers on their birthdays.",
+        "zh": "那家咖啡廳在顧客生日當天提供免費咖啡。"
+      },
+      "collocations": [
+        { "en": "a special offer", "zh": "特別優惠" },
+        { "en": "offer a discount", "zh": "提供折扣" },
+        { "en": "a job offer", "zh": "錄取通知、工作機會" }
+      ],
+      "usage": "商店廣告的優惠、錄取新員工的信件",
+      "note": "可以說 offer me a seat，也可以說 offer a seat to me。",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-maintain-v",
+      "word": "maintain",
+      "pos": "v.",
+      "ipa": "/meɪnˈteɪn/",
+      "zh": "維持、保養",
+      "example": {
+        "en": "Regular exercise helps people maintain a healthy weight.",
+        "zh": "規律的運動幫助人們維持健康的體重。"
+      },
+      "collocations": [
+        { "en": "maintain equipment", "zh": "保養設備" },
+        { "en": "maintain a good relationship", "zh": "維持良好的關係" }
+      ],
+      "usage": "設備保養說明、維修人員的工作內容",
+      "note": "名詞是 maintenance，拼法不同。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-obtain-v",
+      "word": "obtain",
+      "pos": "v.",
+      "ipa": "/əbˈteɪn/",
+      "zh": "取得",
+      "example": {
+        "en": "You must obtain a visa before you enter the country.",
+        "zh": "你必須先取得簽證，才能進入這個國家。"
+      },
+      "collocations": [
+        { "en": "obtain approval", "zh": "取得核准" },
+        { "en": "obtain information", "zh": "取得資訊" }
+      ],
+      "usage": "規定和說明中寫如何取得證件、許可或資料",
+      "note": "意思和 get 相近，但比較正式。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-ensure-v",
+      "word": "ensure",
+      "pos": "v.",
+      "ipa": "/ɪnˈʃʊr/",
+      "zh": "確保",
+      "example": {
+        "en": "Please lock the door to ensure that nobody comes in.",
+        "zh": "請把門鎖上，確保沒有人進來。"
+      },
+      "collocations": [
+        { "en": "ensure safety", "zh": "確保安全" },
+        { "en": "ensure quality", "zh": "確保品質" }
+      ],
+      "usage": "工廠安全規定、公司對品質的承諾",
+      "note": "後面可以接名詞，也可以接「that＋句子」。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-avoid-v",
+      "word": "avoid",
+      "pos": "v.",
+      "ipa": "/əˈvɔɪd/",
+      "zh": "避免、避開",
+      "example": {
+        "en": "She leaves home early to avoid the morning traffic.",
+        "zh": "她提早出門，以避開早上的車潮。"
+      },
+      "collocations": [
+        { "en": "avoid making mistakes", "zh": "避免犯錯" },
+        { "en": "avoid delays", "zh": "避免延誤" }
+      ],
+      "usage": "交通廣播建議避開某條路、注意事項",
+      "note": "後面的動作用 V-ing，不用 to V。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-allow-v",
+      "word": "allow",
+      "pos": "v.",
+      "ipa": "/əˈlaʊ/",
+      "zh": "允許",
+      "example": {
+        "en": "Pets are not allowed in the museum.",
+        "zh": "博物館禁止攜帶寵物進入。"
+      },
+      "collocations": [
+        { "en": "allow visitors to enter", "zh": "允許訪客進入" },
+        { "en": "be allowed to park here", "zh": "可以在這裡停車" }
+      ],
+      "usage": "大樓、博物館和飯店的規定告示",
+      "note": "允許某人做某事用「allow＋人＋to V」。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-indicate-v",
+      "word": "indicate",
+      "pos": "v.",
+      "ipa": "/ˈɪndɪkeɪt/",
+      "zh": "指出、顯示",
+      "example": {
+        "en": "The red light indicates that the door is locked.",
+        "zh": "紅燈表示門已經鎖上了。"
+      },
+      "collocations": [
+        { "en": "as indicated in the report", "zh": "如報告中所指出" },
+        { "en": "indicate a problem", "zh": "顯示有問題" }
+      ],
+      "usage": "Part 7 題目常用 What is indicated about...?，問文章提到什麼",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-contribute-v",
+      "word": "contribute",
+      "pos": "v.",
+      "ipa": "/kənˈtrɪbjuːt/",
+      "zh": "貢獻、捐出",
+      "example": {
+        "en": "Everyone contributed ten dollars for her birthday gift.",
+        "zh": "每個人都出了十美元，一起買生日禮物給她。"
+      },
+      "collocations": [
+        { "en": "contribute to the success", "zh": "對成功有貢獻" },
+        { "en": "contribute ideas", "zh": "提供想法" }
+      ],
+      "usage": "表揚員工的公告、募款活動",
+      "note": "「對…有貢獻」用 contribute to，to 後面接名詞或 V-ing。",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-represent-v",
+      "word": "represent",
+      "pos": "v.",
+      "ipa": "/ˌreprɪˈzent/",
+      "zh": "代表",
+      "example": {
+        "en": "Each star on the map represents a train station.",
+        "zh": "地圖上的每顆星星代表一個火車站。"
+      },
+      "collocations": [
+        { "en": "represent the company", "zh": "代表公司" },
+        { "en": "represent a client", "zh": "代表客戶" }
+      ],
+      "usage": "派人代表公司參加展覽或會議、說明圖表的符號",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-reliable-adj",
+      "word": "reliable",
+      "pos": "adj.",
+      "ipa": "/rɪˈlaɪəbl/",
+      "zh": "可靠的",
+      "example": {
+        "en": "My old car is still reliable and starts every morning.",
+        "zh": "我的舊車還是很可靠，每天早上都能發動。"
+      },
+      "collocations": [
+        { "en": "a reliable supplier", "zh": "可靠的供應商" },
+        { "en": "reliable service", "zh": "可靠的服務" }
+      ],
+      "usage": "產品評論、說明選擇某家供應商的原因",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-relevant-adj",
+      "word": "relevant",
+      "pos": "adj.",
+      "ipa": "/ˈreləvənt/",
+      "zh": "相關的",
+      "example": {
+        "en": "His story about lunch wasn't relevant to the meeting topic.",
+        "zh": "他說的午餐的事和會議主題無關。"
+      },
+      "collocations": [
+        { "en": "relevant experience", "zh": "相關經驗" },
+        { "en": "relevant information", "zh": "相關資訊" },
+        { "en": "be relevant to the topic", "zh": "和主題有關" }
+      ],
+      "usage": "徵才廣告中要求應徵者有相關經驗",
+      "note": "「和…相關」用 relevant to。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-appropriate-adj",
+      "word": "appropriate",
+      "pos": "adj.",
+      "ipa": "/əˈproʊpriət/",
+      "zh": "適當的、合適的",
+      "example": {
+        "en": "Jeans are not appropriate for a formal dinner.",
+        "zh": "牛仔褲不適合正式的晚宴。"
+      },
+      "collocations": [
+        { "en": "appropriate clothing", "zh": "合適的服裝" },
+        { "en": "take appropriate action", "zh": "採取適當的行動" }
+      ],
+      "usage": "服裝規定、員工手冊中的行為準則",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-sufficient-adj",
+      "word": "sufficient",
+      "pos": "adj.",
+      "ipa": "/səˈfɪʃənt/",
+      "zh": "足夠的",
+      "example": {
+        "en": "Do we have sufficient food for all thirty guests?",
+        "zh": "我們有足夠的食物給全部三十位客人吃嗎？"
+      },
+      "collocations": [
+        { "en": "sufficient time", "zh": "足夠的時間" },
+        { "en": "sufficient information", "zh": "足夠的資訊" }
+      ],
+      "usage": "討論時間、預算或庫存夠不夠",
+      "note": "意思和 enough 相同，但比較正式。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-prior-adj",
+      "word": "prior",
+      "pos": "adj.",
+      "ipa": "/ˈpraɪɚ/",
+      "zh": "先前的、事先的",
+      "example": {
+        "en": "No prior cooking experience is needed for this beginner class.",
+        "zh": "這堂初學者課程不需要先前有烹飪經驗。"
+      },
+      "collocations": [
+        { "en": "prior experience", "zh": "先前的經驗" },
+        { "en": "prior approval", "zh": "事先核准" },
+        { "en": "prior to the meeting", "zh": "在會議之前" }
+      ],
+      "usage": "徵才條件、需要事先申請的規定",
+      "note": "形容詞 prior 放在名詞前面。prior to 的意思是「在…之前」，to 後面接名詞或 V-ing。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-eligible-adj",
+      "word": "eligible",
+      "pos": "adj.",
+      "ipa": "/ˈelɪdʒəbl/",
+      "zh": "符合資格的",
+      "example": {
+        "en": "Only students under eighteen are eligible for free tickets.",
+        "zh": "只有未滿十八歲的學生有資格拿到免費門票。"
+      },
+      "collocations": [
+        { "en": "be eligible for a discount", "zh": "有資格享有折扣" },
+        { "en": "be eligible to vote", "zh": "有資格投票" }
+      ],
+      "usage": "員工福利、會員優惠和活動報名的資格說明",
+      "note": "後面用「for＋名詞」或「to V」。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-mandatory-adj",
+      "word": "mandatory",
+      "pos": "adj.",
+      "ipa": "/ˈmændətɔːri/",
+      "zh": "強制的、必須做的",
+      "example": {
+        "en": "Everyone must come because the safety training is mandatory.",
+        "zh": "每個人都必須來，因為安全訓練是強制參加的。"
+      },
+      "collocations": [
+        { "en": "a mandatory meeting", "zh": "必須出席的會議" },
+        { "en": "mandatory training", "zh": "強制參加的訓練" }
+      ],
+      "usage": "員工訓練通知、工廠安全規定",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-optional-adj",
+      "word": "optional",
+      "pos": "adj.",
+      "ipa": "/ˈɑːpʃənəl/",
+      "zh": "可選擇的、非必須的",
+      "example": {
+        "en": "The tour is optional, so you can rest at the hotel.",
+        "zh": "這個行程可以自由參加，所以你可以留在飯店休息。"
+      },
+      "collocations": [
+        { "en": "an optional activity", "zh": "自由參加的活動" },
+        { "en": "optional insurance", "zh": "可自行選購的保險" }
+      ],
+      "usage": "旅遊行程、租車加購項目，常和 mandatory 對照",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-potential-adj",
+      "word": "potential",
+      "pos": "adj.",
+      "ipa": "/pəˈtenʃəl/",
+      "zh": "潛在的、可能的",
+      "example": {
+        "en": "Ten potential buyers came to look at the house.",
+        "zh": "有十位潛在買家來看這間房子。"
+      },
+      "collocations": [
+        { "en": "potential customers", "zh": "潛在顧客" },
+        { "en": "a potential problem", "zh": "可能發生的問題" }
+      ],
+      "usage": "行銷會議中討論如何吸引新客戶",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-substantial-adj",
+      "word": "substantial",
+      "pos": "adj.",
+      "ipa": "/səbˈstænʃəl/",
+      "zh": "相當大的、大量的",
+      "example": {
+        "en": "After a substantial price cut, sales doubled in one week.",
+        "zh": "大幅降價之後，銷售量在一週內變成兩倍。"
+      },
+      "collocations": [
+        { "en": "a substantial increase", "zh": "大幅增加" },
+        { "en": "a substantial discount", "zh": "很大的折扣" }
+      ],
+      "usage": "財務報告、新聞中說明數字變化很大",
+      "category": "finance",
+      "difficulty": 5
+    },
+    {
+      "id": "w-encourage-v",
+      "word": "encourage",
+      "pos": "v.",
+      "ipa": "/ɪnˈkɝːɪdʒ/",
+      "zh": "鼓勵",
+      "example": {
+        "en": "Good teachers encourage shy students to ask questions.",
+        "zh": "好老師會鼓勵害羞的學生發問。"
+      },
+      "collocations": [
+        { "en": "encourage him to apply", "zh": "鼓勵他去應徵" },
+        { "en": "be encouraged to attend", "zh": "受到鼓勵去參加" }
+      ],
+      "usage": "公司公告鼓勵員工參加活動或提供意見",
+      "note": "鼓勵某人做某事用「encourage＋人＋to V」。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-accept-v",
+      "word": "accept",
+      "pos": "v.",
+      "ipa": "/əkˈsept/",
+      "zh": "接受",
+      "example": {
+        "en": "Sorry, this store doesn't accept credit cards.",
+        "zh": "抱歉，這家店不收信用卡。"
+      },
+      "collocations": [
+        { "en": "accept the offer", "zh": "接受提議" },
+        { "en": "accept an invitation", "zh": "接受邀請" }
+      ],
+      "usage": "回覆錄取通知、商店說明付款方式",
+      "note": "不要和 except（除了…之外）搞混。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-contain-v",
+      "word": "contain",
+      "pos": "v.",
+      "ipa": "/kənˈteɪn/",
+      "zh": "裝有、含有",
+      "example": {
+        "en": "The box contains books, so it's very heavy.",
+        "zh": "箱子裡裝著書，所以非常重。"
+      },
+      "collocations": [
+        { "en": "contain sugar", "zh": "含有糖" },
+        { "en": "contain important information", "zh": "含有重要資訊" }
+      ],
+      "usage": "食品標示、包裹和文件的內容說明",
+      "note": "表示「裡面有」時，通常不用進行式。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-depend-v",
+      "word": "depend",
+      "pos": "v.",
+      "ipa": "/dɪˈpend/",
+      "zh": "取決於、依靠",
+      "example": {
+        "en": "Will we eat outside? It depends on the weather.",
+        "zh": "我們會在戶外用餐嗎？看天氣而定。"
+      },
+      "collocations": [
+        { "en": "depend on the price", "zh": "取決於價格" },
+        { "en": "depend on each other", "zh": "互相依靠" }
+      ],
+      "usage": "Part 2 常用 It depends on... 來回答，不直接說是或不是",
+      "note": "後面要接東西或人時，加 on。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-seem-v",
+      "word": "seem",
+      "pos": "v.",
+      "ipa": "/siːm/",
+      "zh": "似乎、好像",
+      "example": {
+        "en": "You seem busy, so I'll call back later.",
+        "zh": "你好像很忙，所以我晚點再打來。"
+      },
+      "collocations": [
+        { "en": "seem tired", "zh": "看起來很累" },
+        { "en": "seem to know", "zh": "似乎知道" }
+      ],
+      "usage": "Part 3 對話中委婉地說出自己的觀察",
+      "note": "後面接形容詞，不接副詞，也可以接 to V。",
+      "category": "daily",
+      "difficulty": 2
+    }
+  ],
+  "grammar": {
+    "title": "常考動詞搭配",
+    "points": [
+      {
+        "heading": "動詞＋人＋to V：鼓勵、允許、要求別人做事",
+        "body": "看到 encourage、allow、require、expect、remind，後面先接人，再接動作時，動作用 to V。改成被動後，to V 仍然留著，例如 be allowed to V、be required to V。make 和 let 不一樣，「人」的後面用原形動詞。",
+        "examples": [
+          { "en": "My boss encouraged me to apply for the position.", "zh": "我的主管鼓勵我去應徵這個職位。" },
+          { "en": "The bank requires customers to show an ID.", "zh": "這家銀行要求顧客出示身分證件。" },
+          { "en": "Guests are allowed to use the pool until ten.", "zh": "房客可以使用游泳池到十點。" }
+        ]
+      },
+      {
+        "heading": "動詞＋固定的介系詞：整組一起記",
+        "body": "有些動詞要先加介系詞，才能接後面的名詞。常考的有 participate in（參加）、contribute to（對…有貢獻）、depend on（取決於）、apply for（應徵、申請）、register for（報名）。看到空格前面是這些動詞，就先想它固定搭配的介系詞。",
+        "examples": [
+          { "en": "Twenty employees participated in the workshop.", "zh": "有二十位員工參加了工作坊。" },
+          { "en": "The delivery date depends on your location.", "zh": "送達日期取決於你的所在地。" },
+          { "en": "Her ideas contributed to our success.", "zh": "她的想法對我們的成功有貢獻。" }
+        ]
+      },
+      {
+        "heading": "直接接受詞的動詞：不用加介系詞",
+        "body": "discuss（討論）、attend（出席）、contact（聯絡）、consider（考慮）、avoid（避免）後面直接接名詞。不要受中文影響，寫成 discuss about 或 contact with。consider 和 avoid 後面如果是動作，就用 V-ing。",
+        "examples": [
+          { "en": "Let's discuss the budget after lunch.", "zh": "我們午餐後來討論預算吧。" },
+          { "en": "They are considering opening a second store.", "zh": "他們正在考慮開第二家店。" },
+          { "en": "Please avoid calling the office before nine.", "zh": "請避免在九點前打電話到辦公室。" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d46-g1",
+        "stem": "The price of the ticket depends ___ the day of the week.",
+        "options": ["in", "to", "at", "on"],
+        "answer": 3,
+        "explain": "depend 固定搭配 on，depend on 是「取決於」，整句是票價要看星期幾而定。in、to、at 都不能和 depend 組成這個意思：in 常搭配 participate，to 常搭配 contribute，at 通常接地點或時刻。"
+      },
+      {
+        "id": "d46-g2",
+        "stem": "Karen's manager encouraged her ___ for the new position.",
+        "options": ["apply", "to apply", "applying", "applied"],
+        "answer": 1,
+        "explain": "句型是「encourage＋人＋to V」，her 後面要用 to apply。原形 apply 要用在 make、let 這類動詞的「人」後面；encourage 的「人」後面不接 V-ing，所以 applying 不對；句中已經有動詞 encouraged，不能再接過去式 applied。"
+      },
+      {
+        "id": "d46-g3",
+        "stem": "The owners are considering ___ the restaurant on Mondays.",
+        "options": ["close", "to close", "closing", "closed"],
+        "answer": 2,
+        "explain": "consider 後面的動作用 V-ing，所以選 closing，意思是考慮星期一不營業。close 是原形，不能直接放在 considering 後面；to close 是常見錯誤，consider 後面不直接接 to V；closed 是過去式或過去分詞，也不能當 consider 的受詞。"
+      },
+      {
+        "id": "d46-g4",
+        "stem": "The team will ___ the new safety rules at this afternoon's meeting.",
+        "options": ["discuss", "talk", "participate", "depend"],
+        "answer": 0,
+        "explain": "空格後面直接接名詞 the new safety rules，中間沒有介系詞，所以用 discuss。其他三個字都要先加介系詞：talk about（談論）、participate in（參加）、depend on（取決於）。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d46-l1",
+      "part": 2,
+      "script": [
+        { "speaker": "W1", "text": "Would you consider working the late shift on Friday?" }
+      ],
+      "scriptZh": "你願意考慮星期五上晚班嗎？（A）可以，我那天晚上有空。（B）她星期五上班遲到了。（C）大約十二名工人。",
+      "questions": [
+        {
+          "id": "d46-l1-q1",
+          "options": [
+            "Sure, I'm free that evening.",
+            "She was late for work on Friday.",
+            "About twelve workers."
+          ],
+          "answer": 0,
+          "explain": "對方問你願不願意考慮上晚班，A 說可以，並補充那天晚上有空。B 重複 late 和 Friday，但問句中沒有提到 She；C 回答人數，只是用 workers 和 working 的發音相近來混淆。"
+        }
+      ]
+    },
+    {
+      "id": "d46-l2",
+      "part": 2,
+      "script": [
+        { "speaker": "M1", "text": "How long does it take to get to the airport?" }
+      ],
+      "scriptZh": "到機場要多久？（A）在 12 號登機門。（B）我要買藍色的那個。（C）要看交通狀況。",
+      "questions": [
+        {
+          "id": "d46-l2-q1",
+          "options": [
+            "At Gate 12.",
+            "I'll take the blue one.",
+            "It depends on the traffic."
+          ],
+          "answer": 2,
+          "explain": "How long 問時間長短，C 沒有直接說幾分鐘，而是說要看交通狀況，是合理的回答。A 回答的是地點，用 Gate 讓人聯想到機場；B 重複 take，但這裡的意思是買下某樣東西。"
+        }
+      ]
+    },
+    {
+      "id": "d46-l3",
+      "part": 2,
+      "script": [
+        { "speaker": "W2", "text": "Is the safety training mandatory?" }
+      ],
+      "scriptZh": "安全訓練是強制參加的嗎？（A）火車六點開。（B）不是，但我們鼓勵大家都來。（C）是的，他總是很安全地開車上班。",
+      "questions": [
+        {
+          "id": "d46-l3-q1",
+          "options": [
+            "The train leaves at six.",
+            "No, but we encourage everyone to come.",
+            "Yes, he always drives very safely to work."
+          ],
+          "answer": 1,
+          "explain": "對方問訓練是不是強制的，B 回答不是，但鼓勵大家參加。A 的 train 和 training 發音相近，但說的是火車；C 雖然用 Yes 開頭，後面說的卻是某個人開車的習慣，只是用 safely 和 safety 的發音相近來混淆。"
+        }
+      ]
+    },
+    {
+      "id": "d46-l4",
+      "part": 3,
+      "script": [
+        { "speaker": "W1", "text": "Hello, this is Grace Adeyemi from Pinewood Clinic. I'm calling about your leadership seminar in May." },
+        { "speaker": "M1", "text": "Thanks for calling, Ms. Adeyemi. What would you like to know?" },
+        { "speaker": "W1", "text": "I'm not sure if I'm eligible. Your website says you require two years of management experience, but I've been a supervisor for only one year." },
+        { "speaker": "M1", "text": "That's all right. We also accept people who have a letter of recommendation from their employer." },
+        { "speaker": "W1", "text": "Great. My director encouraged me to attend, so I'm sure she'll write one for me." },
+        { "speaker": "M1", "text": "Perfect. Please send us the letter by Friday. We expect the seminar to fill up quickly." },
+        { "speaker": "W1", "text": "OK, I'll talk to her this afternoon. By the way, does the fee include lunch?" },
+        { "speaker": "M1", "text": "Yes, it does. All the course materials are included, too." }
+      ],
+      "scriptZh": "女：你好，我是 Pinewood Clinic 的 Grace Adeyemi。我打來詢問你們五月的領導力研討會。男：謝謝您的來電，Adeyemi 女士。您想知道什麼呢？女：我不確定自己是否符合資格。你們的網站說需要兩年的管理經驗，但我當主管才一年。男：沒關係。我們也接受有雇主推薦信的人。女：太好了。我們主任鼓勵我參加，所以我相信她會幫我寫一封。男：太好了。請在星期五前把推薦信寄給我們。我們預計研討會很快就會額滿。女：好的，我今天下午會跟她談。對了，費用有包含午餐嗎？男：有的。所有的課程教材也都包含在內。",
+      "questions": [
+        {
+          "id": "d46-l4-q1",
+          "stem": "Why is the woman calling?",
+          "options": [
+            "To cancel her registration",
+            "To find out if she can attend",
+            "To offer to lead a seminar",
+            "To complain about a high fee"
+          ],
+          "answer": 1,
+          "explain": "女子說 I'm not sure if I'm eligible，想確認自己有沒有資格參加研討會，所以選 B。A 不對，她還沒有報名，也沒有要取消；C 不對，她是要參加，不是要主講；D 不對，她只問費用有沒有包含午餐，沒有抱怨太貴。"
+        },
+        {
+          "id": "d46-l4-q2",
+          "stem": "What does the man ask the woman to send?",
+          "options": [
+            "A letter from her employer",
+            "A copy of her certificate",
+            "A list of her coworkers",
+            "A payment for the materials"
+          ],
+          "answer": 0,
+          "explain": "男子先說可以接受雇主的推薦信，再說 Please send us the letter by Friday，所以選 A。B 的證書和 C 的同事名單都沒有提到；D 不對，教材已經包含在費用裡，他也沒有請她寄錢。"
+        },
+        {
+          "id": "d46-l4-q3",
+          "stem": "What will the woman probably do this afternoon?",
+          "options": [
+            "Visit a website",
+            "Have lunch with a client",
+            "Pick up course materials",
+            "Speak with her director"
+          ],
+          "answer": 3,
+          "explain": "女子說 I'll talk to her this afternoon，her 指的是前面提到的主任，所以選 D。A 的網站她已經看過了；B 的午餐是問費用有沒有包含，沒有提到客戶；C 的教材是研討會才會提供的。"
+        }
+      ]
+    },
+    {
+      "id": "d46-l5",
+      "part": 4,
+      "script": [
+        { "speaker": "M2", "text": "Good morning, and thank you all for volunteering at the city book fair, sponsored by Crestview Books." },
+        { "speaker": "M2", "text": "We expect about two thousand visitors today, so please listen carefully." },
+        { "speaker": "M2", "text": "First, all volunteers are required to wear a yellow shirt, so take one before you leave this room." },
+        { "speaker": "M2", "text": "Your main job is to help visitors find the booths they are looking for." },
+        { "speaker": "M2", "text": "If people ask you about book prices, don't guess. Just send them to the information desk." },
+        { "speaker": "M2", "text": "To avoid long lines at lunch, half of you will eat at eleven thirty, and the others will eat at twelve thirty." },
+        { "speaker": "M2", "text": "Your lunch time is printed on the back of your name badge." },
+        { "speaker": "M2", "text": "Now, let's take a walk around the hall so that you know where everything is." }
+      ],
+      "scriptZh": "大家早安，謝謝各位來擔任本市書展的志工，這次書展由 Crestview Books 贊助。我們預計今天會有大約兩千位訪客，所以請仔細聽。首先，所有志工都必須穿黃色上衣，所以離開這個房間之前請拿一件。各位的主要工作是幫助訪客找到他們要找的攤位。如果有人問你書的價格，請不要用猜的，只要請他們去服務臺就好。為了避免午餐時間大排長龍，你們有一半的人會在十一點半用餐，其他人則在十二點半用餐。你的用餐時間印在名牌的背面。現在，我們一起在展場走一圈，好讓各位知道所有東西的位置。",
+      "questions": [
+        {
+          "id": "d46-l5-q1",
+          "stem": "Who most likely are the listeners?",
+          "options": [
+            "Book writers",
+            "Store customers",
+            "Event volunteers",
+            "Restaurant workers"
+          ],
+          "answer": 2,
+          "explain": "說話者感謝大家擔任書展志工（thank you all for volunteering），所以選 C。A 的作家沒有提到；B 不對，來看書展的訪客是聽眾要幫助的人；D 不對，午餐只是說明用餐時間，聽眾不是餐廳員工。"
+        },
+        {
+          "id": "d46-l5-q2",
+          "stem": "What should the listeners do if someone asks about prices?",
+          "options": [
+            "Check a printed price list",
+            "Send the person to a desk",
+            "Call the store manager",
+            "Guess the correct amount"
+          ],
+          "answer": 1,
+          "explain": "說話者說 Just send them to the information desk，也就是請對方去服務臺，所以選 B。A 的價目表和 C 的店經理都沒有提到；D 正好相反，他說 don't guess，不要用猜的。"
+        },
+        {
+          "id": "d46-l5-q3",
+          "stem": "What will the listeners probably do next?",
+          "options": [
+            "Walk around the hall",
+            "Have lunch together",
+            "Print their name badges",
+            "Set up the book booths"
+          ],
+          "answer": 0,
+          "explain": "最後一句說 Now, let's take a walk around the hall，所以選 A。B 的午餐要等到十一點半或十二點半，而且是分兩批用餐；C 的名牌已經印好，背面有用餐時間；D 不對，志工的工作是帶訪客找攤位，沒有說要搭攤位。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d46-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "web page",
+          "text": "Millbrook Public Library\nHome | Borrowing | Events | Contact Us\n\nLibrary Cards\nAnyone who lives or works in Millbrook is eligible for a free library card. To obtain one, please visit the front desk with a photo ID. Children under 12 also require a parent's signature.\n\nWhat You Can Borrow\nItem | Limit | Borrowing period\nBooks | 10 | 3 weeks\nMagazines | 5 | 1 week\nDVDs | 3 | 1 week\n\nRenewals\nYou may renew a book once, online or by phone, unless another person has reserved it. Magazines and DVDs cannot be renewed.\n\nLate Items\nThe charge is $0.25 per day for each late item. Members who owe more than $10.00 are not allowed to borrow anything until they pay the full amount. To help you avoid late charges, we send an email reminder two days before each due date.\n\nPlease treat all items with care. If you lose or damage an item, you will be required to pay for a replacement."
+        }
+      ],
+      "documentZh": "Millbrook 公共圖書館。首頁｜借閱｜活動｜聯絡我們。借書證：凡是在 Millbrook 居住或工作的人，都有資格申辦免費的借書證。要取得借書證，請攜帶有照片的身分證件到櫃檯辦理。未滿 12 歲的兒童還需要家長簽名。可借閱的項目：項目｜上限｜借閱期限。書籍｜10｜3 週。雜誌｜5｜1 週。DVD｜3｜1 週。續借：書籍可以在網路上或透過電話續借一次，除非有其他人已經預約。雜誌和 DVD 不能續借。逾期項目：每件逾期項目每天收費 0.25 美元。欠款超過 10 美元的會員，在付清全額之前不可以借任何東西。為了幫助您避免逾期費用，我們會在每個到期日的前兩天寄電子郵件提醒。請愛惜所有館藏。如果您遺失或損壞借閱的項目，就必須支付更換的費用。",
+      "questions": [
+        {
+          "id": "d46-r1-q1",
+          "stem": "What is the purpose of the web page?",
+          "options": [
+            "To announce new opening hours",
+            "To advertise a reading event",
+            "To explain borrowing rules",
+            "To ask people to donate books"
+          ],
+          "answer": 2,
+          "explain": "整頁說明如何辦借書證、可以借多少、續借和逾期的規定，所以目的是說明借閱規定。開放時間沒有提到；Events 只是網頁上方的選單，沒有宣傳任何活動；也沒有請大家捐書。"
+        },
+        {
+          "id": "d46-r1-q2",
+          "stem": "Who is eligible for a library card?",
+          "options": [
+            "Only people over the age of 12",
+            "People who work in Millbrook",
+            "Only students at local schools",
+            "People who pay a small fee"
+          ],
+          "answer": 1,
+          "explain": "文中寫 Anyone who lives or works in Millbrook is eligible，所以在 Millbrook 工作的人有資格。未滿 12 歲的兒童只要有家長簽名也能辦；文中沒有限定學生；借書證是免費的（free），不用付費。"
+        },
+        {
+          "id": "d46-r1-q3",
+          "stem": "What is indicated about DVDs?",
+          "options": [
+            "They cannot be renewed.",
+            "They can be kept for three weeks.",
+            "They must be reserved by phone.",
+            "They may not leave the library."
+          ],
+          "answer": 0,
+          "explain": "文中寫 Magazines and DVDs cannot be renewed，所以 DVD 不能續借。可以借三週的是書籍，DVD 只能借一週；by phone 是續借書籍的方式，不是預約 DVD 的規定；表格列出 DVD 的借閱期限是一週，表示可以借出圖書館。"
+        },
+        {
+          "id": "d46-r1-q4",
+          "stem": "What will happen if a member owes $12.00?",
+          "options": [
+            "The library will call the member.",
+            "The member must return the card.",
+            "The charge will increase to $0.50 a day.",
+            "The member cannot borrow more items."
+          ],
+          "answer": 3,
+          "explain": "文中寫欠款超過 10 美元的會員，付清之前 are not allowed to borrow anything。12 美元已經超過 10 美元，所以不能再借東西。圖書館是用電子郵件提醒到期日，沒有說會打電話；沒有說要交回借書證；每天的費用是 0.25 美元，沒有說會提高。"
+        }
+      ]
+    },
+    {
+      "id": "d46-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "notice",
+          "text": "Summit Electronics\nNotice to All Staff: Fall Workshops\n\nThis October, we are offering four workshops to help our employees improve their skills. All of them will be held in the main conference room from 1:00 P.M. to 4:00 P.M.\n\nWorkshop | Date | Instructor\nData Safety | October 6 | Henrik Larsen\nCustomer Communication | October 13 | Priya Patel\nBusiness Writing | October 20 | Karen Olsen\nProject Planning | October 27 | Samuel Okafor\n\nData Safety is mandatory for all staff, and you do not need to register for it. The other three workshops are optional, but we encourage everyone to take at least one.\n\nTo be eligible for an optional workshop, you must have worked here for at least six months. Prior approval from your supervisor is also required. Please email Ana Souza in Human Resources by September 22 to register. Each optional workshop is limited to 20 people."
+        },
+        {
+          "kind": "email",
+          "text": "To: Ana Souza\nFrom: Anil Kumar\nDate: September 18\nSubject: Fall workshops\n\nDear Ms. Souza,\n\nI joined the sales team in January, and I would like to participate in one of the optional workshops this fall.\n\nAt first, I was considering Ms. Olsen's workshop because I write many reports for our clients. However, I will be visiting a client in Denver from October 19 to 21. Therefore, please register me for Mr. Okafor's workshop instead. My supervisor, Ingrid Weber, has already approved my request. I have attached her signed approval form.\n\nI also have a question about the mandatory workshop. Are we expected to bring our own laptops? The notice does not mention this.\n\nThank you for your help.\n\nBest regards,\nAnil Kumar\nSales Department"
+        }
+      ],
+      "documentZh": "【公告】Summit Electronics 全體員工公告：秋季工作坊。今年十月，我們將提供四場工作坊，幫助員工提升技能。所有工作坊都在主會議室舉行，時間是下午 1:00 到 4:00。工作坊｜日期｜講師。資料安全｜10 月 6 日｜Henrik Larsen。顧客溝通｜10 月 13 日｜Priya Patel。商業寫作｜10 月 20 日｜Karen Olsen。專案規劃｜10 月 27 日｜Samuel Okafor。資料安全工作坊是全體員工都必須參加的，不需要報名。其他三場可以自由選擇參加，但我們鼓勵每個人至少參加一場。要符合自選工作坊的資格，你必須在本公司工作至少六個月，也需要主管事先核准。請在 9 月 22 日前寄電子郵件給人力資源部的 Ana Souza 報名。每場自選工作坊限 20 人。\n\n【電子郵件】收件人：Ana Souza。寄件人：Anil Kumar。日期：9 月 18 日。主旨：秋季工作坊。Souza 女士您好，我在一月加入業務團隊，今年秋天想參加其中一場自選工作坊。起初我考慮的是 Olsen 女士的工作坊，因為我要為客戶寫很多報告。不過，我 10 月 19 日到 21 日會去丹佛拜訪客戶。因此，請改為幫我報名 Okafor 先生的工作坊。我的主管 Ingrid Weber 已經核准我的申請，我附上了她簽名的核准表。關於必須參加的那場工作坊，我還有一個問題。我們需要自己帶筆記型電腦嗎？公告沒有提到這一點。謝謝您的協助。Anil Kumar，業務部 敬上",
+      "questions": [
+        {
+          "id": "d46-r2-q1",
+          "stem": "According to the notice, what is true about the Data Safety workshop?",
+          "options": [
+            "It is limited to 20 people.",
+            "All employees must attend it.",
+            "It requires a supervisor's approval.",
+            "Employees must register by September 22."
+          ],
+          "answer": 1,
+          "explain": "公告寫 Data Safety is mandatory for all staff，所以全體員工都必須參加。限 20 人、需要主管核准和 9 月 22 日前報名，都是另外三場自選工作坊的規定；公告也寫明 Data Safety 不需要報名。"
+        },
+        {
+          "id": "d46-r2-q2",
+          "stem": "What is the main purpose of the email?",
+          "options": [
+            "To recommend an instructor",
+            "To ask for time off",
+            "To sign up for a workshop",
+            "To report a schedule mistake"
+          ],
+          "answer": 2,
+          "explain": "Kumar 先生寫 please register me for Mr. Okafor's workshop，目的是報名工作坊。他提到講師只是為了說明想上哪一場，不是在推薦；去丹佛是出差拜訪客戶，不是請假；他也沒有說公告的時間有錯。"
+        },
+        {
+          "id": "d46-r2-q3",
+          "stem": "Which workshop does Mr. Kumar want to take instead of his first choice?",
+          "options": [
+            "Data Safety",
+            "Customer Communication",
+            "Business Writing",
+            "Project Planning"
+          ],
+          "answer": 3,
+          "explain": "要對照兩篇：電子郵件說改報 Mr. Okafor 的工作坊，公告的表格顯示 Samuel Okafor 教的是 Project Planning。Data Safety 是 Larsen 先生教的，而且人人都要參加；Customer Communication 是 Patel 女士教的，郵件沒有提到；Business Writing 是 Olsen 女士教的，那是他原本考慮的第一選擇。"
+        },
+        {
+          "id": "d46-r2-q4",
+          "stem": "Why is Mr. Kumar unable to attend the October 20 workshop?",
+          "options": [
+            "He will be visiting a client.",
+            "He is too new to be eligible.",
+            "The workshop is already full.",
+            "His supervisor did not approve it."
+          ],
+          "answer": 0,
+          "explain": "他說 10 月 19 日到 21 日要去丹佛拜訪客戶，剛好和 10 月 20 日的工作坊撞期。他一月就加入公司，到九月已超過六個月，符合資格；郵件沒有說工作坊額滿；他的主管已經核准他的申請，沒有拒絕。"
+        },
+        {
+          "id": "d46-r2-q5",
+          "stem": "What does Mr. Kumar want to know about the October 6 workshop?",
+          "options": [
+            "Where it will take place",
+            "Who the instructor is",
+            "What he should bring",
+            "How long it will last"
+          ],
+          "answer": 2,
+          "explain": "公告顯示 10 月 6 日是必須參加的 Data Safety，而他在郵件中問這場工作坊要不要自己帶筆記型電腦，所以是想知道該帶什麼。地點（主會議室）、講師（Henrik Larsen）和時間長度（下午 1:00 到 4:00）公告都寫了，他沒有問。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d46-p1",
+      "stem": "Next month, Brightway Foods will ___ a survey of its customers in three cities.",
+      "options": ["participate", "conduct", "depend", "seem"],
+      "answer": 1,
+      "explain": "conduct a survey 是固定搭配，意思是「進行問卷調查」。participate 後面要加 in，depend 後面要加 on，都不能直接接 a survey；seem 是「似乎」，後面通常接形容詞或 to V，不能表示「做」一項調查。"
+    },
+    {
+      "id": "d46-p2",
+      "stem": "The price of the two-day tour ___ breakfast and all museum tickets.",
+      "options": ["includes", "including", "inclusion", "to include"],
+      "answer": 0,
+      "explain": "句子還沒有動詞，主詞 The price 是單數，所以用 includes。including 是介系詞或 V-ing，不能單獨當動詞；inclusion 是名詞；to include 是不定詞，也不能當句子的主要動詞。"
+    },
+    {
+      "id": "d46-p3",
+      "stem": "Part-time workers are not ___ for the monthly travel allowance.",
+      "options": ["optional", "reliable", "eligible", "prior"],
+      "answer": 2,
+      "explain": "be eligible for 是「有資格得到」，整句是兼職員工沒有資格領每月的交通津貼。optional 形容可以選擇要不要做的事，不形容員工；reliable 是「可靠的」，和領津貼無關；prior 的意思是「先前的」，要放在名詞前面。"
+    },
+    {
+      "id": "d46-p4",
+      "stem": "Mr. Mori will ___ our company at the electronics trade fair in Berlin.",
+      "options": ["contain", "ensure", "depend", "represent"],
+      "answer": 3,
+      "explain": "represent our company 是「代表我們公司」，符合去參展的情境。contain 是「裝有、含有」，人不能裝有一家公司；ensure 是「確保」，後面要接想達成的結果，不接公司；depend 後面要加 on 才能接受詞。"
+    },
+    {
+      "id": "d46-p5",
+      "stem": "Please check the figures twice to avoid ___ mistakes in the report.",
+      "options": ["make", "making", "to make", "made"],
+      "answer": 1,
+      "explain": "avoid 後面的動作用 V-ing，所以選 making。make 是原形，不能直接放在 avoid 後面；to make 是常見錯誤，avoid 不接 to V；made 是過去式或過去分詞，也不能當 avoid 的受詞。"
+    },
+    {
+      "id": "d46-p6",
+      "stem": "Employees must obtain prior ___ from a supervisor before they work overtime.",
+      "options": ["approve", "approved", "approvingly", "approval"],
+      "answer": 3,
+      "explain": "prior 是形容詞，後面要接名詞，所以選 approval，prior approval 是「事先核准」。approve 是動詞，approved 是過去式或過去分詞，approvingly 是副詞，都不能當 obtain 的受詞。"
+    },
+    {
+      "id": "d46-p7",
+      "stem": "All volunteers are required ___ their name badges during the event.",
+      "options": ["wear", "wearing", "to wear", "worn"],
+      "answer": 2,
+      "explain": "這是「require＋人＋to V」的被動式，be required 後面用 to V，所以選 to wear。wear 少了 to；wearing 是 V-ing，不能接在 be required 後面表示「必須做」；worn 是過去分詞，後面也不能直接接 their name badges。"
+    },
+    {
+      "id": "d46-p8",
+      "stem": "The Friday workshop is ___, so employees can decide whether to attend.",
+      "options": ["mandatory", "optional", "eligible", "urgent"],
+      "answer": 1,
+      "explain": "後半句說員工可以自己決定要不要參加，所以是 optional（可選擇的）。mandatory 是「強制的」，意思正好相反；eligible 形容有資格的人，不用來說明活動能不能選擇；urgent 是「緊急的」，不能當作「可以自己決定要不要參加」的理由。"
+    },
+    {
+      "id": "d46-p9",
+      "stem": "The first report did not contain ___ information for us to make a decision.",
+      "options": ["sufficient", "sufficiently", "sufficiency", "suffice"],
+      "answer": 0,
+      "explain": "空格後面是名詞 information，要用形容詞 sufficient 來修飾，意思是「足夠的資訊」。sufficiently 是副詞，不能直接修飾名詞；sufficiency 是名詞，不放在 information 前面；suffice 是動詞，句中已經有動詞 contain。"
+    },
+    {
+      "id": "d46-p10",
+      "stem": "Crestview Books ___ a ten percent discount to customers who join its reading club.",
+      "options": ["accepts", "encourages", "offers", "depends"],
+      "answer": 2,
+      "explain": "句型是「offer＋東西＋to＋人」，意思是提供九折優惠給顧客。accept 是「接受」，優惠是書店給顧客的，方向相反；encourage 後面通常先接被鼓勵的人，不能說鼓勵折扣給顧客；depend 後面要加 on。"
+    }
+  ]
+}

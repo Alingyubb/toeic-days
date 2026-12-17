@@ -1,0 +1,1258 @@
+{
+  "day": 17,
+  "title": "報告與文件",
+  "goal": "能談論報告和表格的內容，並從空格位置和字尾找出名詞。",
+  "words": [
+    {
+      "id": "w-report-n",
+      "word": "report",
+      "pos": "n. / v.",
+      "ipa": "/rɪˈpɔːrt/",
+      "zh": "報告；回報",
+      "example": {
+        "en": "My report explains why sales are down this month.",
+        "zh": "我的報告說明這個月的銷售額為什麼下滑。"
+      },
+      "collocations": [
+        {
+          "en": "write a report",
+          "zh": "寫報告"
+        },
+        {
+          "en": "a sales report",
+          "zh": "銷售報告"
+        },
+        {
+          "en": "report a problem",
+          "zh": "回報問題"
+        }
+      ],
+      "usage": "主管催報告，或告示請員工回報機器故障",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-form-n",
+      "word": "form",
+      "pos": "n.",
+      "ipa": "/fɔːrm/",
+      "zh": "表格",
+      "example": {
+        "en": "To join the gym, write your name and address on this form.",
+        "zh": "要加入健身房，請在這張表格上寫下你的姓名和地址。"
+      },
+      "collocations": [
+        {
+          "en": "fill out a form",
+          "zh": "填寫表格"
+        },
+        {
+          "en": "an application form",
+          "zh": "申請表"
+        },
+        {
+          "en": "an order form",
+          "zh": "訂購單"
+        }
+      ],
+      "usage": "Part 7 的申請表、訂購單和意見表",
+      "note": "不要和 from（來自）搞混，兩個字的字母順序不同。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-record-n",
+      "word": "record",
+      "pos": "n.",
+      "ipa": "/ˈrekɚd/",
+      "zh": "紀錄",
+      "example": {
+        "en": "The clinic keeps a record of every visit.",
+        "zh": "這家診所會保留每次看診的紀錄。"
+      },
+      "collocations": [
+        {
+          "en": "keep a record",
+          "zh": "留下紀錄"
+        },
+        {
+          "en": "medical records",
+          "zh": "病歷"
+        },
+        {
+          "en": "sales records",
+          "zh": "銷售紀錄"
+        }
+      ],
+      "usage": "客服人員查詢付款或訂單紀錄",
+      "note": "名詞的重音在前面。當動詞「記錄、錄製」時重音在後面，唸 /rɪˈkɔːrd/。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-data-n",
+      "word": "data",
+      "pos": "n.",
+      "ipa": "/ˈdeɪtə/",
+      "zh": "資料、數據",
+      "example": {
+        "en": "These machines collect weather data every hour.",
+        "zh": "這些機器每小時收集一次天氣資料。"
+      },
+      "collocations": [
+        {
+          "en": "collect data",
+          "zh": "收集資料"
+        },
+        {
+          "en": "sales data",
+          "zh": "銷售數據"
+        },
+        {
+          "en": "customer data",
+          "zh": "顧客資料"
+        }
+      ],
+      "usage": "市場調查、銷售分析的會議",
+      "note": "不加 s。後面的動詞用單數或複數都有人用。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-chart-n",
+      "word": "chart",
+      "pos": "n.",
+      "ipa": "/tʃɑːrt/",
+      "zh": "圖表",
+      "example": {
+        "en": "Look at the chart and find the month with the highest sales.",
+        "zh": "看這張圖表，找出銷售額最高的月份。"
+      },
+      "collocations": [
+        {
+          "en": "look at the chart",
+          "zh": "看這張圖表"
+        },
+        {
+          "en": "a pie chart",
+          "zh": "圓餅圖"
+        },
+        {
+          "en": "a bar chart",
+          "zh": "長條圖"
+        }
+      ],
+      "usage": "Part 3、4 的圖表題和簡報說明",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-graph-n",
+      "word": "graph",
+      "pos": "n.",
+      "ipa": "/ɡræf/",
+      "zh": "統計圖、曲線圖",
+      "example": {
+        "en": "The line on the graph goes up every summer.",
+        "zh": "統計圖上的線每年夏天都會往上升。"
+      },
+      "collocations": [
+        {
+          "en": "a line graph",
+          "zh": "折線圖"
+        },
+        {
+          "en": "draw a graph",
+          "zh": "畫統計圖"
+        }
+      ],
+      "usage": "簡報中說明銷售額上升或下降",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-summary-n",
+      "word": "summary",
+      "pos": "n.",
+      "ipa": "/ˈsʌməri/",
+      "zh": "摘要",
+      "example": {
+        "en": "Nobody has time for fifty pages, so send a short summary.",
+        "zh": "沒有人有時間看五十頁，所以請寄一份簡短的摘要。"
+      },
+      "collocations": [
+        {
+          "en": "a short summary",
+          "zh": "簡短的摘要"
+        },
+        {
+          "en": "write a summary",
+          "zh": "寫摘要"
+        },
+        {
+          "en": "a summary of the meeting",
+          "zh": "會議摘要"
+        }
+      ],
+      "usage": "會議後整理重點、報告的第一頁",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-section-n",
+      "word": "section",
+      "pos": "n.",
+      "ipa": "/ˈsekʃn/",
+      "zh": "部分、章節",
+      "example": {
+        "en": "Our report has three sections: sales, costs, and next year's plans.",
+        "zh": "我們的報告有三個部分：銷售額、成本和明年的計畫。"
+      },
+      "collocations": [
+        {
+          "en": "the last section of the report",
+          "zh": "報告的最後一節"
+        },
+        {
+          "en": "the sports section",
+          "zh": "體育版"
+        },
+        {
+          "en": "the frozen food section",
+          "zh": "冷凍食品區"
+        }
+      ],
+      "usage": "說明表格要填哪一欄，或超市商品在哪一區",
+      "note": "指整體中的一部分，可以是報告的一節、報紙的一版或商店的一區。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-page-n",
+      "word": "page",
+      "pos": "n.",
+      "ipa": "/peɪdʒ/",
+      "zh": "頁",
+      "example": {
+        "en": "Please turn to page ten in your book.",
+        "zh": "請翻到課本第十頁。"
+      },
+      "collocations": [
+        {
+          "en": "the last page",
+          "zh": "最後一頁"
+        },
+        {
+          "en": "turn the page",
+          "zh": "翻頁"
+        },
+        {
+          "en": "a web page",
+          "zh": "網頁"
+        }
+      ],
+      "usage": "討論報告時指出內容在第幾頁",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-signature-n",
+      "word": "signature",
+      "pos": "n.",
+      "ipa": "/ˈsɪɡnətʃɚ/",
+      "zh": "簽名",
+      "example": {
+        "en": "We need your signature on the last page.",
+        "zh": "我們需要你在最後一頁簽名。"
+      },
+      "collocations": [
+        {
+          "en": "a customer's signature",
+          "zh": "顧客簽名"
+        },
+        {
+          "en": "an electronic signature",
+          "zh": "電子簽名"
+        }
+      ],
+      "usage": "表格最下方的簽名欄、簽收包裹",
+      "note": "這是名詞，動詞是 sign。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-submit-v",
+      "word": "submit",
+      "pos": "v.",
+      "ipa": "/səbˈmɪt/",
+      "zh": "提交、繳交",
+      "example": {
+        "en": "Students must submit their homework to the teacher by Friday.",
+        "zh": "學生必須在星期五以前把作業交給老師。"
+      },
+      "collocations": [
+        {
+          "en": "submit a report",
+          "zh": "交報告"
+        },
+        {
+          "en": "submit an application",
+          "zh": "提交申請"
+        },
+        {
+          "en": "submit a form online",
+          "zh": "在網路上提交表格"
+        }
+      ],
+      "usage": "公告說明表格或報告要交給誰、什麼時候交",
+      "note": "交給某人用 to：submit the form to the manager。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-review-v",
+      "word": "review",
+      "pos": "v. / n.",
+      "ipa": "/rɪˈvjuː/",
+      "zh": "檢視；評論",
+      "example": {
+        "en": "Let's review the plan again and look for problems.",
+        "zh": "我們再檢視一次計畫，看看有沒有問題。"
+      },
+      "collocations": [
+        {
+          "en": "review the contract",
+          "zh": "檢視合約"
+        },
+        {
+          "en": "customer reviews",
+          "zh": "顧客評論"
+        },
+        {
+          "en": "a performance review",
+          "zh": "績效考核"
+        }
+      ],
+      "usage": "會議前檢視文件；Part 7 的產品或餐廳評論",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-update-v",
+      "word": "update",
+      "pos": "v. / n.",
+      "ipa": "/ˌʌpˈdeɪt/",
+      "zh": "更新；最新消息",
+      "example": {
+        "en": "The bakery updates its website every time prices change.",
+        "zh": "這家麵包店每次調整價格都會更新網站。"
+      },
+      "collocations": [
+        {
+          "en": "update the website",
+          "zh": "更新網站"
+        },
+        {
+          "en": "update the list",
+          "zh": "更新名單"
+        },
+        {
+          "en": "a project update",
+          "zh": "專案的最新進度"
+        }
+      ],
+      "usage": "更新網站、聯絡資料或專案進度",
+      "note": "當動詞時重音在後面；當名詞時重音在前面，唸 /ˈʌpdeɪt/。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-accurate-adj",
+      "word": "accurate",
+      "pos": "adj.",
+      "ipa": "/ˈækjərət/",
+      "zh": "準確的",
+      "example": {
+        "en": "Is your watch accurate? Mine is always five minutes slow.",
+        "zh": "你的手錶準嗎？我的總是慢五分鐘。"
+      },
+      "collocations": [
+        {
+          "en": "accurate information",
+          "zh": "準確的資訊"
+        },
+        {
+          "en": "accurate figures",
+          "zh": "準確的數字"
+        }
+      ],
+      "usage": "確認報告、地址或帳單的內容沒有錯",
+      "note": "字尾的 ate 唸 /ət/，不要唸成 eight。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-copy-n",
+      "word": "copy",
+      "pos": "n. / v.",
+      "ipa": "/ˈkɑːpi/",
+      "zh": "影本；影印",
+      "example": {
+        "en": "Could you make a copy of my passport on this machine?",
+        "zh": "可以請你用這台機器影印一份我的護照嗎？"
+      },
+      "collocations": [
+        {
+          "en": "make a copy",
+          "zh": "影印一份"
+        },
+        {
+          "en": "a copy of the receipt",
+          "zh": "收據的影本"
+        },
+        {
+          "en": "copy a document",
+          "zh": "影印文件"
+        }
+      ],
+      "usage": "請同事影印開會資料、退貨時附上收據影本",
+      "note": "複數是 copies，y 要改成 ies。",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-paragraph-n",
+      "word": "paragraph",
+      "pos": "n.",
+      "ipa": "/ˈpærəɡræf/",
+      "zh": "段落",
+      "example": {
+        "en": "The first paragraph of the letter is only two sentences long.",
+        "zh": "這封信的第一段只有兩句話。"
+      },
+      "collocations": [
+        {
+          "en": "the first paragraph",
+          "zh": "第一段"
+        },
+        {
+          "en": "a short paragraph",
+          "zh": "一小段文字"
+        }
+      ],
+      "usage": "Part 7 題目會問某一段（例如 paragraph 2）的內容",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-figure-n",
+      "word": "figure",
+      "pos": "n.",
+      "ipa": "/ˈfɪɡjɚ/",
+      "zh": "數字；附圖",
+      "example": {
+        "en": "Add up all the figures, and write the total here.",
+        "zh": "把所有數字加起來，然後在這裡寫下總數。"
+      },
+      "collocations": [
+        {
+          "en": "sales figures",
+          "zh": "銷售數字"
+        },
+        {
+          "en": "check the figures",
+          "zh": "核對數字"
+        },
+        {
+          "en": "see Figure 2",
+          "zh": "請看圖 2"
+        }
+      ],
+      "usage": "主管討論銷售數字，或請員工修正報告",
+      "note": "商業文章中多半指統計出來的數字；Figure 1 則是「圖 1」。",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-proofread-v",
+      "word": "proofread",
+      "pos": "v.",
+      "ipa": "/ˈpruːfriːd/",
+      "zh": "校對",
+      "example": {
+        "en": "Can you proofread my letter for spelling mistakes?",
+        "zh": "你可以幫我校對這封信，看有沒有拼錯字嗎？"
+      },
+      "collocations": [
+        {
+          "en": "proofread a report",
+          "zh": "校對報告"
+        },
+        {
+          "en": "proofread an email",
+          "zh": "校對電子郵件"
+        }
+      ],
+      "usage": "寄出信件或印刷手冊前，請同事檢查錯字",
+      "note": "過去式拼法不變，但讀音改成 /ˈpruːfred/。",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-format-n",
+      "word": "format",
+      "pos": "n.",
+      "ipa": "/ˈfɔːrmæt/",
+      "zh": "格式",
+      "example": {
+        "en": "Write the date in this format: year, month, day.",
+        "zh": "請用這個格式寫日期：年、月、日。"
+      },
+      "collocations": [
+        {
+          "en": "a file format",
+          "zh": "檔案格式"
+        },
+        {
+          "en": "the correct format",
+          "zh": "正確的格式"
+        }
+      ],
+      "usage": "說明檔案、報告或履歷要用哪一種格式",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-proof-n",
+      "word": "proof",
+      "pos": "n.",
+      "ipa": "/pruːf/",
+      "zh": "證明；校樣",
+      "example": {
+        "en": "Keep your receipt as proof that you paid.",
+        "zh": "請保留收據，作為你付過錢的證明。"
+      },
+      "collocations": [
+        {
+          "en": "proof of purchase",
+          "zh": "購買證明"
+        },
+        {
+          "en": "proof of address",
+          "zh": "地址證明"
+        },
+        {
+          "en": "check the proofs",
+          "zh": "檢查校樣"
+        }
+      ],
+      "usage": "退貨要出示購買證明；印刷廠請客戶確認校樣",
+      "note": "表示「證明」時不可數，不加 s；表示印刷前的「校樣」時可數。",
+      "category": "shopping",
+      "difficulty": 4
+    },
+    {
+      "id": "w-outline-n",
+      "word": "outline",
+      "pos": "n.",
+      "ipa": "/ˈaʊtlaɪn/",
+      "zh": "大綱",
+      "example": {
+        "en": "I always make an outline of my main points before writing.",
+        "zh": "我動筆之前，都會先把重點列成大綱。"
+      },
+      "collocations": [
+        {
+          "en": "make an outline",
+          "zh": "擬大綱"
+        },
+        {
+          "en": "an outline of the plan",
+          "zh": "計畫大綱"
+        }
+      ],
+      "usage": "準備簡報或報告的第一步",
+      "category": "meeting",
+      "difficulty": 4
+    },
+    {
+      "id": "w-print-v",
+      "word": "print",
+      "pos": "v.",
+      "ipa": "/prɪnt/",
+      "zh": "列印",
+      "example": {
+        "en": "Our office printer can print ten pages in one minute.",
+        "zh": "我們辦公室的印表機一分鐘可以列印十頁。"
+      },
+      "collocations": [
+        {
+          "en": "print ten pages",
+          "zh": "列印十頁"
+        },
+        {
+          "en": "print a document",
+          "zh": "列印文件"
+        },
+        {
+          "en": "print on both sides",
+          "zh": "雙面列印"
+        }
+      ],
+      "usage": "開會前列印資料、印表機故障的對話",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-sign-v",
+      "word": "sign",
+      "pos": "v. / n.",
+      "ipa": "/saɪn/",
+      "zh": "簽名、簽署；標誌",
+      "example": {
+        "en": "Guests sign their names in a book at the front desk.",
+        "zh": "賓客在櫃檯的簿子上簽名。"
+      },
+      "collocations": [
+        {
+          "en": "sign the form",
+          "zh": "在表格上簽名"
+        },
+        {
+          "en": "sign a contract",
+          "zh": "簽合約"
+        },
+        {
+          "en": "a road sign",
+          "zh": "路標"
+        }
+      ],
+      "usage": "請對方在合約、表格或收據上簽名",
+      "note": "字母 g 不發音。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-note-n",
+      "word": "note",
+      "pos": "n. / v.",
+      "ipa": "/noʊt/",
+      "zh": "筆記；注意",
+      "example": {
+        "en": "Daniel takes notes in class so he can study them later.",
+        "zh": "Daniel 上課時會做筆記，這樣之後就可以拿來複習。"
+      },
+      "collocations": [
+        {
+          "en": "take notes",
+          "zh": "做筆記"
+        },
+        {
+          "en": "leave a note",
+          "zh": "留字條"
+        },
+        {
+          "en": "note the change",
+          "zh": "注意這項變更"
+        }
+      ],
+      "usage": "會議中做筆記；公告用 Please note that 提醒讀者",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-incorrect-adj",
+      "word": "incorrect",
+      "pos": "adj.",
+      "ipa": "/ˌɪnkəˈrekt/",
+      "zh": "不正確的",
+      "example": {
+        "en": "The box came back because the address was incorrect.",
+        "zh": "箱子被退回來了，因為地址不正確。"
+      },
+      "collocations": [
+        {
+          "en": "an incorrect address",
+          "zh": "錯誤的地址"
+        },
+        {
+          "en": "incorrect information",
+          "zh": "不正確的資訊"
+        },
+        {
+          "en": "an incorrect answer",
+          "zh": "錯誤的答案"
+        }
+      ],
+      "usage": "反映帳單金額或訂單資料有誤的信件",
+      "note": "字首 in- 在這裡表示「不」，相反詞是 correct（正確的）。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-mistake-n",
+      "word": "mistake",
+      "pos": "n.",
+      "ipa": "/mɪˈsteɪk/",
+      "zh": "錯誤、失誤",
+      "example": {
+        "en": "It was my mistake, so I said sorry to the customer.",
+        "zh": "那是我的錯，所以我向顧客道歉。"
+      },
+      "collocations": [
+        {
+          "en": "make a mistake",
+          "zh": "犯錯"
+        },
+        {
+          "en": "a spelling mistake",
+          "zh": "拼字錯誤"
+        },
+        {
+          "en": "by mistake",
+          "zh": "不小心、弄錯"
+        }
+      ],
+      "usage": "為送錯商品或寫錯資料道歉",
+      "note": "動詞要用 make，不用 do。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-error-n",
+      "word": "error",
+      "pos": "n.",
+      "ipa": "/ˈerɚ/",
+      "zh": "錯誤、誤差",
+      "example": {
+        "en": "An error on the bill made us pay too much.",
+        "zh": "帳單上有一個錯誤，害我們多付了錢。"
+      },
+      "collocations": [
+        {
+          "en": "a billing error",
+          "zh": "帳單錯誤"
+        },
+        {
+          "en": "an error message",
+          "zh": "錯誤訊息"
+        },
+        {
+          "en": "correct an error",
+          "zh": "更正錯誤"
+        }
+      ],
+      "usage": "打電話反映帳單錯誤、電腦出現錯誤訊息",
+      "note": "意思和 mistake 相近，但比較正式，常用在帳單、資料和電腦上。",
+      "category": "finance",
+      "difficulty": 2
+    },
+    {
+      "id": "w-fill-out-phr",
+      "word": "fill out",
+      "pos": "phr.",
+      "ipa": "/ˌfɪl ˈaʊt/",
+      "zh": "填寫",
+      "example": {
+        "en": "New patients fill out a health form at the desk.",
+        "zh": "新病人要在櫃檯填寫健康資料表。"
+      },
+      "collocations": [
+        {
+          "en": "fill out an application",
+          "zh": "填寫申請表"
+        },
+        {
+          "en": "fill out a survey",
+          "zh": "填寫問卷"
+        }
+      ],
+      "usage": "看診、應徵或訂購時，對方請你填表格",
+      "note": "受詞是 it 或 them 時要放中間：fill it out。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-look-over-phr",
+      "word": "look over",
+      "pos": "phr.",
+      "ipa": "/ˌlʊk ˈoʊvɚ/",
+      "zh": "查看、過目",
+      "example": {
+        "en": "Please look over my answers and tell me if anything is wrong.",
+        "zh": "請幫我看一下答案，有錯的話跟我說。"
+      },
+      "collocations": [
+        {
+          "en": "look over a report",
+          "zh": "把報告看過一遍"
+        },
+        {
+          "en": "look over some documents",
+          "zh": "查看一些文件"
+        }
+      ],
+      "usage": "請主管或同事在開會前看過文件",
+      "note": "受詞是 it 或 them 時要放中間：look it over。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-list-n",
+      "word": "list",
+      "pos": "n.",
+      "ipa": "/lɪst/",
+      "zh": "清單、名單",
+      "example": {
+        "en": "Milk, eggs, and bread are on my shopping list.",
+        "zh": "我的購物清單上有牛奶、雞蛋和麵包。"
+      },
+      "collocations": [
+        {
+          "en": "make a list",
+          "zh": "列清單"
+        },
+        {
+          "en": "a price list",
+          "zh": "價目表"
+        },
+        {
+          "en": "a waiting list",
+          "zh": "候補名單"
+        }
+      ],
+      "usage": "確認來賓名單、準備採購用品",
+      "category": "daily",
+      "difficulty": 1
+    }
+  ],
+  "grammar": {
+    "title": "詞性判斷：名詞字尾",
+    "points": [
+      {
+        "heading": "先看空格的位置",
+        "body": "空格前面是 a、the、my、this 這類字，或是形容詞，而且後面沒有緊接著別的名詞，通常就要填名詞。例如 The ___ is ready.，空格在 The 和動詞 is 中間，就是名詞的位置。如果空格後面緊接著名詞，例如 an ___ report，空格多半要填形容詞。",
+        "examples": [
+          {
+            "en": "We need an answer today.",
+            "zh": "我們今天需要一個答覆。"
+          },
+          {
+            "en": "Thank you for your suggestion.",
+            "zh": "謝謝你的建議。"
+          },
+          {
+            "en": "The new equipment is in Room 5.",
+            "zh": "新設備在 5 號室。"
+          }
+        ]
+      },
+      {
+        "heading": "再看字尾：-tion、-sion、-ment、-ness、-ity、-ance、-ence",
+        "body": "這些字尾常常表示事情、東西或狀態，多半是名詞。例如 suggest 變成 suggestion，pay 變成 payment，similar 變成 similarity，kind 變成 kindness，attend 變成 attendance。也有少數例外，例如 mention（提到）最常當動詞用。",
+        "examples": [
+          {
+            "en": "This information is accurate.",
+            "zh": "這項資訊是準確的。"
+          },
+          {
+            "en": "Your payment is two days late.",
+            "zh": "你的付款晚了兩天。"
+          },
+          {
+            "en": "Attendance was low on Friday.",
+            "zh": "星期五的出席人數很少。"
+          }
+        ]
+      },
+      {
+        "heading": "分清楚是人還是事情：-er、-or、-ist、-ant 常指人",
+        "body": "如果選項裡有兩個名詞，就看句子說的是人還是事情。assistant 是「助理」，assistance 是「協助」。指人的字尾也有例外：printer 是機器，important 是形容詞。",
+        "examples": [
+          {
+            "en": "Our assistant is taking notes.",
+            "zh": "我們的助理正在做筆記。"
+          },
+          {
+            "en": "Her assistance was very helpful.",
+            "zh": "她的協助很有幫助。"
+          },
+          {
+            "en": "The visitor is talking to the receptionist.",
+            "zh": "訪客正在和接待人員說話。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d17-g1",
+        "stem": "We need your ___ before Friday.",
+        "options": [
+          "decide",
+          "decision",
+          "decides",
+          "decided"
+        ],
+        "answer": 1,
+        "explain": "空格在 your 後面，而且後面接的是介系詞 before，沒有緊接著名詞，所以要填名詞 decision（決定），字尾 -sion 就是線索。decide 是動詞原形，decides 是加 s 的現在式動詞，decided 是過去式，都不能放在 your 後面當名詞。"
+      },
+      {
+        "id": "d17-g2",
+        "stem": "There is one big ___ between the two charts.",
+        "options": [
+          "different",
+          "differ",
+          "differently",
+          "difference"
+        ],
+        "answer": 3,
+        "explain": "空格前面是形容詞 big，後面是介系詞 between，所以要填名詞 difference（差異），字尾 -ence 是線索。different 是形容詞「不同的」，後面沒有名詞可以修飾；differ 是動詞「不同」；differently 是副詞「不同地」。"
+      },
+      {
+        "id": "d17-g3",
+        "stem": "Good ___ is important for every project.",
+        "options": [
+          "manage",
+          "managed",
+          "management",
+          "manages"
+        ],
+        "answer": 2,
+        "explain": "空格在形容詞 Good 後面、動詞 is 前面，是主詞的位置，要填名詞 management（管理），字尾 -ment 是線索。manage 是動詞原形，managed 是過去式，manages 是加 s 的現在式動詞，都不能當這句的主詞。"
+      },
+      {
+        "id": "d17-g4",
+        "stem": "Our company has a new ___. Her name is Emma Clark.",
+        "options": [
+          "consultant",
+          "consultation",
+          "consult",
+          "consulted"
+        ],
+        "answer": 0,
+        "explain": "空格前面有 a new，要填名詞；後句說 Her name，可見指的是人，所以選 consultant（顧問）。consultation 也是名詞，但意思是「諮詢」這件事，不會有姓名；consult 是動詞原形，consulted 是過去式，都不能放在 a new 後面。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d17-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Who wrote the sales report?"
+        }
+      ],
+      "scriptZh": "銷售報告是誰寫的？（A）特賣在星期五結束。（B）是 Mei-Ling 寫的。（C）對，每個星期。",
+      "questions": [
+        {
+          "id": "d17-l1-q1",
+          "options": [
+            "The sale ends on Friday.",
+            "Mei-Ling did.",
+            "Yes, every week."
+          ],
+          "answer": 1,
+          "explain": "Who 問是誰，所以回答人名，Mei-Ling did 就是 Mei-Ling wrote it。A 用 sale 和 sales 的相近發音混淆，說的是特賣結束的時間；Who 問句不能用 C 的 Yes 回答，every week 回答的是多久一次。"
+        }
+      ]
+    },
+    {
+      "id": "d17-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Could you make a copy of this form?"
+        }
+      ],
+      "scriptZh": "可以請你影印一份這張表格嗎？（A）當然，我現在就去印。（B）咖啡就好，謝謝。（C）那是我姊姊送的。",
+      "questions": [
+        {
+          "id": "d17-l2-q1",
+          "options": [
+            "Sure, I'll do it now.",
+            "Coffee is fine, thanks.",
+            "It's from my sister."
+          ],
+          "answer": 0,
+          "explain": "Could you 是請對方幫忙，A 答應現在就做。B 用 coffee 和 copy 的相近發音混淆，像是在回答想喝什麼；C 用 from 和 form 的相近發音混淆，說的是東西從誰那裡來。"
+        }
+      ]
+    },
+    {
+      "id": "d17-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Where should I sign?"
+        }
+      ],
+      "scriptZh": "我應該簽在哪裡？（A）這個星期四。（B）那是一個很大的標誌。（C）在這一頁的最下面。",
+      "questions": [
+        {
+          "id": "d17-l3-q1",
+          "options": [
+            "This Thursday.",
+            "It's a big sign.",
+            "At the bottom of the page."
+          ],
+          "answer": 2,
+          "explain": "Where 問位置，所以回答這一頁的最下面。A 回答的是時間；B 重複 sign，但這裡的 sign 是名詞「標誌」，不是問句中的動詞「簽名」。"
+        }
+      ]
+    },
+    {
+      "id": "d17-l4",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "There's a mistake on this page."
+        }
+      ],
+      "scriptZh": "這一頁有一個錯誤。（A）不，我沒有拿。（B）喔，我來改。（C）她在二樓。",
+      "questions": [
+        {
+          "id": "d17-l4-q1",
+          "options": [
+            "No, I didn't take it.",
+            "Oh, let me fix it.",
+            "She's on the second floor."
+          ],
+          "answer": 1,
+          "explain": "對方指出這一頁有錯，B 說會修改，是合理的回應。A 用 take 和 mistake 的相近發音混淆，說的是有沒有拿東西；C 說某位女性在二樓，但對方沒有提到任何人。"
+        }
+      ]
+    },
+    {
+      "id": "d17-l5",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "David, I'm looking over your sales report. There's an error on page four."
+        },
+        {
+          "speaker": "M1",
+          "text": "Oh, I'm sorry. Which figure is wrong?"
+        },
+        {
+          "speaker": "W1",
+          "text": "The total for May. We sold five hundred desks, but the report says five thousand."
+        },
+        {
+          "speaker": "M1",
+          "text": "You're right. I typed an extra zero. I'll correct it right away."
+        },
+        {
+          "speaker": "W1",
+          "text": "Thanks. Please email me the new file before lunch."
+        }
+      ],
+      "scriptZh": "女：David，我正在看你的銷售報告，第四頁有一個錯誤。男：喔，對不起。是哪個數字錯了？女：五月的總數。我們賣了五百張桌子，但報告上寫五千。男：你說得對，我多打了一個零。我馬上改正。女：謝謝。請在午餐前把新的檔案用電子郵件寄給我。",
+      "questions": [
+        {
+          "id": "d17-l5-q1",
+          "stem": "What is the problem?",
+          "options": [
+            "A report is late.",
+            "A number is incorrect.",
+            "A printer is broken.",
+            "A page is missing."
+          ],
+          "answer": 1,
+          "explain": "女子說報告第四頁有 an error，男子問 Which figure is wrong，可見是數字不正確，所以選 B。A，報告已經交了，沒有說遲交；C，沒有提到印表機；D，第四頁在，只是內容有錯，並沒有缺頁。"
+        },
+        {
+          "id": "d17-l5-q2",
+          "stem": "How many desks did the company sell in May?",
+          "options": [
+            "Four",
+            "Fifty",
+            "Five hundred",
+            "Five thousand"
+          ],
+          "answer": 2,
+          "explain": "女子說 We sold five hundred desks，所以選 C。A 的四是頁碼；B 的五十沒有提到；D 的五千是報告上多打一個零的錯誤數字。"
+        },
+        {
+          "id": "d17-l5-q3",
+          "stem": "What does the woman ask the man to do?",
+          "options": [
+            "Send her a file",
+            "Order more desks",
+            "Meet her for lunch",
+            "Call a customer"
+          ],
+          "answer": 0,
+          "explain": "女子最後說 Please email me the new file，請男子把檔案寄給她，所以選 A。B，桌子是公司賣出的商品，沒有說要訂購；C，午餐前是寄檔案的期限，不是約吃飯；D，沒有提到打電話給顧客。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d17-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "form",
+          "text": "GREENFIELD MARKET\nCompany Car Request Form\n\nPlease fill out every section. Submit this form to Room 102 at least two days before your trip.\n\nName | Samuel Okafor\nDepartment | Sales\nDate of request | May 12\nDate of trip | May 16\nTime | 9:00 A.M. to 4:00 P.M.\nNumber of people | 3\nReason for trip | Visit a client at Blue Harbor Shipping\nNotes | We need a large car because we are carrying six heavy boxes.\n\nEmployee signature | Samuel Okafor\nManager signature | Ana Souza\n\nAfter your trip, return the car key to Room 102 on the same day. Please report any problems with the car."
+        }
+      ],
+      "documentZh": "Greenfield Market 公司車輛借用申請表。請填寫每一欄，並在出發前至少兩天把這張表格交到 102 室。姓名：Samuel Okafor。部門：業務部。申請日期：5 月 12 日。用車日期：5 月 16 日。時間：上午 9:00 到下午 4:00。人數：3 人。用車原因：到 Blue Harbor Shipping 拜訪客戶。備註：我們需要一輛大車，因為要載六個很重的箱子。員工簽名：Samuel Okafor。主管簽名：Ana Souza。用車結束後，請在當天把車鑰匙歸還到 102 室。車子如果有任何問題，請回報。",
+      "questions": [
+        {
+          "id": "d17-r1-q1",
+          "stem": "Why did Mr. Okafor fill out the form?",
+          "options": [
+            "To buy a new car",
+            "To report a car problem",
+            "To order some boxes",
+            "To use a company car"
+          ],
+          "answer": 3,
+          "explain": "標題 Company Car Request Form 就是公司車輛申請表，他要借用公司的車。他不是要買車；回報車子的問題是最後一段給借車人的提醒，他還沒有用車；箱子是他要載的東西，不是要訂購的。"
+        },
+        {
+          "id": "d17-r1-q2",
+          "stem": "Why does Mr. Okafor need a large car?",
+          "options": [
+            "He is carrying heavy boxes.",
+            "He is traveling with ten people.",
+            "He is moving to a new office.",
+            "He is driving for two days."
+          ],
+          "answer": 0,
+          "explain": "Notes 寫 because we are carrying six heavy boxes，原因是要載很重的箱子。表格上的人數是 3 人，不是十個人；搬辦公室沒有提到；two days 說的是要提前兩天交表格，用車時間只有 5 月 16 日一天。"
+        },
+        {
+          "id": "d17-r1-q3",
+          "stem": "Who is Ms. Souza?",
+          "options": [
+            "A client",
+            "A driver",
+            "A manager",
+            "A receptionist"
+          ],
+          "answer": 2,
+          "explain": "她的名字寫在 Manager signature 那一欄，所以她是主管。客戶在 Blue Harbor Shipping，表格沒有寫姓名；司機和接待人員都沒有提到。"
+        },
+        {
+          "id": "d17-r1-q4",
+          "stem": "What should Mr. Okafor do on May 16?",
+          "options": [
+            "Submit a form",
+            "Return a key",
+            "Sign a contract",
+            "Clean a car"
+          ],
+          "answer": 1,
+          "explain": "用車日期是 May 16，表格最後要求用完車的當天（on the same day）把車鑰匙還到 102 室，所以當天要還鑰匙。表格最晚要在出發前兩天交，不是當天；簽合約和洗車都沒有提到。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d17-p1",
+      "stem": "Please ___ your report to Ms. Clark by 5:00 P.M.",
+      "options": [
+        "arrive",
+        "submit",
+        "attend",
+        "fill out"
+      ],
+      "answer": 1,
+      "explain": "submit A to B 表示把 A 交給 B，所以請對方交報告要用 submit。arrive 是抵達，後面不能直接接名詞；attend 是參加會議或活動，不能搭配 report；fill out 是填寫表格，不會接 to 某人。"
+    },
+    {
+      "id": "d17-p2",
+      "stem": "The ___ in this report is accurate and easy to understand.",
+      "options": [
+        "inform",
+        "informed",
+        "informative",
+        "information"
+      ],
+      "answer": 3,
+      "explain": "空格在 The 後面，後面接 in this report，是主詞的位置，要填名詞 information（資訊），字尾 -tion 是線索。inform 是動詞「通知」，informed 是它的過去式，informative 是形容詞「提供很多資訊的」，都不能當這句的主詞。"
+    },
+    {
+      "id": "d17-p3",
+      "stem": "If you need ___ with this form, please call our office.",
+      "options": [
+        "assistance",
+        "assistant",
+        "assist",
+        "assisted"
+      ],
+      "answer": 0,
+      "explain": "need 後面要接需要的東西，assistance（協助）是不可數名詞，前面不用加 a。assistant 是「助理」，是可數名詞，單數前面要有 an 或 your 這類字；assist 是動詞「協助」，assisted 是過去式，都不能放在 need 後面當名詞。"
+    },
+    {
+      "id": "d17-p4",
+      "stem": "Mr. Farouk made a ___ in the address, so the letter came back.",
+      "options": [
+        "copy",
+        "page",
+        "mistake",
+        "signature"
+      ],
+      "answer": 2,
+      "explain": "信被退回來，表示地址寫錯了，make a mistake 是「犯錯」。make a copy 是影印一份，和地址寫錯無關；page 是頁，signature 是簽名，都不會出現在地址裡，也不能說明信為什麼退回。"
+    },
+    {
+      "id": "d17-p5",
+      "stem": "Our new ___ will look over the report this afternoon.",
+      "options": [
+        "supervise",
+        "supervisor",
+        "supervision",
+        "supervised"
+      ],
+      "answer": 1,
+      "explain": "空格在 Our new 後面，要填名詞；會看報告的是人，所以選 supervisor（主管），字尾 -or 指人。supervision 也是名詞，但意思是「監督」，不會看報告；supervise 是動詞原形，supervised 是過去式，都不能當主詞。"
+    },
+    {
+      "id": "d17-p6",
+      "stem": "Please ___ this form with your name and phone number.",
+      "options": [
+        "fill out",
+        "show up",
+        "take part in",
+        "run out of"
+      ],
+      "answer": 0,
+      "explain": "在表格上寫姓名和電話，要用 fill out（填寫）。show up 是出現，後面不能直接接名詞；take part in 是參加活動，run out of 是用完，意思都不能和 form with your name 搭配。"
+    },
+    {
+      "id": "d17-p7",
+      "stem": "I can't read the full report today. Can you send a short ___?",
+      "options": [
+        "signature",
+        "deadline",
+        "error",
+        "summary"
+      ],
+      "answer": 3,
+      "explain": "沒辦法讀完整份報告，所以請對方寄簡短的摘要 summary。signature 是簽名，不能代替報告的內容；deadline 是截止期限，error 是錯誤，都不是可以請人寄來讀的東西。"
+    },
+    {
+      "id": "d17-p8",
+      "stem": "We had a long ___ about the format of the report.",
+      "options": [
+        "discuss",
+        "discussed",
+        "discussion",
+        "discusses"
+      ],
+      "answer": 2,
+      "explain": "空格前面有 a 和形容詞 long，後面是介系詞 about，所以要填名詞 discussion（討論），字尾 -sion 是線索。discuss 是動詞原形，discussed 是過去式，discusses 是加 s 的現在式動詞，都不能放在 a long 後面。"
+    }
+  ]
+}

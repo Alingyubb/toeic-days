@@ -1,0 +1,808 @@
+{
+  "day": 41,
+  "title": "通知與公告",
+  "goal": "能看懂公司的通知與公告，並分辨動詞後面要接 V-ing 還是 to＋原形。",
+  "words": [
+    {
+      "id": "w-announcement-n",
+      "word": "announcement",
+      "pos": "n.",
+      "ipa": "/əˈnaʊnsmənt/",
+      "zh": "公告、廣播",
+      "example": { "en": "The pilot made an announcement about the bad weather.", "zh": "機長廣播說明了天候不佳的狀況。" },
+      "collocations": [
+        { "en": "make an announcement", "zh": "宣布事情" },
+        { "en": "an airport announcement", "zh": "機場廣播" }
+      ],
+      "usage": "Part 4 的機場、車站和賣場廣播",
+      "note": "動詞是 announce，加上 -ment 變成名詞。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-notice-n",
+      "word": "notice",
+      "pos": "n. / v.",
+      "ipa": "/ˈnoʊtɪs/",
+      "zh": "告示、通知；注意到",
+      "example": { "en": "A notice on the door said the shop was closed.", "zh": "門上的告示寫著商店休息。" },
+      "collocations": [
+        { "en": "put up a notice", "zh": "張貼公告" },
+        { "en": "notice a mistake", "zh": "注意到一個錯誤" }
+      ],
+      "usage": "Part 7 常見的文章類型，例如停水、施工或休息通知",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-reminder-n",
+      "word": "reminder",
+      "pos": "n.",
+      "ipa": "/rɪˈmaɪndɚ/",
+      "zh": "提醒、提醒通知",
+      "example": { "en": "My dentist sends a reminder the day before each visit.", "zh": "每次看診的前一天，我的牙醫都會寄提醒通知。" },
+      "collocations": [
+        { "en": "send a reminder", "zh": "寄出提醒" },
+        { "en": "a friendly reminder", "zh": "溫馨提醒" }
+      ],
+      "usage": "預約、繳費或會議前收到的簡訊和信件",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-alert-n",
+      "word": "alert",
+      "pos": "n.",
+      "ipa": "/əˈlɝːt/",
+      "zh": "警報、警示",
+      "example": { "en": "Our phones got a storm alert, so we stayed inside.", "zh": "我們的手機收到暴風雨警報，所以我們待在室內。" },
+      "collocations": [
+        { "en": "a weather alert", "zh": "天氣警報" },
+        { "en": "a security alert", "zh": "安全警示" }
+      ],
+      "usage": "天氣、交通或帳戶安全的緊急訊息",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-public-adj",
+      "word": "public",
+      "pos": "adj. / n.",
+      "ipa": "/ˈpʌblɪk/",
+      "zh": "公共的；大眾",
+      "example": { "en": "Is the garden open to the public on Sundays?", "zh": "這座花園星期天對外開放嗎？" },
+      "collocations": [
+        { "en": "open to the public", "zh": "對外開放" },
+        { "en": "public transportation", "zh": "大眾運輸" }
+      ],
+      "usage": "博物館、圖書館和活動的開放說明",
+      "note": "當名詞表示「大眾」時，前面要加 the。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-post-v",
+      "word": "post",
+      "pos": "v.",
+      "ipa": "/poʊst/",
+      "zh": "張貼、發布",
+      "example": { "en": "Please don't post photos of our guests online.", "zh": "請不要把我們客人的照片貼到網路上。" },
+      "collocations": [
+        { "en": "post a sign", "zh": "張貼標示" },
+        { "en": "post a job opening", "zh": "刊登職缺" }
+      ],
+      "usage": "布告欄、公司網站和徵才訊息",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-publish-v",
+      "word": "publish",
+      "pos": "v.",
+      "ipa": "/ˈpʌblɪʃ/",
+      "zh": "出版、刊登",
+      "example": { "en": "This company publishes picture books for young children.", "zh": "這家公司出版給幼兒看的圖畫書。" },
+      "collocations": [
+        { "en": "publish a book", "zh": "出版一本書" },
+        { "en": "publish a report", "zh": "發表報告" }
+      ],
+      "usage": "書籍、雜誌介紹和公司年度報告",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-deliver-v",
+      "word": "deliver",
+      "pos": "v.",
+      "ipa": "/dɪˈlɪvɚ/",
+      "zh": "遞送、送貨",
+      "example": { "en": "Can you deliver the sofa to my new apartment?", "zh": "你們可以把沙發送到我的新公寓嗎？" },
+      "collocations": [
+        { "en": "deliver a package", "zh": "送包裹" },
+        { "en": "deliver a speech", "zh": "發表演說" }
+      ],
+      "usage": "訂單追蹤、送貨時間的對話和信件",
+      "note": "名詞是 delivery。deliver 也可以表示「發表」演說。",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-mention-v",
+      "word": "mention",
+      "pos": "v.",
+      "ipa": "/ˈmenʃn/",
+      "zh": "提到",
+      "example": { "en": "He described the job but didn't mention the pay.", "zh": "他介紹了那份工作，卻沒有提到薪水。" },
+      "collocations": [
+        { "en": "mention the price", "zh": "提到價格" },
+        { "en": "as mentioned above", "zh": "如上所述" }
+      ],
+      "usage": "Part 7 題目常問 What is mentioned about...?",
+      "note": "mention 後面直接接事情，不加 about。",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-announce-v",
+      "word": "announce",
+      "pos": "v.",
+      "ipa": "/əˈnaʊns/",
+      "zh": "公開宣布",
+      "example": { "en": "After counting the votes, she announced the winner.", "zh": "計算完票數後，她宣布了得獎者。" },
+      "collocations": [
+        { "en": "announce the winner", "zh": "宣布得獎者" },
+        { "en": "announce a new product", "zh": "發表新產品" }
+      ],
+      "usage": "公司新聞稿、人事異動和活動結果",
+      "note": "說明對誰宣布時要加 to，例如 announce it to the staff。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-emphasize-v",
+      "word": "emphasize",
+      "pos": "v.",
+      "ipa": "/ˈemfəsaɪz/",
+      "zh": "強調",
+      "example": { "en": "The trainer repeated the rule three times to emphasize its importance.", "zh": "訓練師把規則重複說了三次，強調它的重要性。" },
+      "collocations": [
+        { "en": "emphasize the importance of", "zh": "強調…的重要性" },
+        { "en": "emphasize safety", "zh": "強調安全" }
+      ],
+      "usage": "會議發言、訓練課程的重點說明",
+      "note": "emphasize 後面直接接事情，不加 on。",
+      "category": "meeting",
+      "difficulty": 4
+    },
+    {
+      "id": "w-inform-v",
+      "word": "inform",
+      "pos": "v.",
+      "ipa": "/ɪnˈfɔːrm/",
+      "zh": "通知、告知",
+      "example": { "en": "We will inform you by email when your order ships.", "zh": "您的訂單出貨時，我們會用電子郵件通知您。" },
+      "collocations": [
+        { "en": "inform the staff", "zh": "通知員工" },
+        { "en": "inform customers of a change", "zh": "通知顧客一項變更" }
+      ],
+      "usage": "正式信件開頭的 We are writing to inform you that...",
+      "note": "先接人，再用 of 或 that 接事情：inform 人 of 事情。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-inquiry-n",
+      "word": "inquiry",
+      "pos": "n.",
+      "ipa": "/ˈɪnkwəri/",
+      "zh": "詢問、查詢",
+      "example": { "en": "Thank you for your inquiry about our room prices.", "zh": "謝謝您詢問我們的客房價格。" },
+      "collocations": [
+        { "en": "a customer inquiry", "zh": "顧客詢問" },
+        { "en": "make an inquiry", "zh": "提出詢問" }
+      ],
+      "usage": "客服信件開頭和聯絡我們的網頁",
+      "note": "也有人把重音放在第二音節，唸成 /ɪnˈkwaɪri/，兩種都對。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-frequently-adv",
+      "word": "frequently",
+      "pos": "adv.",
+      "ipa": "/ˈfriːkwəntli/",
+      "zh": "經常、頻繁地",
+      "example": { "en": "Buses run frequently here, about every five minutes.", "zh": "這裡的公車班次很密集，大約每五分鐘一班。" },
+      "collocations": [
+        { "en": "travel frequently", "zh": "經常旅行" },
+        { "en": "frequently asked questions", "zh": "常見問題" }
+      ],
+      "usage": "網站的 FAQ 就是 frequently asked questions",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-additional-adj",
+      "word": "additional",
+      "pos": "adj.",
+      "ipa": "/əˈdɪʃənl/",
+      "zh": "額外的、另外的",
+      "example": { "en": "Breakfast is not included and costs an additional ten dollars.", "zh": "房價不含早餐，早餐要另外付十美元。" },
+      "collocations": [
+        { "en": "an additional charge", "zh": "額外收費" },
+        { "en": "additional information", "zh": "更多資訊" }
+      ],
+      "usage": "費用說明，以及公告最後的 For additional information",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-bulletin-n",
+      "word": "bulletin",
+      "pos": "n.",
+      "ipa": "/ˈbʊlətɪn/",
+      "zh": "快報、公報",
+      "example": { "en": "The weekly bulletin lists all the school's news and events.", "zh": "每週快報列出學校所有的消息和活動。" },
+      "collocations": [
+        { "en": "a news bulletin", "zh": "新聞快報" },
+        { "en": "a company bulletin", "zh": "公司快報" }
+      ],
+      "usage": "公司或社區定期發布的短消息",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-official-adj",
+      "word": "official",
+      "pos": "adj.",
+      "ipa": "/əˈfɪʃl/",
+      "zh": "正式的、官方的",
+      "example": { "en": "The news is not official until the company confirms it.", "zh": "在公司證實之前，這個消息都還不是正式的。" },
+      "collocations": [
+        { "en": "an official website", "zh": "官方網站" },
+        { "en": "an official announcement", "zh": "正式公告" }
+      ],
+      "usage": "新聞報導、公司聲明和政府文件",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-regulation-n",
+      "word": "regulation",
+      "pos": "n.",
+      "ipa": "/ˌreɡjəˈleɪʃn/",
+      "zh": "規定、法規",
+      "example": { "en": "Under safety regulations, all workers must wear helmets here.", "zh": "依照安全規定，所有工人在這裡都必須戴安全帽。" },
+      "collocations": [
+        { "en": "safety regulations", "zh": "安全規定" },
+        { "en": "follow the regulations", "zh": "遵守規定" }
+      ],
+      "usage": "工廠安全、停車和海關的相關規定",
+      "note": "常用複數 regulations，指必須遵守的規定。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-guideline-n",
+      "word": "guideline",
+      "pos": "n.",
+      "ipa": "/ˈɡaɪdlaɪn/",
+      "zh": "指引、指導原則",
+      "example": { "en": "These guidelines explain how to write a good report.", "zh": "這些指引說明怎麼寫出一份好的報告。" },
+      "collocations": [
+        { "en": "follow the guidelines", "zh": "遵照指引" },
+        { "en": "general guidelines", "zh": "一般原則" }
+      ],
+      "usage": "員工手冊、申請文件的填寫說明",
+      "note": "常用複數 guidelines，語氣通常比 regulation 輕，但公司的 guidelines 也可能要求大家遵守。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-notification-n",
+      "word": "notification",
+      "pos": "n.",
+      "ipa": "/ˌnoʊtɪfɪˈkeɪʃn/",
+      "zh": "通知訊息",
+      "example": { "en": "My phone shows a notification for every new message.", "zh": "每次有新訊息，我的手機都會顯示通知。" },
+      "collocations": [
+        { "en": "an email notification", "zh": "電子郵件通知" },
+        { "en": "receive a notification", "zh": "收到通知" }
+      ],
+      "usage": "手機應用程式、訂單出貨和帳戶的自動通知",
+      "note": "動詞是 notify（通知）。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-press-conference-n",
+      "word": "press conference",
+      "pos": "n.",
+      "ipa": "/ˈpres ˌkɑːnfərəns/",
+      "zh": "記者會",
+      "example": { "en": "Reporters asked the mayor many questions at the press conference.", "zh": "記者在記者會上問了市長很多問題。" },
+      "collocations": [
+        { "en": "hold a press conference", "zh": "召開記者會" },
+        { "en": "attend a press conference", "zh": "出席記者會" }
+      ],
+      "usage": "新聞報導中發表新產品或公司重大消息的場合",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-upcoming-adj",
+      "word": "upcoming",
+      "pos": "adj.",
+      "ipa": "/ˈʌpkʌmɪŋ/",
+      "zh": "即將到來的",
+      "example": { "en": "I'm preparing for an upcoming interview next Tuesday.", "zh": "我正在準備下星期二即將到來的面試。" },
+      "collocations": [
+        { "en": "the upcoming event", "zh": "即將到來的活動" },
+        { "en": "an upcoming sale", "zh": "即將開始的特賣" }
+      ],
+      "usage": "活動預告、公司通訊中的近期行程",
+      "note": "放在名詞前面，例如 the upcoming meeting。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-according-to-phr",
+      "word": "according to",
+      "pos": "phr.",
+      "ipa": "/əˈkɔːrdɪŋ tə/",
+      "zh": "根據",
+      "example": { "en": "According to the weather report, it will rain tonight.", "zh": "根據氣象報告，今晚會下雨。" },
+      "collocations": [
+        { "en": "according to the report", "zh": "根據報告" },
+        { "en": "according to the schedule", "zh": "根據時間表" }
+      ],
+      "usage": "Part 7 題目常以 According to the notice 開頭",
+      "note": "後面接名詞，用來說明消息的來源。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-attention-n",
+      "word": "attention",
+      "pos": "n.",
+      "ipa": "/əˈtenʃn/",
+      "zh": "注意、注意力",
+      "example": { "en": "Students should pay attention when the teacher is speaking.", "zh": "老師說話時，學生應該專心聽。" },
+      "collocations": [
+        { "en": "pay attention to", "zh": "注意" },
+        { "en": "attract attention", "zh": "引起注意" }
+      ],
+      "usage": "廣播開頭的 Attention, passengers 或 May I have your attention, please?",
+      "note": "不可數名詞，不加 s。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-newsletter-n",
+      "word": "newsletter",
+      "pos": "n.",
+      "ipa": "/ˈnuːzletɚ/",
+      "zh": "電子報、通訊刊物",
+      "example": { "en": "Our monthly newsletter tells customers about new products and sales.", "zh": "我們每月的電子報會告訴顧客新產品和特賣的消息。" },
+      "collocations": [
+        { "en": "subscribe to a newsletter", "zh": "訂閱電子報" },
+        { "en": "a company newsletter", "zh": "公司通訊" }
+      ],
+      "usage": "Part 7 的公司內部通訊和商店會員信",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-article-n",
+      "word": "article",
+      "pos": "n.",
+      "ipa": "/ˈɑːrtɪkl/",
+      "zh": "文章、報導",
+      "example": { "en": "Did you read the article about our town in the newspaper?", "zh": "你看了報紙上關於我們鎮的那篇報導嗎？" },
+      "collocations": [
+        { "en": "a newspaper article", "zh": "報紙文章" },
+        { "en": "write an article", "zh": "寫一篇文章" }
+      ],
+      "usage": "Part 7 常見的文章類型，內容多為地方或商業新聞",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-following-adj",
+      "word": "following",
+      "pos": "adj.",
+      "ipa": "/ˈfɑːloʊɪŋ/",
+      "zh": "接著的、下列的",
+      "example": { "en": "It rained on Friday, but the following day was sunny.", "zh": "星期五下了雨，但是隔天放晴了。" },
+      "collocations": [
+        { "en": "the following week", "zh": "接下來的那一週" },
+        { "en": "the following items", "zh": "下列物品" }
+      ],
+      "usage": "公告中列出項目前的 the following，以及說明隔天的行程",
+      "note": "前面通常要加 the。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-be-aware-of-phr",
+      "word": "be aware of",
+      "pos": "phr.",
+      "ipa": "/bi əˈwer əv/",
+      "zh": "知道、留意到",
+      "example": { "en": "Drivers must be aware of children near the school.", "zh": "駕駛人在學校附近必須留意孩童。" },
+      "collocations": [
+        { "en": "be aware of the risks", "zh": "知道有風險" },
+        { "en": "be aware of the change", "zh": "知道這項變更" }
+      ],
+      "usage": "安全公告和規定變更的通知",
+      "note": "be 要隨主詞變化，of 後面接名詞；接句子時用 be aware that。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-in-person-phr",
+      "word": "in person",
+      "pos": "phr.",
+      "ipa": "/ɪn ˈpɝːsn/",
+      "zh": "親自、當面",
+      "example": { "en": "You can't apply online; you must come in person.", "zh": "你不能在網路上申請，必須親自過來。" },
+      "collocations": [
+        { "en": "apply in person", "zh": "親自申請" },
+        { "en": "meet in person", "zh": "當面見面" }
+      ],
+      "usage": "說明領取證件、報名或繳費的方式，常和 online 對比",
+      "note": "person 不加 s，前面也不加 a。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-take-effect-phr",
+      "word": "take effect",
+      "pos": "phr.",
+      "ipa": "/ˌteɪk ɪˈfekt/",
+      "zh": "生效",
+      "example": { "en": "The new prices take effect on the first of March.", "zh": "新價格從三月一日起生效。" },
+      "collocations": [
+        { "en": "take effect immediately", "zh": "立即生效" },
+        { "en": "take effect next month", "zh": "下個月生效" }
+      ],
+      "usage": "新規定、新價格或新營業時間的公告",
+      "note": "主詞是規定、價格等事物，不用被動式。",
+      "category": "business",
+      "difficulty": 4
+    }
+  ],
+  "grammar": {
+    "title": "動詞後接 V-ing 或 to V",
+    "points": [
+      {
+        "heading": "avoid、consider、recommend 這類動詞：後面接 V-ing",
+        "body": "句子裡已經有動詞，後面又要接另一個動作時，先看前面的動詞是哪一個。avoid（避免）、consider（考慮）、recommend（建議）、postpone（延後）、mind（介意）後面的動作用 V-ing。之前學過的 enjoy、finish、suggest 也是這一類。",
+        "examples": [
+          { "en": "Please avoid parking near the main entrance.", "zh": "請避免把車停在大門附近。" },
+          { "en": "We are considering changing the venue.", "zh": "我們正在考慮更換場地。" },
+          { "en": "Would you mind closing the window?", "zh": "你介意關一下窗戶嗎？" }
+        ]
+      },
+      {
+        "heading": "expect、offer、promise 這類動詞：後面接 to＋原形",
+        "body": "expect（預期）、offer（主動提議）、promise（承諾）、refuse（拒絕）、hesitate（猶豫）後面的動作用 to＋原形，和學過的 want、plan、decide 一樣。另外，ask、remind、allow、encourage 常見的用法是「動詞＋人＋to＋原形」，中間要先放人。",
+        "examples": [
+          { "en": "We expect to finish the repairs by Friday.", "zh": "我們預計在星期五前完成維修。" },
+          { "en": "Please do not hesitate to contact us.", "zh": "請儘管和我們聯絡。" },
+          { "en": "The sign reminds visitors to lock their cars.", "zh": "這個標示提醒訪客把車鎖好。" }
+        ]
+      },
+      {
+        "heading": "remember、forget、stop：兩種都能接，意思不同",
+        "body": "remember 和 forget 接 to＋原形，表示「還沒做、要去做」的事；接 V-ing 則是「已經做過」的事。stop 接 V-ing 是「停止做」這件事；接 to＋原形是「停下來，去做」另一件事。作答時先看句意，再選形式。",
+        "examples": [
+          { "en": "Remember to bring your badge tomorrow.", "zh": "明天記得帶識別證。" },
+          { "en": "I remember meeting her at last year's seminar.", "zh": "我記得在去年的研討會上見過她。" },
+          { "en": "They stopped selling tickets at five.", "zh": "他們五點就停止賣票了。" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d41-g1",
+        "stem": "Drivers should avoid ___ Main Street during the festival.",
+        "options": ["use", "to use", "using", "used"],
+        "answer": 2,
+        "explain": "avoid（避免）後面的動作要用 V-ing，所以選 using。to use 是不定詞，avoid 不接 to；use 是原形，used 是過去式，都不能直接放在動詞 avoid 後面表示要避免的動作。"
+      },
+      {
+        "id": "d41-g2",
+        "stem": "We expect ___ the new schedule by Friday.",
+        "options": ["to announce", "announcing", "announced", "announcement"],
+        "answer": 0,
+        "explain": "expect（預期）後面接 to＋原形，所以選 to announce。announcing 是 V-ing，expect 後面的動作不用這個形式；announced 是過去式，不能直接放在動詞 expect 後面；announcement 是名詞，後面不能直接再接 the new schedule。"
+      },
+      {
+        "id": "d41-g3",
+        "stem": "The notice reminds us ___ our badges at all times.",
+        "options": ["wearing", "wear", "wore", "to wear"],
+        "answer": 3,
+        "explain": "remind 的用法是「remind＋人＋to＋原形」，us 是人，所以後面選 to wear。wearing 是 V-ing，不符合這個用法；wear 少了 to；wore 是過去式，不能放在 reminds us 後面。"
+      },
+      {
+        "id": "d41-g4",
+        "stem": "Please remember ___ the lights before you leave tonight.",
+        "options": ["turning off", "to turn off", "turned off", "turn off"],
+        "answer": 1,
+        "explain": "今晚離開前才要關燈，是還沒做的事，remember 後面用 to＋原形，所以選 to turn off。turning off 表示「記得已經關過」，和今晚離開前要做的事矛盾；turned off 是過去式，turn off 是原形，都不能直接放在 remember 後面。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d41-l1",
+      "part": 3,
+      "script": [
+        { "speaker": "W1", "text": "Marco, did you see the notification about Thursday's seminar? It's been moved from our conference room to the Harbor Hotel." },
+        { "speaker": "M1", "text": "No, I haven't checked my messages yet. Why did they change the venue?" },
+        { "speaker": "W1", "text": "More than eighty people signed up, and our conference room only holds fifty." },
+        { "speaker": "M1", "text": "I see. I'm giving the first talk at nine. Is it easy to park at the hotel?" },
+        { "speaker": "W1", "text": "Not really. The parking lot fills up quickly, so I'd recommend taking the subway. The hotel is right across from the station." },
+        { "speaker": "M1", "text": "Good idea. By the way, the notice in the break room still shows the old location." },
+        { "speaker": "W1", "text": "Oh, you're right. Would you mind putting up a new one?" },
+        { "speaker": "M1", "text": "Not at all. I'll do it this morning. Just email me the hotel's address." }
+      ],
+      "scriptZh": "女：Marco，你看到星期四研討會的通知了嗎？場地從我們的會議室改到 Harbor Hotel 了。男：沒有，我還沒看訊息。他們為什麼要換場地？女：報名的人超過八十位，而我們的會議室只能容納五十人。男：原來如此。我九點要做第一場演講。在飯店停車方便嗎？女：不太方便。停車場很快就會停滿，所以我建議搭地鐵。飯店就在車站正對面。男：好主意。對了，休息室的公告上還是舊的地點。女：喔，沒錯。你介意貼一張新的嗎？男：不介意。我今天早上就去貼。只要把飯店的地址用電子郵件寄給我就好。",
+      "questions": [
+        {
+          "id": "d41-l1-q1",
+          "stem": "Why was the seminar moved?",
+          "options": ["The original room was too small.", "The hotel offered a lower price.", "The conference room was being repaired.", "The first speaker asked for a change."],
+          "answer": 0,
+          "explain": "女子說報名超過八十人，但會議室 only holds fifty，也就是原本的場地太小，所以選 A。B 的價格和 C 的維修都沒有提到；D 的第一位講者就是男子，他還不知道場地改了，不可能是他要求的。"
+        },
+        {
+          "id": "d41-l1-q2",
+          "stem": "What does the woman recommend?",
+          "options": ["Parking behind the hotel", "Starting the talk later", "Going by subway", "Staying at the hotel"],
+          "answer": 2,
+          "explain": "女子說 I'd recommend taking the subway，所以選 C。A 不對，她說停車場很快就會停滿；B 的九點只是男子演講的時間，沒有人建議延後；D 的飯店是研討會場地，她沒有建議住在那裡。"
+        },
+        {
+          "id": "d41-l1-q3",
+          "stem": "What will the man do this morning?",
+          "options": ["Reserve a room", "Replace a notice", "Email an address", "Check a parking lot"],
+          "answer": 1,
+          "explain": "女子請他貼一張新公告，他回答 Not at all. I'll do it this morning，所以選 B。Would you mind 的回答 Not at all 表示「不介意」，也就是答應。A 的場地已經訂好；C 的地址是由女子寄給他；D 的停車場只是談到停車時提到，他沒有要去查看。"
+        }
+      ]
+    },
+    {
+      "id": "d41-l2",
+      "part": 3,
+      "script": [
+        { "speaker": "W2", "text": "Riverside Public Library. How can I help you?" },
+        { "speaker": "M2", "text": "Hi. I'm calling about your opening hours. I stopped by at nine on Monday, but the door was locked." },
+        { "speaker": "W2", "text": "I'm sorry about that. Our new hours took effect this week, and we now open at eleven on Mondays." },
+        { "speaker": "M2", "text": "I see. What about evenings? I work until six, so I usually visit after dinner." },
+        { "speaker": "W2", "text": "Then I have good news. On Tuesdays and Thursdays, we used to close at seven, but now we stay open until nine." },
+        { "speaker": "M2", "text": "Great. I also have two books that are due tomorrow. Do I have to bring them back in person?" },
+        { "speaker": "W2", "text": "Not if you want to keep them longer. You can renew them on our website." },
+        { "speaker": "M2", "text": "Perfect. I'll do that tonight." }
+      ],
+      "scriptZh": "女：Riverside 公共圖書館，有什麼能為您服務的嗎？男：你好，我打電話來是想問你們的開放時間。我星期一九點過去，但是門鎖著。女：很抱歉。我們的新時間從這星期開始生效，現在星期一是十一點開門。男：了解。那晚上呢？我上班到六點，所以通常吃完晚餐才過去。女：那我有個好消息。星期二和星期四我們以前是七點關門，現在開到九點。男：太好了。我還有兩本書明天到期，我必須親自拿回去還嗎？女：如果您想借久一點就不用。您可以在我們的網站上續借。男：太好了，我今晚就來辦。",
+      "questions": [
+        {
+          "id": "d41-l2-q1",
+          "stem": "Why is the man calling?",
+          "options": ["To report a lost book", "To apply for a library job", "To ask about opening hours", "To reserve a study room"],
+          "answer": 2,
+          "explain": "男子一開始就說 I'm calling about your opening hours，所以選 C。A 不對，他的書只是快到期，沒有弄丟；B 的應徵工作和 D 的預約自習室都沒有提到。"
+        },
+        {
+          "id": "d41-l2-q2",
+          "stem": "What time does the library close on Thursdays now?",
+          "options": ["At 6:00 P.M.", "At 7:00 P.M.", "At 8:00 P.M.", "At 9:00 P.M."],
+          "answer": 3,
+          "explain": "女子說星期二和星期四 now we stay open until nine，所以選 D。A 的六點是男子下班的時間；B 的七點是以前的關門時間，used to 表示過去的情況；C 的八點沒有提到。"
+        },
+        {
+          "id": "d41-l2-q3",
+          "stem": "What does the man say he will do tonight?",
+          "options": ["Renew some books", "Return to the library", "Buy a book online", "Pay a late fee"],
+          "answer": 0,
+          "explain": "女子說可以在網站上續借，男子回答 I'll do that tonight，所以選 A。B 不對，在網站上續借就不用跑一趟；C 的網站是用來續借，不是買書；D 不對，書明天才到期，也沒有提到逾期費。"
+        }
+      ]
+    },
+    {
+      "id": "d41-l3",
+      "part": 4,
+      "script": [
+        { "speaker": "M1", "text": "May I have your attention, please? Welcome to the second day of the Small Business Conference." },
+        { "speaker": "M1", "text": "Please be aware of two changes to today's program." },
+        { "speaker": "M1", "text": "First, Priya Patel's talk on online advertising will not be in Room 204. It will take place in the Main Hall at ten thirty." },
+        { "speaker": "M1", "text": "Second, the afternoon workshop with Kenji Mori has been canceled because his flight was delayed." },
+        { "speaker": "M1", "text": "If you signed up for this workshop, please stop by the information desk to choose another session." },
+        { "speaker": "M1", "text": "Lunch will be served in the cafeteria from noon to one thirty." },
+        { "speaker": "M1", "text": "Finally, remember to wear your badge at all times. Thank you, and enjoy the conference." }
+      ],
+      "scriptZh": "請各位注意。歡迎參加小型企業研討會的第二天。請留意今天的議程有兩項變更。第一，Priya Patel 關於網路廣告的演講不在 204 室，將在十點三十分於主廳舉行。第二，Kenji Mori 下午的工作坊因為他的班機延誤而取消。如果您報名了這場工作坊，請到服務台選擇另一個場次。午餐將於中午到一點三十分在自助餐廳供應。最後，請記得隨時配戴識別證。謝謝，祝各位在研討會中收穫豐富。",
+      "questions": [
+        {
+          "id": "d41-l3-q1",
+          "stem": "What is the main purpose of the announcement?",
+          "options": ["To introduce a new sponsor", "To explain how to register", "To thank the organizers", "To report program changes"],
+          "answer": 3,
+          "explain": "說話者說 Please be aware of two changes to today's program，接著說明換場地和取消工作坊，所以選 D。A 的贊助商和 C 的感謝主辦人員都沒有提到；B 不對，他只請已經報名工作坊的人改選場次，沒有說明怎麼報名研討會。"
+        },
+        {
+          "id": "d41-l3-q2",
+          "stem": "Where will Ms. Patel give her talk?",
+          "options": ["In Room 204", "In the Main Hall", "In the cafeteria", "At the information desk"],
+          "answer": 1,
+          "explain": "說話者說她的演講 will take place in the Main Hall，所以選 B。A 的 204 室是原本的地點，他說 will not be in Room 204；C 的自助餐廳是吃午餐的地方；D 的服務台是改選場次的地方。"
+        },
+        {
+          "id": "d41-l3-q3",
+          "stem": "What are people who signed up for Mr. Mori's workshop asked to do?",
+          "options": ["Wait for his flight", "Return their badges", "Choose a different session", "Write down their questions"],
+          "answer": 2,
+          "explain": "說話者請報名這場工作坊的人到服務台 choose another session，所以選 C。A 不對，班機延誤是工作坊取消的原因，沒有請大家等；B 不對，識別證要隨時配戴，不是歸還；D 的寫下問題沒有提到。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d41-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "announcement",
+          "text": "Attention, all Brightway Foods employees\n\nStarting on October 6, the staff cafeteria will change its hours. At the moment, lunch service begins at noon. Because many employees have asked for an earlier lunch, we have decided [1] the cafeteria for lunch at 11:15 A.M. instead. Lunch service will still end at 1:45 P.M.\n\nIn addition, the cafeteria will no longer serve breakfast on Fridays. [2] However, coffee and tea will still be available in the third-floor break room every morning.\n\nAs you know, the cafeteria is most crowded between noon and 12:30 P.M. To avoid [3] in a long line, please consider having your lunch before or after this period.\n\nWe hope these changes will make your lunch break more comfortable. For [4] information, please contact Chloe Dubois, the cafeteria manager, at extension 305."
+        }
+      ],
+      "documentZh": "Brightway Foods 全體員工請注意：從 10 月 6 日起，員工餐廳將調整時間。目前午餐從中午開始供應。因為有許多員工希望能早一點吃午餐，我們決定改成上午 11:15 就開放餐廳供應午餐。午餐一樣供應到下午 1:45。此外，餐廳星期五將不再供應早餐。星期五早上在那裡用餐的員工很少。不過，三樓休息室每天早上仍會提供咖啡和茶。如各位所知，餐廳在中午到 12:30 之間最擁擠。為了避免排很長的隊伍，請考慮在這段時間之前或之後用餐。希望這些調整能讓各位的午休更舒適。如需更多資訊，請撥分機 305 聯絡餐廳經理 Chloe Dubois。",
+      "questions": [
+        {
+          "id": "d41-r1-q1",
+          "stem": "[1]",
+          "options": ["opening", "to open", "opened", "opens"],
+          "answer": 1,
+          "explain": "decide（決定）後面接 to＋原形，所以選 to open。opening 是 V-ing，decide 後面的動作不用這個形式；opened 是過去式，opens 是現在式，但句子已經有動詞 have decided，不能再直接放一個動詞。"
+        },
+        {
+          "id": "d41-r1-q2",
+          "stem": "[2]",
+          "options": ["The new breakfast menu will be posted this Friday.", "Please return your tray and cup after your meal.", "Our press conference will begin at the same time.", "Very few employees eat there on Friday mornings."],
+          "answer": 3,
+          "explain": "前一句說星期五不再供應早餐，接著說明原因「星期五早上在那裡用餐的員工很少」最通順，there 就是指員工餐廳。公布新的早餐菜單和取消早餐互相矛盾；歸還托盤和杯子是用餐規定，記者會也和餐廳無關，兩句都接不上前後文，也和後面的 However 連不起來。"
+        },
+        {
+          "id": "d41-r1-q3",
+          "stem": "[3]",
+          "options": ["waiting", "to wait", "waited", "wait"],
+          "answer": 0,
+          "explain": "avoid（避免）後面的動作用 V-ing，所以選 waiting。To avoid 的 to 是「為了」的意思，不會影響 avoid 後面的形式。to wait 是不定詞，avoid 不接 to；waited 是過去式，wait 是原形，都不能直接放在 avoid 後面。"
+        },
+        {
+          "id": "d41-r1-q4",
+          "stem": "[4]",
+          "options": ["crowded", "frequent", "additional", "aware"],
+          "answer": 2,
+          "explain": "For additional information 是公告結尾的常用說法，意思是「如需更多資訊」。crowded（擁擠的）形容地方；frequent（頻繁的）形容經常發生的事；aware（知道的）通常用在 be aware of，說明人知道某件事，都不能形容 information。"
+        }
+      ]
+    },
+    {
+      "id": "d41-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "newsletter",
+          "text": "Highland Tools Staff Newsletter: May\n\nFactory Open House\nOn May 16, our factory will be open to the public for the first time. Visitors will watch our staff make tools and learn about our history. We need twenty volunteers to lead tours. If you are interested, please email Fatima Hassan in Human Resources by May 8. Each volunteer will receive an additional day off in June.\n\nSafety Update\nNew safety guidelines will take effect on May 4. At present, only machine operators must wear safety glasses. According to the new guidelines, everyone who enters the assembly area, including visitors, will have to wear them. Please read the official notice next to the main entrance.\n\nTeam News\nCongratulations to Lucas Silva and his customer service team! In April, they answered more than 900 customer inquiries, and 96 percent of those customers said they were satisfied. A reporter from Business Weekly visited the team last week, and the magazine will publish an article about them in June."
+        }
+      ],
+      "documentZh": "Highland Tools 員工通訊：5 月號。【工廠開放日】5 月 16 日，我們的工廠將首次對外開放。訪客可以觀看我們的員工製作工具，並了解公司的歷史。我們需要二十位志工帶領導覽。如果你有興趣，請在 5 月 8 日前寄電子郵件給人力資源部的 Fatima Hassan。每位志工都能在 6 月多休一天假。【安全規定更新】新的安全準則將於 5 月 4 日生效。目前只有機器操作員必須戴護目鏡。根據新準則，所有進入組裝區的人，包括訪客，都必須戴護目鏡。請閱讀大門旁的正式公告。【團隊消息】恭喜 Lucas Silva 和他的客服團隊！他們在 4 月回覆了 900 多件顧客詢問，其中 96% 的顧客表示滿意。《Business Weekly》的一位記者上週拜訪了這個團隊，該雜誌將在 6 月刊登一篇關於他們的報導。",
+      "questions": [
+        {
+          "id": "d41-r2-q1",
+          "stem": "What is the purpose of the newsletter?",
+          "options": ["To share news with employees", "To advertise tools to customers", "To invite people to a job interview", "To announce a change of address"],
+          "answer": 0,
+          "explain": "標題是 Staff Newsletter，內容有工廠開放日、安全規定和團隊消息，都是給員工看的公司近況，所以目的是和員工分享消息。文中沒有向顧客推銷工具；徵求的是導覽志工，不是求職面試；地址變更也沒有提到。"
+        },
+        {
+          "id": "d41-r2-q2",
+          "stem": "What is true about the event on May 16?",
+          "options": ["It is only for machine operators.", "Guests must pay for a tour.", "It has never been held before.", "Reporters will lead the tours."],
+          "answer": 2,
+          "explain": "文中寫 open to the public for the first time，是第一次對外開放，所以之前沒有辦過。活動開放給大眾，不是只給機器操作員；導覽要收費沒有提到；帶領導覽的是志工，記者是上週拜訪客服團隊的人。"
+        },
+        {
+          "id": "d41-r2-q3",
+          "stem": "What will change on May 4?",
+          "options": ["The main entrance will be closed for repairs.", "The factory will hire twenty new workers.", "The assembly area will move to another floor.", "More people will have to wear safety glasses."],
+          "answer": 3,
+          "explain": "新準則 5 月 4 日生效。目前只有機器操作員要戴護目鏡，之後進入組裝區的每個人都要戴，所以需要戴的人變多了。大門只是張貼公告的地方，沒有要關閉；二十是志工人數，不是新進員工；組裝區也沒有要搬到別的樓層。"
+        },
+        {
+          "id": "d41-r2-q4",
+          "stem": "What is stated about Mr. Silva's team?",
+          "options": ["It wrote an article for a magazine.", "It handles questions from customers.", "It will receive a day off in April.", "It is moving to Human Resources."],
+          "answer": 1,
+          "explain": "文中說他的客服團隊回覆了 900 多件 customer inquiries，inquiries 就是顧客的詢問，所以選 It handles questions from customers。報導是由雜誌撰寫，團隊是被報導的對象；多休一天是給導覽志工的，而且在 6 月；人力資源部是 Fatima Hassan 的部門，這個團隊沒有要調過去。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d41-p1",
+      "stem": "The manager recommended ___ the workshop online to save money.",
+      "options": ["hold", "to hold", "holding", "held"],
+      "answer": 2,
+      "explain": "recommend（建議）後面的動作用 V-ing，所以選 holding。to hold 是不定詞，recommend 不直接接 to；hold 是原形，held 是過去式，都不能直接放在 recommended 後面。"
+    },
+    {
+      "id": "d41-p2",
+      "stem": "If you have any questions, please do not hesitate ___ our office.",
+      "options": ["to contact", "contacting", "contacted", "contacts"],
+      "answer": 0,
+      "explain": "hesitate（猶豫）後面接 to＋原形，所以選 to contact，整句是「請儘管和我們聯絡」。contacting 是 V-ing，不能接在 hesitate 後面；contacted 是過去式，contacts 是現在式，但句子已經有動詞 hesitate，不能再直接放一個動詞。"
+    },
+    {
+      "id": "d41-p3",
+      "stem": "The new parking regulations will take ___ on May 1.",
+      "options": ["attention", "effect", "part", "care"],
+      "answer": 1,
+      "explain": "take effect 是「生效」，常用來說明新規定開始的日期。attention 不和 take 搭配，常見的說法是 pay attention；take part 是「參加」，take care 是「小心、照顧」，主詞通常是人，規定不會參加活動，也不會照顧人。"
+    },
+    {
+      "id": "d41-p4",
+      "stem": "___ to the latest bulletin, the library will close early on Friday.",
+      "options": ["Regarding", "Because", "Following", "According"],
+      "answer": 3,
+      "explain": "空格後面有 to，According to 是「根據」，說明消息來自最新的快報。Regarding（關於）和 Following（在…之後）後面直接接名詞，不加 to；Because 後面接句子，或用 because of 接名詞，也不加 to。"
+    },
+    {
+      "id": "d41-p5",
+      "stem": "Ms. Kim informed the staff ___ the change in the meeting time.",
+      "options": ["of", "to", "at", "with"],
+      "answer": 0,
+      "explain": "inform 的用法是「inform＋人＋of＋事情」，所以選 of。to 用在 announce the change to the staff 這種說法，後面接人；at 接地點或時間點，with 表示「和、帶著」，都不能用來帶出通知的內容。"
+    },
+    {
+      "id": "d41-p6",
+      "stem": "The store promised ___ the missing parts by Thursday.",
+      "options": ["delivering", "to deliver", "delivered", "delivery"],
+      "answer": 1,
+      "explain": "promise（承諾）後面接 to＋原形，所以選 to deliver。delivering 是 V-ing，promise 後面的動作不用這個形式；delivered 是過去式，不能直接放在動詞 promised 後面；delivery 是名詞，後面不能直接再接 the missing parts。"
+    },
+    {
+      "id": "d41-p7",
+      "stem": "Trains to the airport leave ___, so you will not have to wait long.",
+      "options": ["frequent", "frequency", "more frequent", "frequently"],
+      "answer": 3,
+      "explain": "空格說明火車「多常」開出，修飾動詞 leave，要用副詞 frequently。frequent 是形容詞，more frequent 是形容詞的比較級，都不能修飾動詞；frequency（頻率）是名詞，放在 leave 後面意思不通。"
+    },
+    {
+      "id": "d41-p8",
+      "stem": "Guests must pay an ___ charge of twenty dollars for late checkout.",
+      "options": ["interested", "occupied", "additional", "available"],
+      "answer": 2,
+      "explain": "延後退房要多付二十美元，所以是 additional charge（額外收費）。interested（感興趣的）形容人；occupied（有人使用的）形容房間或座位；available（可取得的、有空的）形容物品、房間或人，都不能形容這筆費用。"
+    },
+    {
+      "id": "d41-p9",
+      "stem": "Mr. Murphy stopped ___ coffee in the evening because it kept him awake at night.",
+      "options": ["to drink", "drinking", "drank", "drink"],
+      "answer": 1,
+      "explain": "咖啡讓他晚上睡不著，所以他「不再喝」了，stop 後面用 V-ing，選 drinking。to drink 表示「停下手邊的事，去喝咖啡」，和後面的原因矛盾；drank 是過去式，drink 是原形，都不能直接放在 stopped 後面。"
+    },
+    {
+      "id": "d41-p10",
+      "stem": "Members can renew their library cards online or ___ at the front desk.",
+      "options": ["in person", "in time", "in charge", "in total"],
+      "answer": 0,
+      "explain": "or 前面是 online（在網路上），後面是另一種辦理方式，所以選 in person（親自到現場）。in time 是「及時」，in charge 是「負責管理」，in total 是「總共」，都不是和 online 相對的辦理方式。"
+    }
+  ]
+}

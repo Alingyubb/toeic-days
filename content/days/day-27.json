@@ -1,0 +1,943 @@
+{
+  "day": 27,
+  "title": "餐廳用餐",
+  "goal": "能看懂菜單、在餐廳點餐，並用「to＋原形動詞」說明做某件事的目的。",
+  "words": [
+    {
+      "id": "w-restaurant-n",
+      "word": "restaurant",
+      "pos": "n.",
+      "ipa": "/ˈrestərɑːnt/",
+      "zh": "餐廳",
+      "example": {
+        "en": "Every table at the new Italian restaurant was full last night.",
+        "zh": "那家新的義大利餐廳昨晚每張桌子都坐滿了。"
+      },
+      "collocations": [
+        { "en": "an Italian restaurant", "zh": "義大利餐廳" },
+        { "en": "restaurant owner", "zh": "餐廳老闆" }
+      ],
+      "usage": "Part 3 訂位對話、Part 7 餐廳廣告與評論",
+      "category": "dining",
+      "difficulty": 1
+    },
+    {
+      "id": "w-menu-n",
+      "word": "menu",
+      "pos": "n.",
+      "ipa": "/ˈmenjuː/",
+      "zh": "菜單",
+      "example": {
+        "en": "Could we see the menu before we order?",
+        "zh": "我們點餐前可以先看菜單嗎？"
+      },
+      "collocations": [
+        { "en": "a lunch menu", "zh": "午餐菜單" },
+        { "en": "on the menu", "zh": "在菜單上" }
+      ],
+      "usage": "點餐對話，也是 Part 7 的文章類型之一",
+      "category": "dining",
+      "difficulty": 1
+    },
+    {
+      "id": "w-dish-n",
+      "word": "dish",
+      "pos": "n.",
+      "ipa": "/dɪʃ/",
+      "zh": "一道菜；盤子",
+      "example": {
+        "en": "This chicken dish comes with rice and soup.",
+        "zh": "這道雞肉料理附白飯和湯。"
+      },
+      "collocations": [
+        { "en": "the main dish", "zh": "主菜" },
+        { "en": "wash the dishes", "zh": "洗碗盤" }
+      ],
+      "usage": "菜單介紹料理、Part 1 照片中清洗碗盤的動作",
+      "category": "dining",
+      "difficulty": 1
+    },
+    {
+      "id": "w-meal-n",
+      "word": "meal",
+      "pos": "n.",
+      "ipa": "/miːl/",
+      "zh": "一餐",
+      "example": {
+        "en": "The flight is short, so passengers won't get a hot meal.",
+        "zh": "這趟飛行時間很短，所以乘客不會有熱騰騰的餐點。"
+      },
+      "collocations": [
+        { "en": "a light meal", "zh": "輕食" },
+        { "en": "have a meal", "zh": "吃一餐" }
+      ],
+      "usage": "航班服務說明、出差餐費規定",
+      "note": "meal 是早、午、晚餐的統稱，可數，例如 three meals a day（一天三餐）。",
+      "category": "dining",
+      "difficulty": 2
+    },
+    {
+      "id": "w-breakfast-n",
+      "word": "breakfast",
+      "pos": "n.",
+      "ipa": "/ˈbrekfəst/",
+      "zh": "早餐",
+      "example": {
+        "en": "I have eggs and coffee for breakfast before work.",
+        "zh": "我上班前吃蛋、喝咖啡當早餐。"
+      },
+      "collocations": [
+        { "en": "have breakfast", "zh": "吃早餐" },
+        { "en": "a free breakfast", "zh": "免費早餐" }
+      ],
+      "usage": "飯店入住說明，例如房價是否包含早餐",
+      "category": "dining",
+      "difficulty": 1
+    },
+    {
+      "id": "w-lunch-n",
+      "word": "lunch",
+      "pos": "n.",
+      "ipa": "/lʌntʃ/",
+      "zh": "午餐",
+      "example": {
+        "en": "At noon, the whole team goes out for lunch.",
+        "zh": "中午時，整個團隊都外出吃午餐。"
+      },
+      "collocations": [
+        { "en": "lunch break", "zh": "午休時間" },
+        { "en": "go out for lunch", "zh": "出去吃午餐" }
+      ],
+      "usage": "同事相約吃飯、研討會議程中的休息時間",
+      "category": "dining",
+      "difficulty": 1
+    },
+    {
+      "id": "w-dinner-n",
+      "word": "dinner",
+      "pos": "n.",
+      "ipa": "/ˈdɪnɚ/",
+      "zh": "晚餐",
+      "example": {
+        "en": "My parents cook dinner together at seven every evening.",
+        "zh": "我爸媽每天晚上七點一起煮晚餐。"
+      },
+      "collocations": [
+        { "en": "have dinner with a client", "zh": "和客戶吃晚餐" },
+        { "en": "a dinner party", "zh": "晚宴" }
+      ],
+      "usage": "招待客戶的行程、公司晚宴邀請",
+      "category": "dining",
+      "difficulty": 1
+    },
+    {
+      "id": "w-waiter-n",
+      "word": "waiter",
+      "pos": "n.",
+      "ipa": "/ˈweɪtɚ/",
+      "zh": "服務生",
+      "example": {
+        "en": "The waiter brought our drinks and took our order.",
+        "zh": "服務生送來我們的飲料，並幫我們點餐。"
+      },
+      "collocations": [
+        { "en": "ask the waiter", "zh": "詢問服務生" },
+        { "en": "call the waiter over", "zh": "請服務生過來" }
+      ],
+      "usage": "Part 3 問說話者的身分或對話地點",
+      "note": "女服務生也可以說 waitress，現在常用不分性別的 server。",
+      "category": "dining",
+      "difficulty": 2
+    },
+    {
+      "id": "w-serve-v",
+      "word": "serve",
+      "pos": "v.",
+      "ipa": "/sɝːv/",
+      "zh": "供應；服務",
+      "example": {
+        "en": "The hotel serves breakfast from six to ten every morning.",
+        "zh": "這家飯店每天早上六點到十點供應早餐。"
+      },
+      "collocations": [
+        { "en": "serve breakfast", "zh": "供應早餐" },
+        { "en": "serve customers", "zh": "服務顧客" }
+      ],
+      "usage": "餐廳供餐時間、Part 1 服務生上菜的照片",
+      "category": "dining",
+      "difficulty": 2
+    },
+    {
+      "id": "w-beverage-n",
+      "word": "beverage",
+      "pos": "n.",
+      "ipa": "/ˈbevərɪdʒ/",
+      "zh": "飲料",
+      "example": {
+        "en": "Tea, coffee, and other hot beverages are free for guests.",
+        "zh": "茶、咖啡和其他熱飲對房客免費。"
+      },
+      "collocations": [
+        { "en": "hot beverages", "zh": "熱飲" },
+        { "en": "food and beverages", "zh": "餐飲、食物和飲料" }
+      ],
+      "usage": "菜單、飯店和活動說明，選項常改寫成 drink",
+      "note": "比 drink 正式，常用在菜單和公告上。",
+      "category": "dining",
+      "difficulty": 3
+    },
+    {
+      "id": "w-bill-n",
+      "word": "bill",
+      "pos": "n.",
+      "ipa": "/bɪl/",
+      "zh": "帳單",
+      "example": {
+        "en": "Mr. Weber paid the bill, and then we left the restaurant.",
+        "zh": "Weber 先生付了帳，然後我們就離開餐廳了。"
+      },
+      "collocations": [
+        { "en": "pay the phone bill", "zh": "繳電話費" },
+        { "en": "ask for the bill", "zh": "請店家結帳" }
+      ],
+      "usage": "用餐結帳、水電費或電話費通知",
+      "note": "在美國的餐廳，結帳時也常說 check。",
+      "category": "finance",
+      "difficulty": 2
+    },
+    {
+      "id": "w-tip-n",
+      "word": "tip",
+      "pos": "n.",
+      "ipa": "/tɪp/",
+      "zh": "小費；訣竅",
+      "example": {
+        "en": "In the United States, people usually leave a tip for waiters.",
+        "zh": "在美國，人們通常會留小費給服務生。"
+      },
+      "collocations": [
+        { "en": "leave a tip", "zh": "留小費" },
+        { "en": "travel tips", "zh": "旅遊小訣竅" }
+      ],
+      "usage": "餐廳帳單上的小費、文章標題中的實用建議",
+      "category": "dining",
+      "difficulty": 2
+    },
+    {
+      "id": "w-vegetarian-adj",
+      "word": "vegetarian",
+      "pos": "adj. / n.",
+      "ipa": "/ˌvedʒəˈteriən/",
+      "zh": "素食的；素食者",
+      "example": {
+        "en": "Aisha is vegetarian, so she never eats meat or fish.",
+        "zh": "Aisha 吃素，所以她從不吃肉或魚。"
+      },
+      "collocations": [
+        { "en": "a vegetarian meal", "zh": "素食餐" },
+        { "en": "vegetarian options", "zh": "素食選擇" }
+      ],
+      "usage": "點餐詢問、活動報名表上的飲食需求",
+      "category": "dining",
+      "difficulty": 3
+    },
+    {
+      "id": "w-recommend-v",
+      "word": "recommend",
+      "pos": "v.",
+      "ipa": "/ˌrekəˈmend/",
+      "zh": "推薦",
+      "example": {
+        "en": "Can you recommend a good place for noodles nearby?",
+        "zh": "你可以推薦附近好吃的麵店嗎？"
+      },
+      "collocations": [
+        { "en": "recommend a book", "zh": "推薦一本書" },
+        { "en": "highly recommend", "zh": "大力推薦" }
+      ],
+      "usage": "詢問服務生或飯店人員的建議、顧客評論",
+      "note": "後面接名詞或動詞 -ing，例如 recommend trying the soup，不接 to＋原形動詞。",
+      "category": "dining",
+      "difficulty": 3
+    },
+    {
+      "id": "w-dine-v",
+      "word": "dine",
+      "pos": "v.",
+      "ipa": "/daɪn/",
+      "zh": "用餐",
+      "example": {
+        "en": "More than eighty guests will dine in the garden tonight.",
+        "zh": "今晚會有八十多位賓客在花園用餐。"
+      },
+      "collocations": [
+        { "en": "dine with clients", "zh": "和客戶一起用餐" },
+        { "en": "dine at a restaurant", "zh": "在餐廳用餐" }
+      ],
+      "usage": "餐廳廣告和飯店介紹中的正式說法",
+      "note": "比 eat 正式，後面不能直接接食物。",
+      "category": "dining",
+      "difficulty": 3
+    },
+    {
+      "id": "w-appetizer-n",
+      "word": "appetizer",
+      "pos": "n.",
+      "ipa": "/ˈæpətaɪzɚ/",
+      "zh": "開胃菜",
+      "example": {
+        "en": "Let's share a small appetizer before the main dish comes.",
+        "zh": "主菜上來之前，我們先一起吃一份小開胃菜吧。"
+      },
+      "collocations": [
+        { "en": "a free appetizer", "zh": "免費開胃菜" },
+        { "en": "order an appetizer", "zh": "點一份開胃菜" }
+      ],
+      "usage": "菜單的第一個分類、餐廳優惠廣告",
+      "category": "dining",
+      "difficulty": 3
+    },
+    {
+      "id": "w-entree-n",
+      "word": "entrée",
+      "pos": "n.",
+      "ipa": "/ˈɑːntreɪ/",
+      "zh": "主餐",
+      "example": {
+        "en": "After the salad, she had fish as her entrée.",
+        "zh": "吃完沙拉後，她的主餐吃了魚。"
+      },
+      "collocations": [
+        { "en": "choose an entrée", "zh": "選一份主餐" },
+        { "en": "a vegetarian entrée", "zh": "素食主餐" }
+      ],
+      "usage": "菜單分類、宴會選餐表格",
+      "note": "也寫成 entree。美國的菜單上指主餐，有些國家則指前菜。",
+      "category": "dining",
+      "difficulty": 4
+    },
+    {
+      "id": "w-dessert-n",
+      "word": "dessert",
+      "pos": "n.",
+      "ipa": "/dɪˈzɝːt/",
+      "zh": "甜點",
+      "example": {
+        "en": "Who wants ice cream or cake for dessert?",
+        "zh": "誰想吃冰淇淋或蛋糕當甜點？"
+      },
+      "collocations": [
+        { "en": "have dessert", "zh": "吃甜點" },
+        { "en": "dessert menu", "zh": "甜點菜單" }
+      ],
+      "usage": "服務生詢問餐後需求、免費贈送甜點的優惠",
+      "note": "重音在後面。拼字相近的 desert（沙漠）重音在前面，只有一個 s。",
+      "category": "dining",
+      "difficulty": 2
+    },
+    {
+      "id": "w-ingredient-n",
+      "word": "ingredient",
+      "pos": "n.",
+      "ipa": "/ɪnˈɡriːdiənt/",
+      "zh": "食材、原料",
+      "example": {
+        "en": "You need only three ingredients for this cake: eggs, sugar, and butter.",
+        "zh": "做這個蛋糕只需要三種材料：蛋、糖和奶油。"
+      },
+      "collocations": [
+        { "en": "fresh ingredients", "zh": "新鮮食材" },
+        { "en": "the main ingredient", "zh": "主要食材" }
+      ],
+      "usage": "餐廳廣告強調新鮮、食品標示和食譜",
+      "category": "dining",
+      "difficulty": 3
+    },
+    {
+      "id": "w-allergy-n",
+      "word": "allergy",
+      "pos": "n.",
+      "ipa": "/ˈælɚdʒi/",
+      "zh": "過敏",
+      "example": {
+        "en": "Because of his milk allergy, Peter can't eat cheese.",
+        "zh": "因為對牛奶過敏，Peter 不能吃起司。"
+      },
+      "collocations": [
+        { "en": "a food allergy", "zh": "食物過敏" },
+        { "en": "have an allergy to nuts", "zh": "對堅果過敏" }
+      ],
+      "usage": "菜單注意事項、點餐時告知服務生、診所表格",
+      "note": "重音在第一音節。形容詞是 allergic，例如 I'm allergic to nuts.（我對堅果過敏）。",
+      "category": "dining",
+      "difficulty": 4
+    },
+    {
+      "id": "w-portion-n",
+      "word": "portion",
+      "pos": "n.",
+      "ipa": "/ˈpɔːrʃn/",
+      "zh": "份量",
+      "example": {
+        "en": "I'm not very hungry, so I'll order a small portion.",
+        "zh": "我不太餓，所以我要點小份的。"
+      },
+      "collocations": [
+        { "en": "a small portion", "zh": "小份" },
+        { "en": "portion size", "zh": "份量大小" }
+      ],
+      "usage": "餐廳評論、菜單上的大小份選擇",
+      "category": "dining",
+      "difficulty": 4
+    },
+    {
+      "id": "w-eat-out-v",
+      "word": "eat out",
+      "pos": "v.",
+      "ipa": "/ˌiːt ˈaʊt/",
+      "zh": "外出用餐",
+      "example": {
+        "en": "We usually eat out on Fridays because nobody wants to cook.",
+        "zh": "我們星期五通常外出用餐，因為沒有人想煮飯。"
+      },
+      "collocations": [
+        { "en": "eat out with friends", "zh": "和朋友在外面吃飯" },
+        { "en": "eat out twice a week", "zh": "一週外食兩次" }
+      ],
+      "usage": "同事聊晚餐計畫、餐廳廣告的開場白",
+      "note": "過去式是 ate out。",
+      "category": "dining",
+      "difficulty": 2
+    },
+    {
+      "id": "w-cuisine-n",
+      "word": "cuisine",
+      "pos": "n.",
+      "ipa": "/kwɪˈziːn/",
+      "zh": "料理、菜系",
+      "example": {
+        "en": "Sushi is a famous part of Japanese cuisine.",
+        "zh": "壽司是日本料理中很有名的一部分。"
+      },
+      "collocations": [
+        { "en": "Italian cuisine", "zh": "義大利料理" },
+        { "en": "local cuisine", "zh": "當地料理" }
+      ],
+      "usage": "旅遊文章和餐廳介紹，說明是哪一國的料理",
+      "category": "dining",
+      "difficulty": 4
+    },
+    {
+      "id": "w-chef-n",
+      "word": "chef",
+      "pos": "n.",
+      "ipa": "/ʃef/",
+      "zh": "主廚",
+      "example": {
+        "en": "The chef and two helpers cook for a hundred people daily.",
+        "zh": "主廚和兩名助手每天為一百人做菜。"
+      },
+      "collocations": [
+        { "en": "a famous chef", "zh": "知名主廚" },
+        { "en": "head chef", "zh": "主廚、廚房的負責人" }
+      ],
+      "usage": "餐廳開幕報導、徵才廣告",
+      "note": "ch 在這裡發 sh 的音，和 cheap 的 ch 不同。",
+      "category": "dining",
+      "difficulty": 2
+    },
+    {
+      "id": "w-delicious-adj",
+      "word": "delicious",
+      "pos": "adj.",
+      "ipa": "/dɪˈlɪʃəs/",
+      "zh": "美味的",
+      "example": {
+        "en": "That cake was delicious, so I asked for another piece.",
+        "zh": "那個蛋糕很好吃，所以我又要了一塊。"
+      },
+      "collocations": [
+        { "en": "a delicious dinner", "zh": "美味的晚餐" },
+        { "en": "smell delicious", "zh": "聞起來很香" }
+      ],
+      "usage": "餐廳廣告和顧客評論中的稱讚",
+      "category": "dining",
+      "difficulty": 1
+    },
+    {
+      "id": "w-vegetable-n",
+      "word": "vegetable",
+      "pos": "n.",
+      "ipa": "/ˈvedʒtəbl/",
+      "zh": "蔬菜",
+      "example": {
+        "en": "Fresh carrots, onions, and other vegetables are on sale today.",
+        "zh": "新鮮的紅蘿蔔、洋蔥和其他蔬菜今天特價。"
+      },
+      "collocations": [
+        { "en": "grow vegetables", "zh": "種蔬菜" },
+        { "en": "fruit and vegetables", "zh": "蔬菜水果" }
+      ],
+      "usage": "超市特價廣播、Part 1 市場攤位照片",
+      "category": "dining",
+      "difficulty": 1
+    },
+    {
+      "id": "w-seafood-n",
+      "word": "seafood",
+      "pos": "n.",
+      "ipa": "/ˈsiːfuːd/",
+      "zh": "海鮮",
+      "example": {
+        "en": "Their seafood comes straight from fishing boats every morning.",
+        "zh": "他們的海鮮每天早上直接從漁船送來。"
+      },
+      "collocations": [
+        { "en": "a seafood restaurant", "zh": "海鮮餐廳" },
+        { "en": "fresh seafood", "zh": "新鮮的海產" }
+      ],
+      "usage": "海邊餐廳廣告、菜單分類",
+      "note": "不可數名詞，不加 s。",
+      "category": "dining",
+      "difficulty": 2
+    },
+    {
+      "id": "w-recipe-n",
+      "word": "recipe",
+      "pos": "n.",
+      "ipa": "/ˈresəpi/",
+      "zh": "食譜",
+      "example": {
+        "en": "Follow the recipe step by step, and the bread will be perfect.",
+        "zh": "照著食譜一步一步做，麵包就會很完美。"
+      },
+      "collocations": [
+        { "en": "follow a recipe", "zh": "照著食譜做" },
+        { "en": "a family recipe", "zh": "家傳食譜" }
+      ],
+      "usage": "烹飪課程、食譜書和餐廳介紹",
+      "note": "有三個音節，字尾的 e 要發音。不要和 receipt（收據）搞混。",
+      "category": "dining",
+      "difficulty": 3
+    },
+    {
+      "id": "w-taste-v",
+      "word": "taste",
+      "pos": "v. / n.",
+      "ipa": "/teɪst/",
+      "zh": "嚐起來；味道",
+      "example": {
+        "en": "Try this soup. It tastes good.",
+        "zh": "試試這碗湯，嚐起來不錯。"
+      },
+      "collocations": [
+        { "en": "taste sweet", "zh": "嚐起來甜甜的" },
+        { "en": "a strong taste", "zh": "濃厚的味道" }
+      ],
+      "usage": "用餐對話、新食品的顧客意見",
+      "note": "表示「嚐起來」時後面接形容詞，說 taste good，不說 taste well。",
+      "category": "dining",
+      "difficulty": 2
+    },
+    {
+      "id": "w-flavor-n",
+      "word": "flavor",
+      "pos": "n.",
+      "ipa": "/ˈfleɪvɚ/",
+      "zh": "口味",
+      "example": {
+        "en": "Lemon is the most popular ice cream flavor in our shop.",
+        "zh": "檸檬是我們店裡最受歡迎的冰淇淋口味。"
+      },
+      "collocations": [
+        { "en": "a new flavor", "zh": "新口味" },
+        { "en": "add flavor to the soup", "zh": "為湯增添風味" }
+      ],
+      "usage": "食品公司推出新產品的廣告或會議",
+      "category": "dining",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "不定詞表目的",
+    "points": [
+      {
+        "heading": "用「to＋原形動詞」說明為了什麼",
+        "body": "如果前面的句子已經完整，後面要說明「為了做什麼」，就用 to＋原形動詞。這種 to＋原形動詞叫做不定詞。不管前面的動詞是現在式還是過去式，to 後面的動詞都用原形，不加 s、-ed 或 -ing。",
+        "examples": [
+          { "en": "I called the restaurant to book a table.", "zh": "我打電話到餐廳訂位。" },
+          { "en": "She uses fresh vegetables to make soup.", "zh": "她用新鮮蔬菜來煮湯。" },
+          { "en": "We went downtown to try a new dish.", "zh": "我們去市中心嚐一道新菜。" }
+        ]
+      },
+      {
+        "heading": "也可以放在句首，或換成 in order to",
+        "body": "目的放在句首時，後面加逗號，再接完整的句子。in order to 的意思一樣，語氣比較正式，後面也接原形動詞。要說「為了不要……」，用 in order not to＋原形動詞。",
+        "examples": [
+          { "en": "To get a discount, show this card.", "zh": "要享有折扣，請出示這張卡。" },
+          { "en": "We arrived early in order to get good seats.", "zh": "我們提早到，為了拿到好位子。" },
+          { "en": "He took a taxi in order not to be late.", "zh": "他搭了計程車，以免遲到。" }
+        ]
+      },
+      {
+        "heading": "看後面的字：動詞用 to，名詞用 for",
+        "body": "表示目的時，空格後面是原形動詞就用 to，後面是名詞就用 for。說明某人做一件事的目的時，通常用 to＋原形動詞，不用 for＋動詞 -ing。但說明物品的用途時可以用 for＋動詞 -ing，例如 This knife is for cutting bread.（這把刀是用來切麵包的）。",
+        "examples": [
+          { "en": "They stopped to have coffee.", "zh": "他們停下來喝咖啡。" },
+          { "en": "They stopped for coffee.", "zh": "他們停下來喝杯咖啡。" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d27-g1",
+        "stem": "I went to the bakery ___ some bread.",
+        "options": ["to buy", "buy", "bought", "buys"],
+        "answer": 0,
+        "explain": "I went to the bakery 已經是完整的句子，後面說明去麵包店的目的，所以用 to buy。句子已經有動詞 went，沒有連接詞就不能再放 buy、bought 或 buys；buys 還要配單數的 he、she、it，和 I 也不合。"
+      },
+      {
+        "id": "d27-g2",
+        "stem": "___ a table for dinner, please call us before five.",
+        "options": ["Reserved", "Reserve", "To reserve", "Reserves"],
+        "answer": 2,
+        "explain": "逗號後面是完整的句子，前面說明打電話的目的，所以用 To reserve。Reserve 會變成另一個祈使句，兩個句子不能只用逗號連接；Reserved 是過去式或過去分詞，Reserves 是單數現在式，都不能表示目的。"
+      },
+      {
+        "id": "d27-g3",
+        "stem": "We stopped at the diner ___ a quick lunch.",
+        "options": ["to", "for", "in order to", "so"],
+        "answer": 1,
+        "explain": "空格後面的 a quick lunch 是名詞，所以用 for。to 和 in order to 表示目的時要接原形動詞，例如 to have a quick lunch；so 的意思是「所以」，後面要接完整的句子。"
+      },
+      {
+        "id": "d27-g4",
+        "stem": "Olivia wrote down the recipe in order ___ any steps.",
+        "options": ["not forgetting", "don't forget", "not forget", "not to forget"],
+        "answer": 3,
+        "explain": "「為了不要……」的寫法是 in order not to＋原形動詞，所以選 not to forget。not forgetting 和 not forget 都少了 to；don't forget 用在祈使句或 I、you、we、they 的否定句，不能接在 in order 後面。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d27-l1",
+      "part": 2,
+      "script": [
+        { "speaker": "W1", "text": "Do you have any vegetarian dishes?" }
+      ],
+      "scriptZh": "你們有素食料理嗎？（A）我洗了碗盤。（B）有，在第二頁。（C）請給我一杯水。",
+      "questions": [
+        {
+          "id": "d27-l1-q1",
+          "options": [
+            "I washed the dishes.",
+            "Yes, they're on page two.",
+            "A glass of water, please."
+          ],
+          "answer": 1,
+          "explain": "客人問有沒有素食料理，B 說有，並指出在菜單的第二頁。A 重複 dishes，但意思變成碗盤；C 是客人點飲料時說的話，沒有回答有沒有素食。"
+        }
+      ]
+    },
+    {
+      "id": "d27-l2",
+      "part": 2,
+      "script": [
+        { "speaker": "M1", "text": "Why did you call the restaurant?" }
+      ],
+      "scriptZh": "你為什麼打電話給那家餐廳？（A）為了訂六個人的位子。（B）它在公園旁邊。（C）是的，午餐很好吃。",
+      "questions": [
+        {
+          "id": "d27-l2-q1",
+          "options": [
+            "To book a table for six.",
+            "It's next to the park.",
+            "Yes, lunch was delicious."
+          ],
+          "answer": 0,
+          "explain": "Why 問原因或目的，A 用 To book 說明打電話是為了訂位。B 回答的是餐廳的地點；Why 問句不能用 C 的 Yes 回答，午餐好吃也不是打電話的原因。"
+        }
+      ]
+    },
+    {
+      "id": "d27-l3",
+      "part": 2,
+      "script": [
+        { "speaker": "M2", "text": "Would you like to see the dessert menu?" }
+      ],
+      "scriptZh": "您想看甜點菜單嗎？（A）她正在廚房做菜。（B）沙漠非常熱。（C）不用了，謝謝。請幫我結帳。",
+      "questions": [
+        {
+          "id": "d27-l3-q1",
+          "options": [
+            "She's cooking in the kitchen.",
+            "The desert is very hot.",
+            "No, thanks. Just the bill, please."
+          ],
+          "answer": 2,
+          "explain": "服務生問要不要看甜點菜單，C 婉拒並請對方結帳。A 的 She 在問句中沒有對應的人，也沒有回答要不要看；B 用 desert（沙漠）和 dessert（甜點）的相近發音來混淆。"
+        }
+      ]
+    },
+    {
+      "id": "d27-l4",
+      "part": 3,
+      "script": [
+        { "speaker": "M1", "text": "Good evening. Are you ready to order?" },
+        { "speaker": "W1", "text": "Almost. I don't eat meat or fish. Do you have any vegetarian entrées?" },
+        { "speaker": "M1", "text": "Yes, we have two. I recommend the vegetable pasta. It's very popular." },
+        { "speaker": "W1", "text": "That sounds delicious. Does it have nuts in it? I have a nut allergy." },
+        { "speaker": "M1", "text": "I don't think so, but I'll go to the kitchen now to ask the chef." },
+        { "speaker": "W1", "text": "Thank you. If there are no nuts, I'll have the pasta and a glass of iced tea." }
+      ],
+      "scriptZh": "男：晚安。您準備好點餐了嗎？女：快好了。我不吃肉也不吃魚。你們有素食主餐嗎？男：有，我們有兩種。我推薦蔬菜義大利麵，它很受歡迎。女：聽起來很好吃。裡面有堅果嗎？我對堅果過敏。男：我想沒有，不過我現在去廚房問主廚。女：謝謝。如果沒有堅果，我要點義大利麵和一杯冰茶。",
+      "questions": [
+        {
+          "id": "d27-l4-q1",
+          "stem": "What kind of entrée does the woman want?",
+          "options": [
+            "One with seafood",
+            "One with chicken",
+            "One without meat",
+            "One without vegetables"
+          ],
+          "answer": 2,
+          "explain": "女子說 I don't eat meat or fish，並詢問素食主餐，所以選 C。她不吃魚和肉，所以 A 的海鮮和 B 的雞肉都不對；D 和對話相反，她最後想點的是蔬菜義大利麵。"
+        },
+        {
+          "id": "d27-l4-q2",
+          "stem": "What problem does the woman mention?",
+          "options": [
+            "She can't eat nuts.",
+            "Her food is cold.",
+            "Her table is too small.",
+            "She lost her menu."
+          ],
+          "answer": 0,
+          "explain": "女子說 I have a nut allergy，對堅果過敏，也就是不能吃堅果，所以選 A。她還沒點完餐，所以沒有 B 食物變冷的問題；C 的桌子太小和 D 的菜單不見都沒有提到。"
+        },
+        {
+          "id": "d27-l4-q3",
+          "stem": "What will the man do next?",
+          "options": [
+            "Bring the bill",
+            "Speak to the chef",
+            "Clean a table",
+            "Cook some pasta"
+          ],
+          "answer": 1,
+          "explain": "男子說 I'll go to the kitchen now to ask the chef，要去問主廚，所以選 B。A，女子還在點餐，還不用結帳；C 的清理桌子沒有提到；D，男子是服務生，去廚房是為了問問題，不是去煮麵。"
+        }
+      ]
+    },
+    {
+      "id": "d27-l5",
+      "part": 4,
+      "script": [
+        { "speaker": "W2", "text": "Do you want to eat out tonight but don't know where to go?" },
+        { "speaker": "W2", "text": "Come to Harbor Street Seafood, the new restaurant next to the ferry terminal." },
+        { "speaker": "W2", "text": "Our chef goes to the market every morning to choose the best fish." },
+        { "speaker": "W2", "text": "This month, every table will get a free appetizer with dinner." },
+        { "speaker": "W2", "text": "We are open from five to ten every evening except Monday." },
+        { "speaker": "W2", "text": "To reserve a table, visit our website today." }
+      ],
+      "scriptZh": "您今晚想外出用餐，卻不知道該去哪裡嗎？歡迎來到 Harbor Street Seafood，渡輪碼頭旁邊新開的餐廳。我們的主廚每天早上都到市場挑選最好的魚。這個月用晚餐時，每桌都會獲得一份免費開胃菜。除了星期一以外，我們每天晚上五點到十點營業。要訂位的話，請今天就上我們的網站。",
+      "questions": [
+        {
+          "id": "d27-l5-q1",
+          "stem": "What is the advertisement for?",
+          "options": [
+            "A cooking class",
+            "A fish market",
+            "A ferry trip",
+            "A restaurant"
+          ],
+          "answer": 3,
+          "explain": "廣告說 Come to Harbor Street Seafood, the new restaurant，所以選 D。A 的烹飪課沒有提到；B，市場只是主廚買魚的地方；C，渡輪碼頭是用來說明餐廳的位置。"
+        },
+        {
+          "id": "d27-l5-q2",
+          "stem": "What can customers get for free this month?",
+          "options": [
+            "A dessert",
+            "An appetizer",
+            "A beverage",
+            "A recipe"
+          ],
+          "answer": 1,
+          "explain": "廣告說 This month, every table will get a free appetizer，所以選 B 開胃菜。A 的甜點、C 的飲料和 D 的食譜在廣告中都沒有提到。"
+        },
+        {
+          "id": "d27-l5-q3",
+          "stem": "How can listeners reserve a table?",
+          "options": [
+            "By using a website",
+            "By making a phone call",
+            "By sending an email",
+            "By visiting the restaurant"
+          ],
+          "answer": 0,
+          "explain": "最後一句說 To reserve a table, visit our website today，所以選 A。B 的打電話和 C 的寄電子郵件都沒有提到；D 用了 visit 這個字來混淆，但廣告請大家 visit 的是網站，不是到餐廳訂位。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d27-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "advertisement",
+          "text": "Olive Street Italian Kitchen\nOpening on May 8!\n\nDo you love Italian food? Then come and dine with us! Our head chef, Laura Schmidt, lived in Rome for five years [1] the secrets of Italian cuisine. Every morning, she uses fresh local [2] to make her own pasta and bread.\n\nOur menu has something for everyone. [3] Children can also choose smaller portions at lower prices.\n\nTo celebrate our opening, we will give every guest a free dessert [4] the first week. We are open from 11:00 A.M. to 9:00 P.M. every day, and there is free parking behind the building.\n\nTo reserve a table, call 555-0142 or visit our website. We look forward to serving you!"
+        }
+      ],
+      "documentZh": "Olive Street 義式廚房，5 月 8 日開幕！您喜歡義大利菜嗎？那就來我們這裡用餐吧！我們的主廚 Laura Schmidt 為了學習義大利料理的祕訣，在羅馬住了五年。每天早上，她用新鮮的在地食材親手製作義大利麵和麵包。我們的菜單能滿足每個人。您可以享用肉類、海鮮和素食料理。兒童也可以用較低的價格選擇較小的份量。為了慶祝開幕，我們在第一週會送每位客人一份免費甜點。我們每天上午 11:00 到晚上 9:00 營業，大樓後方有免費停車位。要訂位，請撥打 555-0142 或上我們的網站。期待為您服務！",
+      "questions": [
+        {
+          "id": "d27-r1-q1",
+          "stem": "[1]",
+          "options": ["learn", "learned", "to learn", "learns"],
+          "answer": 2,
+          "explain": "空格前面已經是完整的句子，這裡說明她住在羅馬的目的，所以用 to learn。句子已經有動詞 lived，沒有連接詞就不能再放 learn、learned 或 learns。"
+        },
+        {
+          "id": "d27-r1-q2",
+          "stem": "[2]",
+          "options": ["ingredients", "beverages", "waiters", "appetizers"],
+          "answer": 0,
+          "explain": "後面說用來製作義大利麵和麵包，所以是新鮮的在地食材 ingredients。beverages 是飲料，appetizers 是已經做好的開胃菜，都不是做麵和麵包的材料；waiters 是服務生，不能用 fresh 形容，也不能拿來做菜。"
+        },
+        {
+          "id": "d27-r1-q3",
+          "stem": "[3]",
+          "options": [
+            "The kitchen will be closed on that day.",
+            "Please bring your resume to the interview.",
+            "Your order will arrive by mail next week.",
+            "You can enjoy meat, seafood, and vegetarian dishes."
+          ],
+          "answer": 3,
+          "explain": "前一句說菜單能滿足每個人，後一句接著說兒童也有小份餐點，中間要介紹菜單上有哪些料理，所以選肉類、海鮮和素食料理那一句。The kitchen will be closed 說廚房不開，前文沒有提到 that day 是哪一天，也和開幕的內容矛盾；Please bring your resume 是面試通知；Your order will arrive by mail 是網路購物的內容。"
+        },
+        {
+          "id": "d27-r1-q4",
+          "stem": "[4]",
+          "options": ["while", "during", "between", "since"],
+          "answer": 1,
+          "explain": "the first week 是一段時間的名詞，表示「在第一週期間」用 during。while 也有「在……期間」的意思，但後面要接句子，不能只接這個名詞；between 要有兩個時間點，例如 between Monday and Friday；since 是「自從」，說明從過去某個時間開始到現在的事，常和現在完成式一起用，這句用 will 說未來的事，所以不通。"
+        }
+      ]
+    },
+    {
+      "id": "d27-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "menu",
+          "text": "Garden Table Café\nSet Lunch Menu\nMonday to Friday, 11:30 A.M. to 2:00 P.M.\n\nSet | Entrée | Price\nA | Chicken with rice | $12\nB | Vegetable curry with rice (vegetarian) | $10\nC | Seafood pasta | $15\nD | Beef burger with potatoes | $14\n\nEvery set lunch comes with the soup of the day and one hot or cold beverage. Add a dessert for $3.\n\nPlease note:\n- Some dishes have milk, eggs, or nuts in them. If you have a food allergy, please tell your waiter before you order.\n- For groups of six or more, please call us one day in advance to reserve a table.\n- Set lunches are not available on holidays.\n- You can pay by cash or card."
+        }
+      ],
+      "documentZh": "Garden Table 咖啡館，午間套餐菜單，星期一到星期五，上午 11:30 到下午 2:00。套餐｜主餐｜價格：A｜雞肉飯｜12 美元；B｜蔬菜咖哩飯（素食）｜10 美元；C｜海鮮義大利麵｜15 美元；D｜牛肉漢堡附馬鈴薯｜14 美元。每份午間套餐都附今日湯品和一杯熱飲或冷飲。加 3 美元可加點甜點。請注意：有些餐點含有牛奶、蛋或堅果。如果您對食物過敏，請在點餐前告訴服務生。六人以上的團體，請提前一天打電話訂位。國定假日不供應午間套餐。您可以用現金或刷卡付款。",
+      "questions": [
+        {
+          "id": "d27-r2-q1",
+          "stem": "How much is the vegetarian set lunch with a dessert?",
+          "options": ["$10", "$12", "$13", "$15"],
+          "answer": 2,
+          "explain": "素食套餐是 B，價格 10 美元，加點甜點要再加 3 美元，一共 13 美元。$10 沒有算到甜點；$12 是雞肉套餐 A 的價格；$15 是海鮮套餐 C 的價格。"
+        },
+        {
+          "id": "d27-r2-q2",
+          "stem": "What comes with every set lunch?",
+          "options": ["A drink", "A salad", "A dessert", "Some bread"],
+          "answer": 0,
+          "explain": "菜單寫每份套餐都附今日湯品和 one hot or cold beverage，beverage 就是 drink，所以選 A drink。甜點要另外加 3 美元，不是附贈的；沙拉和麵包都沒有提到。"
+        },
+        {
+          "id": "d27-r2-q3",
+          "stem": "What should customers with a food allergy do?",
+          "options": [
+            "Order the vegetable curry",
+            "Speak to a waiter",
+            "Call the café a day early",
+            "Bring their own lunch"
+          ],
+          "answer": 1,
+          "explain": "注意事項寫 please tell your waiter before you order，所以要告訴服務生。菜單沒有說蔬菜咖哩適合過敏的人；提前一天打電話是六人以上的團體要做的事；自己帶午餐沒有提到。"
+        },
+        {
+          "id": "d27-r2-q4",
+          "stem": "Why should a group of eight people call the café?",
+          "options": [
+            "To get a lower price",
+            "To ask about holiday hours",
+            "To order a special soup",
+            "To reserve a table"
+          ],
+          "answer": 3,
+          "explain": "注意事項寫六人以上的團體要提前一天打電話 to reserve a table，八個人符合這個條件，所以是為了訂位。菜單沒有提到團體優惠價格，也沒有請客人打電話詢問假日營業時間或訂特別的湯。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d27-p1",
+      "stem": "Mr. Lin called the restaurant ___ his reservation.",
+      "options": ["confirmed", "to confirm", "confirms", "confirm"],
+      "answer": 1,
+      "explain": "Mr. Lin called the restaurant 已經是完整的句子，後面說明打電話的目的，所以用 to confirm。句子已經有動詞 called，沒有連接詞就不能再放 confirmed、confirms 或 confirm。"
+    },
+    {
+      "id": "d27-p2",
+      "stem": "All of our dishes are made with fresh ___ from local farms.",
+      "options": ["tips", "bills", "allergies", "ingredients"],
+      "answer": 3,
+      "explain": "料理是用農場來的新鮮食材做的，所以選 ingredients。tips 是小費或訣竅，bills 是帳單，allergies 是過敏，都不是農場生產的東西，也不能拿來做菜。"
+    },
+    {
+      "id": "d27-p3",
+      "stem": "The soup ___ so good last night that I ordered it again today.",
+      "options": ["taste", "tastes", "tasted", "tasting"],
+      "answer": 2,
+      "explain": "last night 是過去的時間，所以用過去式 tasted。taste 和 tastes 都是現在式，而且 taste 也不能配單數的 The soup；tasting 前面沒有 be 動詞，不能單獨當句子的動詞。"
+    },
+    {
+      "id": "d27-p4",
+      "stem": "___ a tip by credit card, write the amount on your bill.",
+      "options": ["To leave", "Leaves", "Left", "For leave"],
+      "answer": 0,
+      "explain": "逗號後面是完整的祈使句，前面說明寫下金額的目的，所以用 To leave。Leaves 是單數現在式，Left 是過去式或過去分詞，放在這裡都不能表示目的；For 後面要接名詞，不能接原形動詞 leave。"
+    },
+    {
+      "id": "d27-p5",
+      "stem": "Ms. Khan can't eat nuts because she has a food ___.",
+      "options": ["portion", "allergy", "menu", "chef"],
+      "answer": 1,
+      "explain": "不能吃堅果的原因是食物過敏，所以選 allergy。portion 是份量，menu 是菜單，chef 是主廚，都不能說明她為什麼不能吃堅果。"
+    },
+    {
+      "id": "d27-p6",
+      "stem": "Many employees go to the cafeteria ___ lunch with their coworkers.",
+      "options": ["have", "for having", "to have", "has"],
+      "answer": 2,
+      "explain": "後面說明去員工餐廳的目的，所以用 to have。句子已經有動詞 go，不能再直接放 have 或 has；說明人做某件事的目的時用 to＋原形動詞，不用 for having。"
+    },
+    {
+      "id": "d27-p7",
+      "stem": "The ___ at this restaurant are large, so two people can share one dish.",
+      "options": ["portions", "waiters", "recipes", "flavors"],
+      "answer": 0,
+      "explain": "兩個人可以合吃一道菜，是因為份量大，所以選 portions。waiters 是服務生，身材高大和合吃沒有關係；recipes 是食譜，flavors 是口味，都不會用 large 說明一道菜夠不夠兩個人吃。"
+    },
+    {
+      "id": "d27-p8",
+      "stem": "I can't choose between these two desserts. Which one do you ___?",
+      "options": ["dine", "apologize", "complain", "recommend"],
+      "answer": 3,
+      "explain": "說話者無法決定，所以請對方推薦一個，選 recommend。dine 是用餐，後面不能直接接食物；apologize 是道歉，complain 是抱怨，都不能直接接甜點，意思也不通。"
+    }
+  ]
+}

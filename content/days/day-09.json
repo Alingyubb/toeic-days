@@ -1,0 +1,1106 @@
+{
+  "day": 9,
+  "title": "正在做的動作",
+  "goal": "能用現在進行式說出別人正在做什麼，並看懂簡單的操作步驟。",
+  "words": [
+    {
+      "id": "w-provide-v",
+      "word": "provide",
+      "pos": "v.",
+      "ipa": "/prəˈvaɪd/",
+      "zh": "提供",
+      "example": {
+        "en": "This hotel provides free breakfast for all guests.",
+        "zh": "這家飯店為所有房客提供免費早餐。"
+      },
+      "collocations": [
+        {
+          "en": "provide free parking",
+          "zh": "提供免費停車"
+        },
+        {
+          "en": "provide information",
+          "zh": "提供資訊"
+        }
+      ],
+      "usage": "飯店或店家的廣告，說明有哪些服務",
+      "note": "「提供某人某物」可以說 provide 人 with 東西。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-buy-v",
+      "word": "buy",
+      "pos": "v.",
+      "ipa": "/baɪ/",
+      "zh": "購買",
+      "example": {
+        "en": "I need to buy milk at the supermarket.",
+        "zh": "我需要去超市買牛奶。"
+      },
+      "collocations": [
+        {
+          "en": "buy a ticket",
+          "zh": "買票"
+        },
+        {
+          "en": "buy a gift",
+          "zh": "買禮物"
+        }
+      ],
+      "usage": "商店對話，說明顧客想買什麼",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-sell-v",
+      "word": "sell",
+      "pos": "v.",
+      "ipa": "/sel/",
+      "zh": "販售",
+      "example": {
+        "en": "That bakery sells fresh bread every morning.",
+        "zh": "那家麵包店每天早上販售新鮮麵包。"
+      },
+      "collocations": [
+        {
+          "en": "sell tickets",
+          "zh": "賣票"
+        },
+        {
+          "en": "sell products online",
+          "zh": "在網路上販售產品"
+        }
+      ],
+      "usage": "介紹店家的商品，或詢問哪裡有賣某樣東西",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-send-v",
+      "word": "send",
+      "pos": "v.",
+      "ipa": "/send/",
+      "zh": "寄送、傳送",
+      "example": {
+        "en": "We are sending the package to Japan by air.",
+        "zh": "我們正在用空運把包裹寄到日本。"
+      },
+      "collocations": [
+        {
+          "en": "send a message",
+          "zh": "傳訊息"
+        },
+        {
+          "en": "send the file to a client",
+          "zh": "把檔案傳給客戶"
+        }
+      ],
+      "usage": "請同事寄文件、詢問包裹何時寄出",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-receive-v",
+      "word": "receive",
+      "pos": "v.",
+      "ipa": "/rɪˈsiːv/",
+      "zh": "收到",
+      "example": {
+        "en": "After you pay, you will receive a text message.",
+        "zh": "付款後，您會收到一則簡訊。"
+      },
+      "collocations": [
+        {
+          "en": "receive a letter",
+          "zh": "收到一封信"
+        },
+        {
+          "en": "receive a package",
+          "zh": "收到包裹"
+        }
+      ],
+      "usage": "訂單通知信，說明顧客何時會收到商品",
+      "note": "注意拼字，中間是 cei，不是 cie。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-return-v",
+      "word": "return",
+      "pos": "v. / n.",
+      "ipa": "/rɪˈtɝːn/",
+      "zh": "退還、返回；退貨",
+      "example": {
+        "en": "This shirt is too small, so I want to return it.",
+        "zh": "這件襯衫太小了，所以我想退貨。"
+      },
+      "collocations": [
+        {
+          "en": "return an item",
+          "zh": "退貨"
+        },
+        {
+          "en": "return to the office",
+          "zh": "回到辦公室"
+        },
+        {
+          "en": "return policy",
+          "zh": "退貨規定"
+        }
+      ],
+      "usage": "客服對話、商店的退換貨規定",
+      "note": "表示「返回某地」時，地點前面要加 to；return home 則不加。",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-pay-v",
+      "word": "pay",
+      "pos": "v. / n.",
+      "ipa": "/peɪ/",
+      "zh": "付錢；薪資",
+      "example": {
+        "en": "How do you want to pay, cash or card?",
+        "zh": "您想怎麼付錢，現金還是刷卡？"
+      },
+      "collocations": [
+        {
+          "en": "pay for lunch",
+          "zh": "付午餐錢"
+        },
+        {
+          "en": "pay the bill",
+          "zh": "付帳單"
+        },
+        {
+          "en": "a pay raise",
+          "zh": "加薪"
+        }
+      ],
+      "usage": "結帳對話、帳單通知、徵才廣告的薪資說明",
+      "note": "pay for 接買的東西；直接接帳單、金額或人時不加 for。",
+      "category": "finance",
+      "difficulty": 1
+    },
+    {
+      "id": "w-order-v",
+      "word": "order",
+      "pos": "v. / n.",
+      "ipa": "/ˈɔːrdɚ/",
+      "zh": "點餐、訂購；訂單",
+      "example": {
+        "en": "My kids always order noodles at this restaurant.",
+        "zh": "我的孩子在這家餐廳總是點麵。"
+      },
+      "collocations": [
+        {
+          "en": "take your order",
+          "zh": "為您點餐"
+        },
+        {
+          "en": "place an order",
+          "zh": "下訂單"
+        },
+        {
+          "en": "order online",
+          "zh": "上網訂購"
+        }
+      ],
+      "usage": "餐廳點餐對話、網路購物的訂單信件",
+      "category": "dining",
+      "difficulty": 2
+    },
+    {
+      "id": "w-open-v",
+      "word": "open",
+      "pos": "v.",
+      "ipa": "/ˈoʊpən/",
+      "zh": "打開、開始營業",
+      "example": {
+        "en": "Can you open the window? It's hot in here.",
+        "zh": "你可以打開窗戶嗎？這裡面很熱。"
+      },
+      "collocations": [
+        {
+          "en": "open the door",
+          "zh": "開門"
+        },
+        {
+          "en": "open an account",
+          "zh": "開戶"
+        }
+      ],
+      "usage": "店家的營業時間公告、銀行開戶對話",
+      "note": "open 也可以當形容詞，所以「店正在營業」要說 The store is open。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-close-v",
+      "word": "close",
+      "pos": "v.",
+      "ipa": "/kloʊz/",
+      "zh": "關閉、結束營業",
+      "example": {
+        "en": "The shop closes at six, so let's hurry.",
+        "zh": "那家店六點打烊，我們快一點吧。"
+      },
+      "collocations": [
+        {
+          "en": "close the door",
+          "zh": "關門"
+        },
+        {
+          "en": "close early",
+          "zh": "提早打烊"
+        }
+      ],
+      "usage": "商店廣播、假日提早打烊的公告",
+      "note": "當動詞時字尾唸 /z/；當形容詞「近的」時唸 /kloʊs/。",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-collect-v",
+      "word": "collect",
+      "pos": "v.",
+      "ipa": "/kəˈlekt/",
+      "zh": "收集、收取",
+      "example": {
+        "en": "My son collects stamps from many countries.",
+        "zh": "我兒子收集許多國家的郵票。"
+      },
+      "collocations": [
+        {
+          "en": "collect data",
+          "zh": "收集資料"
+        },
+        {
+          "en": "collect tickets",
+          "zh": "收票"
+        }
+      ],
+      "usage": "問卷調查的說明、請人收回表格的對話",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-enclose-v",
+      "word": "enclose",
+      "pos": "v.",
+      "ipa": "/ɪnˈkloʊz/",
+      "zh": "隨函附上",
+      "example": {
+        "en": "Please enclose a photo with your application form.",
+        "zh": "請隨申請表附上一張照片。"
+      },
+      "collocations": [
+        {
+          "en": "enclose a check",
+          "zh": "附上支票"
+        },
+        {
+          "en": "enclose a copy of the receipt",
+          "zh": "附上收據影本"
+        }
+      ],
+      "usage": "Part 7 商業信件，說明信封裡還附了什麼",
+      "note": "enclose 指放進同一個信封；電子郵件的附件通常用 attach。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-settle-v",
+      "word": "settle",
+      "pos": "v.",
+      "ipa": "/ˈsetl/",
+      "zh": "解決、結清",
+      "example": {
+        "en": "A guest is settling his bill at the front desk.",
+        "zh": "一位房客正在櫃檯結清他的帳單。"
+      },
+      "collocations": [
+        {
+          "en": "settle the bill",
+          "zh": "結清帳單"
+        },
+        {
+          "en": "settle a dispute",
+          "zh": "解決糾紛"
+        }
+      ],
+      "usage": "飯店退房對話、提醒對方付清款項的信件",
+      "category": "finance",
+      "difficulty": 4
+    },
+    {
+      "id": "w-handle-v",
+      "word": "handle",
+      "pos": "v. / n.",
+      "ipa": "/ˈhændl/",
+      "zh": "處理；把手",
+      "example": {
+        "en": "Ms. Rossi handles all calls from angry customers.",
+        "zh": "所有生氣顧客的來電都由 Rossi 女士處理。"
+      },
+      "collocations": [
+        {
+          "en": "handle the problem",
+          "zh": "處理問題"
+        },
+        {
+          "en": "handle with care",
+          "zh": "小心輕放"
+        },
+        {
+          "en": "a door handle",
+          "zh": "門把"
+        }
+      ],
+      "usage": "說明工作由誰負責、包裹上的提醒文字",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-carry-v",
+      "word": "carry",
+      "pos": "v.",
+      "ipa": "/ˈkæri/",
+      "zh": "搬、提",
+      "example": {
+        "en": "He is carrying two heavy bags up the stairs.",
+        "zh": "他正提著兩個很重的袋子上樓。"
+      },
+      "collocations": [
+        {
+          "en": "carry a bag",
+          "zh": "提著袋子"
+        },
+        {
+          "en": "carry a box",
+          "zh": "搬箱子"
+        }
+      ],
+      "usage": "Part 1 照片中有人手上拿著或搬著東西",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-lift-v",
+      "word": "lift",
+      "pos": "v.",
+      "ipa": "/lɪft/",
+      "zh": "舉起、抬起",
+      "example": {
+        "en": "This box is too heavy. I can't lift it.",
+        "zh": "這個箱子太重了，我抬不起來。"
+      },
+      "collocations": [
+        {
+          "en": "lift a box",
+          "zh": "抬起箱子"
+        },
+        {
+          "en": "lift weights",
+          "zh": "舉重"
+        }
+      ],
+      "usage": "Part 1 倉庫或搬家的照片",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-push-v",
+      "word": "push",
+      "pos": "v.",
+      "ipa": "/pʊʃ/",
+      "zh": "推、按",
+      "example": {
+        "en": "My car won't start. Can you help me push it?",
+        "zh": "我的車發不動，你可以幫我推車嗎？"
+      },
+      "collocations": [
+        {
+          "en": "push a cart",
+          "zh": "推著推車"
+        },
+        {
+          "en": "push the button",
+          "zh": "按按鈕"
+        }
+      ],
+      "usage": "Part 1 超市照片、機器的操作說明",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-pull-v",
+      "word": "pull",
+      "pos": "v.",
+      "ipa": "/pʊl/",
+      "zh": "拉",
+      "example": {
+        "en": "Pull the door toward you to open it.",
+        "zh": "把門往你的方向拉，就能打開。"
+      },
+      "collocations": [
+        {
+          "en": "pull a suitcase",
+          "zh": "拉著行李箱"
+        },
+        {
+          "en": "pull out a chair",
+          "zh": "拉出椅子"
+        }
+      ],
+      "usage": "Part 1 機場或車站照片、門上的標示",
+      "category": "travel",
+      "difficulty": 1
+    },
+    {
+      "id": "w-lean-v",
+      "word": "lean",
+      "pos": "v.",
+      "ipa": "/liːn/",
+      "zh": "倚靠；傾身",
+      "example": {
+        "en": "An old ladder is leaning against the wall.",
+        "zh": "一把舊梯子靠在牆上。"
+      },
+      "collocations": [
+        {
+          "en": "lean against the wall",
+          "zh": "靠在牆上"
+        },
+        {
+          "en": "lean forward",
+          "zh": "身體往前傾"
+        }
+      ],
+      "usage": "Part 1 描述人或物品靠著牆、欄杆",
+      "note": "說「靠著某物」時，常接 against。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-bend-v",
+      "word": "bend",
+      "pos": "v.",
+      "ipa": "/bend/",
+      "zh": "彎腰；彎曲",
+      "example": {
+        "en": "Bend your knees when you pick up a heavy box.",
+        "zh": "抬起重箱子時，要彎曲膝蓋。"
+      },
+      "collocations": [
+        {
+          "en": "bend down",
+          "zh": "彎下腰"
+        },
+        {
+          "en": "bend your arms",
+          "zh": "彎曲手臂"
+        }
+      ],
+      "usage": "Part 1 描述有人彎腰撿東西",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-kneel-v",
+      "word": "kneel",
+      "pos": "v.",
+      "ipa": "/niːl/",
+      "zh": "跪",
+      "example": {
+        "en": "Dad is kneeling to tie my little brother's shoes.",
+        "zh": "爸爸正跪著幫我弟弟綁鞋帶。"
+      },
+      "collocations": [
+        {
+          "en": "kneel on the floor",
+          "zh": "跪在地上"
+        },
+        {
+          "en": "kneel down",
+          "zh": "跪下"
+        }
+      ],
+      "usage": "Part 1 描述有人跪著修理或整理東西",
+      "note": "字首的 k 不發音。",
+      "category": "daily",
+      "difficulty": 4
+    },
+    {
+      "id": "w-climb-v",
+      "word": "climb",
+      "pos": "v.",
+      "ipa": "/klaɪm/",
+      "zh": "爬",
+      "example": {
+        "en": "Ethan is climbing the tree to get his cat.",
+        "zh": "Ethan 正爬上樹，要把他的貓帶下來。"
+      },
+      "collocations": [
+        {
+          "en": "climb a ladder",
+          "zh": "爬梯子"
+        },
+        {
+          "en": "climb the stairs",
+          "zh": "爬樓梯"
+        }
+      ],
+      "usage": "Part 1 工地照片，或有人上樓梯的照片",
+      "note": "字尾的 b 不發音，climbing 的 b 也不發音。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-point-v",
+      "word": "point",
+      "pos": "v. / n.",
+      "ipa": "/pɔɪnt/",
+      "zh": "指；重點",
+      "example": {
+        "en": "Our guide is pointing at a tall building.",
+        "zh": "我們的導遊正指著一棟高樓。"
+      },
+      "collocations": [
+        {
+          "en": "point at the screen",
+          "zh": "指著螢幕"
+        },
+        {
+          "en": "the main point",
+          "zh": "重點"
+        }
+      ],
+      "usage": "Part 1 會議照片中有人指著螢幕或圖表",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-hold-v",
+      "word": "hold",
+      "pos": "v.",
+      "ipa": "/hoʊld/",
+      "zh": "握著；舉辦；（電話）稍等",
+      "example": {
+        "en": "Please hold. I will transfer your call now.",
+        "zh": "請稍等，我現在為您轉接電話。"
+      },
+      "collocations": [
+        {
+          "en": "hold a cup",
+          "zh": "拿著杯子"
+        },
+        {
+          "en": "hold a meeting",
+          "zh": "舉行會議"
+        }
+      ],
+      "usage": "電話轉接、活動公告、Part 1 手拿物品的照片",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-wear-v",
+      "word": "wear",
+      "pos": "v.",
+      "ipa": "/wer/",
+      "zh": "穿著、戴著（狀態）",
+      "example": {
+        "en": "Emma is wearing a red dress today.",
+        "zh": "Emma 今天穿著一件紅色洋裝。"
+      },
+      "collocations": [
+        {
+          "en": "wear a tie",
+          "zh": "打著領帶"
+        },
+        {
+          "en": "wear glasses",
+          "zh": "戴著眼鏡"
+        }
+      ],
+      "usage": "Part 1 描述人物的衣著，選項常用 put on 來混淆",
+      "note": "is wearing 表示已經穿戴在身上，不是正在穿的動作。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-put-on-phr",
+      "word": "put on",
+      "pos": "phr.",
+      "ipa": "/ˌpʊt ˈɑːn/",
+      "zh": "穿上、戴上（動作）",
+      "example": {
+        "en": "It's cold outside. Put on your gloves.",
+        "zh": "外面很冷，戴上你的手套。"
+      },
+      "collocations": [
+        {
+          "en": "put on a coat",
+          "zh": "穿上外套"
+        },
+        {
+          "en": "put on a hard hat",
+          "zh": "戴上安全帽"
+        }
+      ],
+      "usage": "工地安全規定、Part 1 正在穿外套的照片",
+      "note": "is putting on 是正在穿的動作；已經穿好了要用 is wearing。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-pour-v",
+      "word": "pour",
+      "pos": "v.",
+      "ipa": "/pɔːr/",
+      "zh": "倒（液體）",
+      "example": {
+        "en": "A waiter is pouring hot tea into my cup.",
+        "zh": "服務生正把熱茶倒進我的杯子裡。"
+      },
+      "collocations": [
+        {
+          "en": "pour some water",
+          "zh": "倒水"
+        },
+        {
+          "en": "pour a cup of coffee",
+          "zh": "倒一杯咖啡"
+        }
+      ],
+      "usage": "Part 1 餐廳照片、飲料機的使用說明",
+      "category": "dining",
+      "difficulty": 3
+    },
+    {
+      "id": "w-hang-v",
+      "word": "hang",
+      "pos": "v.",
+      "ipa": "/hæŋ/",
+      "zh": "懸掛",
+      "example": {
+        "en": "Where can I hang my wet coat?",
+        "zh": "我可以把濕外套掛在哪裡？"
+      },
+      "collocations": [
+        {
+          "en": "hang a picture",
+          "zh": "掛一幅畫"
+        },
+        {
+          "en": "hang on the wall",
+          "zh": "掛在牆上"
+        }
+      ],
+      "usage": "Part 1 描述牆上的畫或衣架上的衣服",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-wipe-v",
+      "word": "wipe",
+      "pos": "v.",
+      "ipa": "/waɪp/",
+      "zh": "擦拭",
+      "example": {
+        "en": "The cook always wipes the counter with a wet cloth.",
+        "zh": "廚師總是用濕布擦拭檯面。"
+      },
+      "collocations": [
+        {
+          "en": "wipe the table",
+          "zh": "擦桌子"
+        },
+        {
+          "en": "wipe your hands",
+          "zh": "擦手"
+        }
+      ],
+      "usage": "Part 1 餐廳清潔照片、設備的清潔說明",
+      "category": "dining",
+      "difficulty": 3
+    },
+    {
+      "id": "w-sweep-v",
+      "word": "sweep",
+      "pos": "v.",
+      "ipa": "/swiːp/",
+      "zh": "掃",
+      "example": {
+        "en": "Two men are sweeping leaves off the street.",
+        "zh": "兩名男子正在掃掉街上的落葉。"
+      },
+      "collocations": [
+        {
+          "en": "sweep the floor",
+          "zh": "掃地"
+        },
+        {
+          "en": "sweep the sidewalk",
+          "zh": "掃人行道"
+        }
+      ],
+      "usage": "Part 1 有人拿著掃把打掃的照片",
+      "category": "daily",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "現在進行式",
+    "points": [
+      {
+        "heading": "正在做的事：am、is、are 加上動詞 ing",
+        "body": "說話時正在發生的事，用 be 動詞加上動詞 ing，兩個部分都不能少。be 動詞看主詞決定，和 Day 1 學的一樣。大多數動詞直接加 ing；字尾是不發音的 e 時，通常去掉 e 再加 ing，例如 close 變 closing；put 這類短字要多寫一次字尾，變成 putting。",
+        "examples": [
+          {
+            "en": "I am sending an email now.",
+            "zh": "我現在正在寄電子郵件。"
+          },
+          {
+            "en": "The waiter is pouring some water.",
+            "zh": "服務生正在倒水。"
+          },
+          {
+            "en": "They are closing the store.",
+            "zh": "他們正在關店。"
+          }
+        ]
+      },
+      {
+        "heading": "否定句加 not，疑問句把 be 動詞移到前面",
+        "body": "否定句在 am、is、are 後面加 not；疑問句把 be 動詞放到主詞前面，動詞 ing 留在原位。句中已經有 be 動詞，所以不用 do 或 does。有 what、where 這類疑問詞時，疑問詞放在最前面。",
+        "examples": [
+          {
+            "en": "She isn't wearing a coat.",
+            "zh": "她沒有穿外套。"
+          },
+          {
+            "en": "Are you waiting for a bus?",
+            "zh": "你在等公車嗎？"
+          },
+          {
+            "en": "What is he carrying?",
+            "zh": "他正在搬什麼？"
+          }
+        ]
+      },
+      {
+        "heading": "看時間詞，分辨現在簡單式和進行式",
+        "body": "看到 now、right now 或句首的 Look!，通常用進行式；看到 every day、usually 這類表示習慣的字，通常用現在簡單式。另外，need、want、know 表示狀態，不是動作，通常不用進行式。",
+        "examples": [
+          {
+            "en": "Nina sweeps the floor every morning.",
+            "zh": "Nina 每天早上掃地。"
+          },
+          {
+            "en": "Nina is sweeping the floor right now.",
+            "zh": "Nina 現在正在掃地。"
+          },
+          {
+            "en": "We need more chairs now.",
+            "zh": "我們現在需要更多椅子。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d09-g1",
+        "stem": "Look! Omar ___ a heavy box.",
+        "options": [
+          "lifting",
+          "is lifting",
+          "lift",
+          "are lifting"
+        ],
+        "answer": 1,
+        "explain": "Look! 表示動作正在發生，主詞 Omar 是一個人，所以用 is lifting。lifting 前面少了 be 動詞；lift 是原形，不能直接搭配單數主詞；are lifting 搭配複數。"
+      },
+      {
+        "id": "d09-g2",
+        "stem": "___ the workers closing the store now?",
+        "options": [
+          "Do",
+          "Is",
+          "Are",
+          "Does"
+        ],
+        "answer": 2,
+        "explain": "句中有 closing，前面要搭配 be 動詞；workers 是複數，所以用 Are。Is 搭配單數；Do 和 Does 後面要接原形動詞 close，不能接 closing。"
+      },
+      {
+        "id": "d09-g3",
+        "stem": "Sofia usually drinks tea, but right now she ___ coffee.",
+        "options": [
+          "drinks",
+          "drink",
+          "are drinking",
+          "is drinking"
+        ],
+        "answer": 3,
+        "explain": "right now 表示現在正在做，主詞是 she，所以用 is drinking。drinks 表示平常的習慣，和 right now 不合；drink 是原形，不能搭配 she；are drinking 搭配複數或 you。"
+      },
+      {
+        "id": "d09-g4",
+        "stem": "Daniel ___ his desk every Friday afternoon.",
+        "options": [
+          "wipes",
+          "is wiping",
+          "are wiping",
+          "wiping"
+        ],
+        "answer": 0,
+        "explain": "every Friday afternoon 表示固定的習慣，用現在簡單式；Daniel 是一個人，動詞要加 s，所以用 wipes。is wiping 是說現在正在擦；are wiping 搭配複數；wiping 前面少了 be 動詞。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d09-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "What are you carrying?"
+        }
+      ],
+      "scriptZh": "你搬的是什麼？（A）要給圖書館的一些書。（B）到二樓。（C）是的，它非常重。",
+      "questions": [
+        {
+          "id": "d09-l1-q1",
+          "options": [
+            "Some books for the library.",
+            "To the second floor.",
+            "Yes, it's very heavy."
+          ],
+          "answer": 0,
+          "explain": "What 問搬的是什麼東西，所以回答一些書。B 回答的是要去哪裡；What 問句不能用 Yes 回答，C 只是用 heavy 讓人聯想到搬東西。"
+        }
+      ]
+    },
+    {
+      "id": "d09-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Who is sweeping the floor?"
+        }
+      ],
+      "scriptZh": "誰在掃地？（A）在前門附近。（B）它在三樓。（C）其中一位新員工。",
+      "questions": [
+        {
+          "id": "d09-l2-q1",
+          "options": [
+            "Near the front door.",
+            "It's on the third floor.",
+            "One of the new workers."
+          ],
+          "answer": 2,
+          "explain": "Who 問的是人，所以回答一位新員工。A 回答的是地點；B 也是地點，而且 floor 在問句中是「地板」，在這裡是「樓層」。"
+        }
+      ]
+    },
+    {
+      "id": "d09-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Are you waiting for a taxi?"
+        }
+      ],
+      "scriptZh": "你在等計程車嗎？（A）她是很好的服務生。（B）不，我在等朋友。（C）到機場大約二十美元。",
+      "questions": [
+        {
+          "id": "d09-l3-q1",
+          "options": [
+            "She's a good waiter.",
+            "No, I'm waiting for a friend.",
+            "It's about twenty dollars to the airport."
+          ],
+          "answer": 1,
+          "explain": "Are you 開頭的問句可以用 Yes 或 No 回答，B 說明自己等的是朋友。A 的 waiter 和 waiting 發音相近，但意思是服務生；C 回答的是車資，只是讓人聯想到計程車。"
+        }
+      ]
+    },
+    {
+      "id": "d09-l4",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Why is Daniel wearing a tie?"
+        }
+      ],
+      "scriptZh": "Daniel 為什麼打著領帶？（A）它在椅子上。（B）是的，他很累。（C）他今天要見客戶。",
+      "questions": [
+        {
+          "id": "d09-l4-q1",
+          "options": [
+            "It's on the chair.",
+            "Yes, he's very tired.",
+            "He's meeting a client today."
+          ],
+          "answer": 2,
+          "explain": "Why 問原因，C 說明他今天要見客戶，所以打領帶。A 回答的是東西在哪裡；Why 問句不能用 Yes 回答，B 的 tired 只是和 tie 發音相近。"
+        }
+      ]
+    },
+    {
+      "id": "d09-l5",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Can you help me lift this table?"
+        }
+      ],
+      "scriptZh": "你可以幫我抬這張桌子嗎？（A）好，等我一下。（B）四個人的位子，謝謝。（C）是的，它在左邊。",
+      "questions": [
+        {
+          "id": "d09-l5-q1",
+          "options": [
+            "Sure, just a minute.",
+            "A table for four, please.",
+            "Yes, it's on the left."
+          ],
+          "answer": 0,
+          "explain": "對方請人幫忙，A 用 Sure 答應，並請對方等一下。B 是在餐廳要座位時說的話，只重複了 table；C 的 left 和 lift 發音相近，回答的卻是位置。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d09-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "instructions",
+          "text": "Break Room Coffee Machine\n\n1. Open the lid and pour in some water.\n2. Close the lid and push the green button.\n3. Wait until the green light is on.\n4. Put your cup on the tray.\n5. Push the red button for coffee.\n6. Wipe the tray when you finish.\n\nDo not move your cup while the coffee is pouring.\n\nIs the machine not working? Please do not open the back. Call Jorge Ramos at the front desk."
+        }
+      ],
+      "documentZh": "茶水間咖啡機。1. 打開蓋子，倒入一些水。2. 關上蓋子，按下綠色按鈕。3. 等到綠燈亮起。4. 把杯子放在托盤上。5. 按紅色按鈕沖咖啡。6. 用完後擦拭托盤。咖啡流出時，請不要移動杯子。機器不能用嗎？請不要打開機器背面，打電話給櫃檯的 Jorge Ramos。",
+      "questions": [
+        {
+          "id": "d09-r1-q1",
+          "stem": "What do the instructions explain?",
+          "options": [
+            "How to clean a room",
+            "How to make coffee",
+            "How to order new cups",
+            "How to fix a machine"
+          ],
+          "answer": 1,
+          "explain": "標題是咖啡機，步驟從加水一直到沖出咖啡，所以是說明怎麼沖咖啡。文中只要大家擦托盤，不是打掃房間；沒有提到訂購新杯子；機器壞了要打電話找人，不是教大家自己修理。"
+        },
+        {
+          "id": "d09-r1-q2",
+          "stem": "What should users do right after they close the lid?",
+          "options": [
+            "Pour in some water",
+            "Put a cup on the tray",
+            "Wipe the tray",
+            "Push the green button"
+          ],
+          "answer": 3,
+          "explain": "第 2 步寫 Close the lid and push the green button，所以關上蓋子後要按綠色按鈕。倒水是第 1 步，在關蓋子之前；放杯子是第 4 步；擦托盤是最後一步。"
+        },
+        {
+          "id": "d09-r1-q3",
+          "stem": "What should users do if the machine is not working?",
+          "options": [
+            "Call Mr. Ramos",
+            "Open the back",
+            "Push the red button",
+            "Buy a new machine"
+          ],
+          "answer": 0,
+          "explain": "最後一段說機器不能用時，要打電話給 Jorge Ramos。文中明確說不要打開背面；按紅色按鈕是沖咖啡的步驟；買新機器沒有提到。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d09-p1",
+      "stem": "A waiter ___ the table right now.",
+      "options": [
+        "wipe",
+        "wiping",
+        "is wiping",
+        "are wiping"
+      ],
+      "answer": 2,
+      "explain": "right now 表示正在做，主詞 A waiter 是一個人，所以用 is wiping。wipe 是原形，不能直接搭配單數主詞；wiping 前面少了 be 動詞；are wiping 搭配複數。"
+    },
+    {
+      "id": "d09-p2",
+      "stem": "Mr. Farouk is ___ against his desk.",
+      "options": [
+        "leaning",
+        "pouring",
+        "carrying",
+        "sending"
+      ],
+      "answer": 0,
+      "explain": "lean against 是「靠著」，所以這句是說他正靠著辦公桌。pouring 是倒液體、carrying 是搬東西、sending 是寄送，後面都要先說出倒什麼、搬什麼或寄什麼，不能直接接 against。"
+    },
+    {
+      "id": "d09-p3",
+      "stem": "Please ___ a copy of the receipt with your letter.",
+      "options": [
+        "settle",
+        "enclose",
+        "sweep",
+        "kneel"
+      ],
+      "answer": 1,
+      "explain": "信裡要附上收據影本，所以用 enclose。settle 是結清或解決，常接帳單或糾紛，不接影本；sweep 是用掃把掃；kneel 是跪，後面不能直接接收據影本。"
+    },
+    {
+      "id": "d09-p4",
+      "stem": "Ms. Petrova ___ wearing her glasses today.",
+      "options": [
+        "doesn't",
+        "don't",
+        "aren't",
+        "isn't"
+      ],
+      "answer": 3,
+      "explain": "後面有 wearing，前面要用 be 動詞；Ms. Petrova 是一個人，所以用 isn't，表示今天沒有戴眼鏡。doesn't 和 don't 後面要接原形動詞 wear，不能接 wearing；aren't 搭配複數或 you。"
+    },
+    {
+      "id": "d09-p5",
+      "stem": "Riverside Fitness ___ free parking every weekend.",
+      "options": [
+        "provide",
+        "providing",
+        "provides",
+        "to provide"
+      ],
+      "answer": 2,
+      "explain": "every weekend 表示固定的事，用現在簡單式；Riverside Fitness 是一家公司，動詞要加 s，所以用 provides。provide 少了 s；providing 前面少了 be 動詞；to provide 不能直接當這句的動詞。"
+    },
+    {
+      "id": "d09-p6",
+      "stem": "The café ___ at seven and closes at four.",
+      "options": [
+        "provides",
+        "opens",
+        "handles",
+        "holds"
+      ],
+      "answer": 1,
+      "explain": "後面說四點打烊，所以前面是七點開始營業，用 opens。provides 是提供、handles 是處理、holds 是握著或舉辦，後面都要接東西或事情，不能直接接 at seven，意思也和營業時間無關。"
+    }
+  ]
+}

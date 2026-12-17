@@ -1,0 +1,690 @@
+{
+  "day": 5,
+  "title": "地點與方向",
+  "goal": "能說出人和東西在哪裡，聽懂簡單的指路，並正確使用 there is 和 there are。",
+  "words": [
+    {
+      "id": "w-near-prep",
+      "word": "near",
+      "pos": "prep.",
+      "ipa": "/nɪr/",
+      "zh": "靠近、在…附近",
+      "example": { "en": "The bus stop is near my house, only two minutes away.", "zh": "公車站在我家附近，只要兩分鐘就到。" },
+      "collocations": [
+        { "en": "near the station", "zh": "在車站附近" },
+        { "en": "near here", "zh": "在這附近" }
+      ],
+      "usage": "Part 2 問附近有什麼店、租屋廣告說明位置",
+      "note": "後面直接接地點，例如 near the bank，通常不加 to。",
+      "category": "transport",
+      "difficulty": 1
+    },
+    {
+      "id": "w-behind-prep",
+      "word": "behind",
+      "pos": "prep.",
+      "ipa": "/bɪˈhaɪnd/",
+      "zh": "在…後方",
+      "example": { "en": "I can't see the cat because it is behind the sofa.", "zh": "我看不到那隻貓，因為牠在沙發後面。" },
+      "collocations": [
+        { "en": "behind the counter", "zh": "在櫃檯後方" },
+        { "en": "behind the building", "zh": "在大樓後方" }
+      ],
+      "usage": "Part 1 描述店員站在櫃檯後方、說明停車場位置",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-between-prep",
+      "word": "between",
+      "pos": "prep.",
+      "ipa": "/bɪˈtwiːn/",
+      "zh": "在（兩者）之間",
+      "example": { "en": "The child is sitting between his mother and father.", "zh": "那個小孩坐在爸爸和媽媽中間。" },
+      "collocations": [
+        { "en": "between two cars", "zh": "在兩台車之間" },
+        { "en": "between nine and ten", "zh": "在九點到十點之間" }
+      ],
+      "usage": "說明店面夾在哪兩個地方中間，或約定的時段",
+      "note": "常用句型是 between A and B，中間用 and 連接。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-inside-prep",
+      "word": "inside",
+      "pos": "prep.",
+      "ipa": "/ɪnˈsaɪd/",
+      "zh": "在…裡面",
+      "example": { "en": "It's raining, so let's wait inside the station.", "zh": "下雨了，我們在車站裡面等吧。" },
+      "collocations": [
+        { "en": "inside the box", "zh": "在箱子裡面" },
+        { "en": "inside the building", "zh": "在大樓裡面" }
+      ],
+      "usage": "大樓規定，例如室內禁止吸菸的告示",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-outside-prep",
+      "word": "outside",
+      "pos": "prep.",
+      "ipa": "/ˌaʊtˈsaɪd/",
+      "zh": "在…外面",
+      "example": { "en": "Please take off your shoes and leave them outside the door.", "zh": "請脫鞋，並把鞋子放在門外。" },
+      "collocations": [
+        { "en": "outside the office", "zh": "在辦公室外面" },
+        { "en": "wait outside the room", "zh": "在房間外面等" }
+      ],
+      "usage": "約在哪裡碰面、Part 1 描述商店外的人",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-across-prep",
+      "word": "across",
+      "pos": "prep.",
+      "ipa": "/əˈkrɔːs/",
+      "zh": "橫越；在…另一邊",
+      "example": { "en": "Look both ways before you walk across the road.", "zh": "過馬路前，要先看左右兩邊。" },
+      "collocations": [
+        { "en": "across the street", "zh": "在對街" },
+        { "en": "across from the hotel", "zh": "在飯店對面" }
+      ],
+      "usage": "Part 2 回答地點、Part 1 描述行人過馬路",
+      "note": "說「在某個地方的對面」用 across from；隔一條街時也常說 across the street from，例如 across the street from the bank。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-left-n",
+      "word": "left",
+      "pos": "n.",
+      "ipa": "/left/",
+      "zh": "左邊",
+      "example": { "en": "In the UK, people drive on the left.", "zh": "在英國，人們靠左邊開車。" },
+      "collocations": [
+        { "en": "on your left", "zh": "在你的左手邊" },
+        { "en": "to the left of the door", "zh": "在門的左邊" }
+      ],
+      "usage": "指路對話、導覽人員介紹景點",
+      "note": "「在左邊」用 on the left；「在某物的左邊」用 to the left of。",
+      "category": "transport",
+      "difficulty": 1
+    },
+    {
+      "id": "w-right-n",
+      "word": "right",
+      "pos": "n.",
+      "ipa": "/raɪt/",
+      "zh": "右邊",
+      "example": { "en": "My name is on the left, and yours is on the right.", "zh": "我的名字在左邊，你的在右邊。" },
+      "collocations": [
+        { "en": "on the right", "zh": "在右邊" },
+        { "en": "to the right of the window", "zh": "在窗戶的右邊" }
+      ],
+      "usage": "指路對話、說明座位或表格欄位的位置",
+      "note": "right 當形容詞時，也有「正確的」的意思。",
+      "category": "transport",
+      "difficulty": 1
+    },
+    {
+      "id": "w-floor-n",
+      "word": "floor",
+      "pos": "n.",
+      "ipa": "/flɔːr/",
+      "zh": "樓層；地板",
+      "example": { "en": "Take the elevator to the fifth floor.", "zh": "請搭電梯到五樓。" },
+      "collocations": [
+        { "en": "on the third floor", "zh": "在三樓" },
+        { "en": "clean the floor", "zh": "清潔地板" }
+      ],
+      "usage": "大樓指引、Part 2 問部門在幾樓",
+      "note": "「在幾樓」用 on，例如 on the second floor。",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-entrance-n",
+      "word": "entrance",
+      "pos": "n.",
+      "ipa": "/ˈentrəns/",
+      "zh": "入口",
+      "example": { "en": "Show your ticket at the entrance, and then go in.", "zh": "在入口出示你的票，然後再進去。" },
+      "collocations": [
+        { "en": "the main entrance", "zh": "正門" },
+        { "en": "the entrance to the park", "zh": "公園的入口" }
+      ],
+      "usage": "活動通知說明集合地點、大樓施工公告",
+      "note": "「某個地方的入口」常用 entrance to，例如 the entrance to the museum。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-opposite-prep",
+      "word": "opposite",
+      "pos": "prep. / adj.",
+      "ipa": "/ˈɑːpəzət/",
+      "zh": "在…對面；相反的",
+      "example": { "en": "We sit opposite each other at lunch and talk face to face.", "zh": "我們午餐時坐在彼此對面，面對面聊天。" },
+      "collocations": [
+        { "en": "opposite the bank", "zh": "在銀行對面" },
+        { "en": "in the opposite direction", "zh": "往相反的方向" }
+      ],
+      "usage": "說明商店或辦公室的位置",
+      "note": "當介系詞時直接接地點，例如 opposite the hotel。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-corner-n",
+      "word": "corner",
+      "pos": "n.",
+      "ipa": "/ˈkɔːrnɚ/",
+      "zh": "轉角、角落",
+      "example": { "en": "Turn left at the corner, and you'll see the bank.", "zh": "在轉角左轉，你就會看到銀行。" },
+      "collocations": [
+        { "en": "on the corner", "zh": "在轉角處" },
+        { "en": "in the corner of the room", "zh": "在房間的角落" }
+      ],
+      "usage": "Part 2 回答店家位置、Part 1 描述街景",
+      "note": "街道的轉角用 on 或 at，房間的角落用 in。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-stairs-n",
+      "word": "stairs",
+      "pos": "n.",
+      "ipa": "/sterz/",
+      "zh": "樓梯",
+      "example": { "en": "The elevator is broken, so we have to use the stairs.", "zh": "電梯壞了，所以我們得走樓梯。" },
+      "collocations": [
+        { "en": "go up the stairs", "zh": "上樓梯" },
+        { "en": "take the stairs", "zh": "走樓梯" }
+      ],
+      "usage": "Part 1 描述有人正在上下樓、電梯維修公告",
+      "note": "指整座樓梯時，通常用複數 stairs。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-hallway-n",
+      "word": "hallway",
+      "pos": "n.",
+      "ipa": "/ˈhɔːlweɪ/",
+      "zh": "走廊",
+      "example": { "en": "There are six offices on each side of the hallway.", "zh": "走廊兩側各有六間辦公室。" },
+      "collocations": [
+        { "en": "down the hallway", "zh": "沿著走廊" },
+        { "en": "at the end of the hallway", "zh": "在走廊盡頭" }
+      ],
+      "usage": "在辦公大樓或飯店裡指引方向",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-exit-n",
+      "word": "exit",
+      "pos": "n. / v.",
+      "ipa": "/ˈeɡzɪt/",
+      "zh": "出口；離開",
+      "example": { "en": "In a fire, leave the building by the nearest exit.", "zh": "發生火災時，請從最近的出口離開大樓。" },
+      "collocations": [
+        { "en": "an emergency exit", "zh": "緊急出口" },
+        { "en": "exit the building", "zh": "離開大樓" }
+      ],
+      "usage": "安全公告、車站或高速公路的指示",
+      "note": "也可以唸成 /ˈeksɪt/。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-beside-prep",
+      "word": "beside",
+      "pos": "prep.",
+      "ipa": "/bɪˈsaɪd/",
+      "zh": "在…旁邊",
+      "example": { "en": "He keeps a glass of water beside his bed.", "zh": "他會在床邊放一杯水。" },
+      "collocations": [
+        { "en": "beside the window", "zh": "在窗戶旁" },
+        { "en": "sit beside me", "zh": "坐在我旁邊" }
+      ],
+      "usage": "Part 1 描述人或物品的相對位置",
+      "note": "不要和 besides（除此之外）混淆。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-above-prep",
+      "word": "above",
+      "pos": "prep.",
+      "ipa": "/əˈbʌv/",
+      "zh": "在…上方",
+      "example": { "en": "The plane is flying above the clouds.", "zh": "飛機正在雲層上方飛行。" },
+      "collocations": [
+        { "en": "above the door", "zh": "在門的上方" },
+        { "en": "above the desk", "zh": "在書桌上方" }
+      ],
+      "usage": "Part 1 描述掛在上方的燈、畫或招牌",
+      "note": "above 是位置比較高，通常沒有碰到；放在表面上用 on。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-against-prep",
+      "word": "against",
+      "pos": "prep.",
+      "ipa": "/əˈɡenst/",
+      "zh": "靠著；反對",
+      "example": { "en": "Put the bookshelf against the wall, not in the middle.", "zh": "把書架靠牆放，不要放在中間。" },
+      "collocations": [
+        { "en": "against the wall", "zh": "靠著牆" },
+        { "en": "against the plan", "zh": "反對這個計畫" }
+      ],
+      "usage": "Part 1 描述靠在牆邊的椅子或梯子",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-doorway-n",
+      "word": "doorway",
+      "pos": "n.",
+      "ipa": "/ˈdɔːrweɪ/",
+      "zh": "門口",
+      "example": { "en": "Boxes in the doorway stop people from coming in.", "zh": "門口的箱子讓人進不來。" },
+      "collocations": [
+        { "en": "stand in the doorway", "zh": "站在門口" },
+        { "en": "block the doorway", "zh": "擋住門口" }
+      ],
+      "usage": "Part 1 描述有人站在門口",
+      "note": "doorway 是門的開口處，可以走過去；door 是可以開關的門。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-bench-n",
+      "word": "bench",
+      "pos": "n.",
+      "ipa": "/bentʃ/",
+      "zh": "長椅",
+      "example": { "en": "Three people can sit on this park bench.", "zh": "這張公園長椅可以坐三個人。" },
+      "collocations": [
+        { "en": "sit on a bench", "zh": "坐在長椅上" },
+        { "en": "a wooden bench", "zh": "木製長椅" }
+      ],
+      "usage": "Part 1 公園或車站的照片",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-path-n",
+      "word": "path",
+      "pos": "n.",
+      "ipa": "/pæθ/",
+      "zh": "小徑",
+      "example": { "en": "A small path goes past the trees to the lake.", "zh": "一條小路經過樹林旁，通往湖邊。" },
+      "collocations": [
+        { "en": "walk along the path", "zh": "沿著小徑走" },
+        { "en": "a bike path", "zh": "自行車道" }
+      ],
+      "usage": "Part 1 公園散步的照片、步道介紹",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-straight-adv",
+      "word": "straight",
+      "pos": "adv. / adj.",
+      "ipa": "/streɪt/",
+      "zh": "直直地；直的",
+      "example": { "en": "Go straight and don't turn until you see the bank.", "zh": "直走，看到銀行之前都不要轉彎。" },
+      "collocations": [
+        { "en": "go straight", "zh": "直走" },
+        { "en": "a straight line", "zh": "一條直線" }
+      ],
+      "usage": "Part 2、Part 3 的問路與指路",
+      "note": "gh 不發音；副詞和形容詞都是 straight，不加 ly。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-block-n",
+      "word": "block",
+      "pos": "n. / v.",
+      "ipa": "/blɑːk/",
+      "zh": "街區；擋住",
+      "example": { "en": "Our store is close, just one block from the station.", "zh": "我們的店很近，離車站只有一個街區。" },
+      "collocations": [
+        { "en": "two blocks away", "zh": "兩個街區外" },
+        { "en": "block the road", "zh": "擋住道路" }
+      ],
+      "usage": "指路時說明距離、交通廣播說道路被擋住",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-downtown-n",
+      "word": "downtown",
+      "pos": "n. / adv.",
+      "ipa": "/ˌdaʊnˈtaʊn/",
+      "zh": "市中心；在市中心",
+      "example": { "en": "It's hard to park downtown because the streets are busy.", "zh": "市中心很難停車，因為街道很擁擠。" },
+      "collocations": [
+        { "en": "live downtown", "zh": "住在市中心" },
+        { "en": "go downtown", "zh": "去市中心" }
+      ],
+      "usage": "商店或飯店廣告說明地點",
+      "note": "當副詞時前面不加 in 或 to，例如 go downtown。",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-bakery-n",
+      "word": "bakery",
+      "pos": "n.",
+      "ipa": "/ˈbeɪkəri/",
+      "zh": "麵包店",
+      "example": { "en": "The bakery smells wonderful when the bread is ready.", "zh": "麵包出爐時，麵包店裡香氣四溢。" },
+      "collocations": [
+        { "en": "a local bakery", "zh": "當地的麵包店" },
+        { "en": "work at a bakery", "zh": "在麵包店工作" }
+      ],
+      "usage": "Part 4 店家廣告、訂購蛋糕的對話",
+      "category": "dining",
+      "difficulty": 2
+    },
+    {
+      "id": "w-cafeteria-n",
+      "word": "cafeteria",
+      "pos": "n.",
+      "ipa": "/ˌkæfəˈtɪriə/",
+      "zh": "員工餐廳、自助餐廳",
+      "example": { "en": "Many employees have lunch in the cafeteria on the first floor.", "zh": "很多員工在一樓的員工餐廳吃午餐。" },
+      "collocations": [
+        { "en": "the company cafeteria", "zh": "公司餐廳" },
+        { "en": "a school cafeteria", "zh": "學校餐廳" }
+      ],
+      "usage": "公司公告用餐時間、同事約吃午餐",
+      "category": "dining",
+      "difficulty": 3
+    },
+    {
+      "id": "w-diner-n",
+      "word": "diner",
+      "pos": "n.",
+      "ipa": "/ˈdaɪnɚ/",
+      "zh": "用餐的人；小餐館",
+      "example": { "en": "Diners are eating outside.", "zh": "用餐的客人正在外面吃飯。" },
+      "collocations": [
+        { "en": "restaurant diners", "zh": "餐廳的用餐客人" },
+        { "en": "eat at a local diner", "zh": "在當地的小餐館吃飯" }
+      ],
+      "usage": "Part 1 餐廳照片、餐廳評論",
+      "note": "不要和 dinner（晚餐）混淆：diner 只有一個 n，i 唸 /aɪ/。",
+      "category": "dining",
+      "difficulty": 3
+    },
+    {
+      "id": "w-neighborhood-n",
+      "word": "neighborhood",
+      "pos": "n.",
+      "ipa": "/ˈneɪbɚhʊd/",
+      "zh": "社區、鄰近地區",
+      "example": { "en": "Families like this neighborhood because it has a good school.", "zh": "很多家庭喜歡這個社區，因為這裡有好學校。" },
+      "collocations": [
+        { "en": "a quiet neighborhood", "zh": "安靜的社區" },
+        { "en": "in the neighborhood", "zh": "在這一帶" }
+      ],
+      "usage": "租屋或賣屋廣告、新店開幕消息",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-through-prep",
+      "word": "through",
+      "pos": "prep.",
+      "ipa": "/θruː/",
+      "zh": "穿過；透過",
+      "example": { "en": "Light comes into the room through the window.", "zh": "光線穿過窗戶照進房間。" },
+      "collocations": [
+        { "en": "walk through the park", "zh": "走過公園" },
+        { "en": "find a job through a friend", "zh": "透過朋友找到工作" }
+      ],
+      "usage": "指路、說明透過什麼方式報名或訂票",
+      "note": "through 是從空間中間穿過去，across 是從一邊橫越到另一邊。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-among-prep",
+      "word": "among",
+      "pos": "prep.",
+      "ipa": "/əˈmʌŋ/",
+      "zh": "在（三者以上）之中",
+      "example": { "en": "Can you find your bag among all these black ones?", "zh": "你能在這麼多黑色袋子裡找到你的嗎？" },
+      "collocations": [
+        { "en": "among the students", "zh": "在學生之中" },
+        { "en": "popular among young people", "zh": "受年輕人歡迎" }
+      ],
+      "usage": "Part 5 考 between 和 among 的差別",
+      "note": "後面接一群人或東西；說兩者之間時用 between。",
+      "category": "daily",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "地點介系詞與 there is／are",
+    "points": [
+      {
+        "heading": "in、on、at：先想是哪一種位置",
+        "body": "在空間裡面用 in，例如房間、大樓、城市。在表面、樓層或某條街上用 on。把地方當成一個點，或寫出門牌號碼時用 at。",
+        "examples": [
+          { "en": "The files are in the desk.", "zh": "檔案在書桌裡。" },
+          { "en": "Our office is on the second floor.", "zh": "我們的辦公室在二樓。" },
+          { "en": "The clients are at the bus stop.", "zh": "客戶們在公車站。" }
+        ]
+      },
+      {
+        "heading": "near、opposite、between：放在地點前面",
+        "body": "near、behind、beside、above、opposite 後面直接接地點、人或東西。說兩者之間用 between A and B；在一群人或東西之中，通常用 among。",
+        "examples": [
+          { "en": "The bank is opposite the station.", "zh": "銀行在車站對面。" },
+          { "en": "My desk is between the window and the door.", "zh": "我的辦公桌在窗戶和門之間。" },
+          { "en": "The key is among the papers on my desk.", "zh": "鑰匙混在我桌上的文件裡。" }
+        ]
+      },
+      {
+        "heading": "there is／are：某個地方有某樣東西",
+        "body": "看後面的名詞：單數或不可數用 there is，複數用 there are。疑問句把 is 或 are 移到 there 前面。中文說「有」，但這裡不能寫成 There have。",
+        "examples": [
+          { "en": "There is a bench near the entrance.", "zh": "入口附近有一張長椅。" },
+          { "en": "There are two exits on this floor.", "zh": "這層樓有兩個出口。" },
+          { "en": "Is there a bakery near here?", "zh": "這附近有麵包店嗎？" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d05-g1",
+        "stem": "There ___ a mirror beside the door.",
+        "options": ["are", "have", "is", "be"],
+        "answer": 2,
+        "explain": "a mirror 是單數，所以用 There is。are 要搭配複數名詞；「某處有」不能說 There have；be 是原形，不能直接當這句的動詞。"
+      },
+      {
+        "id": "d05-g2",
+        "stem": "The cafeteria is ___ the third floor.",
+        "options": ["on", "in", "at", "between"],
+        "answer": 0,
+        "explain": "說在幾樓要用 on。in 用於空間裡面，at 用於某個點或門牌地址，都不和 the third floor 搭配；between 後面要有兩個地點。"
+      },
+      {
+        "id": "d05-g3",
+        "stem": "The bank is ___ the bakery and the post office.",
+        "options": ["among", "across", "inside", "between"],
+        "answer": 3,
+        "explain": "句中有兩個地點，用 and 連接，所以用 between A and B。among 用於一群人或東西之中，不用在這種兩者之間；across 是橫越，要說對面得用 across from；銀行也不可能同時在兩棟建築裡面，所以不用 inside。"
+      },
+      {
+        "id": "d05-g4",
+        "stem": "___ any chairs in the meeting room?",
+        "options": ["Is there", "Are there", "There are", "Do there"],
+        "answer": 1,
+        "explain": "chairs 是複數，疑問句把 are 放在 there 前面，所以用 Are there。Is there 搭配單數或不可數名詞；There are 是直述句的順序；there are 的疑問句不用 do，所以 Do there 不對。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d05-l1",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "Where is the main entrance?" }],
+      "scriptZh": "正門在哪裡？（A）在你的左手邊。（B）九點開門。（C）是的，我是經理。",
+      "questions": [
+        {
+          "id": "d05-l1-q1",
+          "options": ["It's on your left.", "It opens at nine.", "Yes, I'm the manager."],
+          "answer": 0,
+          "explain": "Where 問地點，所以回答在左手邊。B 說的是開門時間，不是位置；Where 問句不能用 C 的 Yes 回答，manager 只是和 main 一樣是 m 開頭，用來混淆。"
+        }
+      ]
+    },
+    {
+      "id": "d05-l2",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "Is there a bakery near here?" }],
+      "scriptZh": "這附近有麵包店嗎？（A）不，他不是。（B）我喜歡新鮮的麵包。（C）有，轉角處有一家。",
+      "questions": [
+        {
+          "id": "d05-l2-q1",
+          "options": ["No, he isn't.", "I like fresh bread.", "Yes, there's one on the corner."],
+          "answer": 2,
+          "explain": "Is there 問有沒有，C 用 Yes 回答，並說明店在轉角。A 的 he 在問句中沒有對應的人；B 只是用 bread 讓人聯想到麵包店，沒有說附近有沒有。"
+        }
+      ]
+    },
+    {
+      "id": "d05-l3",
+      "part": 2,
+      "script": [{ "speaker": "M2", "text": "How do I get to the cafeteria?" }],
+      "scriptZh": "員工餐廳要怎麼走？（A）那裡的湯非常好喝。（B）直走，然後右轉。（C）我中午吃午餐。",
+      "questions": [
+        {
+          "id": "d05-l3-q1",
+          "options": ["The soup there is very good.", "Go straight and turn right.", "I have lunch at noon."],
+          "answer": 1,
+          "explain": "How do I get to 是問怎麼走，所以回答直走再右轉。A 說湯好喝，C 說吃午餐的時間，都只是讓人聯想到餐廳，沒有指路。"
+        }
+      ]
+    },
+    {
+      "id": "d05-l4",
+      "part": 2,
+      "script": [{ "speaker": "W2", "text": "Which floor is your office on?" }],
+      "scriptZh": "你的辦公室在幾樓？（A）在四樓。（B）地板很乾淨。（C）在早上。",
+      "questions": [
+        {
+          "id": "d05-l4-q1",
+          "options": ["It's on the fourth.", "The floor is clean.", "In the morning."],
+          "answer": 0,
+          "explain": "Which floor 問的是哪一樓，A 的 the fourth 就是 the fourth floor。B 的 floor 意思是地板，只是重複同一個字；C 回答的是時間。"
+        }
+      ]
+    },
+    {
+      "id": "d05-l5",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "There aren't any chairs in the meeting room." }],
+      "scriptZh": "會議室裡沒有椅子。（A）她正在和客戶開會。（B）我可以從走廊搬一些過來。（C）是的，它們是新的。",
+      "questions": [
+        {
+          "id": "d05-l5-q1",
+          "options": ["She's in a meeting with a client.", "I can bring some from the hallway.", "Yes, they're new."],
+          "answer": 1,
+          "explain": "對方說會議室沒有椅子，B 主動說可以搬一些過來，解決了問題。A 的 She 沒有對應的人，只是重複 meeting；既然沒有椅子，C 說它們是新的就不合理。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d05-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "notice",
+          "text": "NOTICE TO VISITORS\n\nClearwater Design has a new office! We are now at 25 Lake Street. Our building is opposite the bank and near a bakery.\n\nHow to find us:\n1. Use the main entrance on Lake Street.\n2. Take the stairs or the elevator to the third floor.\n3. Turn left and walk down the hallway. Our door is at the end.\n\nThere is visitor parking behind the building.\n\nNeed help? Call Laura Schmidt at 555-0142."
+        }
+      ],
+      "documentZh": "訪客須知。Clearwater Design 有新辦公室了！我們現在位於 Lake Street 25 號，大樓在銀行對面，靠近一家麵包店。如何找到我們：1. 請走 Lake Street 上的正門。2. 走樓梯或搭電梯到三樓。3. 左轉，沿著走廊走，我們的門就在盡頭。大樓後方有訪客停車位。需要幫忙嗎？請撥 555-0142 找 Laura Schmidt。",
+      "questions": [
+        {
+          "id": "d05-r1-q1",
+          "stem": "What is the notice about?",
+          "options": ["A new bank on Lake Street", "A job at a design company", "The way to an office", "A broken elevator"],
+          "answer": 2,
+          "explain": "公告說公司有新辦公室，並列出 How to find us 的步驟，所以是說明怎麼去辦公室。銀行只是用來說明位置，不是新開的；公告沒有徵人；電梯可以搭，並沒有壞。"
+        },
+        {
+          "id": "d05-r1-q2",
+          "stem": "Where is the door to Clearwater Design?",
+          "options": ["At the end of the hallway", "Beside the main entrance", "On the second floor", "Inside the bank"],
+          "answer": 0,
+          "explain": "步驟 3 寫 walk down the hallway. Our door is at the end，所以在走廊盡頭。正門在 Lake Street 上，進去後還要上樓；辦公室在三樓，不是二樓；銀行在大樓對面，公司不在銀行裡。"
+        },
+        {
+          "id": "d05-r1-q3",
+          "stem": "Where can visitors park?",
+          "options": ["In front of the bank", "On Lake Street", "Beside the bakery", "Behind the building"],
+          "answer": 3,
+          "explain": "文中寫 There is visitor parking behind the building，所以停在大樓後方。銀行和麵包店只用來說明大樓的位置，Lake Street 是公司地址和正門所在的街道，文中都沒有說可以在那裡停車。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d05-p1",
+      "stem": "There ___ many diners in the restaurant tonight.",
+      "options": ["is", "are", "has", "be"],
+      "answer": 1,
+      "explain": "many diners 是複數，所以用 There are。is 搭配單數或不可數名詞；「某處有」不能說 There has；be 是原形，不能直接當這句的動詞。"
+    },
+    {
+      "id": "d05-p2",
+      "stem": "This ___ sells fresh bread every morning.",
+      "options": ["hallway", "bench", "bakery", "corner"],
+      "answer": 2,
+      "explain": "賣新鮮麵包的地方是麵包店 bakery。hallway 是走廊，bench 是長椅，corner 是轉角，都不會賣東西。"
+    },
+    {
+      "id": "d05-p3",
+      "stem": "Go up the ___ to the second floor.",
+      "options": ["bench", "neighborhood", "cafeteria", "stairs"],
+      "answer": 3,
+      "explain": "go up the stairs 的意思是上樓梯，所以選 stairs。bench 是長椅，neighborhood 是社區，cafeteria 是員工餐廳，都不是能往上走到二樓的東西。"
+    },
+    {
+      "id": "d05-p4",
+      "stem": "Please put the tall plant ___ the wall.",
+      "options": ["against", "among", "between", "through"],
+      "answer": 0,
+      "explain": "against the wall 的意思是靠著牆。among 後面要接一群人或東西，between 後面要有兩個東西，這裡只有一面牆；through 是穿過，植物不能放成穿過牆。"
+    },
+    {
+      "id": "d05-p5",
+      "stem": "We walk ___ the park to get to work.",
+      "options": ["above", "through", "among", "against"],
+      "answer": 1,
+      "explain": "走路上班會從公園中間穿過，所以用 through。above 是在上方，人不會走在公園上空；among 後面要接一群人或東西，the park 只有一個；against 是靠著，和走路經過的意思不通。"
+    },
+    {
+      "id": "d05-p6",
+      "stem": "The hotel is ___ the street from the bank.",
+      "options": ["between", "opposite", "across", "inside"],
+      "answer": 2,
+      "explain": "across the street from 的意思是「在…的對街」。between 後面要有兩個地點；opposite 要直接接地點，說成 opposite the bank，不能說 opposite the street from；inside 是在裡面，飯店不會在街道裡面。"
+    }
+  ]
+}

@@ -1,0 +1,925 @@
+{
+  "day": 39,
+  "title": "工廠與安全",
+  "goal": "能看懂工廠的安全規定，並正確使用 each、every、most、few、little。",
+  "words": [
+    {
+      "id": "w-factory-n",
+      "word": "factory",
+      "pos": "n.",
+      "ipa": "/ˈfæktəri/",
+      "zh": "工廠",
+      "example": {
+        "en": "Over three hundred people make shoes at this factory.",
+        "zh": "有三百多人在這間工廠製作鞋子。"
+      },
+      "collocations": [
+        { "en": "a shoe factory", "zh": "鞋廠" },
+        { "en": "a factory tour", "zh": "工廠參觀" },
+        { "en": "a factory worker", "zh": "工廠工人" }
+      ],
+      "usage": "Part 4 工廠參觀的導覽說明、Part 1 工廠內部的照片",
+      "note": "複數要把 y 改成 ies：factories。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-production-n",
+      "word": "production",
+      "pos": "n.",
+      "ipa": "/prəˈdʌkʃn/",
+      "zh": "生產、製作",
+      "example": {
+        "en": "Once we start production, we can make 500 bikes a day.",
+        "zh": "一旦開始生產，我們一天可以製造五百輛腳踏車。"
+      },
+      "collocations": [
+        { "en": "start production", "zh": "開始生產" },
+        { "en": "production costs", "zh": "生產成本" },
+        { "en": "the production area", "zh": "生產區" }
+      ],
+      "usage": "公司報告中說明生產進度，或公告暫停生產的通知",
+      "note": "表示「生產」這件事時是不可數名詞，前面不加 a。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-manufacture-v",
+      "word": "manufacture",
+      "pos": "v.",
+      "ipa": "/ˌmænjəˈfæktʃɚ/",
+      "zh": "（大量）製造",
+      "example": {
+        "en": "The company manufactures toys and sells them in ten countries.",
+        "zh": "這家公司製造玩具，並銷售到十個國家。"
+      },
+      "collocations": [
+        { "en": "manufacture toys", "zh": "製造玩具" },
+        { "en": "manufacture car parts", "zh": "製造汽車零件" }
+      ],
+      "usage": "公司簡介和新聞報導中，說明一家公司製造哪些產品",
+      "note": "指用機器大量製造；在家做一個蛋糕要用 make。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-manufacturer-n",
+      "word": "manufacturer",
+      "pos": "n.",
+      "ipa": "/ˌmænjəˈfæktʃərɚ/",
+      "zh": "製造商",
+      "example": {
+        "en": "Several manufacturers in Taiwan make parts for our bicycles.",
+        "zh": "台灣有好幾家製造商替我們的腳踏車生產零件。"
+      },
+      "collocations": [
+        { "en": "a computer manufacturer", "zh": "電腦製造商" },
+        { "en": "a car manufacturer", "zh": "汽車製造商" },
+        { "en": "contact the manufacturer", "zh": "聯絡製造商" }
+      ],
+      "usage": "產品保固說明中，請顧客直接聯絡製造商的句子",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-safety-n",
+      "word": "safety",
+      "pos": "n.",
+      "ipa": "/ˈseɪfti/",
+      "zh": "安全",
+      "example": {
+        "en": "For your safety, please do not run near the machines.",
+        "zh": "為了您的安全，請不要在機器附近奔跑。"
+      },
+      "collocations": [
+        { "en": "safety rules", "zh": "安全規定" },
+        { "en": "safety training", "zh": "安全訓練" },
+        { "en": "for your safety", "zh": "為了您的安全" }
+      ],
+      "usage": "工廠公告、機上廣播和員工訓練通知",
+      "note": "safety 是名詞；形容詞「安全的」是 safe。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-protect-v",
+      "word": "protect",
+      "pos": "v.",
+      "ipa": "/prəˈtekt/",
+      "zh": "保護",
+      "example": {
+        "en": "These thick shoes will protect your feet from falling boxes.",
+        "zh": "這雙厚鞋可以保護你的腳，不會被掉落的箱子砸傷。"
+      },
+      "collocations": [
+        { "en": "protect your eyes", "zh": "保護眼睛" },
+        { "en": "protect workers from harm", "zh": "保護員工不受傷害" },
+        { "en": "protect customer information", "zh": "保護顧客資料" }
+      ],
+      "usage": "安全規定中說明裝備的用途，或公司說明如何保護客戶資料",
+      "note": "常用句型是 protect A from B，保護 A 不受 B 傷害。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-protective-adj",
+      "word": "protective",
+      "pos": "adj.",
+      "ipa": "/prəˈtektɪv/",
+      "zh": "防護用的",
+      "example": {
+        "en": "Cooks wear protective gloves when they touch hot pans.",
+        "zh": "廚師碰觸高溫的鍋子時會戴防護手套。"
+      },
+      "collocations": [
+        { "en": "protective clothing", "zh": "防護衣物" },
+        { "en": "protective glasses", "zh": "護目鏡" }
+      ],
+      "usage": "Part 5 詞性題，放在 clothing、gear 等名詞前面",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-hazard-n",
+      "word": "hazard",
+      "pos": "n.",
+      "ipa": "/ˈhæzɚd/",
+      "zh": "危害、危險源",
+      "example": {
+        "en": "A wet floor is a hazard because someone could fall.",
+        "zh": "潮濕的地板是一種危險，因為可能會有人跌倒。"
+      },
+      "collocations": [
+        { "en": "a safety hazard", "zh": "安全上的危險" },
+        { "en": "a fire hazard", "zh": "容易引起火災的危險" }
+      ],
+      "usage": "安全檢查結果，以及要求員工清空走道的公告",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-warning-n",
+      "word": "warning",
+      "pos": "n.",
+      "ipa": "/ˈwɔːrnɪŋ/",
+      "zh": "警告",
+      "example": {
+        "en": "Didn't you read the warning? That water is very hot!",
+        "zh": "你沒有看到警告嗎？那個水非常燙！"
+      },
+      "collocations": [
+        { "en": "a warning sign", "zh": "警告標誌" },
+        { "en": "a warning label", "zh": "警告標籤" },
+        { "en": "without warning", "zh": "毫無預警地" }
+      ],
+      "usage": "產品標籤、機器旁的告示和天氣廣播",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-procedure-n",
+      "word": "procedure",
+      "pos": "n.",
+      "ipa": "/prəˈsiːdʒɚ/",
+      "zh": "程序、步驟",
+      "example": {
+        "en": "Follow this procedure: turn off the power, then open the cover.",
+        "zh": "請依照這個步驟操作：先關閉電源，再打開蓋子。"
+      },
+      "collocations": [
+        { "en": "follow a procedure", "zh": "依照程序進行" },
+        { "en": "safety procedures", "zh": "安全程序" },
+        { "en": "the correct procedure", "zh": "正確的程序" }
+      ],
+      "usage": "員工手冊和 memo 中說明申請、操作或緊急處理的步驟",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-standard-n",
+      "word": "standard",
+      "pos": "n.",
+      "ipa": "/ˈstændɚd/",
+      "zh": "標準",
+      "example": {
+        "en": "Toys that don't meet our safety standards cannot be sold.",
+        "zh": "不符合我們安全標準的玩具不能販售。"
+      },
+      "collocations": [
+        { "en": "meet a standard", "zh": "符合標準" },
+        { "en": "safety standards", "zh": "安全標準" },
+        { "en": "high standards", "zh": "高標準" }
+      ],
+      "usage": "產品檢查的說明，說明產品是否符合標準",
+      "note": "「符合標準」的動詞用 meet。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-quality-n",
+      "word": "quality",
+      "pos": "n.",
+      "ipa": "/ˈkwɑːləti/",
+      "zh": "品質",
+      "example": {
+        "en": "I paid more for this coat because of its high quality.",
+        "zh": "這件外套品質很好，所以我多花了一些錢買。"
+      },
+      "collocations": [
+        { "en": "high quality", "zh": "高品質" },
+        { "en": "poor quality", "zh": "品質不良" },
+        { "en": "quality control", "zh": "品質管制、品管" }
+      ],
+      "usage": "產品廣告、顧客評論，以及品管部門的對話",
+      "note": "不要和 quantity（數量）看錯。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-efficient-adj",
+      "word": "efficient",
+      "pos": "adj.",
+      "ipa": "/ɪˈfɪʃnt/",
+      "zh": "有效率的",
+      "example": {
+        "en": "Nina is an efficient worker who always finishes early.",
+        "zh": "Nina 是有效率的員工，總是提早完成工作。"
+      },
+      "collocations": [
+        { "en": "an efficient worker", "zh": "有效率的員工" },
+        { "en": "an efficient way", "zh": "有效率的方法" },
+        { "en": "energy-efficient", "zh": "節能的" }
+      ],
+      "usage": "推薦信稱讚員工，或廣告說明新機器的優點",
+      "note": "副詞是 efficiently，名詞是 efficiency。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-output-n",
+      "word": "output",
+      "pos": "n.",
+      "ipa": "/ˈaʊtpʊt/",
+      "zh": "產量、輸出",
+      "example": {
+        "en": "Last month's output was 9,000 phones, up from 7,000.",
+        "zh": "上個月的產量是九千支手機，比之前的七千支增加。"
+      },
+      "collocations": [
+        { "en": "increase output", "zh": "提高產量" },
+        { "en": "daily output", "zh": "每日產量" }
+      ],
+      "usage": "工廠的產量報告、說明業績成長的新聞",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-raw-material-n",
+      "word": "raw material",
+      "pos": "n.",
+      "ipa": "/ˌrɔː məˈtɪriəl/",
+      "zh": "原料",
+      "example": {
+        "en": "Wood is the main raw material for making paper.",
+        "zh": "木材是造紙的主要原料。"
+      },
+      "collocations": [
+        { "en": "order raw materials", "zh": "訂購原料" },
+        { "en": "the cost of raw materials", "zh": "原料成本" }
+      ],
+      "usage": "公司說明漲價原因、工廠和供應商之間的信件",
+      "note": "泛指各種原料時，常用複數 raw materials。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-assembly-n",
+      "word": "assembly",
+      "pos": "n.",
+      "ipa": "/əˈsembli/",
+      "zh": "組裝、裝配",
+      "example": {
+        "en": "How long does assembly take once all the parts arrive?",
+        "zh": "所有零件送到之後，組裝要花多久時間？"
+      },
+      "collocations": [
+        { "en": "assembly instructions", "zh": "組裝說明" },
+        { "en": "easy assembly", "zh": "容易組裝" },
+        { "en": "an assembly plant", "zh": "組裝廠" }
+      ],
+      "usage": "家具和電器的說明書、商品網頁上的組裝說明",
+      "note": "這是名詞；動詞是 assemble。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-helmet-n",
+      "word": "helmet",
+      "pos": "n.",
+      "ipa": "/ˈhelmɪt/",
+      "zh": "安全帽",
+      "example": {
+        "en": "Put on a helmet to keep your head safe.",
+        "zh": "請戴上安全帽，保護頭部安全。"
+      },
+      "collocations": [
+        { "en": "wear a helmet", "zh": "戴安全帽" },
+        { "en": "a bicycle helmet", "zh": "腳踏車安全帽" }
+      ],
+      "usage": "Part 1 工地或騎腳踏車的照片、工廠參觀的注意事項",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-machinery-n",
+      "word": "machinery",
+      "pos": "n.",
+      "ipa": "/məˈʃiːnəri/",
+      "zh": "機械設備",
+      "example": {
+        "en": "Old machinery makes more noise and breaks down often.",
+        "zh": "老舊的機械設備噪音比較大，也常常故障。"
+      },
+      "collocations": [
+        { "en": "heavy machinery", "zh": "重型機械" },
+        { "en": "operate machinery", "zh": "操作機械" },
+        { "en": "a piece of machinery", "zh": "一台機械" }
+      ],
+      "usage": "徵才廣告的工作內容、工廠的安全告示",
+      "note": "不可數名詞，不加 s；可數的「一台機器」是 a machine。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-protective-gear-n",
+      "word": "protective gear",
+      "pos": "n.",
+      "ipa": "/prəˌtektɪv ˈɡɪr/",
+      "zh": "防護裝備",
+      "example": {
+        "en": "Visitors receive protective gear, such as helmets and gloves.",
+        "zh": "訪客會領到防護裝備，例如安全帽和手套。"
+      },
+      "collocations": [
+        { "en": "wear protective gear", "zh": "穿戴防護裝備" },
+        { "en": "put on protective gear", "zh": "穿上防護裝備" }
+      ],
+      "usage": "新員工領取裝備的對話、工地入口的告示",
+      "note": "gear 表示「裝備」時是不可數名詞，不加 s。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-emergency-drill-n",
+      "word": "emergency drill",
+      "pos": "n.",
+      "ipa": "/ɪˈmɝːdʒənsi ˌdrɪl/",
+      "zh": "緊急演練",
+      "example": {
+        "en": "During the emergency drill, everyone practiced leaving the building quickly.",
+        "zh": "緊急演練時，每個人都練習快速離開大樓。"
+      },
+      "collocations": [
+        { "en": "hold an emergency drill", "zh": "舉行緊急演練" },
+        { "en": "take part in an emergency drill", "zh": "參加緊急演練" }
+      ],
+      "usage": "Part 7 大樓管理處或公司發出的演習通知",
+      "note": "消防演習是 fire drill。",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-inspection-report-n",
+      "word": "inspection report",
+      "pos": "n.",
+      "ipa": "/ɪnˈspekʃn rɪˌpɔːrt/",
+      "zh": "檢查報告",
+      "example": {
+        "en": "According to the inspection report, two machines need repairs.",
+        "zh": "根據檢查報告，有兩台機器需要維修。"
+      },
+      "collocations": [
+        { "en": "write an inspection report", "zh": "撰寫檢查報告" },
+        { "en": "submit an inspection report", "zh": "提交檢查報告" }
+      ],
+      "usage": "主管詢問設備檢查結果的對話或電子郵件",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-assembly-line-n",
+      "word": "assembly line",
+      "pos": "n.",
+      "ipa": "/əˈsembli ˌlaɪn/",
+      "zh": "裝配線、生產線",
+      "example": {
+        "en": "Each worker on the assembly line adds one part.",
+        "zh": "裝配線上的每位工人各裝上一個零件。"
+      },
+      "collocations": [
+        { "en": "work on an assembly line", "zh": "在裝配線上工作" },
+        { "en": "stop the assembly line", "zh": "停止裝配線" }
+      ],
+      "usage": "工廠參觀的導覽、說明生產延誤原因的對話",
+      "note": "「在裝配線上」用介系詞 on。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-ladder-n",
+      "word": "ladder",
+      "pos": "n.",
+      "ipa": "/ˈlædɚ/",
+      "zh": "梯子",
+      "example": {
+        "en": "A man is standing on a ladder to change the light.",
+        "zh": "一名男子正站在梯子上換燈。"
+      },
+      "collocations": [
+        { "en": "stand on a ladder", "zh": "站在梯子上" },
+        { "en": "climb a ladder", "zh": "爬梯子" }
+      ],
+      "usage": "Part 1 油漆、換燈泡或整理貨架的照片",
+      "note": "不要和 later（後來）聽錯，兩個字的母音不同。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-gloves-n",
+      "word": "gloves",
+      "pos": "n.",
+      "ipa": "/ɡlʌvz/",
+      "zh": "手套",
+      "example": {
+        "en": "My hands were cold, so I bought a pair of gloves.",
+        "zh": "我的手很冷，所以買了一雙手套。"
+      },
+      "collocations": [
+        { "en": "a pair of gloves", "zh": "一雙手套" },
+        { "en": "wear gloves", "zh": "戴手套" },
+        { "en": "rubber gloves", "zh": "橡膠手套" }
+      ],
+      "usage": "Part 1 人物戴著手套工作的照片、領取裝備的對話",
+      "note": "一雙兩隻，所以通常用複數；只說一隻時用 a glove。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-uniform-n",
+      "word": "uniform",
+      "pos": "n.",
+      "ipa": "/ˈjuːnɪfɔːrm/",
+      "zh": "制服",
+      "example": {
+        "en": "All nurses here wear a uniform with the hospital's name.",
+        "zh": "這裡的護理師都穿著印有醫院名稱的制服。"
+      },
+      "collocations": [
+        { "en": "wear a uniform", "zh": "穿制服" },
+        { "en": "a work uniform", "zh": "工作制服" }
+      ],
+      "usage": "員工手冊的服裝規定、Part 1 穿制服人員的照片",
+      "note": "開頭的發音是子音 /j/，所以用 a uniform，不用 an。",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-railing-n",
+      "word": "railing",
+      "pos": "n.",
+      "ipa": "/ˈreɪlɪŋ/",
+      "zh": "欄杆、扶手",
+      "example": {
+        "en": "Hold the railing when you go down the stairs.",
+        "zh": "下樓梯時請扶著欄杆。"
+      },
+      "collocations": [
+        { "en": "hold the railing", "zh": "扶著欄杆" },
+        { "en": "lean against the railing", "zh": "靠著欄杆" }
+      ],
+      "usage": "Part 1 樓梯、陽台或橋邊的照片",
+      "category": "daily",
+      "difficulty": 4
+    },
+    {
+      "id": "w-produce-v",
+      "word": "produce",
+      "pos": "v. / n.",
+      "ipa": "/prəˈduːs/",
+      "zh": "生產、出產；農產品",
+      "example": {
+        "en": "Two new machines helped us produce more cars this year.",
+        "zh": "兩台新機器幫助我們今年生產更多汽車。"
+      },
+      "collocations": [
+        { "en": "produce cars", "zh": "生產汽車" },
+        { "en": "produce electricity", "zh": "發電" },
+        { "en": "fresh produce", "zh": "新鮮農產品" }
+      ],
+      "usage": "工廠介紹中當動詞；超市廣告中當名詞，指蔬菜和水果",
+      "note": "動詞重音在後面；當名詞「農產品」時重音在前面，唸 /ˈproʊduːs/，而且不可數。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-assemble-v",
+      "word": "assemble",
+      "pos": "v.",
+      "ipa": "/əˈsembl/",
+      "zh": "組裝；集合",
+      "example": {
+        "en": "It took us two hours to assemble the new desk.",
+        "zh": "我們花了兩個小時組裝這張新書桌。"
+      },
+      "collocations": [
+        { "en": "assemble a desk", "zh": "組裝書桌" },
+        { "en": "assemble the parts", "zh": "把零件組裝起來" },
+        { "en": "assemble in the lobby", "zh": "在大廳集合" }
+      ],
+      "usage": "家具說明書；演習通知中請員工到指定地點集合",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-metal-n",
+      "word": "metal",
+      "pos": "n.",
+      "ipa": "/ˈmetl/",
+      "zh": "金屬",
+      "example": {
+        "en": "Is this table made of metal or wood?",
+        "zh": "這張桌子是金屬做的還是木頭做的？"
+      },
+      "collocations": [
+        { "en": "made of metal", "zh": "金屬製的" },
+        { "en": "a metal door", "zh": "金屬門" },
+        { "en": "metal parts", "zh": "金屬零件" }
+      ],
+      "usage": "商品網頁說明材質、機場安檢的對話",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-accident-n",
+      "word": "accident",
+      "pos": "n.",
+      "ipa": "/ˈæksɪdənt/",
+      "zh": "意外、事故",
+      "example": {
+        "en": "Nobody was hurt in the accident, but the truck was damaged.",
+        "zh": "這場事故沒有人受傷，但是卡車損壞了。"
+      },
+      "collocations": [
+        { "en": "a car accident", "zh": "車禍" },
+        { "en": "prevent accidents", "zh": "預防意外" },
+        { "en": "by accident", "zh": "不小心、偶然" }
+      ],
+      "usage": "交通廣播、說明安全規定為什麼改變的公告",
+      "category": "daily",
+      "difficulty": 2
+    }
+  ],
+  "grammar": {
+    "title": "數量詞 each／every／most／few／little",
+    "points": [
+      {
+        "heading": "each 和 every：後面接單數",
+        "body": "看到 each 或 every，後面的名詞用單數，動詞也用單數。each 著重「一個一個分開看」，every 著重「全部都算」。這兩個字只有 each 可以接 of，寫成 each of the＋複數名詞，動詞通常還是用單數。常見例外：every two weeks（每兩週）表示間隔，數字後面用複數。",
+        "examples": [
+          { "en": "Every worker needs a helmet.", "zh": "每位工人都需要安全帽。" },
+          { "en": "Each machine has a number.", "zh": "每台機器都有一個編號。" },
+          { "en": "Each of the rooms has two exits.", "zh": "每個房間都有兩個出口。" }
+        ]
+      },
+      {
+        "heading": "most：後面接複數或不可數",
+        "body": "most 的意思是「大部分」。可數名詞要用複數，不可數名詞保持原樣。如果名詞前面有 the、my、these，就要加 of，寫成 most of the＋名詞。動詞看後面的名詞：名詞是複數就用複數動詞，不可數就用單數動詞。另外，most of the day（大半天）這類說法指「一個東西的大部分」，後面可以接單數名詞。",
+        "examples": [
+          { "en": "Most factories are closed on Sunday.", "zh": "大部分的工廠星期日休息。" },
+          { "en": "Most of the parts are made of metal.", "zh": "大部分的零件是金屬製的。" },
+          { "en": "Most of the machinery is new.", "zh": "大部分的機械設備是新的。" }
+        ]
+      },
+      {
+        "heading": "few 接複數，little 接不可數",
+        "body": "few 後面接可數名詞的複數，little 後面接不可數名詞。兩個字都表示「很少、幾乎沒有」，本身就有否定的意思，所以不用再加 not。前面加上 a，意思變成「有一些」：a few（幾個）、a little（一點）。a little 也可以放在形容詞前面，表示「有點」，例如 a little small（有點小）。",
+        "examples": [
+          { "en": "Few people use the old stairs.", "zh": "很少人走那座舊樓梯。" },
+          { "en": "We have little time before the drill.", "zh": "距離演練開始，我們沒剩多少時間了。" },
+          { "en": "I have a few questions about the rules.", "zh": "關於這些規定，我有幾個問題。" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d39-g1",
+        "stem": "___ worker on the assembly line wears a uniform.",
+        "options": ["Most", "All", "Every", "Few"],
+        "answer": 2,
+        "explain": "後面的 worker 是單數，動詞 wears 也是單數，所以用 Every。Most（大部分）、All（所有）和 Few（很少）後面接可數名詞時都要用複數 workers。"
+      },
+      {
+        "id": "d39-g2",
+        "stem": "We have very ___ time before the inspection, so let's start now.",
+        "options": ["few", "little", "many", "each"],
+        "answer": 1,
+        "explain": "time 表示「時間」時是不可數名詞，「很少」要用 little。few 和 many 後面都接可數名詞的複數；each 接單數可數名詞，前面也不能加 very。"
+      },
+      {
+        "id": "d39-g3",
+        "stem": "Each of the machines ___ a warning label.",
+        "options": ["have", "having", "are", "has"],
+        "answer": 3,
+        "explain": "主詞是 Each，意思是「其中每一台」，動詞用單數 has，不要被前面的 machines 影響。have 和 are 搭配複數主詞，而且 are 會變成「機器是標籤」，意思也不通；having 不能單獨當句子的動詞。"
+      },
+      {
+        "id": "d39-g4",
+        "stem": "___ of the new employees have finished their safety training, but two people still need to take it.",
+        "options": ["Most", "Every", "Each", "Little"],
+        "answer": 0,
+        "explain": "employees 是複數，動詞是 have，而且還有兩個人沒完成，所以用 Most of the（大部分的）。Every 不能直接接 of；Each of the 的動詞要用單數 has，意思也和「還有兩個人沒上課」矛盾；Little 搭配不可數名詞，不能用來說 employees。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d39-l1",
+      "part": 2,
+      "script": [
+        { "speaker": "M1", "text": "Where can I get a pair of safety gloves?" }
+      ],
+      "scriptZh": "我可以在哪裡拿到一雙安全手套？（A）在門邊的架子上。（B）好，我很樂意。（C）大約十美元。",
+      "questions": [
+        {
+          "id": "d39-l1-q1",
+          "options": ["On the shelf by the door.", "Yes, I'd love to.", "About ten dollars."],
+          "answer": 0,
+          "explain": "Where 問地點，A 說明手套放在門邊的架子上。B 是接受邀請的說法，Where 問句也不能用 Yes 回答，love 只是和 gloves 發音相近；C 回答的是價錢。"
+        }
+      ]
+    },
+    {
+      "id": "d39-l2",
+      "part": 2,
+      "script": [
+        { "speaker": "W2", "text": "Has every machine been checked?" }
+      ],
+      "scriptZh": "每台機器都檢查過了嗎？（A）我要用支票付款。（B）一台新的咖啡機。（C）沒有，還剩兩台。",
+      "questions": [
+        {
+          "id": "d39-l2-q1",
+          "options": ["I'll pay by check.", "A new coffee machine.", "No, there are still two left."],
+          "answer": 2,
+          "explain": "對方問機器是不是全部檢查過了，C 說還剩兩台沒檢查。A 的 check 是「支票」，和題目的 checked（檢查）意思不同；B 只是重複 machine，沒有回答檢查完了沒有。"
+        }
+      ]
+    },
+    {
+      "id": "d39-l3",
+      "part": 2,
+      "script": [
+        { "speaker": "M2", "text": "Why did the assembly line stop this morning?" }
+      ],
+      "scriptZh": "裝配線今天早上為什麼停下來？（A）在主街的公車站。（B）有一台機器故障了。（C）大約兩個小時。",
+      "questions": [
+        {
+          "id": "d39-l3-q1",
+          "options": ["At the bus stop on Main Street.", "One of the machines broke down.", "For about two hours."],
+          "answer": 1,
+          "explain": "Why 問原因，B 說有一台機器故障，就是裝配線停下來的原因；回答 Why 不一定要用 Because 開頭。A 回答地點，而且 stop 變成「車站」的意思；C 回答的是停了多久。"
+        }
+      ]
+    },
+    {
+      "id": "d39-l4",
+      "part": 3,
+      "script": [
+        { "speaker": "M1", "text": "Hi, I'm Jorge Ramos. Today is my first day on the assembly line, and I was told to pick up my safety gear here." },
+        { "speaker": "W1", "text": "Welcome to Summit Electronics, Jorge! Here are your gloves, safety glasses, and helmet." },
+        { "speaker": "M1", "text": "Thanks. Do I have to wear everything all day?" },
+        { "speaker": "W1", "text": "You need the gloves and glasses at all times. The helmet is only required in the loading area, because heavy machinery is used there." },
+        { "speaker": "M1", "text": "I see. Oh, these gloves are a little small. Do you have a larger pair?" },
+        { "speaker": "W1", "text": "Yes, but there are only a few left. Try these." },
+        { "speaker": "M1", "text": "Perfect. They fit very well." },
+        { "speaker": "W1", "text": "Great. Now I just need you to sign this form. It shows that you received each item." }
+      ],
+      "scriptZh": "男：嗨，我是 Jorge Ramos。今天是我在裝配線上班的第一天，有人告訴我要來這裡領安全裝備。女：歡迎加入 Summit Electronics，Jorge！這是你的手套、護目鏡和安全帽。男：謝謝。我整天都要全部穿戴著嗎？女：手套和護目鏡要隨時戴著。安全帽只有在裝卸區才需要戴，因為那裡會使用重型機械。男：我了解了。喔，這雙手套有點小。你有大一點的嗎？女：有，不過只剩幾雙了。試試看這雙。男：太好了，非常合手。女：很好。現在只需要請你在這張表格上簽名，表示你每樣物品都領到了。",
+      "questions": [
+        {
+          "id": "d39-l4-q1",
+          "stem": "Why is the man talking to the woman?",
+          "options": ["To apply for a job", "To report an accident", "To get safety gear", "To repair a machine"],
+          "answer": 2,
+          "explain": "男子說 I was told to pick up my safety gear here，所以他是來領安全裝備的，選 C。他今天已經開始上班，不是 A 的來應徵工作；對話裡沒有人提到 B 的事故或 D 的修理機器。"
+        },
+        {
+          "id": "d39-l4-q2",
+          "stem": "Where must the man wear a helmet?",
+          "options": ["In the loading area", "On the assembly line", "In the parking lot", "In the training room"],
+          "answer": 0,
+          "explain": "女子說 The helmet is only required in the loading area，所以選 A。B 的裝配線是男子工作的地方，但女子用 only 說明只有裝卸區才要戴安全帽；C 的停車場和 D 的訓練教室都沒有提到。"
+        },
+        {
+          "id": "d39-l4-q3",
+          "stem": "What will the man most likely do next?",
+          "options": ["Watch a training video", "Sign a form", "Order new gloves", "Carry some boxes"],
+          "answer": 1,
+          "explain": "女子最後說 I just need you to sign this form，所以男子接下來會簽表格，選 B。對話沒有提到 A 的訓練影片和 D 的搬箱子；男子已經拿到合手的手套，不需要像 C 那樣訂購新的。"
+        }
+      ]
+    },
+    {
+      "id": "d39-l5",
+      "part": 4,
+      "script": [
+        { "speaker": "W2", "text": "Good morning, and welcome to our shoe factory. My name is Nina Petrova, and I'll be your guide today." },
+        { "speaker": "W2", "text": "We produce about two thousand pairs of shoes every day, and most of them are sold in other countries." },
+        { "speaker": "W2", "text": "First, we'll visit the design room, and then we'll walk along the assembly line." },
+        { "speaker": "W2", "text": "For your safety, please stay with the group and do not touch any machinery." },
+        { "speaker": "W2", "text": "Also, please do not take photos in the design room, because our new shoes are not on the market yet." },
+        { "speaker": "W2", "text": "The tour will take about an hour, and each of you will receive a small gift at the end." },
+        { "speaker": "W2", "text": "Now, before we go in, please take a helmet from this table and put it on." }
+      ],
+      "scriptZh": "早安，歡迎來到我們的鞋廠。我是 Nina Petrova，今天由我擔任各位的導覽員。我們每天生產大約兩千雙鞋，其中大部分銷售到其他國家。我們會先參觀設計室，然後沿著裝配線走。為了各位的安全，請跟著團體走，不要碰觸任何機械設備。另外，請不要在設計室拍照，因為我們的新鞋還沒有上市。參觀大約需要一個小時，結束時每位都會收到一份小禮物。現在，在我們進去之前，請從這張桌子上拿一頂安全帽戴上。",
+      "questions": [
+        {
+          "id": "d39-l5-q1",
+          "stem": "What is the main purpose of the talk?",
+          "options": ["To train new workers", "To sell a new product", "To explain a delay", "To introduce a tour"],
+          "answer": 3,
+          "explain": "說話者歡迎大家來到鞋廠，說自己是 guide，接著介紹參觀路線和注意事項，所以選 D。聽眾是來參觀的訪客，不是 A 的新員工；新鞋還沒上市，她也沒有要賣東西，所以 B 不對；C 的延誤完全沒有提到。"
+        },
+        {
+          "id": "d39-l5-q2",
+          "stem": "What are the listeners asked not to do in the design room?",
+          "options": ["Ask questions", "Take photos", "Eat or drink", "Sit on the chairs"],
+          "answer": 1,
+          "explain": "說話者說 please do not take photos in the design room，所以選 B。A 的發問、C 的飲食和 D 的坐椅子，說話者都沒有提到。"
+        },
+        {
+          "id": "d39-l5-q3",
+          "stem": "What should the listeners do before they go in?",
+          "options": ["Put on a helmet", "Choose a gift", "Sign their names", "Try on some shoes"],
+          "answer": 0,
+          "explain": "最後一句 before we go in, please take a helmet from this table and put it on 說明進去前要戴上安全帽，所以選 A。B 的禮物是參觀結束時才會收到；C 的簽名和 D 的試穿鞋子都沒有提到。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d39-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "memo",
+          "text": "To: All factory staff\nFrom: Daniel Ortiz, Safety Manager\nDate: March 2\nSubject: New safety rules\n\nLast month, there were two small accidents on our assembly line. Nobody was badly hurt, but we want to make the factory safer. The following rules will start on March 9.\n\nFirst, [1] employee must wear a helmet and gloves in the production area. You can pick up this protective gear in Room 12. [2]\n\nSecond, please check your machine before you start work. If something is wrong, turn off the machine and [3] the problem to your team leader. Do not try to fix it yourself.\n\nFinally, please hold the railing when you use the stairs near the loading dock. They are often wet.\n\nA short training session on the new rules [4] this Friday at 2:00 P.M. in the cafeteria. All staff must attend.\n\nThank you for helping us keep everyone safe."
+        }
+      ],
+      "documentZh": "收件人：工廠全體員工。寄件人：安全經理 Daniel Ortiz。日期：3 月 2 日。主旨：新的安全規定。上個月，我們的裝配線發生了兩起小事故。沒有人受重傷，但我們希望讓工廠更安全。以下規定將從 3 月 9 日開始實施。第一，每位員工在生產區都必須戴安全帽和手套。您可以到 12 號室領取這些防護裝備。如果找不到您的尺寸，請向那裡的工作人員詢問。第二，開始工作前請檢查您的機器。如果有任何問題，請關掉機器，並向組長回報問題。不要嘗試自己修理。最後，使用裝卸平台附近的樓梯時，請扶著欄杆。那裡的樓梯經常是濕的。本週五下午 2:00 將在員工餐廳舉行一場關於新規定的簡短訓練。全體員工都必須參加。謝謝各位協助我們維護大家的安全。",
+      "questions": [
+        {
+          "id": "d39-r1-q1",
+          "stem": "[1]",
+          "options": ["most", "every", "few", "all"],
+          "answer": 1,
+          "explain": "後面的 employee 是單數，所以用 every（每一位）。most（大部分）、few（很少）和 all（所有）後面接可數名詞時都要用複數 employees。"
+        },
+        {
+          "id": "d39-r1-q2",
+          "stem": "[2]",
+          "options": ["The price includes free delivery within three days.", "Each guest will receive a room key at the front desk.", "Our old products are still popular with many customers.", "If you cannot find your size, ask the staff there."],
+          "answer": 3,
+          "explain": "前一句說可以到 12 號室領取安全帽和手套，接著說找不到尺寸時該怎麼辦最通順，there 指的就是 12 號室。裝備是公司發的，沒有提到價錢和運送；這裡是工廠，不是發房間鑰匙給客人的飯店；舊產品受不受歡迎也和領取裝備無關。"
+        },
+        {
+          "id": "d39-r1-q3",
+          "stem": "[3]",
+          "options": ["report", "repair", "reply", "remove"],
+          "answer": 0,
+          "explain": "report the problem to someone 是「向某人回報問題」，所以用 report。repair（修理）和下一句「不要自己修理」矛盾，也不會說「修理問題給組長」；reply（回覆）要說 reply to someone，不能直接接 the problem；remove（移除）放進來變成「把問題移除到組長那裡」，意思不通。"
+        },
+        {
+          "id": "d39-r1-q4",
+          "stem": "[4]",
+          "options": ["was held", "is holding", "will be held", "to hold"],
+          "answer": 2,
+          "explain": "this Friday 在這裡指即將到來的星期五，下一句也要求大家參加，所以是未來的事；訓練是「被舉行」的，用未來被動式 will be held。was held 是過去式，表示已經辦完；is holding 是主動，變成「訓練正在舉辦」某件事，後面卻沒有受詞；to hold 是不定詞，不能當句子的主要動詞。"
+        }
+      ]
+    },
+    {
+      "id": "d39-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "notice",
+          "text": "NOTICE TO ALL EMPLOYEES\nFire Drill on May 14\n\nCrestview Books will hold a fire drill on May 14 at 10:30 A.M. It will take about twenty minutes, and every employee must take part.\n\nWhen you hear the alarm, please follow this procedure:\n1. Stop working and turn off all machinery.\n2. Leave your bags at your desk.\n3. Walk to the nearest exit. Do not use the elevators.\n4. Meet your team in the parking lot behind the building.\n\nEach team leader will count the team members and report to Isabel Torres, the safety manager. Please stay outside until Ms. Torres says you can go back in.\n\nDuring last year's drill, few people knew where to go. To avoid this problem, please look at the exit map in the lobby before May 14.\n\nThank you for your cooperation."
+        }
+      ],
+      "documentZh": "全體員工注意。5 月 14 日消防演習。Crestview Books 將於 5 月 14 日上午 10:30 舉行消防演習。演習大約需要二十分鐘，每位員工都必須參加。聽到警報時，請依照以下步驟進行：1. 停止工作，並關閉所有機械設備。2. 把包包留在座位上。3. 走到最近的出口，不要搭電梯。4. 到大樓後方的停車場和您的小組會合。每位組長會清點組員人數，並向安全經理 Isabel Torres 回報。請留在室外，直到 Torres 女士說可以回到室內。去年演習時，很少人知道該往哪裡走。為了避免這個問題，請在 5 月 14 日之前先查看大廳的出口地圖。謝謝您的配合。",
+      "questions": [
+        {
+          "id": "d39-r2-q1",
+          "stem": "What is the purpose of the notice?",
+          "options": ["To report a fire in the building", "To introduce a new safety manager", "To give details about a safety drill", "To explain why the elevators are broken"],
+          "answer": 2,
+          "explain": "標題是 Fire Drill on May 14，內容說明演習的時間和步驟，所以選 To give details about a safety drill。這是事先安排的演習，大樓並沒有真的失火；Isabel Torres 是安全經理，但文中沒有說她是新來的；電梯只是演習時不能搭，沒有說壞掉。"
+        },
+        {
+          "id": "d39-r2-q2",
+          "stem": "What should employees do when they hear the alarm?",
+          "options": ["Turn off the machines", "Take their bags outside", "Wait near the elevators", "Call the safety manager"],
+          "answer": 0,
+          "explain": "第 1 個步驟寫 Stop working and turn off all machinery，所以要關掉機器。第 2 個步驟要求把包包留在座位上，不能帶出去；第 3 個步驟是走到最近的出口，不是在電梯旁等；向安全經理回報的是組長，而且沒有說要打電話。"
+        },
+        {
+          "id": "d39-r2-q3",
+          "stem": "What was the problem with last year's drill?",
+          "options": ["It took too much time.", "Many people did not know where to go.", "The alarm did not work.", "Most employees were not in the office."],
+          "answer": 1,
+          "explain": "文中寫 few people knew where to go，few 表示「很少、幾乎沒有」，也就是很多人不知道該往哪裡走。文中沒有說去年的演習花太多時間，也沒有說警報故障或大部分員工不在辦公室。"
+        },
+        {
+          "id": "d39-r2-q4",
+          "stem": "What are employees asked to do before May 14?",
+          "options": ["Meet with Ms. Torres", "Clean the parking lot", "Choose a team leader", "Look at a map"],
+          "answer": 3,
+          "explain": "文中寫 please look at the exit map in the lobby before May 14，所以要先看出口地圖。Torres 女士是演習當天接受組長回報的人，文中沒有請員工事先和她見面；停車場是會合地點，不需要打掃；也沒有要求大家選組長。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d39-p1",
+      "stem": "Most ___ in this factory start work at eight.",
+      "options": ["employee", "employees", "employs", "employ"],
+      "answer": 1,
+      "explain": "Most（大部分）後面的可數名詞要用複數，所以選 employees。employee 是單數；employ 和 employs 都是動詞，意思是「僱用」，不能接在 Most 後面當主詞，而且句子已經有動詞 start。"
+    },
+    {
+      "id": "d39-p2",
+      "stem": "The new machinery makes so ___ noise that we can talk next to it.",
+      "options": ["little", "few", "many", "every"],
+      "answer": 0,
+      "explain": "noise 在這裡是不可數名詞，而且噪音小才能在旁邊說話，所以用 little。few 和 many 後面都要接複數名詞；every 要接單數可數名詞，前面也不能加 so。"
+    },
+    {
+      "id": "d39-p3",
+      "stem": "Accidents are rare here because ___ workers break the safety rules.",
+      "options": ["little", "most", "each", "few"],
+      "answer": 3,
+      "explain": "事故很少發生，是因為「很少」有員工違規，而且 workers 是可數名詞複數，所以用 few。little 表示「很少」時要接不可數名詞；most 變成「大部分員工違規」，和事故很少矛盾；each 後面要接單數 worker。"
+    },
+    {
+      "id": "d39-p4",
+      "stem": "Most of the machinery in this building ___ made in Germany.",
+      "options": ["are", "were", "was", "being"],
+      "answer": 2,
+      "explain": "most of 後面看名詞決定動詞，machinery 是不可數名詞，動詞用單數 was。are 和 were 搭配複數主詞；being 不能單獨當句子的動詞。"
+    },
+    {
+      "id": "d39-p5",
+      "stem": "Visitors must wear ___ clothing in the production area.",
+      "options": ["protect", "protects", "protective", "protectively"],
+      "answer": 2,
+      "explain": "空格在名詞 clothing 前面，要用形容詞 protective（防護用的）。protect 和 protects 都是動詞，不能放在這裡修飾名詞，而且前面已經有動詞 wear；protectively 是副詞，不能修飾名詞。"
+    },
+    {
+      "id": "d39-p6",
+      "stem": "The red light is a ___ that the machine is too hot.",
+      "options": ["warning", "uniform", "ladder", "factory"],
+      "answer": 0,
+      "explain": "紅燈用來提醒機器過熱，所以是 warning（警告）。uniform 是制服，ladder 是梯子，factory 是工廠，紅燈不會是這些東西，後面也不能接 that 說明內容。"
+    },
+    {
+      "id": "d39-p7",
+      "stem": "Summit Electronics is a well-known ___ of phone parts.",
+      "options": ["manufacture", "manufacturer", "manufactures", "manufactured"],
+      "answer": 1,
+      "explain": "a well-known 後面要接單數名詞，而且主詞是一家公司，所以用 manufacturer（製造商）。manufacture 主要當動詞，當名詞時是指「製造」這件事，不能用來說一家公司；manufactures 是動詞的單數形，manufactured 是過去式或過去分詞，都不能放在這裡。"
+    },
+    {
+      "id": "d39-p8",
+      "stem": "New workers must learn the correct ___ for turning on the machines.",
+      "options": ["accident", "railing", "helmet", "procedure"],
+      "answer": 3,
+      "explain": "要學的是開機器的正確「步驟」，所以用 procedure。accident 是意外，railing 是欄杆，helmet 是安全帽，都不是可以「學習」來開機器的內容。"
+    },
+    {
+      "id": "d39-p9",
+      "stem": "The new assembly line is more ___, so we can produce more cars in less time.",
+      "options": ["efficient", "fragile", "confidential", "overdue"],
+      "answer": 0,
+      "explain": "能用較少的時間生產更多汽車，表示更有效率，所以用 efficient。fragile（易碎的）和 confidential（機密的）都無法說明產量為什麼增加；overdue（逾期的）用來說帳單或期限，不用來形容裝配線。"
+    },
+    {
+      "id": "d39-p10",
+      "stem": "___ of the workers has a personal locker near the entrance.",
+      "options": ["Every", "Most", "Each", "All"],
+      "answer": 2,
+      "explain": "動詞 has 是單數，空格後面又有 of the，所以用 Each（其中每一位）。Every 不能直接接 of；Most of the workers 和 All of the workers 是複數，動詞要用 have。"
+    }
+  ]
+}

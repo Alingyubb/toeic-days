@@ -1,0 +1,1020 @@
+{
+  "day": 44,
+  "title": "原因與結果",
+  "goal": "能看出空格後面是句子還是名詞，並正確選用 because／due to、although／despite、while／during。",
+  "words": [
+    {
+      "id": "w-cause-n",
+      "word": "cause",
+      "pos": "n.",
+      "ipa": "/kɔːz/",
+      "zh": "原因、起因",
+      "example": {
+        "en": "A broken pipe was the cause of the flood.",
+        "zh": "水管破裂是這次淹水的原因。"
+      },
+      "collocations": [
+        { "en": "the main cause", "zh": "主要原因" },
+        { "en": "the cause of the problem", "zh": "問題的起因" }
+      ],
+      "usage": "維修報告、事故調查中說明問題怎麼發生",
+      "note": "後面用 of 接發生的事。cause 也可以當動詞，意思是「造成」。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-effect-n",
+      "word": "effect",
+      "pos": "n.",
+      "ipa": "/ɪˈfekt/",
+      "zh": "效果、影響",
+      "example": {
+        "en": "The medicine had no effect on his headache.",
+        "zh": "這個藥對他的頭痛沒有效果。"
+      },
+      "collocations": [
+        { "en": "have an effect on sales", "zh": "對銷量有影響" },
+        { "en": "side effects", "zh": "副作用" }
+      ],
+      "usage": "Part 5 常和動詞 affect 一起出現，考詞性判斷",
+      "note": "effect 通常當名詞，affect 通常當動詞。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-affect-v",
+      "word": "affect",
+      "pos": "v.",
+      "ipa": "/əˈfekt/",
+      "zh": "影響到",
+      "example": {
+        "en": "Will the road work affect your drive home?",
+        "zh": "道路施工會影響到你開車回家嗎？"
+      },
+      "collocations": [
+        { "en": "affect sales", "zh": "影響銷量" },
+        { "en": "be affected by the storm", "zh": "受到暴風雨影響" }
+      ],
+      "usage": "停水停電、施工公告中說明哪些人會受影響",
+      "note": "動詞後面直接接受詞，不加 on。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-impact-n",
+      "word": "impact",
+      "pos": "n.",
+      "ipa": "/ˈɪmpækt/",
+      "zh": "衝擊、重大影響",
+      "example": {
+        "en": "Social media has a big impact on young shoppers.",
+        "zh": "社群媒體對年輕的消費者有很大的影響。"
+      },
+      "collocations": [
+        { "en": "have an impact on", "zh": "對…有影響" },
+        { "en": "environmental impact", "zh": "對環境的影響" }
+      ],
+      "usage": "新聞報導、市場分析中說明事件的影響",
+      "note": "當名詞時重音在第一音節，後面常用 on。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-reason-n",
+      "word": "reason",
+      "pos": "n.",
+      "ipa": "/ˈriːzn/",
+      "zh": "理由",
+      "example": {
+        "en": "She gave no reason for leaving early.",
+        "zh": "她沒有說明提早離開的理由。"
+      },
+      "collocations": [
+        { "en": "the reason for the delay", "zh": "延誤的原因" },
+        { "en": "for safety reasons", "zh": "基於安全理由" }
+      ],
+      "usage": "取消、退貨或延誤的說明信",
+      "note": "後面用 for 接事情；cause 當名詞時通常用 of。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-therefore-adv",
+      "word": "therefore",
+      "pos": "adv.",
+      "ipa": "/ˈðerfɔːr/",
+      "zh": "因此",
+      "example": {
+        "en": "The road is closed. Therefore, we must wait.",
+        "zh": "道路封閉了。因此，我們必須等。"
+      },
+      "collocations": [
+        { "en": "and therefore", "zh": "也因此" },
+        { "en": "It is therefore important to...", "zh": "因此，…很重要" }
+      ],
+      "usage": "Part 6 選連接副詞，商業書信中說明結論",
+      "note": "它是副詞，不能只用逗號連接兩個句子，前面要用句號、分號或 and。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-however-adv",
+      "word": "however",
+      "pos": "adv.",
+      "ipa": "/haʊˈevɚ/",
+      "zh": "然而、不過",
+      "example": {
+        "en": "She ran to the gate. However, it was too late.",
+        "zh": "她跑到登機門。然而，已經太遲了。"
+      },
+      "collocations": [
+        { "en": "However, please note that...", "zh": "不過，請注意…" },
+        { "en": "this year, however,", "zh": "不過，今年…" }
+      ],
+      "usage": "Part 7 文章中，後面常接轉折的重點",
+      "note": "它是副詞，不能像 although 那樣連接兩個句子。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-although-conj",
+      "word": "although",
+      "pos": "conj.",
+      "ipa": "/ɔːlˈðoʊ/",
+      "zh": "雖然",
+      "example": {
+        "en": "Although it rained, we went out.",
+        "zh": "雖然下雨，我們還是出門了。"
+      },
+      "collocations": [
+        { "en": "although it was expensive", "zh": "雖然它很貴" },
+        { "en": "although sales are up", "zh": "雖然銷量上升" }
+      ],
+      "usage": "Part 5 常和 despite 一起出現在選項裡",
+      "note": "後面接句子，而且不和 but 並用。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-because-conj",
+      "word": "because",
+      "pos": "conj.",
+      "ipa": "/bɪˈkɔːz/",
+      "zh": "因為",
+      "example": {
+        "en": "The shop is closed because today is a holiday.",
+        "zh": "這家店沒開，因為今天是假日。"
+      },
+      "collocations": [
+        { "en": "mainly because", "zh": "主要是因為" },
+        { "en": "because it was too small", "zh": "因為它太小了" }
+      ],
+      "usage": "回答 Why 問句、說明改期或退貨的原因",
+      "note": "後面接句子；只有名詞時要用 because of。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-despite-prep",
+      "word": "despite",
+      "pos": "prep.",
+      "ipa": "/dɪˈspaɪt/",
+      "zh": "儘管",
+      "example": {
+        "en": "Our guests were cheerful despite the long wait.",
+        "zh": "儘管等了很久，我們的客人還是很開心。"
+      },
+      "collocations": [
+        { "en": "despite the rain", "zh": "儘管下雨" },
+        { "en": "despite the high price", "zh": "儘管價格很高" }
+      ],
+      "usage": "Part 5 考連接詞和介系詞的判斷",
+      "note": "後面接名詞或 V-ing，不加 of。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-instead-adv",
+      "word": "instead",
+      "pos": "adv.",
+      "ipa": "/ɪnˈsted/",
+      "zh": "反而、改為",
+      "example": {
+        "en": "There was no coffee, so I drank tea instead.",
+        "zh": "沒有咖啡了，所以我改喝茶。"
+      },
+      "collocations": [
+        { "en": "use the stairs instead", "zh": "改走樓梯" },
+        { "en": "meet on Tuesday instead", "zh": "改成星期二見面" }
+      ],
+      "usage": "改時間、換地點或換商品的對話",
+      "note": "常放在句尾，也可以放在句首；後面要接名詞時用 instead of。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-otherwise-adv",
+      "word": "otherwise",
+      "pos": "adv.",
+      "ipa": "/ˈʌðɚwaɪz/",
+      "zh": "否則",
+      "example": {
+        "en": "Hurry, otherwise we'll be late.",
+        "zh": "快點，否則我們會遲到。"
+      },
+      "collocations": [
+        { "en": "unless otherwise stated", "zh": "除非另有說明" },
+        { "en": "Otherwise, you will have to pay a fee.", "zh": "否則，你得付一筆費用。" }
+      ],
+      "usage": "付款提醒、規定說明中提出不照做的後果",
+      "note": "它是副詞，正式寫作時前面用句號或分號。口語的短句常只用逗號，像這個例句。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-consequently-adv",
+      "word": "consequently",
+      "pos": "adv.",
+      "ipa": "/ˈkɑːnsəkwentli/",
+      "zh": "因而、所以",
+      "example": {
+        "en": "He missed two trains and consequently arrived very late.",
+        "zh": "他錯過兩班火車，因而很晚才到。"
+      },
+      "collocations": [
+        { "en": "and consequently", "zh": "也因而" },
+        { "en": "Consequently, prices rose.", "zh": "因此，價格上漲了。" }
+      ],
+      "usage": "財經新聞、正式報告中說明結果",
+      "note": "意思和 therefore 相近，語氣較正式。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-likely-adj",
+      "word": "likely",
+      "pos": "adj.",
+      "ipa": "/ˈlaɪkli/",
+      "zh": "很可能的",
+      "example": {
+        "en": "Take an umbrella because it is likely to rain.",
+        "zh": "帶把傘吧，因為很可能會下雨。"
+      },
+      "collocations": [
+        { "en": "be likely to increase", "zh": "很可能會增加" },
+        { "en": "the most likely cause", "zh": "最可能的原因" }
+      ],
+      "usage": "天氣預報、銷售預測中說明可能發生的事",
+      "note": "字尾雖然是 -ly，但在 be likely to＋原形動詞裡是形容詞。題目中 What will most likely happen? 的 likely 則是副詞。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-possible-adj",
+      "word": "possible",
+      "pos": "adj.",
+      "ipa": "/ˈpɑːsəbl/",
+      "zh": "可能的、做得到的",
+      "example": {
+        "en": "Is it possible to change my seat?",
+        "zh": "可以換我的座位嗎？"
+      },
+      "collocations": [
+        { "en": "as soon as possible", "zh": "盡快" },
+        { "en": "if possible", "zh": "如果可以的話" }
+      ],
+      "usage": "禮貌詢問能不能改時間、換座位或退款",
+      "note": "常用 it is possible to＋原形動詞，不說 I am possible to。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-prevent-v",
+      "word": "prevent",
+      "pos": "v.",
+      "ipa": "/prɪˈvent/",
+      "zh": "防止、預防",
+      "example": {
+        "en": "Strong locks prevent strangers from entering the building.",
+        "zh": "堅固的鎖可以防止陌生人進入大樓。"
+      },
+      "collocations": [
+        { "en": "prevent accidents", "zh": "預防意外" },
+        { "en": "prevent damage", "zh": "防止損壞" }
+      ],
+      "usage": "安全守則、機器保養說明",
+      "note": "常見句型是 prevent＋人或事物＋from＋V-ing。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-consequence-n",
+      "word": "consequence",
+      "pos": "n.",
+      "ipa": "/ˈkɑːnsəkwens/",
+      "zh": "後果",
+      "example": {
+        "en": "If you lie to customers, there will be serious consequences.",
+        "zh": "如果你對顧客說謊，會有嚴重的後果。"
+      },
+      "collocations": [
+        { "en": "serious consequences", "zh": "嚴重的後果" },
+        { "en": "as a consequence", "zh": "因此、結果" }
+      ],
+      "usage": "公司規定、合約中說明違反時的後果",
+      "note": "多半指不好的結果，常用複數。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-factor-n",
+      "word": "factor",
+      "pos": "n.",
+      "ipa": "/ˈfæktɚ/",
+      "zh": "因素",
+      "example": {
+        "en": "Price and location are important factors in choosing a hotel.",
+        "zh": "價格和地點是選擇飯店的重要因素。"
+      },
+      "collocations": [
+        { "en": "a key factor", "zh": "關鍵因素" },
+        { "en": "a factor in the decision", "zh": "影響決定的因素" }
+      ],
+      "usage": "市場調查、業績分析中說明影響結果的事",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-eliminate-v",
+      "word": "eliminate",
+      "pos": "v.",
+      "ipa": "/ɪˈlɪmɪneɪt/",
+      "zh": "消除、去除",
+      "example": {
+        "en": "This filter eliminates all bad smells from the water.",
+        "zh": "這個濾芯能去除水中所有的異味。"
+      },
+      "collocations": [
+        { "en": "eliminate errors", "zh": "消除錯誤" },
+        { "en": "eliminate the need for paper", "zh": "不再需要用紙" }
+      ],
+      "usage": "產品廣告、改善流程的報告",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-minimize-v",
+      "word": "minimize",
+      "pos": "v.",
+      "ipa": "/ˈmɪnɪmaɪz/",
+      "zh": "將…降到最低",
+      "example": {
+        "en": "To minimize noise, please close the door quietly.",
+        "zh": "為了把噪音降到最低，請輕聲關門。"
+      },
+      "collocations": [
+        { "en": "minimize costs", "zh": "把成本降到最低" },
+        { "en": "minimize the risk", "zh": "把風險降到最低" }
+      ],
+      "usage": "施工公告、成本控制的會議",
+      "note": "minimize 是減到最少，eliminate 是完全去除。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-as-a-result-adv",
+      "word": "as a result",
+      "pos": "adv.",
+      "ipa": "/əz ə rɪˈzʌlt/",
+      "zh": "結果、於是",
+      "example": {
+        "en": "Nobody watered the plants. As a result, they all died.",
+        "zh": "沒有人幫植物澆水。結果，它們全都枯死了。"
+      },
+      "collocations": [
+        { "en": "as a result of the delay", "zh": "由於延誤" },
+        { "en": "As a result, sales fell.", "zh": "結果，銷量下滑了。" }
+      ],
+      "usage": "Part 6 選連接副詞，報告中說明事情的結果",
+      "note": "後面接名詞時要說 as a result of。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-nevertheless-adv",
+      "word": "nevertheless",
+      "pos": "adv.",
+      "ipa": "/ˌnevɚðəˈles/",
+      "zh": "儘管如此、仍然",
+      "example": {
+        "en": "My car is old and slow. Nevertheless, I love it.",
+        "zh": "我的車又舊又慢。儘管如此，我還是很喜歡它。"
+      },
+      "collocations": [
+        { "en": "but nevertheless", "zh": "但仍然" },
+        { "en": "Nevertheless, sales increased.", "zh": "儘管如此，銷量仍然增加了。" }
+      ],
+      "usage": "正式文章中表示轉折，Part 6 的選項",
+      "note": "它是副詞，意思和 however 相近，語氣較正式。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-due-to-phr",
+      "word": "due to",
+      "pos": "phr.",
+      "ipa": "/ˈduː tə/",
+      "zh": "由於",
+      "example": {
+        "en": "Flight 28 was canceled due to heavy snow.",
+        "zh": "由於大雪，28 號班機取消了。"
+      },
+      "collocations": [
+        { "en": "due to bad weather", "zh": "由於天候不佳" },
+        { "en": "due to high demand", "zh": "由於需求量大" }
+      ],
+      "usage": "機場廣播、延誤或停業公告",
+      "note": "後面接名詞，不接句子。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-instead-of-phr",
+      "word": "instead of",
+      "pos": "phr.",
+      "ipa": "/ɪnˈsted əv/",
+      "zh": "而不是、代替",
+      "example": {
+        "en": "I walked to work instead of taking the bus.",
+        "zh": "我走路去上班，而不是搭公車。"
+      },
+      "collocations": [
+        { "en": "tea instead of coffee", "zh": "喝茶而不喝咖啡" },
+        { "en": "instead of waiting", "zh": "而不是等待" }
+      ],
+      "usage": "點餐、換貨或改變做法的對話",
+      "note": "後面接名詞或 V-ing。",
+      "category": "dining",
+      "difficulty": 2
+    },
+    {
+      "id": "w-lead-to-phr",
+      "word": "lead to",
+      "pos": "phr.",
+      "ipa": "/ˈliːd tə/",
+      "zh": "導致",
+      "example": {
+        "en": "Too little sleep can lead to mistakes at work.",
+        "zh": "睡眠太少會導致工作出錯。"
+      },
+      "collocations": [
+        { "en": "lead to delays", "zh": "導致延誤" },
+        { "en": "lead to higher costs", "zh": "導致成本上升" }
+      ],
+      "usage": "報告和新聞中說明一件事帶來的結果",
+      "note": "過去式是 led。這裡的 to 是介系詞，後面接名詞或 V-ing。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-result-in-phr",
+      "word": "result in",
+      "pos": "phr.",
+      "ipa": "/rɪˈzʌlt ɪn/",
+      "zh": "造成、結果是",
+      "example": {
+        "en": "Late payment will result in an extra fee.",
+        "zh": "逾期付款會產生額外費用。"
+      },
+      "collocations": [
+        { "en": "result in a loss", "zh": "造成虧損" },
+        { "en": "result in an increase in sales", "zh": "使銷量增加" }
+      ],
+      "usage": "付款條款、業績報告",
+      "note": "result in 後面接結果，result from 後面接原因。",
+      "category": "finance",
+      "difficulty": 4
+    },
+    {
+      "id": "w-so-that-conj",
+      "word": "so that",
+      "pos": "conj.",
+      "ipa": "/ˈsoʊ ðət/",
+      "zh": "以便、好讓",
+      "example": {
+        "en": "The teacher spoke slowly so that everyone could understand.",
+        "zh": "老師說得很慢，好讓每個人都聽得懂。"
+      },
+      "collocations": [
+        { "en": "so that we can finish on time", "zh": "以便我們能準時完成" },
+        { "en": "so that no one gets hurt", "zh": "好讓沒有人受傷" }
+      ],
+      "usage": "請同事提早交資料，並說明目的",
+      "note": "後面接句子，常和 can、could、will 一起用。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-thanks-to-phr",
+      "word": "thanks to",
+      "pos": "phr.",
+      "ipa": "/ˈθæŋks tə/",
+      "zh": "多虧、幸虧",
+      "example": {
+        "en": "Thanks to your help, I finished the report early.",
+        "zh": "多虧你的幫忙，我提早完成了報告。"
+      },
+      "collocations": [
+        { "en": "thanks to the new system", "zh": "多虧新系統" },
+        { "en": "thanks to everyone's hard work", "zh": "多虧大家的努力" }
+      ],
+      "usage": "慶功或感謝同事的信件、演講",
+      "note": "後面接名詞，通常用在好的結果。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-in-order-to-phr",
+      "word": "in order to",
+      "pos": "phr.",
+      "ipa": "/ɪn ˈɔːrdɚ tə/",
+      "zh": "為了",
+      "example": {
+        "en": "My brother studies every night in order to pass the exam.",
+        "zh": "我弟弟為了通過考試，每天晚上都念書。"
+      },
+      "collocations": [
+        { "en": "in order to save time", "zh": "為了節省時間" },
+        { "en": "in order to improve service", "zh": "為了改善服務" }
+      ],
+      "usage": "公告、信件中說明這樣做的目的",
+      "note": "後面接原形動詞，不接句子。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-based-on-phr",
+      "word": "based on",
+      "pos": "phr.",
+      "ipa": "/ˈbeɪst ɑːn/",
+      "zh": "根據、以…為基礎",
+      "example": {
+        "en": "That movie is based on a true story.",
+        "zh": "那部電影是根據真實故事改編的。"
+      },
+      "collocations": [
+        { "en": "based on customer feedback", "zh": "根據顧客的意見" },
+        { "en": "a price based on weight", "zh": "依重量計算的價格" }
+      ],
+      "usage": "調查報告中說明資料來源或決定的依據",
+      "category": "business",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "連接詞還是介系詞",
+    "points": [
+      {
+        "heading": "先看空格後面有沒有「主詞＋動詞」",
+        "body": "空格後面如果是完整的句子（有主詞和動詞），就用連接詞，例如 because、although。如果只有名詞，就用介系詞，例如 due to、despite。不要只看第一個字：its prices 看起來像名詞，但 its prices are high 有動詞，是一個句子。",
+        "examples": [
+          {
+            "en": "We stayed inside because it was cold.",
+            "zh": "因為天氣冷，我們待在室內。"
+          },
+          {
+            "en": "We stayed inside due to the cold weather.",
+            "zh": "由於天氣寒冷，我們待在室內。"
+          }
+        ]
+      },
+      {
+        "heading": "意思相近的字，一對一對記",
+        "body": "表示「因為」：because 接句子，because of、due to、thanks to 接名詞。表示「雖然、儘管」：although 接句子，despite 接名詞。表示「在…期間」：while 接句子，during 接名詞。有些字也可以接 V-ing，例如 while driving、despite being tired。before、after 比較特別，後面接句子或名詞都可以。",
+        "examples": [
+          {
+            "en": "Although the test was hard, she passed.",
+            "zh": "雖然考試很難，她還是通過了。"
+          },
+          {
+            "en": "Despite the hard test, she passed.",
+            "zh": "儘管考試很難，她還是通過了。"
+          },
+          {
+            "en": "Please turn off your phone during the show.",
+            "zh": "表演期間請關閉手機。"
+          }
+        ]
+      },
+      {
+        "heading": "別選到副詞",
+        "body": "however、therefore、nevertheless、as a result 是副詞。它們不能直接接名詞，也不能把兩個句子連成一句，所以前面通常是句號或分號，後面加逗號。如果兩個句子之間只有一個逗號，要選的是連接詞。",
+        "examples": [
+          {
+            "en": "Although the room is small, it is bright.",
+            "zh": "雖然房間很小，但是很明亮。"
+          },
+          {
+            "en": "The room is small. However, it is bright.",
+            "zh": "房間很小。不過，它很明亮。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d44-g1",
+        "stem": "___ the heavy traffic, we arrived on time.",
+        "options": ["Although", "Despite", "Because", "However"],
+        "answer": 1,
+        "explain": "空格後面的 the heavy traffic 只是名詞，要用介系詞 Despite，意思是「儘管塞車」。Although 和 Because 是連接詞，後面要有主詞和動詞；However 是副詞，不能直接接名詞。"
+      },
+      {
+        "id": "d44-g2",
+        "stem": "The store closed early ___ there were no customers.",
+        "options": ["due to", "during", "despite", "because"],
+        "answer": 3,
+        "explain": "空格後面的 there were no customers 有動詞，是句子，所以用連接詞 because。due to（由於）、during（在…期間）、despite（儘管）都是接名詞，不能接句子。"
+      },
+      {
+        "id": "d44-g3",
+        "stem": "Food is not allowed in the theater ___ the performance.",
+        "options": ["while", "because", "during", "although"],
+        "answer": 2,
+        "explain": "the performance 是名詞，表示「在表演期間」用 during。while 也有「在…期間」的意思，但後面要接句子或 V-ing，不能只接名詞；because（因為）和 although（雖然）也都要接句子。"
+      },
+      {
+        "id": "d44-g4",
+        "stem": "___ its prices are high, the restaurant is always full.",
+        "options": ["Although", "Despite", "Nevertheless", "Thanks to"],
+        "answer": 0,
+        "explain": "its prices are high 有主詞和動詞，是句子，而且和「總是客滿」有轉折關係，所以用 Although。Despite 和 Thanks to 是接名詞的，不能接句子；Nevertheless 是副詞，不能把兩個句子連成一句。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d44-l1",
+      "part": 2,
+      "script": [
+        { "speaker": "M1", "text": "Why did our sales fall last month?" }
+      ],
+      "scriptZh": "我們上個月的銷量為什麼下滑？（A）有兩個大客戶離開了我們。（B）秋天的某個時候。（C）在銷售櫃檯。",
+      "questions": [
+        {
+          "id": "d44-l1-q1",
+          "options": [
+            "Two big clients left us.",
+            "Sometime in the fall.",
+            "At the sales counter."
+          ],
+          "answer": 0,
+          "explain": "Why 問原因，A 說失去了兩個大客戶，就是銷量下滑的原因。B 回答的是時間，而且把 fall（下滑）換成「秋天」的意思；C 回答的是地點，只是重複 sales。"
+        }
+      ]
+    },
+    {
+      "id": "d44-l2",
+      "part": 2,
+      "script": [
+        { "speaker": "W1", "text": "Wasn't the meeting canceled due to the storm?" }
+      ],
+      "scriptZh": "會議不是因為暴風雨取消了嗎？（A）大約二十名成員。（B）沒有，我們改成線上開了。（C）報告星期五要交。",
+      "questions": [
+        {
+          "id": "d44-l2-q1",
+          "options": [
+            "About twenty members.",
+            "No, we had it online instead.",
+            "The report is due on Friday."
+          ],
+          "answer": 1,
+          "explain": "問的是會議是不是取消了，B 說沒有取消，而是改成線上舉行。A 回答的是人數；C 的 due 是「到期、該交」的意思，和題目的 due to（由於）不同，內容也和會議無關。"
+        }
+      ]
+    },
+    {
+      "id": "d44-l3",
+      "part": 2,
+      "script": [
+        { "speaker": "M2", "text": "The new website is attracting more customers." }
+      ],
+      "scriptZh": "新網站吸引了更多顧客。（A）在那個觀光景點。（B）我不知道他是顧客。（C）對，多虧 Yuki 的設計。",
+      "questions": [
+        {
+          "id": "d44-l3-q1",
+          "options": [
+            "At the tourist attraction.",
+            "I didn't know he was a customer.",
+            "Yes, thanks to Yuki's design."
+          ],
+          "answer": 2,
+          "explain": "對方說網站帶來更多顧客，C 表示同意並說明原因是 Yuki 的設計。A 回答地點，用 attraction 和 attracting 發音相近來混淆；B 重複 customer，但題目沒有提到任何一位男性，he 沒有對應的人。"
+        }
+      ]
+    },
+    {
+      "id": "d44-l4",
+      "part": 3,
+      "script": [
+        { "speaker": "W1", "text": "Peter, have you read the report? Sales at our Main Street bookstore fell by twelve percent last month." },
+        { "speaker": "M1", "text": "Yes, I have. Is it because of the new bookstore across the street?" },
+        { "speaker": "W1", "text": "That may be a small factor, but I think the main cause is our parking lot. It was closed for three weeks due to repairs." },
+        { "speaker": "M1", "text": "That makes sense. Several customers told me they shopped online instead of coming in." },
+        { "speaker": "W1", "text": "Well, the parking lot is open again now. We just need something to bring people back." },
+        { "speaker": "M1", "text": "How about a weekend sale? We could offer twenty percent off all children's books." },
+        { "speaker": "W1", "text": "Great idea. Could you design a sign for the front window so that everyone sees the offer?" },
+        { "speaker": "M1", "text": "Sure. I'll work on it this afternoon." }
+      ],
+      "scriptZh": "女：Peter，你看過報告了嗎？我們主街的書店上個月的銷售額下滑了百分之十二。男：看過了。是因為對街新開的書店嗎？女：那可能是一個小因素，但我認為主要原因是我們的停車場。停車場因為維修關閉了三個星期。男：有道理。有幾位顧客告訴我，他們改在網路上買，沒有過來店裡。女：嗯，停車場現在重新開放了。我們只需要想個辦法吸引大家回來。男：辦個週末特賣如何？我們可以提供所有童書八折。女：好主意。你可以設計一個告示貼在前面的櫥窗，好讓大家都看到這項優惠嗎？男：沒問題，我今天下午就來做。",
+      "questions": [
+        {
+          "id": "d44-l4-q1",
+          "stem": "What are the speakers mainly discussing?",
+          "options": [
+            "Plans for a new store",
+            "A drop in sales",
+            "A change in store hours",
+            "Orders from a supplier"
+          ],
+          "answer": 1,
+          "explain": "女子一開始就說 Sales ... fell by twelve percent，接著兩人討論原因和解決辦法，所以選 B。A 的新書店是對街的競爭對手，不是他們的開店計畫；C 的營業時間和 D 的供應商訂單都沒有提到。"
+        },
+        {
+          "id": "d44-l4-q2",
+          "stem": "According to the woman, what is the main cause of the problem?",
+          "options": [
+            "Higher book prices",
+            "A new bookstore nearby",
+            "A lack of workers",
+            "A closed parking lot"
+          ],
+          "answer": 3,
+          "explain": "女子說 the main cause is our parking lot，停車場因為維修關閉了三個星期，所以選 D。A 的書價上漲和 C 的人手不足都沒有提到；B 的新書店是男子的猜測，女子說那可能只是一個小因素（a small factor），不是主要原因。"
+        },
+        {
+          "id": "d44-l4-q3",
+          "stem": "What will the man do this afternoon?",
+          "options": [
+            "Design a sign",
+            "Call some customers",
+            "Visit another bookstore",
+            "Clean the front window"
+          ],
+          "answer": 0,
+          "explain": "女子請他設計一個告示，他回答 I'll work on it this afternoon，所以選 A。B 的顧客是之前跟他說過話，他沒有說要打電話；C 的對街書店只是被提到，他沒有要去；D 的櫥窗是要放告示的地方，不是要清潔。"
+        }
+      ]
+    },
+    {
+      "id": "d44-l5",
+      "part": 4,
+      "script": [
+        { "speaker": "W2", "text": "Good morning, everyone. Today I'd like to explain why Sunrise Cleaning has been losing customers." },
+        { "speaker": "W2", "text": "Since January, thirty offices have ended their contracts with us." },
+        { "speaker": "W2", "text": "We called all of them, and price was not the main reason for leaving." },
+        { "speaker": "W2", "text": "Instead, most of them said that our cleaners often arrived late." },
+        { "speaker": "W2", "text": "As a result, the cleaning was not finished when their staff came to work." },
+        { "speaker": "W2", "text": "In order to prevent this, we will start using a new scheduling app next month." },
+        { "speaker": "W2", "text": "It will send managers an alert if a cleaning team is running late." },
+        { "speaker": "W2", "text": "Now, please take out the handout so that we can go over the training dates together." }
+      ],
+      "scriptZh": "大家早安。今天我想說明 Sunrise Cleaning 為什麼一直在流失顧客。從一月到現在，有三十間公司結束了和我們的合約。我們打電話給所有這些公司，而價格並不是他們離開的主要原因。大部分的公司說的反而是，我們的清潔人員常常遲到。結果，他們的員工來上班時，清潔工作還沒做完。為了防止這種情況，我們下個月會開始使用新的排班應用程式。如果清潔小組快要遲到，它會發提醒給主管。現在，請拿出講義，我們一起來看訓練日期。",
+      "questions": [
+        {
+          "id": "d44-l5-q1",
+          "stem": "What is the talk mainly about?",
+          "options": [
+            "How to train new cleaners",
+            "When to raise prices",
+            "Why customers are leaving",
+            "Where to open an office"
+          ],
+          "answer": 2,
+          "explain": "說話者一開始就說要說明公司為什麼一直在流失顧客，所以選 C。A 的訓練只在最後提到日期，不是主題；B 只說價格不是主要原因，沒有說要漲價；D 的 office 指的是結束合約的公司，不是要開新辦公室。"
+        },
+        {
+          "id": "d44-l5-q2",
+          "stem": "What did most of the former customers complain about?",
+          "options": [
+            "Late arrivals",
+            "High prices",
+            "Damaged furniture",
+            "Unfriendly staff"
+          ],
+          "answer": 0,
+          "explain": "說話者說 most of them said that our cleaners often arrived late，所以選 A。她明確說價格不是主要原因，所以 B 不對；C 的家具損壞和 D 的態度不友善都沒有提到。"
+        },
+        {
+          "id": "d44-l5-q3",
+          "stem": "What will the listeners probably do next?",
+          "options": [
+            "Call some customers",
+            "Look at a handout",
+            "Download an app",
+            "Sign a contract"
+          ],
+          "answer": 1,
+          "explain": "最後一句請大家拿出講義，一起看訓練日期，所以選 B。A 的電話已經打過了；C 的應用程式下個月才會開始使用；D 的合約是客戶結束的合約，聽眾沒有要簽約。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d44-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "report",
+          "text": "Harborview Hotel\nGuest Satisfaction Summary: April to June\n\nOverview\nThis summary is based on 640 surveys completed by our guests. The average score was 8.4 out of 10, up from 7.9 in the previous quarter.\n\nWhat guests liked\nThanks to additional training in March, the front desk received the highest score of any department. Guests also liked the harbor views and the quiet rooms.\n\nWhat needs work\nBreakfast service received the lowest score. Although most guests enjoyed the food, many had to wait more than twenty minutes for a table. The main cause was the closing of the terrace for repairs, which reduced the number of seats. Slow Wi-Fi on the upper floors also led to complaints.\n\nNext steps\nThe terrace will reopen on July 10. Until then, breakfast will start at 6:00 A.M. instead of 6:30 A.M. so that guests can come at different times. The Wi-Fi equipment will be replaced in August. We will survey guests again in September to see whether these changes are working."
+        }
+      ],
+      "documentZh": "Harborview Hotel 房客滿意度摘要：4 月至 6 月。概要：這份摘要是根據房客填寫的 640 份問卷。平均分數是 8.4 分（滿分 10 分），高於上一季的 7.9 分。房客喜歡的地方：多虧 3 月的額外訓練，櫃檯得到所有部門中最高的分數。房客也喜歡海港景觀和安靜的房間。需要改善的地方：早餐服務的分數最低。雖然大部分房客喜歡餐點，但許多人等了二十分鐘以上才有座位。主要原因是露臺因維修而關閉，使座位減少。高樓層的 Wi-Fi 太慢，也導致了一些客訴。後續步驟：露臺將在 7 月 10 日重新開放。在那之前，早餐會從早上 6:00 開始，而不是 6:30，好讓房客可以在不同時間前來。Wi-Fi 設備將在 8 月更換。我們會在 9 月再次對房客做問卷調查，看看這些改變是否有效。",
+      "questions": [
+        {
+          "id": "d44-r1-q1",
+          "stem": "What is the purpose of the report?",
+          "options": [
+            "To advertise a hotel to travelers",
+            "To explain new room prices",
+            "To summarize guest feedback",
+            "To introduce new employees"
+          ],
+          "answer": 2,
+          "explain": "標題是 Guest Satisfaction Summary，內容根據 640 份房客問卷整理，所以目的是摘要房客的意見。文中也寫了缺點和客訴，不是給旅客看的廣告；房價和新員工都沒有提到。"
+        },
+        {
+          "id": "d44-r1-q2",
+          "stem": "Which department received the highest score?",
+          "options": [
+            "Breakfast service",
+            "The front desk",
+            "Housekeeping",
+            "Building repairs"
+          ],
+          "answer": 1,
+          "explain": "文中寫 the front desk received the highest score of any department，所以選櫃檯。Breakfast service 的分數最低；Housekeeping（房務）沒有提到；維修只是露臺關閉的原因，沒有分數。"
+        },
+        {
+          "id": "d44-r1-q3",
+          "stem": "Why did many guests have to wait for breakfast?",
+          "options": [
+            "There were fewer seats than usual.",
+            "The kitchen did not open on time.",
+            "The food took a long time to cook.",
+            "Some workers were in training."
+          ],
+          "answer": 0,
+          "explain": "文中說露臺因維修而關閉，reduced the number of seats，也就是座位變少了。廚房晚開和餐點煮太久都沒有提到；訓練是在 3 月，而且讓櫃檯的分數變高，和等早餐無關。"
+        },
+        {
+          "id": "d44-r1-q4",
+          "stem": "What will the hotel do in August?",
+          "options": [
+            "Reopen its terrace",
+            "Send out another guest survey",
+            "Change its breakfast hours",
+            "Replace its Wi-Fi equipment"
+          ],
+          "answer": 3,
+          "explain": "文中寫 The Wi-Fi equipment will be replaced in August，所以選更換 Wi-Fi 設備。露臺是 7 月 10 日重新開放；再次做問卷是 9 月；早餐提早開始只到 7 月 10 日露臺開放為止。"
+        }
+      ]
+    },
+    {
+      "id": "d44-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "survey results",
+          "text": "Willow Street Theater\nAudience Survey Results: Spring Season\nNumber of responses: 320\n\nQuestion | Yes | No\nDid you enjoy the show? | 91% | 9%\nWas the ticket price fair? | 74% | 26%\nWas it easy to buy your ticket online? | 48% | 52%\nWas it easy to find a parking space? | 35% | 65%\nWill you come to another show? | 88% | 12%\n\nCommon comments\n1. The actors were wonderful despite the problems with the sound.\n2. The website stopped working while I was paying.\n3. I missed the first ten minutes because I could not park my car.\n4. Please offer some afternoon shows."
+        },
+        {
+          "kind": "email",
+          "text": "To: All theater staff\nFrom: Olivia Martin, General Manager\nDate: June 5\nSubject: Survey results and next steps\n\nDear all,\n\nThank you for helping us collect so many responses. Most people loved our spring shows, and you should be proud of that. However, two areas need our attention.\n\nThe first is the one with our lowest score. Thomas Weber has made an agreement with the bank across the street to solve this problem. Starting on July 1, our guests can use the bank's lot for free after 6:00 P.M. This should also minimize late arrivals.\n\nThe second is our website. A new one will be ready in August. Until then, please ask customers to call the box office instead of buying tickets online.\n\nTicket prices will stay the same because most people think they are fair. In addition, based on one of the common comments, we will change our Saturday schedule in the fall.\n\nIf you have other ideas, please send them to me by June 15 so that we can discuss them at the staff meeting on June 20.\n\nBest regards,\nOlivia"
+        }
+      ],
+      "documentZh": "【調查結果】Willow Street Theater 觀眾問卷結果：春季演出。回覆份數：320。題目｜是｜否。你喜歡這場演出嗎？91%｜9%。票價合理嗎？74%｜26%。在網路上買票容易嗎？48%｜52%。容易找到停車位嗎？35%｜65%。你會再來看其他演出嗎？88%｜12%。常見意見：1. 儘管音響有問題，演員還是表現得很精彩。2. 我付款的時候，網站停止運作了。3. 我錯過了前十分鐘，因為我沒辦法停車。4. 請提供一些下午場。\n\n【電子郵件】收件人：劇院全體員工。寄件人：總經理 Olivia Martin。日期：6 月 5 日。主旨：問卷結果與後續步驟。大家好，謝謝各位幫忙收集到這麼多回覆。大部分的人都很喜歡我們的春季演出，你們應該為此感到驕傲。不過，有兩個方面需要我們注意。第一個是分數最低的那一項。Thomas Weber 已經和對街的銀行達成協議，來解決這個問題。從 7 月 1 日開始，我們的觀眾在晚上 6:00 以後可以免費使用銀行的停車場。這應該也能把遲到的情況降到最低。第二個是我們的網站。新網站將在 8 月完成。在那之前，請讓顧客打電話到售票處，而不要在網路上買票。票價將維持不變，因為大部分的人認為價格合理。另外，根據其中一項常見意見，我們秋天會調整星期六的時間表。如果你有其他想法，請在 6 月 15 日以前寄給我，以便我們在 6 月 20 日的員工會議上討論。祝好，Olivia。",
+      "questions": [
+        {
+          "id": "d44-r2-q1",
+          "stem": "What do the survey results show about the spring shows?",
+          "options": [
+            "Their tickets were sold out.",
+            "Some of them were canceled.",
+            "They all started ten minutes late.",
+            "Most people enjoyed them."
+          ],
+          "answer": 3,
+          "explain": "調查結果中，有 91% 的人說喜歡演出，所以選 Most people enjoyed them。票賣完和演出取消都沒有提到；十分鐘是有人因為停不到車而錯過的時間，不是演出晚開始。"
+        },
+        {
+          "id": "d44-r2-q2",
+          "stem": "What percentage of people said yes to the question about the problem Mr. Weber worked on?",
+          "options": ["35%", "48%", "74%", "88%"],
+          "answer": 0,
+          "explain": "電子郵件說 Mr. Weber 和銀行達成協議，讓觀眾使用銀行的停車場，解決分數最低的問題。對照調查結果，停車那一題回答 Yes 的是 35%。48% 是網路買票，74% 是票價，88% 是願意再來看演出。"
+        },
+        {
+          "id": "d44-r2-q3",
+          "stem": "Before August, what should staff ask customers to do?",
+          "options": [
+            "Pay at the bank",
+            "Buy tickets by phone",
+            "Use the new website",
+            "Arrive before 6:00 P.M."
+          ],
+          "answer": 1,
+          "explain": "信中寫 Until then, please ask customers to call the box office，也就是請顧客打電話買票。銀行提供的是停車場，不是付款的地方；新網站要到 8 月才會完成；晚上 6:00 是可以開始免費停車的時間，不是要求顧客到達的時間。"
+        },
+        {
+          "id": "d44-r2-q4",
+          "stem": "Which comment most likely led to the change planned for the fall?",
+          "options": ["Comment 1", "Comment 2", "Comment 3", "Comment 4"],
+          "answer": 3,
+          "explain": "信中說秋天會根據一項常見意見調整星期六的時間表，對照調查結果，和演出時間有關的是第 4 項：希望有下午場。第 1 項談演員和音響，第 2 項談網站，第 3 項談停車，都和調整時間表無關。"
+        },
+        {
+          "id": "d44-r2-q5",
+          "stem": "What is the last day for staff to send ideas to Ms. Martin?",
+          "options": ["June 5", "June 20", "June 15", "July 1"],
+          "answer": 2,
+          "explain": "信中寫 please send them to me by June 15，所以最後一天是 6 月 15 日。6 月 5 日是寄信日期，6 月 20 日是員工會議，7 月 1 日是開始可以使用銀行停車場的日期。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d44-p1",
+      "stem": "Sales at the bookstore dropped last month ___ a lack of popular titles.",
+      "options": ["because", "due to", "although", "so that"],
+      "answer": 1,
+      "explain": "空格後面的 a lack of popular titles（缺少熱門書籍）是名詞，要用 due to。because（因為）、although（雖然）、so that（以便）都是連接詞，後面要接有主詞和動詞的句子。"
+    },
+    {
+      "id": "d44-p2",
+      "stem": "Please send me the file today ___ I can print it before the meeting.",
+      "options": ["so that", "in order to", "because of", "despite"],
+      "answer": 0,
+      "explain": "空格後面的 I can print it 是句子，而且說明目的，所以用 so that。in order to 也表示目的，但後面要接原形動詞；because of（因為）和 despite（儘管）後面要接名詞。"
+    },
+    {
+      "id": "d44-p3",
+      "stem": "The rising cost of rent was a key ___ in our decision to relocate.",
+      "options": ["procedure", "inquiry", "factor", "consequence"],
+      "answer": 2,
+      "explain": "租金上漲是影響搬遷決定的關鍵「因素」，常用 a key factor in。procedure 是程序，inquiry 是詢問，租金上漲不是這兩者；consequence 是後果，但租金上漲是決定搬遷的原因，不是結果。"
+    },
+    {
+      "id": "d44-p4",
+      "stem": "The weekend discount had a positive ___ on ticket sales.",
+      "options": ["affect", "effective", "effectively", "effect"],
+      "answer": 3,
+      "explain": "空格前面有 a 和形容詞 positive，要接名詞，所以用 effect，have an effect on 是「對…有影響」。affect 通常是動詞，effective 是形容詞，effectively 是副詞，都不能放在這裡。"
+    },
+    {
+      "id": "d44-p5",
+      "stem": "Regular inspections ___ small problems from becoming expensive repairs.",
+      "options": ["lead", "prevent", "eliminate", "affect"],
+      "answer": 1,
+      "explain": "prevent A from V-ing 是「防止 A 發生某種情況」，這裡是防止小問題變成昂貴的維修，符合句型和意思。lead 表示導致時要說 lead to；eliminate（消除）和 affect（影響）直接接受詞就結束，後面不用 from becoming 這個句型。"
+    },
+    {
+      "id": "d44-p6",
+      "stem": "The delivery truck broke down. ___, the order did not arrive until Thursday.",
+      "options": ["Although", "Due to", "As a result", "Otherwise"],
+      "answer": 2,
+      "explain": "貨車故障是原因，訂單到星期四才送達是結果，而且空格後面有逗號，所以用副詞 As a result。Although 是連接詞，後面不會直接加逗號；Due to 後面要接名詞；Otherwise 是「否則」，語意不通。"
+    },
+    {
+      "id": "d44-p7",
+      "stem": "The size of your discount will be ___ on the total amount of your order.",
+      "options": ["base", "bases", "basing", "based"],
+      "answer": 3,
+      "explain": "be based on 是「根據、以…計算」，will be 後面用過去分詞 based，表示折扣依訂單總額決定。base 和 bases 是動詞的原形、現在式，或是名詞，放在 will be 後面都不通；basing 表示主動進行，但折扣是「被」計算的，後面也少了受詞。"
+    },
+    {
+      "id": "d44-p8",
+      "stem": "The hotel updated its website ___ attract younger guests.",
+      "options": ["in order to", "so that", "thanks to", "because"],
+      "answer": 0,
+      "explain": "空格後面是原形動詞 attract，說明更新網站的目的，所以用 in order to。so that 和 because 是連接詞，後面要有主詞和動詞；thanks to（多虧）後面要接名詞。"
+    },
+    {
+      "id": "d44-p9",
+      "stem": "___ of the strong demand for tickets, the theater added three more shows.",
+      "options": ["Despite", "Because", "Due", "Instead"],
+      "answer": 1,
+      "explain": "空格後面有 of，Because of 接名詞，表示「因為門票需求很大」，是加演的原因。Despite 後面不加 of；Due 要和 to 一起用；Instead of 是「而不是」，語意不通。"
+    },
+    {
+      "id": "d44-p10",
+      "stem": "Errors are less ___ to occur when staff members follow the checklist.",
+      "options": ["possible", "probably", "likely", "mainly"],
+      "answer": 2,
+      "explain": "be likely to＋原形動詞是「很可能會」，less likely 表示比較不會發生錯誤。possible 要說 it is possible to，不能用 Errors 當主詞再接 to occur；probably（大概）和 mainly（主要地）是副詞，後面不接這種 to V 的句型。"
+    }
+  ]
+}

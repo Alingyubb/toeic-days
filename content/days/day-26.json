@@ -1,0 +1,890 @@
+{
+  "day": 26,
+  "title": "飯店住宿",
+  "goal": "能辦理入住和退房、反映房間的問題，並記住常用的介系詞搭配。",
+  "words": [
+    {
+      "id": "w-hotel-n",
+      "word": "hotel",
+      "pos": "n.",
+      "ipa": "/hoʊˈtel/",
+      "zh": "飯店",
+      "example": {
+        "en": "This hotel has two hundred rooms and a swimming pool.",
+        "zh": "這家飯店有兩百間客房和一座游泳池。"
+      },
+      "collocations": [
+        { "en": "book a hotel", "zh": "預訂飯店" },
+        { "en": "a hotel room", "zh": "飯店房間" },
+        { "en": "a five-star hotel", "zh": "五星級飯店" }
+      ],
+      "usage": "出差安排、旅遊網站和訂房確認信",
+      "note": "重音在第二音節 -tel。",
+      "category": "travel",
+      "difficulty": 1
+    },
+    {
+      "id": "w-accommodation-n",
+      "word": "accommodation",
+      "pos": "n.",
+      "ipa": "/əˌkɑːməˈdeɪʃn/",
+      "zh": "住宿、住處",
+      "example": {
+        "en": "The price covers flights, meals, and accommodations for five nights.",
+        "zh": "這個價格包含機票、餐點和五晚的住宿。"
+      },
+      "collocations": [
+        { "en": "arrange accommodations", "zh": "安排住宿" },
+        { "en": "overnight accommodations", "zh": "過夜的住處" }
+      ],
+      "usage": "旅行社廣告、研討會通知中的住宿說明",
+      "note": "美式英文通常用複數 accommodations，英式英文當不可數名詞。拼字有兩個 c 和兩個 m。",
+      "category": "travel",
+      "difficulty": 4
+    },
+    {
+      "id": "w-reserve-v",
+      "word": "reserve",
+      "pos": "v.",
+      "ipa": "/rɪˈzɝːv/",
+      "zh": "預訂、保留",
+      "example": {
+        "en": "Reserve your room early, because summer is our busiest season.",
+        "zh": "請早點預訂房間，因為夏天是我們最忙的季節。"
+      },
+      "collocations": [
+        { "en": "reserve a table", "zh": "預訂餐桌" },
+        { "en": "reserve a room", "zh": "預訂房間" },
+        { "en": "reserve a seat", "zh": "預訂座位" }
+      ],
+      "usage": "打電話向飯店或餐廳訂位、訂房",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-reception-n",
+      "word": "reception",
+      "pos": "n.",
+      "ipa": "/rɪˈsepʃn/",
+      "zh": "接待處；歡迎會",
+      "example": {
+        "en": "Please leave your key at reception when you go out.",
+        "zh": "外出時，請把鑰匙留在接待處。"
+      },
+      "collocations": [
+        { "en": "the reception desk", "zh": "接待櫃檯" },
+        { "en": "a wedding reception", "zh": "婚宴" }
+      ],
+      "usage": "飯店或公司的訪客指示，也常指活動行程中的歡迎會",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-lobby-n",
+      "word": "lobby",
+      "pos": "n.",
+      "ipa": "/ˈlɑːbi/",
+      "zh": "大廳",
+      "example": {
+        "en": "The lobby on the first floor was full of travelers with suitcases.",
+        "zh": "一樓大廳滿是帶著行李箱的旅客。"
+      },
+      "collocations": [
+        { "en": "wait in the lobby", "zh": "在大廳等" },
+        { "en": "the hotel lobby", "zh": "飯店大廳" }
+      ],
+      "usage": "約見面地點，或 Part 1 飯店和辦公大樓的照片",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-guest-n",
+      "word": "guest",
+      "pos": "n.",
+      "ipa": "/ɡest/",
+      "zh": "客人、房客",
+      "example": {
+        "en": "How many guests are staying in Room 805?",
+        "zh": "805 號房住了幾位房客？"
+      },
+      "collocations": [
+        { "en": "hotel guests", "zh": "飯店房客" },
+        { "en": "a guest room", "zh": "客房" }
+      ],
+      "usage": "飯店公告、意見卡和活動邀請",
+      "note": "飯店的客人用 guest；商店的客人用 customer。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-suite-n",
+      "word": "suite",
+      "pos": "n.",
+      "ipa": "/swiːt/",
+      "zh": "（附客廳的）套房",
+      "example": {
+        "en": "Their suite has a bedroom, a living room, and a kitchen.",
+        "zh": "他們的套房有一間臥室、一間客廳和一間廚房。"
+      },
+      "collocations": [
+        { "en": "a family suite", "zh": "家庭套房" },
+        { "en": "an executive suite", "zh": "行政套房" }
+      ],
+      "usage": "飯店網站的房型與價格表",
+      "note": "發音和 sweet 相同。指飯店裡有多個空間的大房間，和台灣租屋說的「套房」不同。",
+      "category": "travel",
+      "difficulty": 4
+    },
+    {
+      "id": "w-facility-n",
+      "word": "facility",
+      "pos": "n.",
+      "ipa": "/fəˈsɪləti/",
+      "zh": "設施、場所",
+      "example": {
+        "en": "Our sports facilities include a gym and two tennis courts.",
+        "zh": "我們的運動設施包括一間健身房和兩座網球場。"
+      },
+      "collocations": [
+        { "en": "sports facilities", "zh": "運動設施" },
+        { "en": "conference facilities", "zh": "會議設施" }
+      ],
+      "usage": "飯店介紹，以及工廠或研究場所的相關報導",
+      "note": "說明有哪些設施時，通常用複數 facilities。",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-amenity-n",
+      "word": "amenity",
+      "pos": "n.",
+      "ipa": "/əˈmenəti/",
+      "zh": "便利設備、客房備品",
+      "example": {
+        "en": "Free Wi-Fi and coffee makers are popular amenities in hotel rooms.",
+        "zh": "免費無線網路和咖啡機是飯店房間裡很受歡迎的便利設備。"
+      },
+      "collocations": [
+        { "en": "room amenities", "zh": "客房設備與備品" },
+        { "en": "basic amenities", "zh": "基本的便利設備" }
+      ],
+      "usage": "訂房網站和租屋廣告列出的設備清單",
+      "note": "通常用複數 amenities。",
+      "category": "travel",
+      "difficulty": 5
+    },
+    {
+      "id": "w-concierge-n",
+      "word": "concierge",
+      "pos": "n.",
+      "ipa": "/ˌkɑːnsiˈerʒ/",
+      "zh": "飯店禮賓人員",
+      "example": {
+        "en": "Need theater tickets? The concierge can get them for you.",
+        "zh": "需要戲票嗎？禮賓人員可以幫您買到。"
+      },
+      "collocations": [
+        { "en": "ask the concierge", "zh": "詢問禮賓人員" },
+        { "en": "the concierge desk", "zh": "禮賓服務台" }
+      ],
+      "usage": "Part 3 房客請飯店人員推薦餐廳、代訂門票",
+      "category": "travel",
+      "difficulty": 5
+    },
+    {
+      "id": "w-complimentary-adj",
+      "word": "complimentary",
+      "pos": "adj.",
+      "ipa": "/ˌkɑːmplɪˈmentəri/",
+      "zh": "免費贈送的",
+      "example": {
+        "en": "Drinks are complimentary, so you don't have to pay.",
+        "zh": "飲料是免費贈送的，所以您不用付錢。"
+      },
+      "collocations": [
+        { "en": "complimentary breakfast", "zh": "免費早餐" },
+        { "en": "complimentary Wi-Fi", "zh": "免費無線網路" }
+      ],
+      "usage": "飯店廣告和優惠說明，題目選項常改寫成 free",
+      "note": "不要和發音相同的 complementary（互補的）搞混，這個字中間是 i。",
+      "category": "travel",
+      "difficulty": 4
+    },
+    {
+      "id": "w-availability-n",
+      "word": "availability",
+      "pos": "n.",
+      "ipa": "/əˌveɪləˈbɪləti/",
+      "zh": "空房狀況、可用性",
+      "example": {
+        "en": "I checked availability online, but every room was booked.",
+        "zh": "我上網查了空房狀況，但每間房都被訂走了。"
+      },
+      "collocations": [
+        { "en": "check availability", "zh": "查詢是否有空房或空位" },
+        { "en": "limited availability", "zh": "空房或名額有限" }
+      ],
+      "usage": "訂房網頁的查詢按鈕，或詢問對方哪天有空",
+      "note": "形容詞是 available。",
+      "category": "travel",
+      "difficulty": 4
+    },
+    {
+      "id": "w-housekeeping-n",
+      "word": "housekeeping",
+      "pos": "n.",
+      "ipa": "/ˈhaʊskiːpɪŋ/",
+      "zh": "客房清潔服務",
+      "example": {
+        "en": "Housekeeping cleans our room and makes the beds every morning.",
+        "zh": "客房清潔人員每天早上打掃我們的房間並鋪床。"
+      },
+      "collocations": [
+        { "en": "call housekeeping", "zh": "打電話給客房清潔部" },
+        { "en": "housekeeping staff", "zh": "客房清潔人員" }
+      ],
+      "usage": "房客要求多送毛巾或打掃房間的對話",
+      "note": "在飯店裡也可以指客房清潔部門，前面通常不加 the。",
+      "category": "travel",
+      "difficulty": 4
+    },
+    {
+      "id": "w-double-room-n",
+      "word": "double room",
+      "pos": "n.",
+      "ipa": "/ˌdʌbl ˈruːm/",
+      "zh": "雙人房",
+      "example": {
+        "en": "My wife and I booked a double room with one large bed.",
+        "zh": "我和太太訂了一間有一張大床的雙人房。"
+      },
+      "collocations": [
+        { "en": "book a double room", "zh": "預訂雙人房" },
+        { "en": "a double room for two nights", "zh": "兩晚的雙人房" }
+      ],
+      "usage": "訂房電話和飯店價格表",
+      "note": "通常是一張大床；有兩張單人床的叫 twin room。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-single-room-n",
+      "word": "single room",
+      "pos": "n.",
+      "ipa": "/ˌsɪŋɡl ˈruːm/",
+      "zh": "單人房",
+      "example": {
+        "en": "She travels alone, so a single room is enough.",
+        "zh": "她一個人旅行，所以單人房就夠了。"
+      },
+      "collocations": [
+        { "en": "reserve a single room", "zh": "預訂單人房" },
+        { "en": "a single room with a desk", "zh": "附書桌的單人房" }
+      ],
+      "usage": "出差訂房，常和雙人房的價格一起比較",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-laundry-service-n",
+      "word": "laundry service",
+      "pos": "n.",
+      "ipa": "/ˈlɔːndri ˌsɝːvɪs/",
+      "zh": "洗衣服務",
+      "example": {
+        "en": "With the laundry service, your shirts come back clean by evening.",
+        "zh": "使用洗衣服務，您的襯衫傍晚前就會洗乾淨送回來。"
+      },
+      "collocations": [
+        { "en": "use the laundry service", "zh": "使用洗衣服務" },
+        { "en": "same-day laundry service", "zh": "當日洗衣服務" }
+      ],
+      "usage": "飯店服務清單，常註明需要另外付費",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-room-service-n",
+      "word": "room service",
+      "pos": "n.",
+      "ipa": "/ˈruːm ˌsɝːvɪs/",
+      "zh": "客房送餐服務",
+      "example": {
+        "en": "It was late, so he ordered dinner from room service.",
+        "zh": "時間很晚了，所以他用客房送餐服務點了晚餐。"
+      },
+      "collocations": [
+        { "en": "order room service", "zh": "叫客房送餐" },
+        { "en": "the room service menu", "zh": "客房送餐菜單" }
+      ],
+      "usage": "房客打給櫃檯點餐，或帳單上的餐費項目",
+      "note": "指把餐點送到房間，打掃房間是 housekeeping。前面通常不加 a。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-late-checkout-n",
+      "word": "late checkout",
+      "pos": "n.",
+      "ipa": "/ˌleɪt ˈtʃekaʊt/",
+      "zh": "延後退房",
+      "example": {
+        "en": "We paid twenty dollars for a late checkout at three P.M.",
+        "zh": "我們付了二十美元，延後到下午三點退房。"
+      },
+      "collocations": [
+        { "en": "ask for a late checkout", "zh": "要求延後退房" },
+        { "en": "a late checkout fee", "zh": "延後退房費" }
+      ],
+      "usage": "房客和櫃檯商量退房時間的對話",
+      "note": "名詞 checkout 寫成一個字，動詞 check out 分成兩個字。",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-wake-up-call-n",
+      "word": "wake-up call",
+      "pos": "n.",
+      "ipa": "/ˈweɪk ʌp ˌkɔːl/",
+      "zh": "電話叫醒服務",
+      "example": {
+        "en": "I need a wake-up call at five for my early flight.",
+        "zh": "我要趕早班飛機，需要五點的電話叫醒服務。"
+      },
+      "collocations": [
+        { "en": "ask for a wake-up call", "zh": "要求電話叫醒服務" },
+        { "en": "a wake-up call at six", "zh": "六點的叫醒電話" }
+      ],
+      "usage": "房客前一晚向櫃檯提出的要求",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-front-desk-n",
+      "word": "front desk",
+      "pos": "n.",
+      "ipa": "/ˌfrʌnt ˈdesk/",
+      "zh": "飯店櫃檯",
+      "example": {
+        "en": "If your key card doesn't work, call the front desk.",
+        "zh": "如果房卡不能用，請打電話給櫃檯。"
+      },
+      "collocations": [
+        { "en": "call the front desk", "zh": "打給櫃檯" },
+        { "en": "front desk staff", "zh": "櫃檯人員" }
+      ],
+      "usage": "Part 3 入住、退房和詢問服務的對話",
+      "note": "公司或診所的服務櫃檯也可以叫 front desk。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-check-in-phr",
+      "word": "check in",
+      "pos": "phr.",
+      "ipa": "/ˌtʃek ˈɪn/",
+      "zh": "辦理入住；報到",
+      "example": {
+        "en": "Travelers can check in at three and get their room keys.",
+        "zh": "旅客可以三點辦理入住並領取房間鑰匙。"
+      },
+      "collocations": [
+        { "en": "check in at three", "zh": "三點入住" },
+        { "en": "check in online", "zh": "線上報到" }
+      ],
+      "usage": "飯店入住時間，以及機場的報到說明",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-check-out-phr",
+      "word": "check out",
+      "pos": "phr.",
+      "ipa": "/ˌtʃek ˈaʊt/",
+      "zh": "退房；借出（圖書）",
+      "example": {
+        "en": "When we check out, we return the keys and pay the bill.",
+        "zh": "我們退房時會歸還鑰匙並結帳。"
+      },
+      "collocations": [
+        { "en": "check out before noon", "zh": "中午前退房" },
+        { "en": "check out a book", "zh": "借一本書" }
+      ],
+      "usage": "飯店退房規定，也會出現在圖書館公告",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-stay-v",
+      "word": "stay",
+      "pos": "v. / n.",
+      "ipa": "/steɪ/",
+      "zh": "停留、過夜；停留期間",
+      "example": {
+        "en": "Mr. Ortiz will stay two nights and fly home on Thursday.",
+        "zh": "Ortiz 先生會住兩晚，星期四搭飛機回家。"
+      },
+      "collocations": [
+        { "en": "stay two nights", "zh": "住兩晚" },
+        { "en": "stay at a hotel", "zh": "住在飯店" },
+        { "en": "enjoy your stay", "zh": "祝您住得愉快" }
+      ],
+      "usage": "訂房時說明住幾晚，或飯店的歡迎詞",
+      "note": "住飯店用 stay at，住在某人家用 stay with。",
+      "category": "travel",
+      "difficulty": 1
+    },
+    {
+      "id": "w-view-n",
+      "word": "view",
+      "pos": "n. / v.",
+      "ipa": "/vjuː/",
+      "zh": "景色；觀看",
+      "example": {
+        "en": "From the top floor, there is a beautiful view of the city.",
+        "zh": "從頂樓可以看到美麗的城市景色。"
+      },
+      "collocations": [
+        { "en": "a view of the sea", "zh": "海景" },
+        { "en": "a room with a view", "zh": "有景觀的房間" },
+        { "en": "view a website", "zh": "瀏覽網站" }
+      ],
+      "usage": "飯店房型介紹，動詞則常見於網頁說明",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-comfortable-adj",
+      "word": "comfortable",
+      "pos": "adj.",
+      "ipa": "/ˈkʌmftəbl/",
+      "zh": "舒適的",
+      "example": {
+        "en": "What a comfortable bed! I slept for nine hours.",
+        "zh": "這張床真舒服！我睡了九個小時。"
+      },
+      "collocations": [
+        { "en": "a comfortable bed", "zh": "舒適的床" },
+        { "en": "comfortable shoes", "zh": "舒適的鞋子" }
+      ],
+      "usage": "飯店評價、家具和服飾廣告",
+      "note": "重音在第一音節，通常只念三個音節。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-nearby-adj",
+      "word": "nearby",
+      "pos": "adj. / adv.",
+      "ipa": "/ˌnɪrˈbaɪ/",
+      "zh": "附近的；在附近",
+      "example": {
+        "en": "You can walk to a nearby park in two minutes.",
+        "zh": "你走兩分鐘就能到附近的公園。"
+      },
+      "collocations": [
+        { "en": "a nearby hotel", "zh": "附近的飯店" },
+        { "en": "live nearby", "zh": "住在附近" }
+      ],
+      "usage": "詢問附近的餐廳、停車場或飯店",
+      "note": "nearby 後面不接地點；「在車站附近」要說 near the station。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-catering-n",
+      "word": "catering",
+      "pos": "n.",
+      "ipa": "/ˈkeɪtərɪŋ/",
+      "zh": "外燴",
+      "example": {
+        "en": "A catering company brought hot food to our office party.",
+        "zh": "外燴公司把熱食送到我們的辦公室派對。"
+      },
+      "collocations": [
+        { "en": "a catering service", "zh": "外燴服務" },
+        { "en": "a catering company", "zh": "外燴公司" }
+      ],
+      "usage": "安排公司活動、比較餐飲報價的對話和信件",
+      "note": "不可數名詞，不加 s。",
+      "category": "dining",
+      "difficulty": 4
+    },
+    {
+      "id": "w-refreshments-n",
+      "word": "refreshments",
+      "pos": "n.",
+      "ipa": "/rɪˈfreʃmənts/",
+      "zh": "茶點",
+      "example": {
+        "en": "Refreshments will be served after the talk: coffee, tea, and cookies.",
+        "zh": "演講結束後會提供茶點：咖啡、茶和餅乾。"
+      },
+      "collocations": [
+        { "en": "light refreshments", "zh": "簡單的茶點" },
+        { "en": "serve refreshments", "zh": "提供茶點" }
+      ],
+      "usage": "活動邀請函和會議通知的最後一段",
+      "note": "指茶點時用複數，要加 s。",
+      "category": "dining",
+      "difficulty": 4
+    },
+    {
+      "id": "w-banquet-n",
+      "word": "banquet",
+      "pos": "n.",
+      "ipa": "/ˈbæŋkwɪt/",
+      "zh": "宴會",
+      "example": {
+        "en": "Two hundred people had dinner together at the company banquet.",
+        "zh": "兩百人在公司宴會上一起吃晚餐。"
+      },
+      "collocations": [
+        { "en": "a company banquet", "zh": "公司宴會" },
+        { "en": "a banquet hall", "zh": "宴會廳" }
+      ],
+      "usage": "公司年終活動、頒獎晚宴的通知",
+      "category": "dining",
+      "difficulty": 4
+    },
+    {
+      "id": "w-towel-n",
+      "word": "towel",
+      "pos": "n.",
+      "ipa": "/ˈtaʊəl/",
+      "zh": "毛巾",
+      "example": {
+        "en": "After swimming, dry yourself with this towel.",
+        "zh": "游完泳後，用這條毛巾擦乾身體。"
+      },
+      "collocations": [
+        { "en": "a clean towel", "zh": "乾淨的毛巾" },
+        { "en": "a beach towel", "zh": "海灘巾" },
+        { "en": "a paper towel", "zh": "紙巾" }
+      ],
+      "usage": "房客請櫃檯多送毛巾的對話",
+      "category": "daily",
+      "difficulty": 1
+    }
+  ],
+  "grammar": {
+    "title": "介系詞搭配（一）",
+    "points": [
+      {
+        "heading": "動詞＋介系詞：先看空格前的動詞",
+        "body": "有些動詞要先接固定的介系詞，才能接後面的人或東西，例如 wait for（等待）、ask for（要求）、pay for（付錢買）、belong to（屬於）。中文通常不會翻出這個介系詞，所以要整組一起背。換了介系詞，意思也可能改變：look for 是「尋找」，look at 是「看著」。",
+        "examples": [
+          { "en": "We waited for a taxi at the hotel entrance.", "zh": "我們在飯店門口等計程車。" },
+          { "en": "Did you pay for the room service?", "zh": "你付客房送餐的錢了嗎？" },
+          { "en": "This key belongs to Room 305.", "zh": "這把鑰匙是 305 號房的。" }
+        ]
+      },
+      {
+        "heading": "形容詞＋介系詞：常放在 be 動詞後面",
+        "body": "看到 be 動詞加形容詞，後面還要接名詞時，想想這個形容詞固定配哪個介系詞。常見的有 close to（離……很近）、familiar with（熟悉）、satisfied with（對……滿意）、famous for（以……聞名）、responsible for（負責）。",
+        "examples": [
+          { "en": "The hotel is close to the train station.", "zh": "這家飯店離火車站很近。" },
+          { "en": "Are you satisfied with your room?", "zh": "您對房間滿意嗎？" },
+          { "en": "The town is famous for its beaches.", "zh": "這個小鎮以海灘聞名。" }
+        ]
+      },
+      {
+        "heading": "名詞也有搭配；介系詞後面的動詞要加 -ing",
+        "body": "名詞的常見搭配有 a view of（……的景色）、a reservation for（……的預訂）、a problem with（……的問題）。另外，介系詞後面要接名詞、代名詞受格（例如 me、him），或動詞的 -ing 形式，不能直接接動詞原形。",
+        "examples": [
+          { "en": "I have a reservation for Friday night.", "zh": "我有星期五晚上的預訂。" },
+          { "en": "There is a problem with the air conditioner.", "zh": "冷氣有問題。" },
+          { "en": "Thank you for staying with us.", "zh": "謝謝您入住本飯店。" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d26-g1",
+        "stem": "Please wait ___ me in the lobby.",
+        "options": ["for", "of", "to", "from"],
+        "answer": 0,
+        "explain": "「等某人」的固定搭配是 wait for，所以選 for。of 不和 wait 搭配；to 受到中文「等到」的影響，但 wait to 後面要接動詞原形，不能接 me；from 表示「從」，也不能用來帶出等待的對象。"
+      },
+      {
+        "id": "d26-g2",
+        "stem": "Our room is very close ___ the elevator.",
+        "options": ["with", "for", "of", "to"],
+        "answer": 3,
+        "explain": "「離某個地方很近」的固定搭配是 close to，所以選 to。close with 可以說人和人關係親近，不能說地點的距離；for 和 of 都不能接在 close 後面表示離哪裡很近。"
+      },
+      {
+        "id": "d26-g3",
+        "stem": "I would like a room with a view ___ the sea.",
+        "options": ["at", "of", "with", "for"],
+        "answer": 1,
+        "explain": "「某處的景色」是 a view of，所以選 of。at 雖然能用在 look at，但名詞 view 不配 at；with 是「有、附帶」，前面已經用在 a room with，不能表示看到什麼景色；for 表示「為了」，意思不通。"
+      },
+      {
+        "id": "d26-g4",
+        "stem": "The housekeeping staff are responsible for ___ the guest rooms.",
+        "options": ["clean", "cleans", "cleaning", "cleaned"],
+        "answer": 2,
+        "explain": "responsible for 的 for 是介系詞，後面的動詞要用 -ing 形式，所以選 cleaning。clean 是動詞原形，不能直接接在介系詞後面；cleans 是單數主詞用的現在式動詞；cleaned 是過去式或過去分詞，這兩個也都不能接在 for 後面。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d26-l1",
+      "part": 2,
+      "script": [
+        { "speaker": "W1", "text": "What time can I check in?" }
+      ],
+      "scriptZh": "我幾點可以辦理入住？（A）是的，我檢查過了。（B）三點以後都可以。（C）在櫃檯。",
+      "questions": [
+        {
+          "id": "d26-l1-q1",
+          "options": ["Yes, I checked it.", "Any time after three.", "At the front desk."],
+          "answer": 1,
+          "explain": "What time 問時間，所以回答三點以後都可以。What time 問句不能用 A 的 Yes 回答，而且 A 的 checked 是「檢查」，只是重複 check 的發音；C 回答的是辦理入住的地點。"
+        }
+      ]
+    },
+    {
+      "id": "d26-l2",
+      "part": 2,
+      "script": [
+        { "speaker": "M1", "text": "Who should I call for extra towels?" }
+      ],
+      "scriptZh": "我想多要幾條毛巾，應該打給誰？（A）櫃檯可以幫您。（B）兩條大的。（C）我今晚會打給你。",
+      "questions": [
+        {
+          "id": "d26-l2-q1",
+          "options": ["The front desk can help you.", "Two large ones.", "I'll call you tonight."],
+          "answer": 0,
+          "explain": "Who should I call 問該打給誰，A 說櫃檯可以幫忙，就是要打給櫃檯。B 回答的是毛巾的數量和大小；C 重複 call，但說的是自己要打給對方，沒有回答該找誰。"
+        }
+      ]
+    },
+    {
+      "id": "d26-l3",
+      "part": 2,
+      "script": [
+        { "speaker": "W2", "text": "Would you like a room with a view of the sea?" }
+      ],
+      "scriptZh": "您想要有海景的房間嗎？（A）我中午可以見你。（B）洗手間在那邊。（C）要多付多少錢？",
+      "questions": [
+        {
+          "id": "d26-l3-q1",
+          "options": ["I can see you at noon.", "The restroom is over there.", "How much more does it cost?"],
+          "answer": 2,
+          "explain": "對方問要不要海景房，C 先反問要多付多少錢再決定，是自然的回應。A 的 see 和 sea 發音相同，但說的是見面時間；B 用 restroom 重複 room 的發音，回答的是洗手間的位置。"
+        }
+      ]
+    },
+    {
+      "id": "d26-l4",
+      "part": 3,
+      "script": [
+        { "speaker": "W1", "text": "Good evening, sir. How can I help you?" },
+        { "speaker": "M1", "text": "Hi. I just checked in to Room 412, but it's next to the elevator, and I can hear it all the time. Could I change rooms?" },
+        { "speaker": "W1", "text": "I'm very sorry about that, Mr. Farouk. Let me check. Yes, we have a double room on the eighth floor. It's quiet, and it has a view of the park." },
+        { "speaker": "M1", "text": "That sounds great. Do I have to pay for the change?" },
+        { "speaker": "W1", "text": "No, the price is the same. Here's your new key card. I'll ask someone to move your bags to the new room." },
+        { "speaker": "M1", "text": "Thank you. I'll wait here in the lobby until that's done." }
+      ],
+      "scriptZh": "女：先生，晚安。有什麼可以為您服務的嗎？男：你好。我剛入住 412 號房，但它就在電梯旁邊，我一直聽得到電梯的聲音。我可以換房間嗎？女：非常抱歉，Farouk 先生。我查一下。有的，我們八樓有一間雙人房。那裡很安靜，還看得到公園的景色。男：聽起來很棒。換房需要付錢嗎？女：不用，價格一樣。這是您的新房卡。我會請人把您的行李搬到新房間。男：謝謝。我就在大廳這裡等，直到搬好為止。",
+      "questions": [
+        {
+          "id": "d26-l4-q1",
+          "stem": "What is the man's problem?",
+          "options": ["His key card does not work.", "His bed is too small.", "His bags are missing.", "His room is noisy."],
+          "answer": 3,
+          "explain": "男子說房間在電梯旁邊，I can hear it all the time，也就是房間很吵，所以選 D。A，女子給他新房卡是因為換了房間，不是舊卡壞了；B，他沒有提到床；C，女子說會請人把他的行李搬到新房間，行李並沒有不見。"
+        },
+        {
+          "id": "d26-l4-q2",
+          "stem": "What does the woman say about the new room?",
+          "options": ["It has a view of a park.", "It is near the elevator.", "It costs more.", "It is on the fourth floor."],
+          "answer": 0,
+          "explain": "女子介紹新房間時說 it has a view of the park，所以選 A。B 說的是男子原本的房間；C，女子說 the price is the same，價格一樣；D，新房間在八樓，男子原本的房間才是 412 號。"
+        },
+        {
+          "id": "d26-l4-q3",
+          "stem": "What will the man probably do next?",
+          "options": ["Pay his bill", "Call housekeeping", "Stay in the lobby", "Carry his bags upstairs"],
+          "answer": 2,
+          "explain": "男子最後說 I'll wait here in the lobby，所以會留在大廳，選 C。A，換房不用多付錢，也沒有提到結帳；B 沒有提到；D，女子會請別人搬行李，不是他自己搬。"
+        }
+      ]
+    },
+    {
+      "id": "d26-l5",
+      "part": 4,
+      "script": [
+        { "speaker": "W2", "text": "Thank you for calling the Bluestone Hotel." },
+        { "speaker": "W2", "text": "All of our front desk staff are helping other guests right now." },
+        { "speaker": "W2", "text": "To reserve a room or check availability, please press one." },
+        { "speaker": "W2", "text": "For information about our free airport shuttle, press two." },
+        { "speaker": "W2", "text": "Please note that our restaurant is closed for repairs this week." },
+        { "speaker": "W2", "text": "However, complimentary breakfast is served in the lobby until ten every morning." },
+        { "speaker": "W2", "text": "To speak with someone at the front desk, please stay on the line." }
+      ],
+      "scriptZh": "感謝您來電 Bluestone 飯店。我們的櫃檯人員目前都在服務其他客人。預訂房間或查詢空房，請按 1。想了解免費機場接駁車的資訊，請按 2。請注意，我們的餐廳本週因整修暫停營業。不過，每天早上十點以前，大廳都會供應免費早餐。若要和櫃檯人員通話，請不要掛斷電話。",
+      "questions": [
+        {
+          "id": "d26-l5-q1",
+          "stem": "Why should a listener press one?",
+          "options": ["To order breakfast", "To book a room", "To ask about a shuttle", "To change a flight"],
+          "answer": 1,
+          "explain": "錄音說 To reserve a room or check availability, please press one，book 和 reserve 都是「預訂」，所以選 B。A，早餐在大廳供應，沒有說要按鍵訂購；C 要按 2；D 沒有提到。"
+        },
+        {
+          "id": "d26-l5-q2",
+          "stem": "What does the speaker say about the restaurant?",
+          "options": ["It is in the lobby.", "It opens at ten.", "It serves free dinners.", "It is closed this week."],
+          "answer": 3,
+          "explain": "錄音說 our restaurant is closed for repairs this week，所以選 D。A，在大廳的是早餐，不是餐廳；B，十點是早餐結束的時間；C，免費的是早餐，沒有提到晚餐。"
+        },
+        {
+          "id": "d26-l5-q3",
+          "stem": "What should listeners do to talk to the front desk staff?",
+          "options": ["Wait on the phone", "Press two", "Call again later", "Send an email"],
+          "answer": 0,
+          "explain": "最後說 please stay on the line，意思是不要掛斷、在電話上等，所以選 A。B 是詢問機場接駁車要按的鍵；C 和 D 都沒有提到。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d26-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "web page",
+          "text": "SUNNY COVE HOTEL\n\nOur hotel is only two minutes from the beach, and every room has a view of the sea.\n\nRoom type | Price per night\nSingle room | $80\nDouble room | $110\nFamily suite | $190\n\nAll guests can enjoy a complimentary breakfast and free use of our pool and beach towels. We also offer a laundry service for an extra charge.\n\nYou can check in after 3:00 P.M. Please check out before 11:00 A.M. A late checkout (until 2:00 P.M.) is available for $20.\n\nSpecial offer: Stay three nights or more in May and get a free dinner for two at our restaurant!\n\nTo reserve a room, call our front desk at 555-0142."
+        }
+      ],
+      "documentZh": "Sunny Cove 飯店。本飯店離海灘只有兩分鐘路程，每間客房都看得到海景。房型與每晚價格：單人房 80 美元；雙人房 110 美元；家庭套房 190 美元。所有房客都可以享用免費早餐，並免費使用游泳池和海灘巾。我們也提供洗衣服務，需另外付費。下午 3:00 以後可以辦理入住，請在上午 11:00 以前退房。延後退房（最晚到下午 2:00）需付 20 美元。特別優惠：五月入住三晚以上，即可在本飯店餐廳享用免費雙人晚餐！預訂房間請撥打櫃檯電話 555-0142。",
+      "questions": [
+        {
+          "id": "d26-r1-q1",
+          "stem": "What is true about all of the rooms?",
+          "options": ["They have two beds.", "They cost the same.", "They have a kitchen.", "They have a sea view."],
+          "answer": 3,
+          "explain": "文中寫 every room has a view of the sea，每間房都有海景。價格表上三種房型的價錢不同，所以 They cost the same 不對；文中沒有提到床的數量，也沒有提到廚房。"
+        },
+        {
+          "id": "d26-r1-q2",
+          "stem": "What do guests have to pay extra for?",
+          "options": ["The laundry service", "Breakfast", "The swimming pool", "Beach towels"],
+          "answer": 0,
+          "explain": "文中寫 a laundry service for an extra charge，洗衣服務要另外付費。Breakfast 是 complimentary，也就是免費；游泳池和海灘巾都寫了 free use，可以免費使用。"
+        },
+        {
+          "id": "d26-r1-q3",
+          "stem": "How much does one night in a single room with a late checkout cost?",
+          "options": ["$80", "$100", "$110", "$130"],
+          "answer": 1,
+          "explain": "單人房一晚 $80，延後退房再加 $20，一共是 $100。$80 沒有加上延後退房的費用；$110 是雙人房一晚的價格；$130 是雙人房加上延後退房的價格。"
+        },
+        {
+          "id": "d26-r1-q4",
+          "stem": "How can guests get a free dinner?",
+          "options": ["By calling the restaurant", "By reserving a family suite", "By staying three nights in May", "By checking out before 11:00 A.M."],
+          "answer": 2,
+          "explain": "特別優惠寫 Stay three nights or more in May and get a free dinner，所以要在五月住滿三晚。電話是用來訂房的，不是打給餐廳；優惠沒有限定家庭套房；上午 11:00 以前退房是一般規定，和晚餐無關。"
+        }
+      ]
+    },
+    {
+      "id": "d26-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "comment card",
+          "text": "GREENFIELD HOTEL\nGuest Comment Card\n\nName: Sofia Rossi\nRoom: 607 (single room)\nDates of stay: March 10–12\n\nComments:\nI came to the city for a business conference. My bed was comfortable, and the room was very quiet. The front desk staff were helpful, too. They told me about a great Italian restaurant nearby.\n\nHowever, I was not satisfied with the room service. On the first night, I ordered dinner at 7:00 P.M., but it did not arrive until 8:15, and the soup was cold. I called the front desk, and the night manager, Jorge Ramos, apologized for the delay. He did not charge me for the dinner.\n\nI would like to stay here again, but please improve your room service."
+        }
+      ],
+      "documentZh": "Greenfield 飯店房客意見卡。姓名：Sofia Rossi。房間：607（單人房）。住宿日期：3 月 10 日至 12 日。意見：我來這個城市參加商務會議。我的床很舒適，房間也很安靜。櫃檯人員也很樂意幫忙，他們告訴我附近有一家很棒的義大利餐廳。不過，我對客房送餐服務並不滿意。第一天晚上我在 7:00 點了晚餐，但一直到 8:15 才送來，湯也是冷的。我打電話給櫃檯，夜班經理 Jorge Ramos 為延誤道歉，並沒有收我晚餐的錢。我想再來這裡住，但請改善你們的客房送餐服務。",
+      "questions": [
+        {
+          "id": "d26-r2-q1",
+          "stem": "Why did Ms. Rossi travel to the city?",
+          "options": ["To have a job interview", "To visit a friend", "To attend a conference", "To open a restaurant"],
+          "answer": 2,
+          "explain": "她寫 I came to the city for a business conference，是來參加會議。工作面試和拜訪朋友都沒有提到；餐廳是櫃檯人員推薦給她的，不是她要開的。"
+        },
+        {
+          "id": "d26-r2-q2",
+          "stem": "What problem did Ms. Rossi have?",
+          "options": ["Her bed was not comfortable.", "Her room was not quiet.", "The staff were not helpful.", "Her dinner was late."],
+          "answer": 3,
+          "explain": "她 7:00 點的晚餐到 8:15 才送來，所以問題是晚餐太晚送到。她說床 comfortable、房間 very quiet、櫃檯人員 helpful，這三項都是她滿意的地方，和另外三個選項的說法相反。"
+        },
+        {
+          "id": "d26-r2-q3",
+          "stem": "What did Mr. Ramos do for Ms. Rossi?",
+          "options": ["He gave her a free meal.", "He changed her room.", "He cooked some soup.", "He took her to a restaurant."],
+          "answer": 0,
+          "explain": "文中寫 He did not charge me for the dinner，沒有收晚餐的錢，等於讓她免費吃了一餐。文中沒有提到換房間；湯是她點的晚餐的一部分，沒有說是他煮的；餐廳只是櫃檯人員口頭介紹，沒有人帶她去。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d26-p1",
+      "stem": "It is our last day here, so we must check ___ of our room before noon.",
+      "options": ["in", "out", "on", "for"],
+      "answer": 1,
+      "explain": "前面說今天是住在這裡的最後一天，所以中午前要做的是退房。check out of 加地方是「從……退房」，所以選 out。check in 是「辦理入住」，是剛到飯店時做的事，和最後一天不合，後面也不能接 of；check on（查看）和 check for（檢查有沒有）後面要直接接查看或尋找的對象，不能再加 of。"
+    },
+    {
+      "id": "d26-p2",
+      "stem": "Breakfast is ___, so guests do not have to pay for it.",
+      "options": ["expensive", "crowded", "nearby", "complimentary"],
+      "answer": 3,
+      "explain": "後面說房客不用付錢，所以早餐是 complimentary（免費贈送的）。expensive 是「昂貴的」，和不用付錢矛盾；crowded 是「擁擠的」，用來形容地方，不形容早餐；nearby 是「附近的」，說的是距離，不能當作免付費的理由。"
+    },
+    {
+      "id": "d26-p3",
+      "stem": "The guest in Room 210 is asking ___ two more towels.",
+      "options": ["for", "of", "at", "with"],
+      "answer": 0,
+      "explain": "「要求某樣東西」的固定搭配是 ask for，所以選 for。of 要用在 ask something of someone（向某人要求某事）這類說法，不能直接接想要的東西；at 和 with 都不能接在 ask 後面表示要求什麼。"
+    },
+    {
+      "id": "d26-p4",
+      "stem": "The black suitcase in the lobby belongs ___ Mr. Brooks.",
+      "options": ["for", "to", "of", "at"],
+      "answer": 1,
+      "explain": "「屬於某人」的固定搭配是 belong to，所以選 to。for 表示「給、為了」，of 雖然常翻成「的」，但兩者都不和 belong 搭配來表示物主；at 後面通常接地點或時間，不能接擁有東西的人。"
+    },
+    {
+      "id": "d26-p5",
+      "stem": "If you want to eat dinner in your room, please call ___.",
+      "options": ["late checkout", "laundry service", "room service", "double room"],
+      "answer": 2,
+      "explain": "想在房間裡吃晚餐，要找 room service（客房送餐服務）。late checkout 是「延後退房」，laundry service 是「洗衣服務」，都和晚餐無關；double room 是「雙人房」，是房型，不是可以打電話找的服務。"
+    },
+    {
+      "id": "d26-p6",
+      "stem": "Ms. Torres will ___ two nights at a hotel near the beach.",
+      "options": ["stay", "visit", "arrive", "check"],
+      "answer": 0,
+      "explain": "two nights 說明住多久，stay two nights 是「住兩晚」，所以選 stay。visit 是「拜訪」，後面要直接接人或地方，不能接 two nights；arrive 是「到達」，是一下子就完成的動作，不能持續兩晚；check 是「檢查」，意思不通。"
+    },
+    {
+      "id": "d26-p7",
+      "stem": "The beds in the new rooms are very ___.",
+      "options": ["comfort", "comforts", "comfortably", "comfortable"],
+      "answer": 3,
+      "explain": "are very 後面要接形容詞來形容床，所以選 comfortable。comfort 是名詞或動詞，前面不能加 very；comforts 是名詞複數或動詞的單數形，也不能接在 very 後面；comfortably 是副詞，要用來修飾動詞，例如 sleep comfortably。"
+    },
+    {
+      "id": "d26-p8",
+      "stem": "The concierge is familiar ___ this area and can suggest good restaurants.",
+      "options": ["for", "of", "with", "at"],
+      "answer": 2,
+      "explain": "「熟悉某個地方或事物」的固定搭配是 familiar with，所以選 with。for 常配 famous 或 responsible，不配 familiar；of 可以配 full，但不能說 familiar of；at 雖然常接地點，也不能和 familiar 搭配。"
+    }
+  ]
+}

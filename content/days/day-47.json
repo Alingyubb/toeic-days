@@ -1,0 +1,903 @@
+{
+  "day": 47,
+  "title": "人事制度",
+  "goal": "能分清楚 my、mine、myself 這類字的用法，並看懂升職、人事異動和員工表揚的內容。",
+  "words": [
+    {
+      "id": "w-personnel-n",
+      "word": "personnel",
+      "pos": "n.",
+      "ipa": "/ˌpɝːsəˈnel/",
+      "zh": "全體人員；人事部門",
+      "example": {
+        "en": "All airport personnel must wear an ID badge.",
+        "zh": "所有機場人員都必須佩戴識別證。"
+      },
+      "collocations": [
+        { "en": "personnel department", "zh": "人事部" },
+        { "en": "personnel changes", "zh": "人事異動" }
+      ],
+      "usage": "人事異動公告、標示哪些人員可以進入的告示",
+      "note": "指一群員工，不加 s。重音在最後，不要和 personal（個人的）混淆。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-human-resources-n",
+      "word": "human resources",
+      "pos": "n.",
+      "ipa": "/ˌhjuːmən ˈriːsɔːrsɪz/",
+      "zh": "人力資源（部）",
+      "example": {
+        "en": "Ask human resources about your vacation days.",
+        "zh": "你的休假天數請詢問人力資源部。"
+      },
+      "collocations": [
+        { "en": "human resources manager", "zh": "人資經理" },
+        { "en": "contact human resources", "zh": "聯絡人資部門" }
+      ],
+      "usage": "公司內部信件的寄件單位、應徵者的聯絡窗口",
+      "note": "常縮寫成 HR。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-employer-n",
+      "word": "employer",
+      "pos": "n.",
+      "ipa": "/ɪmˈplɔɪɚ/",
+      "zh": "雇主",
+      "example": {
+        "en": "Her employer pays her on the last day of each month.",
+        "zh": "她的雇主在每個月的最後一天付她薪水。"
+      },
+      "collocations": [
+        { "en": "my current employer", "zh": "我現在的雇主" },
+        { "en": "former employer", "zh": "前雇主" }
+      ],
+      "usage": "履歷、推薦信和面試對話中談到任職的公司",
+      "note": "employer 是雇用別人的一方，employee 是受雇的員工。",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-employee-handbook-n",
+      "word": "employee handbook",
+      "pos": "n.",
+      "ipa": "/ɪmˌplɔɪiː ˈhændbʊk/",
+      "zh": "員工手冊",
+      "example": {
+        "en": "The employee handbook explains our rules about sick leave.",
+        "zh": "員工手冊說明了我們的病假規定。"
+      },
+      "collocations": [
+        { "en": "read the employee handbook", "zh": "閱讀員工手冊" },
+        { "en": "update the employee handbook", "zh": "更新員工手冊" }
+      ],
+      "usage": "新人報到說明、公司規定修改的通知",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-probation-n",
+      "word": "probation",
+      "pos": "n.",
+      "ipa": "/proʊˈbeɪʃn/",
+      "zh": "試用期",
+      "example": {
+        "en": "After three months of probation, Omar became a regular employee.",
+        "zh": "經過三個月的試用期後，Omar 成為正式員工。"
+      },
+      "collocations": [
+        { "en": "on probation", "zh": "在試用期中" },
+        { "en": "a three-month probation period", "zh": "三個月的試用期" }
+      ],
+      "usage": "錄取通知、工作合約中說明到職後的前幾個月",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-part-time-adj",
+      "word": "part-time",
+      "pos": "adj. / adv.",
+      "ipa": "/ˌpɑːrt ˈtaɪm/",
+      "zh": "兼職的；兼職地",
+      "example": {
+        "en": "Two students work here part-time after school.",
+        "zh": "有兩位學生放學後在這裡兼職。"
+      },
+      "collocations": [
+        { "en": "work part-time", "zh": "兼職工作" },
+        { "en": "a part-time job", "zh": "兼職工作、打工" }
+      ],
+      "usage": "徵才廣告的工作類型、員工經歷介紹",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-full-time-adj",
+      "word": "full-time",
+      "pos": "adj. / adv.",
+      "ipa": "/ˌfʊl ˈtaɪm/",
+      "zh": "全職的；全職地",
+      "example": {
+        "en": "With a full-time job, she works forty hours a week.",
+        "zh": "她做全職工作，每週上班四十小時。"
+      },
+      "collocations": [
+        { "en": "a full-time job", "zh": "全職工作" },
+        { "en": "work full-time", "zh": "全職上班" }
+      ],
+      "usage": "徵才廣告、說明哪些員工可以享有福利",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-turnover-n",
+      "word": "turnover",
+      "pos": "n.",
+      "ipa": "/ˈtɝːnoʊvɚ/",
+      "zh": "人員流動率",
+      "example": {
+        "en": "Staff turnover is high because the pay is so low.",
+        "zh": "因為薪水太低，員工流動率很高。"
+      },
+      "collocations": [
+        { "en": "high turnover", "zh": "高流動率" },
+        { "en": "reduce employee turnover", "zh": "降低員工流動率" }
+      ],
+      "usage": "人事報告、討論員工為什麼離職的會議",
+      "note": "在財務文章中也可以指「營業額」。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-resignation-n",
+      "word": "resignation",
+      "pos": "n.",
+      "ipa": "/ˌrezɪɡˈneɪʃn/",
+      "zh": "辭職（名詞）、辭呈",
+      "example": {
+        "en": "Daniel wrote a letter of resignation and left in May.",
+        "zh": "Daniel 寫了辭職信，並在五月離開了。"
+      },
+      "collocations": [
+        { "en": "a letter of resignation", "zh": "辭職信" },
+        { "en": "submit one's resignation", "zh": "遞出辭呈" }
+      ],
+      "usage": "主管離職的公告、員工寫給公司的辭職信",
+      "note": "動詞是 resign。名詞裡的 g 要發音，動詞裡的 g 不發音。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-job-description-n",
+      "word": "job description",
+      "pos": "n.",
+      "ipa": "/ˈdʒɑːb dɪˌskrɪpʃn/",
+      "zh": "職務說明",
+      "example": {
+        "en": "According to the job description, cooks must also clean the kitchen.",
+        "zh": "根據職務說明，廚師也必須打掃廚房。"
+      },
+      "collocations": [
+        { "en": "write a job description", "zh": "撰寫職務說明" },
+        { "en": "a detailed job description", "zh": "詳細的職務說明" }
+      ],
+      "usage": "徵才網頁、應徵者詢問工作內容的信件",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-workload-n",
+      "word": "workload",
+      "pos": "n.",
+      "ipa": "/ˈwɝːkloʊd/",
+      "zh": "工作量",
+      "example": {
+        "en": "My workload doubled when two coworkers left.",
+        "zh": "兩位同事離職後，我的工作量變成了兩倍。"
+      },
+      "collocations": [
+        { "en": "a heavy workload", "zh": "繁重的工作量" },
+        { "en": "reduce the workload", "zh": "減少工作量" }
+      ],
+      "usage": "同事討論太忙、要求增加人手的對話",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-delegate-v",
+      "word": "delegate",
+      "pos": "v.",
+      "ipa": "/ˈdelɪɡeɪt/",
+      "zh": "把工作交給（下屬）、授權",
+      "example": {
+        "en": "Good managers delegate simple tasks to their assistants.",
+        "zh": "好的經理會把簡單的工作交給助理做。"
+      },
+      "collocations": [
+        { "en": "delegate tasks to the team", "zh": "把工作分派給團隊" },
+        { "en": "delegate responsibility", "zh": "下放職責" }
+      ],
+      "usage": "主管訓練課程、談時間管理的文章",
+      "note": "常用句型是 delegate 工作 to 人。",
+      "category": "office",
+      "difficulty": 5
+    },
+    {
+      "id": "w-supervise-v",
+      "word": "supervise",
+      "pos": "v.",
+      "ipa": "/ˈsuːpɚvaɪz/",
+      "zh": "監督、管理（人員）",
+      "example": {
+        "en": "Ms. Rossi supervises ten cleaners on the night shift.",
+        "zh": "Rossi 女士負責管理十位夜班清潔人員。"
+      },
+      "collocations": [
+        { "en": "supervise new staff", "zh": "管理新進員工" },
+        { "en": "supervise a project", "zh": "監督專案" }
+      ],
+      "usage": "主管職缺的工作內容、職務介紹",
+      "note": "人的名詞是 supervisor（主管）。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-motivate-v",
+      "word": "motivate",
+      "pos": "v.",
+      "ipa": "/ˈmoʊtɪveɪt/",
+      "zh": "激勵",
+      "example": {
+        "en": "A small bonus can motivate people to work harder.",
+        "zh": "一小筆獎金就能激勵大家更努力工作。"
+      },
+      "collocations": [
+        { "en": "motivate employees", "zh": "激勵員工" },
+        { "en": "motivate someone to improve", "zh": "激勵某人進步" }
+      ],
+      "usage": "主管研討會的介紹、稱讚領導者的頒獎致詞",
+      "note": "常用句型是 motivate 人 to 加原形動詞。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-mentor-v",
+      "word": "mentor",
+      "pos": "v.",
+      "ipa": "/ˈmentɔːr/",
+      "zh": "指導、帶領（新人）",
+      "example": {
+        "en": "Would you mentor our new intern and answer her questions?",
+        "zh": "你願意帶我們的新實習生，並回答她的問題嗎？"
+      },
+      "collocations": [
+        { "en": "mentor new employees", "zh": "指導新進員工" },
+        { "en": "mentor young designers", "zh": "指導年輕設計師" }
+      ],
+      "usage": "安排資深員工帶新人的對話、員工專訪",
+      "note": "也可以當名詞，指「帶領新人的前輩、導師」。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-collaborate-v",
+      "word": "collaborate",
+      "pos": "v.",
+      "ipa": "/kəˈlæbəreɪt/",
+      "zh": "共同合作",
+      "example": {
+        "en": "The two teams collaborate on the company newsletter every month.",
+        "zh": "這兩個團隊每個月合作製作公司通訊。"
+      },
+      "collocations": [
+        { "en": "collaborate with other teams", "zh": "和其他團隊合作" },
+        { "en": "collaborate on a project", "zh": "合作進行專案" }
+      ],
+      "usage": "跨部門專案的說明、徵才廣告的能力要求",
+      "note": "和誰合作用 with，合作做什麼事用 on。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-engage-v",
+      "word": "engage",
+      "pos": "v.",
+      "ipa": "/ɪnˈɡeɪdʒ/",
+      "zh": "參與；使投入",
+      "example": {
+        "en": "All trainees engage in group discussions instead of just listening.",
+        "zh": "所有受訓者都會參與小組討論，而不是只聽講。"
+      },
+      "collocations": [
+        { "en": "engage in a discussion", "zh": "參與討論" },
+        { "en": "engage the audience", "zh": "讓觀眾投入" }
+      ],
+      "usage": "訓練課程介紹、談如何提高員工參與感的文章",
+      "note": "表示「參與」時用 engage in；直接接人時，意思是「讓對方有興趣、投入」。",
+      "category": "meeting",
+      "difficulty": 4
+    },
+    {
+      "id": "w-initiative-n",
+      "word": "initiative",
+      "pos": "n.",
+      "ipa": "/ɪˈnɪʃətɪv/",
+      "zh": "主動性；新計畫",
+      "example": {
+        "en": "She showed initiative by fixing the problem before anyone asked.",
+        "zh": "她很主動，別人還沒開口，她就把問題解決了。"
+      },
+      "collocations": [
+        { "en": "take the initiative", "zh": "採取主動" },
+        { "en": "a training initiative", "zh": "訓練計畫" }
+      ],
+      "usage": "推薦信稱讚員工、公司宣布推動新計畫",
+      "category": "business",
+      "difficulty": 5
+    },
+    {
+      "id": "w-leadership-n",
+      "word": "leadership",
+      "pos": "n.",
+      "ipa": "/ˈliːdɚʃɪp/",
+      "zh": "領導力、領導",
+      "example": {
+        "en": "Under his leadership, the small team became the best in the company.",
+        "zh": "在他的領導下，這個小團隊成為公司裡最優秀的團隊。"
+      },
+      "collocations": [
+        { "en": "leadership skills", "zh": "領導能力" },
+        { "en": "under someone's leadership", "zh": "在某人的領導下" }
+      ],
+      "usage": "主管職缺的條件、介紹新任主管的公告",
+      "note": "表示「領導力」時是不可數名詞。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-recognition-n",
+      "word": "recognition",
+      "pos": "n.",
+      "ipa": "/ˌrekəɡˈnɪʃn/",
+      "zh": "肯定、表揚",
+      "example": {
+        "en": "Emma got a gift card in recognition of her hard work.",
+        "zh": "Emma 得到一張禮物卡，以表揚她的努力。"
+      },
+      "collocations": [
+        { "en": "in recognition of", "zh": "為了表揚…" },
+        { "en": "receive recognition", "zh": "獲得肯定" }
+      ],
+      "usage": "頒獎典禮的致詞、員工表揚活動的公告",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-resign-v",
+      "word": "resign",
+      "pos": "v.",
+      "ipa": "/rɪˈzaɪn/",
+      "zh": "辭職（動詞）",
+      "example": {
+        "en": "The director will resign next month because of poor health.",
+        "zh": "總監因為健康狀況不佳，下個月將辭職。"
+      },
+      "collocations": [
+        { "en": "decide to resign", "zh": "決定辭職" },
+        { "en": "resign from a company", "zh": "從公司辭職" }
+      ],
+      "usage": "高階主管離職的新聞、人事異動公告",
+      "note": "字中的 g 不發音。辭去某個職位說 resign as，例如 resign as manager。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-duty-n",
+      "word": "duty",
+      "pos": "n.",
+      "ipa": "/ˈduːti/",
+      "zh": "職責、分內工作",
+      "example": {
+        "en": "Locking the front door is the night guard's duty.",
+        "zh": "鎖前門是夜班警衛的職責。"
+      },
+      "collocations": [
+        { "en": "daily duties", "zh": "日常職責" },
+        { "en": "job duties", "zh": "工作職責" }
+      ],
+      "usage": "徵才廣告列出的工作內容、交接工作的對話",
+      "note": "指一項一項的工作內容時，常用複數 duties。",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-award-n",
+      "word": "award",
+      "pos": "n. / v.",
+      "ipa": "/əˈwɔːrd/",
+      "zh": "獎項；頒發",
+      "example": {
+        "en": "Our café won the award for best coffee in town.",
+        "zh": "我們的咖啡廳贏得了鎮上最佳咖啡獎。"
+      },
+      "collocations": [
+        { "en": "win an award", "zh": "得獎" },
+        { "en": "an awards ceremony", "zh": "頒獎典禮" },
+        { "en": "be awarded a prize", "zh": "獲頒獎項" }
+      ],
+      "usage": "頒獎典禮的獨白、公司新聞稿",
+      "note": "award 是頒發的獎項，reward 是做了某件事得到的回報。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-president-n",
+      "word": "president",
+      "pos": "n.",
+      "ipa": "/ˈprezɪdənt/",
+      "zh": "總裁；總統",
+      "example": {
+        "en": "The president of the company makes the final decision.",
+        "zh": "由公司的總裁做最後的決定。"
+      },
+      "collocations": [
+        { "en": "vice president", "zh": "副總裁" },
+        { "en": "company president", "zh": "公司總裁" }
+      ],
+      "usage": "公司公告的署名、典禮致詞者的介紹",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-appoint-v",
+      "word": "appoint",
+      "pos": "v.",
+      "ipa": "/əˈpɔɪnt/",
+      "zh": "任命",
+      "example": {
+        "en": "They plan to appoint David as head of the design team.",
+        "zh": "他們打算任命 David 為設計團隊的負責人。"
+      },
+      "collocations": [
+        { "en": "appoint a new manager", "zh": "任命新經理" },
+        { "en": "be appointed president", "zh": "被任命為總裁" }
+      ],
+      "usage": "新任主管的公告、商業新聞",
+      "note": "職稱前面的 as 可以省略，例如 be appointed manager。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-dedicated-adj",
+      "word": "dedicated",
+      "pos": "adj.",
+      "ipa": "/ˈdedɪkeɪtɪd/",
+      "zh": "盡心盡力的",
+      "example": {
+        "en": "Our most dedicated nurse has never missed a day of work.",
+        "zh": "我們最盡責的護理師從來沒有缺過一天班。"
+      },
+      "collocations": [
+        { "en": "a dedicated employee", "zh": "盡心盡力的員工" },
+        { "en": "be dedicated to helping customers", "zh": "致力於幫助顧客" }
+      ],
+      "usage": "頒獎致詞和推薦信中稱讚員工",
+      "note": "be dedicated to 的 to 是介系詞，後面接名詞或 V-ing。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-on-duty-phr",
+      "word": "on duty",
+      "pos": "phr.",
+      "ipa": "/ˌɑːn ˈduːti/",
+      "zh": "值班、執勤中",
+      "example": {
+        "en": "There is always one doctor on duty at night.",
+        "zh": "晚上一定有一位醫師值班。"
+      },
+      "collocations": [
+        { "en": "the manager on duty", "zh": "值班經理" },
+        { "en": "go on duty", "zh": "開始值班" }
+      ],
+      "usage": "飯店、醫院或保全人員的排班說明",
+      "note": "相反是 off duty（下班、不值班）。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-take-over-phr",
+      "word": "take over",
+      "pos": "phr.",
+      "ipa": "/ˌteɪk ˈoʊvɚ/",
+      "zh": "接手、接管",
+      "example": {
+        "en": "Who will take over your project while you are away?",
+        "zh": "你不在的時候，誰會接手你的專案？"
+      },
+      "collocations": [
+        { "en": "take over as manager", "zh": "接任經理" },
+        { "en": "take over someone's duties", "zh": "接手某人的工作" }
+      ],
+      "usage": "休假或離職時交接工作的對話、人事異動公告",
+      "note": "受詞是 it 或 them 時要放在中間，例如 take it over。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-step-down-phr",
+      "word": "step down",
+      "pos": "phr.",
+      "ipa": "/ˌstep ˈdaʊn/",
+      "zh": "卸任、下台",
+      "example": {
+        "en": "At age seventy, Mr. Cho will step down as president.",
+        "zh": "Cho 先生將在七十歲時卸任總裁。"
+      },
+      "collocations": [
+        { "en": "step down as president", "zh": "卸任總裁" },
+        { "en": "step down from a position", "zh": "從職位上退下來" }
+      ],
+      "usage": "高階主管離開職位的公告和新聞",
+      "note": "多用於較高的職位。一般員工離職通常用 resign 或 leave。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-nominate-v",
+      "word": "nominate",
+      "pos": "v.",
+      "ipa": "/ˈnɑːmɪneɪt/",
+      "zh": "提名",
+      "example": {
+        "en": "You may nominate one coworker for Employee of the Month.",
+        "zh": "你可以提名一位同事角逐當月最佳員工。"
+      },
+      "collocations": [
+        { "en": "nominate a colleague", "zh": "提名一位同事" },
+        { "en": "be nominated for an award", "zh": "獲得獎項提名" }
+      ],
+      "usage": "邀請員工推薦得獎人選的公告、頒獎典禮",
+      "note": "提名某人角逐獎項用 for。",
+      "category": "jobs",
+      "difficulty": 4
+    }
+  ],
+  "grammar": {
+    "title": "所有格與反身代名詞",
+    "points": [
+      {
+        "heading": "所有格：'s、' 和 my／mine",
+        "body": "空格後面有名詞，而且意思是「某人的」，就用所有格。先看是一個人還是很多人：一個人加 's，例如 the manager's office。複數名詞已經有 s，只要在後面加 '，例如 the managers' offices。不是用 s 結尾的複數還是加 's，例如 children's shoes。代名詞也一樣：後面有名詞時用 my、your、her、their；mine、yours、hers、theirs 已經包含「…的東西」，後面不再接名詞。",
+        "examples": [
+          { "en": "The president's office is on the top floor.", "zh": "總裁的辦公室在頂樓。" },
+          { "en": "My two assistants' desks are by the window.", "zh": "我兩位助理的桌子在窗邊。" },
+          { "en": "This is my badge, and that one is hers.", "zh": "這是我的識別證，那張是她的。" }
+        ]
+      },
+      {
+        "heading": "主詞和受詞是同一個人：用 -self／-selves",
+        "body": "動作做在自己身上時，受詞用反身代名詞：myself、yourself、himself、herself、itself，複數是 ourselves、yourselves、themselves。先找出主詞是誰，再選對應的字。祈使句省略了主詞 you，所以用 yourself 或 yourselves。",
+        "examples": [
+          { "en": "She introduced herself to the new team.", "zh": "她向新團隊介紹自己。" },
+          { "en": "We taught ourselves to use the software.", "zh": "我們自學使用這個軟體。" },
+          { "en": "Please help yourselves to some coffee.", "zh": "請各位自行取用咖啡。" }
+        ]
+      },
+      {
+        "heading": "「親自」和「靠自己」",
+        "body": "句子已經很完整，空格在句尾或主詞後面，通常是用反身代名詞強調「親自、本人」。表示「獨自、靠自己」可以說 by oneself 或 on one's own。要注意 own 前面用所有格：說 on her own，不說 on herself own。",
+        "examples": [
+          { "en": "The president himself welcomed the new staff.", "zh": "總裁親自歡迎新員工。" },
+          { "en": "He finished the report by himself.", "zh": "他獨自完成了這份報告。" },
+          { "en": "He finished the report on his own.", "zh": "他靠自己完成了這份報告。" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d47-g1",
+        "stem": "My ___ name is Sofia Rossi.",
+        "options": ["supervisor", "supervisor's", "supervisors", "supervisors'"],
+        "answer": 1,
+        "explain": "空格後面是名詞 name，意思是「我主管的名字」，而且 Sofia Rossi 是一個人，所以用單數所有格 supervisor's。supervisor 和 supervisors 沒有「的」的意思，不能這樣直接放在 name 前面；supervisors' 是「好幾位主管的」，但名字只有一個。"
+      },
+      {
+        "id": "d47-g2",
+        "stem": "Mr. Ramos introduced ___ to the new interns before the meeting.",
+        "options": ["he", "his", "himself", "themselves"],
+        "answer": 2,
+        "explain": "Mr. Ramos 介紹的是他自己，主詞和受詞是同一個人，所以用 himself。he 是主格，不能放在動詞 introduced 後面當受詞；his 是「他的」，這裡後面沒有名詞；themselves 是複數「他們自己」，和單數主詞 Mr. Ramos 不合。"
+      },
+      {
+        "id": "d47-g3",
+        "stem": "Ms. Chou is the president, but she answers customers' emails ___.",
+        "options": ["she", "her", "hers", "herself"],
+        "answer": 3,
+        "explain": "she answers customers' emails 已經是完整的句子，空格用 herself 強調「親自」回信。she 是主格，要放在動詞前面；her 當受格時，這裡沒有動詞或介系詞可以接它，當所有格時後面又少了名詞；hers 是「她的東西」，放在句尾意思不通。"
+      },
+      {
+        "id": "d47-g4",
+        "stem": "The two engineers designed the new software on ___ own.",
+        "options": ["their", "them", "theirs", "themselves"],
+        "answer": 0,
+        "explain": "on one's own 是「靠自己」，own 前面要用所有格，主詞是兩位工程師，所以用 their。them 是受格，不能放在 own 前面；theirs 後面不再接其他字；themselves 要說成 by themselves，不會和 own 一起用。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d47-l1",
+      "part": 3,
+      "script": [
+        { "speaker": "M1", "text": "Isabel, I just read the announcement. Congratulations on your promotion to branch manager!" },
+        { "speaker": "W1", "text": "Thank you, Jorge! I was surprised. I didn't know that Ms. Clark had nominated me." },
+        { "speaker": "M1", "text": "You deserve it. Under your leadership, our customer service team won an award last year." },
+        { "speaker": "W1", "text": "Everyone on the team worked hard for that. Anyway, I'll take over the Eastgate branch in May." },
+        { "speaker": "M1", "text": "That's soon. Who will supervise our team after you leave?" },
+        { "speaker": "W1", "text": "Kenji Mori. He starts here on Monday, so I can train him myself." },
+        { "speaker": "M1", "text": "That's good to hear. Let's have a team dinner at Lakeside Café before you go. I'll call them this afternoon and book a table." },
+        { "speaker": "W1", "text": "I'd love that. Any day next week is fine with me." }
+      ],
+      "scriptZh": "男：Isabel，我剛看到公告。恭喜你升任分行經理！女：謝謝你，Jorge！我很驚訝，我不知道 Clark 女士提名了我。男：這是你應得的。在你的領導下，我們的客服團隊去年得了獎。女：那是團隊每個人努力的成果。總之，我五月會去接管 Eastgate 分行。男：那很快就到了。你離開之後，誰會管理我們的團隊？女：Kenji Mori。他星期一就會來這裡上班，所以我可以親自訓練他。男：太好了。你離開之前，我們在 Lakeside Café 辦個團隊晚餐吧。我今天下午會打電話給他們訂位。女：我很樂意。下星期哪一天我都可以。",
+      "questions": [
+        {
+          "id": "d47-l1-q1",
+          "stem": "Why does the man congratulate the woman?",
+          "options": ["She finished a training course.", "She got a higher position.", "She opened her own café.", "She sold the most products."],
+          "answer": 1,
+          "explain": "男子說 Congratulations on your promotion to branch manager，恭喜她升任分行經理，所以選 B。A 的訓練是她之後要訓練 Kenji，不是她上完課程；C 的 Lakeside Café 是聚餐的地點，不是她開的店；D 的銷售成績沒有提到，去年得獎的是客服團隊。"
+        },
+        {
+          "id": "d47-l1-q2",
+          "stem": "What does the woman say about Kenji Mori?",
+          "options": ["He nominated her for a job.", "He works at Lakeside Café.", "He plans to resign in May.", "He will manage the team."],
+          "answer": 3,
+          "explain": "男子問她離開後由誰管理團隊，女子回答 Kenji Mori，所以選 D。A 的提名者是 Clark 女士；B 的 Lakeside Café 是聚餐的餐廳；C 的五月是女子到新分行的時間，Kenji 是星期一才要來上班，不是要辭職。"
+        },
+        {
+          "id": "d47-l1-q3",
+          "stem": "What will the man do this afternoon?",
+          "options": ["Make a reservation", "Train a new supervisor", "Visit another branch", "Write an announcement"],
+          "answer": 0,
+          "explain": "男子說 I'll call them this afternoon and book a table，也就是打電話到餐廳訂位，所以選 A。B 的訓練是女子星期一以後要做的事；C 的另一間分行是女子五月要去的地方；D 的公告男子已經看過了，不是他要寫的。"
+        }
+      ]
+    },
+    {
+      "id": "d47-l2",
+      "part": 3,
+      "script": [
+        { "speaker": "W2", "text": "David, Daniel, five new salespeople start at Eastgate Motors next week. How should we train them?" },
+        { "speaker": "M1", "text": "Last year, we asked the new hires to read the employee handbook by themselves. It didn't work well." },
+        { "speaker": "M2", "text": "I agree. They had a lot of questions, but they didn't know who to ask." },
+        { "speaker": "W2", "text": "Then let's give each person a mentor. Our experienced staff could show them their daily duties." },
+        { "speaker": "M1", "text": "I like that, but the workload is heavy this month. Only four people have time to help." },
+        { "speaker": "M2", "text": "That's fine. I can mentor the fifth person myself." },
+        { "speaker": "W2", "text": "Thank you, Daniel. That solves the problem." },
+        { "speaker": "M1", "text": "Great. I'll make a list of the pairs and email it to both of you by noon." }
+      ],
+      "scriptZh": "女：David、Daniel，下星期有五位新的業務人員要到 Eastgate Motors 上班。我們應該怎麼訓練他們？男一：去年我們請新人自己讀員工手冊，效果不太好。男二：我同意。他們有很多問題，卻不知道該問誰。女：那我們幫每個人安排一位帶領的前輩吧。我們有經驗的員工可以向他們示範日常職責。男一：我喜歡這個想法，但是這個月的工作量很大，只有四個人有時間幫忙。男二：沒關係，第五個人我可以親自帶。女：謝謝你，Daniel。這樣問題就解決了。男一：太好了。我會列出配對名單，中午以前用電子郵件寄給你們兩位。",
+      "questions": [
+        {
+          "id": "d47-l2-q1",
+          "stem": "What are the speakers discussing?",
+          "options": ["Where to post a job advertisement", "When to update a handbook", "How to train new employees", "Who should receive an award"],
+          "answer": 2,
+          "explain": "女子一開始就問該怎麼訓練五位新的業務人員，之後也都在討論做法，所以選 C。A 的徵才廣告沒有提到，新人已經錄取了；B 的手冊是去年給新人讀的，沒有說要更新；D 的獎項沒有提到。"
+        },
+        {
+          "id": "d47-l2-q2",
+          "stem": "What problem did the new hires have last year?",
+          "options": ["Their workload was too heavy.", "They were not sure who to ask.", "They lost their handbooks.", "Their training was too long."],
+          "answer": 1,
+          "explain": "男子說新人有很多問題，but they didn't know who to ask，不知道該問誰，所以選 B。A 的工作量大說的是這個月的情況，不是去年的新人；C 只說請他們讀手冊，沒有說弄丟；D 的訓練時間太長沒有提到。"
+        },
+        {
+          "id": "d47-l2-q3",
+          "stem": "What does Daniel offer to do?",
+          "options": ["Mentor a new employee", "Make a list of names", "Send an email to the staff", "Order more handbooks"],
+          "answer": 0,
+          "explain": "其中一位男子說 I can mentor the fifth person myself，女子接著說 Thank you, Daniel，所以知道是 Daniel 要帶一位新人，選 A。B 的列名單是另一位男子 David 要做的；C 的電子郵件也是 David 要寄的，而且只寄給女子和 Daniel；D 的訂購手冊沒有提到。"
+        }
+      ]
+    },
+    {
+      "id": "d47-l3",
+      "part": 4,
+      "script": [
+        { "speaker": "M2", "text": "Good evening again, everyone. I hope you are enjoying the annual awards dinner at Riverside Fitness." },
+        { "speaker": "M2", "text": "It's time for our final award tonight, Employee of the Year." },
+        { "speaker": "M2", "text": "This year's winner joined us four years ago as a part-time receptionist, and she now manages our downtown gym." },
+        { "speaker": "M2", "text": "Last spring, she saw that staff turnover was high, so she started a mentor program on her own." },
+        { "speaker": "M2", "text": "Since then, only one person at her gym has resigned." },
+        { "speaker": "M2", "text": "In recognition of her dedicated work, she will receive one extra week of paid vacation." },
+        { "speaker": "M2", "text": "Now, please welcome Mei-Ling Chou to the stage." },
+        { "speaker": "M2", "text": "Dessert will be served after her short speech." }
+      ],
+      "scriptZh": "各位來賓，再次向大家問好。希望大家喜歡今晚 Riverside Fitness 的年度頒獎晚宴。現在要頒發今晚最後一個獎項：年度最佳員工。今年的得主四年前加入我們，當時是兼職的接待人員，現在則負責管理我們的市區健身房。去年春天，她發現員工流動率很高，於是靠自己推動了一項前輩帶新人的計畫。從那之後，她的健身房只有一個人辭職。為了表揚她盡心盡力的工作，她將額外獲得一週的有薪假。現在，請大家歡迎 Mei-Ling Chou 上台。在她的簡短致詞之後，將會供應甜點。",
+      "questions": [
+        {
+          "id": "d47-l3-q1",
+          "stem": "What is the main purpose of the talk?",
+          "options": ["To announce a resignation", "To welcome new trainees", "To advertise a new gym", "To present an award"],
+          "answer": 3,
+          "explain": "說話者說現在要頒發年度最佳員工獎，接著介紹得主，所以選 D。A 的辭職只是說明計畫有效時提到的事；B 的新人和 C 的新健身房都不是這段話的目的，市區健身房是得主管理的地方，不是在打廣告。"
+        },
+        {
+          "id": "d47-l3-q2",
+          "stem": "What did Ms. Chou do last spring?",
+          "options": ["She took a long vacation.", "She joined the company.", "She started a program.", "She moved to a new city."],
+          "answer": 2,
+          "explain": "說話者說 Last spring ... she started a mentor program on her own，所以選 C。A 的假期是她這次得到的獎勵，還沒有休；B 加入公司是四年前的事；D 的搬家沒有提到。"
+        },
+        {
+          "id": "d47-l3-q3",
+          "stem": "What will most likely happen next?",
+          "options": ["Dessert will be served.", "Ms. Chou will give a speech.", "Another award will be given.", "The guests will watch a video."],
+          "answer": 1,
+          "explain": "說話者請大家歡迎 Mei-Ling Chou 上台，並說 Dessert will be served after her short speech，所以接下來是她致詞，選 B。A 的甜點要等致詞之後才供應；C 說這已經是今晚最後一個獎項（our final award）；D 的影片沒有提到。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d47-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "memo",
+          "text": "To: All employees\nFrom: Emma Clark, Human Resources\nDate: September 4\nSubject: Personnel changes\n\nAfter fifteen years as president of Eastgate Motors, Jorge Ramos will step down on September 30. Mr. Ramos started here as a part-time mechanic, and he knows every part of the business. We thank him for [1] dedicated service.\n\nSofia Rossi will take over as president on October 1. Ms. Rossi has supervised our sales department for six years. [2] She also created a mentor program that reduced staff turnover.\n\nMs. Rossi will visit every branch in October. She would like to meet all of you and introduce [3]. Your branch manager will tell you the exact date soon.\n\nAs a result of this change, the position of sales director will be [4] from October 1. If you know a coworker with strong leadership skills, please nominate him or her by September 15. You can get the nomination form and the job description from human resources."
+        }
+      ],
+      "documentZh": "收件人：全體員工。寄件人：人力資源部 Emma Clark。日期：9 月 4 日。主旨：人事異動。擔任 Eastgate Motors 總裁十五年之後，Jorge Ramos 將在 9 月 30 日卸任。Ramos 先生剛進公司時是兼職技師，他了解公司業務的每個環節。我們感謝他盡心盡力的付出。Sofia Rossi 將在 10 月 1 日接任總裁。Rossi 女士管理我們的業務部已經六年了。在這段期間，銷售額每年都成長。她也推動了一項前輩帶新人的計畫，降低了員工流動率。Rossi 女士將在 10 月拜訪每一間分店。她希望能和大家見面，並介紹她自己。各分店的經理會盡快通知你們確切的日期。由於這項異動，業務總監的職位從 10 月 1 日起將會出缺。如果你認識領導能力強的同事，請在 9 月 15 日以前提名他或她。你可以向人力資源部索取提名表和職務說明。",
+      "questions": [
+        {
+          "id": "d47-r1-q1",
+          "stem": "[1]",
+          "options": ["he", "his", "him", "himself"],
+          "answer": 1,
+          "explain": "空格後面是形容詞加名詞 dedicated service，意思是「他盡心盡力的付出」，所以用所有格 his。he 是主格，要放在動詞前面當主詞；him 是受格、himself 是「他自己」，兩者都不能放在名詞前面表示「誰的」。"
+        },
+        {
+          "id": "d47-r1-q2",
+          "stem": "[2]",
+          "options": ["In that time, sales have increased every year.", "The sales department is closed for the holiday.", "Please submit your sales report to her by Friday.", "Mr. Ramos has not chosen the next president yet."],
+          "answer": 0,
+          "explain": "前一句說 Rossi 女士管理業務部六年，後一句用 also 再說一項她的成果，所以空格要放她的成績：這段期間銷售額每年成長。業務部放假休息和交業務報告都跟介紹 Rossi 女士的經歷無關；還沒選出下一任總裁，和前面說 Rossi 女士將接任總裁互相矛盾。"
+        },
+        {
+          "id": "d47-r1-q3",
+          "stem": "[3]",
+          "options": ["she", "her", "hers", "herself"],
+          "answer": 3,
+          "explain": "主詞是 She，介紹的對象也是她自己，主詞和受詞是同一個人，所以用 herself。she 是主格，不能放在動詞後面當受詞；her 會變成她介紹另一位女性，但文中沒有這個人；hers 是「她的東西」，前面也沒有提到可以代替的東西。"
+        },
+        {
+          "id": "d47-r1-q4",
+          "stem": "[4]",
+          "options": ["punctual", "fluent", "vacant", "courteous"],
+          "answer": 2,
+          "explain": "Rossi 女士升任總裁後，她原本的職位沒有人做，後面也請大家提名人選，所以用 vacant（空缺的）。punctual（準時的）、fluent（語言流利的）和 courteous（有禮貌的）都是用來描述人的特質或表現，不能用來形容「職位」。"
+        }
+      ]
+    },
+    {
+      "id": "d47-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "article",
+          "text": "Employee of the Year: Omar Farouk\n\nLast Friday, Lakeside Café named Omar Farouk its Employee of the Year. He sat down with us to talk about his work.\n\nOmar joined the café three years ago as a part-time dishwasher while he was still in college. \"I washed plates every evening, but I also watched the cooks,\" he says with a smile. After graduation, he became a full-time cook, and last year he was appointed kitchen manager.\n\nOmar now supervises eight people. His coworkers nominated him for the award because he never leaves extra work to others. When the kitchen is busy, he even washes the dishes himself.\n\nThis spring, he also started a new initiative. Each week, one team member creates a special dish for the menu. \"It motivates everyone, and our customers enjoy trying something new,\" he explains.\n\nWhat is next for Omar? \"People often ask me if I want to open my own restaurant,\" he says. \"Maybe someday. Right now, I want to mentor our young cooks. Our former chef did that for me, and it changed my life.\""
+        }
+      ],
+      "documentZh": "年度最佳員工：Omar Farouk。上星期五，Lakeside Café 選出 Omar Farouk 為年度最佳員工。他接受我們的訪問，聊了他的工作。Omar 三年前加入這家咖啡廳，當時他還在念大學，做的是兼職洗碗工。「我每天晚上洗盤子，但也會觀察廚師怎麼做菜。」他笑著說。畢業後他成為全職廚師，去年被任命為廚房經理。Omar 現在管理八個人。同事提名他角逐這個獎項，因為他從不把額外的工作丟給別人。廚房忙的時候，他甚至會親自洗碗。今年春天，他還推動了一項新計畫：每個星期由一位團隊成員為菜單設計一道特別料理。「這能激勵大家，而且顧客也喜歡嘗試新東西。」他說明。Omar 的下一步是什麼？「常有人問我想不想開自己的餐廳。」他說，「也許有一天吧。現在我想帶領我們年輕的廚師。我們以前的主廚就是這樣帶我的，那改變了我的人生。」",
+      "questions": [
+        {
+          "id": "d47-r2-q1",
+          "stem": "What was Mr. Farouk's first job at the café?",
+          "options": ["Cashier", "Full-time cook", "Dishwasher", "Kitchen manager"],
+          "answer": 2,
+          "explain": "文中寫他三年前加入時是 a part-time dishwasher，所以選 Dishwasher。Full-time cook 是他畢業後的工作，Kitchen manager 是他去年才被任命的職位，Cashier（收銀員）沒有提到。"
+        },
+        {
+          "id": "d47-r2-q2",
+          "stem": "Why did coworkers nominate Mr. Farouk for the award?",
+          "options": ["He won a national cooking contest.", "He found several new customers.", "He has worked there the longest.", "He does extra work himself."],
+          "answer": 3,
+          "explain": "文中寫 because he never leaves extra work to others，也就是他會自己做額外的工作，忙的時候還親自洗碗。烹飪比賽和找到新顧客都沒有提到；文中只說他三年前加入，沒有說他是待最久的人。"
+        },
+        {
+          "id": "d47-r2-q3",
+          "stem": "What is true about the initiative that Mr. Farouk started?",
+          "options": ["It lets team members create dishes.", "It gives regular customers a discount.", "It began when he was in college.", "It teaches customers how to cook."],
+          "answer": 0,
+          "explain": "文中寫 Each week, one team member creates a special dish，所以這項計畫讓團隊成員設計料理。給常客折扣和教顧客做菜都沒有提到；計畫是今年春天開始的，不是他念大學的時候。"
+        },
+        {
+          "id": "d47-r2-q4",
+          "stem": "What does Mr. Farouk want to do now?",
+          "options": ["Open his own restaurant", "Help young cooks learn", "Go back to college", "Work under a new chef"],
+          "answer": 1,
+          "explain": "他說 Right now, I want to mentor our young cooks，也就是帶領年輕廚師學習。開自己的餐廳他只說 Maybe someday（也許有一天），不是現在；回學校念書沒有提到；文中的主廚是以前帶過他的人，不是他要跟隨的新主廚。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d47-p1",
+      "stem": "Part-time workers can choose ___ shifts on the new website.",
+      "options": ["they", "them", "their", "themselves"],
+      "answer": 2,
+      "explain": "空格後面是名詞 shifts，意思是「他們的班次」，所以用所有格 their。they 是主格，要放在動詞前面當主詞；them 是受格，themselves 是「他們自己」，兩者都不能放在名詞前面表示「誰的」。"
+    },
+    {
+      "id": "d47-p2",
+      "stem": "Ms. Torres trained all the new cooks by ___ because her assistant was on vacation.",
+      "options": ["she", "her", "hers", "herself"],
+      "answer": 3,
+      "explain": "助理在休假，所以是她「獨自」訓練新廚師，by herself 就是「獨自」。she 是主格，不能放在介系詞 by 後面；by her 沒有「獨自」的意思，指主詞自己時要用 herself；hers 是「她的東西」，意思不通。"
+    },
+    {
+      "id": "d47-p3",
+      "stem": "Because the ___ was too heavy for one person, the manager hired two assistants.",
+      "options": ["workload", "resignation", "probation", "recognition"],
+      "answer": 0,
+      "explain": "一個人負擔不了，所以多請兩位助理，說的是「工作量」太重，a heavy workload 是常用說法。resignation（辭職）、probation（試用期）和 recognition（表揚）都不會用 heavy for one person 來形容，也不是需要分擔的東西。"
+    },
+    {
+      "id": "d47-p4",
+      "stem": "Mr. Farouk announced his ___ as sales director at the end of the meeting.",
+      "options": ["resign", "resigned", "resigns", "resignation"],
+      "answer": 3,
+      "explain": "空格在所有格 his 後面，要接名詞，所以用 resignation（辭職），整句是他宣布辭去業務總監。resign 是原形動詞，resigned 是過去式，resigns 是現在式第三人稱單數，都是動詞，不能接在 his 後面。"
+    },
+    {
+      "id": "d47-p5",
+      "stem": "Good leaders ___ tasks to their team members instead of doing everything themselves.",
+      "options": ["motivate", "delegate", "collaborate", "resign"],
+      "answer": 1,
+      "explain": "不自己做完所有事，而是把工作交給團隊，用 delegate 工作 to 人。motivate（激勵）的對象是人，不是工作；collaborate（合作）後面要用 with 或 on，不能直接接 tasks；resign 是辭職，意思不通。"
+    },
+    {
+      "id": "d47-p6",
+      "stem": "After ten years at Maplewood Bank, Ms. Rossi was ___ branch manager.",
+      "options": ["awarded", "engaged", "appointed", "resigned"],
+      "answer": 2,
+      "explain": "be appointed 後面可以直接接職稱，意思是「被任命為」分行經理。awarded 是「獲頒」，後面接獎項，不接職稱；engaged 是「投入的」，後面不能直接接職稱；resign 是自己辭職，不用被動，要說 resigned as branch manager。"
+    },
+    {
+      "id": "d47-p7",
+      "stem": "The two ___ names are Emma Clark and David Cho.",
+      "options": ["internships", "interns'", "intern's", "interns"],
+      "answer": 1,
+      "explain": "有兩位實習生，interns 已經有 s，所有格只要在後面加 '，所以用 interns'，意思是「兩位實習生的」。intern's 是「一位實習生的」，和 two 不合；interns 只是複數，沒有「的」的意思；internships 是「實習工作」，不是人，也不是所有格。"
+    },
+    {
+      "id": "d47-p8",
+      "stem": "Mr. Ortiz is one of our most ___ employees and has never missed a shift.",
+      "options": ["dedicated", "dedicate", "dedication", "dedicates"],
+      "answer": 0,
+      "explain": "空格在 most 後面、名詞 employees 前面，要用形容詞 dedicated（盡心盡力的）。dedicate 和 dedicates 是動詞，不能修飾名詞；dedication 是名詞「奉獻、投入」，不能接在 most 後面形容員工。"
+    },
+    {
+      "id": "d47-p9",
+      "stem": "When Ms. Clark retires in June, Mr. Ramos will ___ her duties.",
+      "options": ["step down", "drop by", "show up", "take over"],
+      "answer": 3,
+      "explain": "Clark 女士退休後，由 Ramos 先生「接手」她的工作，所以用 take over。step down 是卸任，後面不能直接接 duties；drop by 是順道拜訪，後面接地點；show up 是出現，後面不接受詞。"
+    },
+    {
+      "id": "d47-p10",
+      "stem": "Before your first day, please read the handbook and familiarize ___ with our safety rules.",
+      "options": ["you", "your", "yourself", "yours"],
+      "answer": 2,
+      "explain": "祈使句省略的主詞是 you，受詞也是同一個人，所以用 yourself。familiarize yourself with 是「讓自己熟悉」。you 不能用來表示動作做在自己身上；your 後面要接名詞；yours 是「你的東西」，意思不通。"
+    }
+  ]
+}

@@ -1,0 +1,1110 @@
+{
+  "day": 8,
+  "title": "描述人事物",
+  "goal": "能用形容詞描述人、物品和地點，並把形容詞與副詞放在正確的位置。",
+  "words": [
+    {
+      "id": "w-important-adj",
+      "word": "important",
+      "pos": "adj.",
+      "ipa": "/ɪmˈpɔːrtnt/",
+      "zh": "重要的",
+      "example": {
+        "en": "Don't be late, because this meeting is very important.",
+        "zh": "不要遲到，因為這場會議非常重要。"
+      },
+      "collocations": [
+        {
+          "en": "an important email",
+          "zh": "一封重要的郵件"
+        },
+        {
+          "en": "important information",
+          "zh": "重要資訊"
+        }
+      ],
+      "usage": "公告和信件中提醒對方要注意的事",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-easy-adj",
+      "word": "easy",
+      "pos": "adj.",
+      "ipa": "/ˈiːzi/",
+      "zh": "容易的",
+      "example": {
+        "en": "The test was easy, and everyone finished in ten minutes.",
+        "zh": "考試很容易，大家十分鐘就寫完了。"
+      },
+      "collocations": [
+        {
+          "en": "easy to use",
+          "zh": "容易使用"
+        },
+        {
+          "en": "an easy question",
+          "zh": "簡單的問題"
+        }
+      ],
+      "usage": "產品廣告強調操作簡單，例如 easy to use",
+      "note": "副詞是 easily，去掉 y 再加 ily。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-difficult-adj",
+      "word": "difficult",
+      "pos": "adj.",
+      "ipa": "/ˈdɪfɪkəlt/",
+      "zh": "困難的",
+      "example": {
+        "en": "It was a difficult question, and nobody knew the answer.",
+        "zh": "那是個困難的問題，沒有人知道答案。"
+      },
+      "collocations": [
+        {
+          "en": "a difficult decision",
+          "zh": "困難的決定"
+        },
+        {
+          "en": "difficult to find",
+          "zh": "很難找到"
+        }
+      ],
+      "usage": "同事討論工作上遇到的問題",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-ready-adj",
+      "word": "ready",
+      "pos": "adj.",
+      "ipa": "/ˈredi/",
+      "zh": "準備好的",
+      "example": {
+        "en": "Come to the table! Dinner is ready.",
+        "zh": "快來餐桌這邊！晚餐準備好了。"
+      },
+      "collocations": [
+        {
+          "en": "be ready for the meeting",
+          "zh": "為會議做好準備"
+        },
+        {
+          "en": "get ready",
+          "zh": "做準備"
+        }
+      ],
+      "usage": "Part 2 詢問文件、餐點或訂單好了沒有",
+      "note": "通常放在 be 動詞或 get 後面；後面接名詞用 for，接動詞用 to。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-free-adj",
+      "word": "free",
+      "pos": "adj.",
+      "ipa": "/friː/",
+      "zh": "免費的；有空的",
+      "example": {
+        "en": "You don't have to pay. Parking is free here.",
+        "zh": "你不用付錢，這裡停車免費。"
+      },
+      "collocations": [
+        {
+          "en": "free parking",
+          "zh": "免費停車"
+        },
+        {
+          "en": "free time",
+          "zh": "空閒時間"
+        },
+        {
+          "en": "a free gift",
+          "zh": "免費贈品"
+        }
+      ],
+      "usage": "廣告中的贈品優惠，或詢問對方有沒有空",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-available-adj",
+      "word": "available",
+      "pos": "adj.",
+      "ipa": "/əˈveɪləbl/",
+      "zh": "有空的；可取得的",
+      "example": {
+        "en": "Are you available today, or are you too busy?",
+        "zh": "你今天有空嗎？還是太忙了？"
+      },
+      "collocations": [
+        {
+          "en": "an available room",
+          "zh": "一間空房"
+        },
+        {
+          "en": "available online",
+          "zh": "可在網路上取得"
+        }
+      ],
+      "usage": "約時間、訂房，或詢問商品還有沒有貨",
+      "note": "人、房間和商品都可以用 available 來說明。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-different-adj",
+      "word": "different",
+      "pos": "adj.",
+      "ipa": "/ˈdɪfrənt/",
+      "zh": "不同的",
+      "example": {
+        "en": "My left and right socks are different colors.",
+        "zh": "我左腳和右腳的襪子顏色不一樣。"
+      },
+      "collocations": [
+        {
+          "en": "a different size",
+          "zh": "不同的尺寸"
+        },
+        {
+          "en": "different from the old one",
+          "zh": "和舊的不一樣"
+        }
+      ],
+      "usage": "顧客在店裡想換別的尺寸或顏色",
+      "note": "說「和……不同」時，常用 different from。",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-same-adj",
+      "word": "same",
+      "pos": "adj.",
+      "ipa": "/seɪm/",
+      "zh": "相同的",
+      "example": {
+        "en": "Both sisters wear the same size and share their clothes.",
+        "zh": "兩姊妹穿相同的尺寸，也會共用衣服。"
+      },
+      "collocations": [
+        {
+          "en": "at the same time",
+          "zh": "同時"
+        },
+        {
+          "en": "the same day",
+          "zh": "同一天"
+        }
+      ],
+      "usage": "Part 3、Part 4 說明兩件事同時發生，或在同一天進行",
+      "note": "前面通常要加 the，例如 the same size。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-new-adj",
+      "word": "new",
+      "pos": "adj.",
+      "ipa": "/nuː/",
+      "zh": "新的",
+      "example": {
+        "en": "Her old phone broke, so she needs a new one.",
+        "zh": "她的舊手機壞了，所以需要一支新的。"
+      },
+      "collocations": [
+        {
+          "en": "a new product",
+          "zh": "新產品"
+        },
+        {
+          "en": "a new member",
+          "zh": "新成員"
+        }
+      ],
+      "usage": "新產品上市、新進員工的公告",
+      "category": "business",
+      "difficulty": 1
+    },
+    {
+      "id": "w-large-adj",
+      "word": "large",
+      "pos": "adj.",
+      "ipa": "/lɑːrdʒ/",
+      "zh": "大的",
+      "example": {
+        "en": "We need a large table for twelve people.",
+        "zh": "我們需要一張能坐十二個人的大桌子。"
+      },
+      "collocations": [
+        {
+          "en": "a large room",
+          "zh": "大房間"
+        },
+        {
+          "en": "a large number of people",
+          "zh": "很多人"
+        }
+      ],
+      "usage": "點飲料或買衣服時說明尺寸",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-local-adj",
+      "word": "local",
+      "pos": "adj.",
+      "ipa": "/ˈloʊkl/",
+      "zh": "當地的",
+      "example": {
+        "en": "These vegetables come from local farms, ten minutes away.",
+        "zh": "這些蔬菜來自當地的農場，離這裡只要十分鐘。"
+      },
+      "collocations": [
+        {
+          "en": "local food",
+          "zh": "當地食物"
+        },
+        {
+          "en": "a local business",
+          "zh": "當地的商家"
+        },
+        {
+          "en": "local time",
+          "zh": "當地時間"
+        }
+      ],
+      "usage": "地方新聞、餐廳介紹食材來源",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-convenient-adj",
+      "word": "convenient",
+      "pos": "adj.",
+      "ipa": "/kənˈviːniənt/",
+      "zh": "方便的",
+      "example": {
+        "en": "The hotel is convenient because it's next to the station.",
+        "zh": "這家飯店很方便，因為它就在車站旁邊。"
+      },
+      "collocations": [
+        {
+          "en": "a convenient location",
+          "zh": "方便的地點"
+        },
+        {
+          "en": "a convenient time",
+          "zh": "方便的時間"
+        }
+      ],
+      "usage": "飯店和商店廣告介紹地點，或安排會面時間",
+      "note": "主詞通常用時間、地點或事物，不用人。問對方方不方便，可以說 Is Friday convenient for you?",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-affordable-adj",
+      "word": "affordable",
+      "pos": "adj.",
+      "ipa": "/əˈfɔːrdəbl/",
+      "zh": "價格合理的",
+      "example": {
+        "en": "At only five dollars, lunch here is affordable for students.",
+        "zh": "這裡的午餐只要五美元，學生也負擔得起。"
+      },
+      "collocations": [
+        {
+          "en": "affordable prices",
+          "zh": "合理的價格"
+        },
+        {
+          "en": "affordable housing",
+          "zh": "價格合理的住宅"
+        }
+      ],
+      "usage": "商店、餐廳和租屋廣告強調價格不貴",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-well-suited-adj",
+      "word": "well-suited",
+      "pos": "adj.",
+      "ipa": "/ˌwel ˈsuːtɪd/",
+      "zh": "非常適合的",
+      "example": {
+        "en": "Henrik is good with numbers, so he's well-suited to this job.",
+        "zh": "Henrik 很會處理數字，所以非常適合這份工作。"
+      },
+      "collocations": [
+        {
+          "en": "be well-suited to the job",
+          "zh": "非常適合這份工作"
+        },
+        {
+          "en": "be well-suited for families",
+          "zh": "非常適合家庭"
+        }
+      ],
+      "usage": "推薦信、面試後討論人選",
+      "note": "後面接 to 或 for。放在 be 動詞後面時，也常寫成 well suited。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-professional-adj",
+      "word": "professional",
+      "pos": "adj. / n.",
+      "ipa": "/prəˈfeʃənl/",
+      "zh": "專業的；專業人士",
+      "example": {
+        "en": "My photos never look good, so we need a professional photographer.",
+        "zh": "我拍的照片都不好看，所以我們需要專業攝影師。"
+      },
+      "collocations": [
+        {
+          "en": "professional advice",
+          "zh": "專業建議"
+        },
+        {
+          "en": "a professional team",
+          "zh": "專業團隊"
+        },
+        {
+          "en": "a health professional",
+          "zh": "醫療專業人員"
+        }
+      ],
+      "usage": "徵才廣告、公司介紹自己的服務團隊",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-empty-adj",
+      "word": "empty",
+      "pos": "adj.",
+      "ipa": "/ˈempti/",
+      "zh": "空的",
+      "example": {
+        "en": "There is no food left. The fridge is empty.",
+        "zh": "沒有食物了，冰箱是空的。"
+      },
+      "collocations": [
+        {
+          "en": "an empty box",
+          "zh": "一個空箱子"
+        },
+        {
+          "en": "an empty seat",
+          "zh": "空座位"
+        }
+      ],
+      "usage": "Part 1 描述沒有人的座位或沒放東西的架子",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-describe-v",
+      "word": "describe",
+      "pos": "v.",
+      "ipa": "/dɪˈskraɪb/",
+      "zh": "描述",
+      "example": {
+        "en": "Can you describe your lost bag? What color is it?",
+        "zh": "你可以描述一下遺失的包包嗎？是什麼顏色的？"
+      },
+      "collocations": [
+        {
+          "en": "describe the picture",
+          "zh": "描述這張圖"
+        },
+        {
+          "en": "describe the problem",
+          "zh": "描述問題"
+        }
+      ],
+      "usage": "客服請顧客說明問題、失物招領",
+      "note": "後面直接接要描述的東西，不加 about。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-fresh-adj",
+      "word": "fresh",
+      "pos": "adj.",
+      "ipa": "/freʃ/",
+      "zh": "新鮮的",
+      "example": {
+        "en": "This bread is still warm and fresh from the oven.",
+        "zh": "這個麵包剛出爐，還是熱的，很新鮮。"
+      },
+      "collocations": [
+        {
+          "en": "fresh fruit",
+          "zh": "新鮮水果"
+        },
+        {
+          "en": "fresh air",
+          "zh": "新鮮空氣"
+        }
+      ],
+      "usage": "餐廳、超市和麵包店的廣告",
+      "category": "dining",
+      "difficulty": 1
+    },
+    {
+      "id": "w-occupied-adj",
+      "word": "occupied",
+      "pos": "adj.",
+      "ipa": "/ˈɑːkjəpaɪd/",
+      "zh": "使用中的、有人的",
+      "example": {
+        "en": "The seat is occupied, so you can't sit there.",
+        "zh": "這個座位有人，所以你不能坐那裡。"
+      },
+      "collocations": [
+        {
+          "en": "fully occupied",
+          "zh": "客滿、全部有人使用"
+        },
+        {
+          "en": "an occupied room",
+          "zh": "有人使用的房間"
+        }
+      ],
+      "usage": "Part 1 描述座位有人坐，也會出現在廁所門上",
+      "category": "travel",
+      "difficulty": 4
+    },
+    {
+      "id": "w-outdoors-adv",
+      "word": "outdoors",
+      "pos": "adv.",
+      "ipa": "/ˌaʊtˈdɔːrz/",
+      "zh": "在戶外",
+      "example": {
+        "en": "On sunny days, the children play outdoors in the park.",
+        "zh": "天氣晴朗時，孩子們會到戶外，在公園裡玩。"
+      },
+      "collocations": [
+        {
+          "en": "eat outdoors",
+          "zh": "在戶外用餐"
+        },
+        {
+          "en": "work outdoors",
+          "zh": "在戶外工作"
+        }
+      ],
+      "usage": "Part 1 描述人們在室外用餐或活動",
+      "note": "放在動詞後面用 outdoors；放在名詞前面用形容詞 outdoor，例如 an outdoor table。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-crowded-adj",
+      "word": "crowded",
+      "pos": "adj.",
+      "ipa": "/ˈkraʊdɪd/",
+      "zh": "擁擠的",
+      "example": {
+        "en": "The bus was so crowded that I couldn't move.",
+        "zh": "公車擠到我動不了。"
+      },
+      "collocations": [
+        {
+          "en": "a crowded train",
+          "zh": "擁擠的火車"
+        },
+        {
+          "en": "be crowded with people",
+          "zh": "擠滿了人"
+        }
+      ],
+      "usage": "通勤對話、Part 1 描述人很多的街道",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-several-adj",
+      "word": "several",
+      "pos": "adj.",
+      "ipa": "/ˈsevrəl/",
+      "zh": "幾個、數個",
+      "example": {
+        "en": "Several people are standing in line, maybe five or six.",
+        "zh": "有幾個人在排隊，大概五、六個。"
+      },
+      "collocations": [
+        {
+          "en": "several times",
+          "zh": "好幾次"
+        },
+        {
+          "en": "several days",
+          "zh": "好幾天"
+        }
+      ],
+      "usage": "Part 1 描述三個以上的人或物品",
+      "note": "後面接複數名詞，例如 several boxes。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-various-adj",
+      "word": "various",
+      "pos": "adj.",
+      "ipa": "/ˈveriəs/",
+      "zh": "各式各樣的",
+      "example": {
+        "en": "The shop sells various drinks, such as tea, coffee, and juice.",
+        "zh": "這家店賣各式各樣的飲料，例如茶、咖啡和果汁。"
+      },
+      "collocations": [
+        {
+          "en": "for various reasons",
+          "zh": "因為各種原因"
+        },
+        {
+          "en": "various colors",
+          "zh": "各種顏色"
+        }
+      ],
+      "usage": "產品介紹說明有多種款式可以選",
+      "note": "後面接複數名詞，例如 various sizes。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-similar-adj",
+      "word": "similar",
+      "pos": "adj.",
+      "ipa": "/ˈsɪməlɚ/",
+      "zh": "相似的",
+      "example": {
+        "en": "My bag is similar to yours, but mine is bigger.",
+        "zh": "我的包包和你的很像，但我的比較大。"
+      },
+      "collocations": [
+        {
+          "en": "similar to this one",
+          "zh": "和這個相似"
+        },
+        {
+          "en": "a similar product",
+          "zh": "類似的產品"
+        }
+      ],
+      "usage": "顧客請店員找類似的商品",
+      "note": "說「和……相似」時，後面加 to，不加 with。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-familiar-adj",
+      "word": "familiar",
+      "pos": "adj.",
+      "ipa": "/fəˈmɪljɚ/",
+      "zh": "熟悉的",
+      "example": {
+        "en": "After ten years here, I'm familiar with every street.",
+        "zh": "在這裡住了十年，我對每條街都很熟。"
+      },
+      "collocations": [
+        {
+          "en": "be familiar with the area",
+          "zh": "熟悉這一帶"
+        },
+        {
+          "en": "a familiar face",
+          "zh": "熟悉的面孔"
+        }
+      ],
+      "usage": "徵才廣告要求熟悉某種軟體或工作",
+      "note": "說人熟悉某件事時，後面加 with。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-heavy-adj",
+      "word": "heavy",
+      "pos": "adj.",
+      "ipa": "/ˈhevi/",
+      "zh": "重的；大量的",
+      "example": {
+        "en": "This box is too heavy for one person to lift.",
+        "zh": "這個箱子太重了，一個人抬不起來。"
+      },
+      "collocations": [
+        {
+          "en": "heavy traffic",
+          "zh": "繁忙的交通"
+        },
+        {
+          "en": "heavy rain",
+          "zh": "大雨"
+        },
+        {
+          "en": "a heavy bag",
+          "zh": "很重的包包"
+        }
+      ],
+      "usage": "廣播說明塞車或大雨，也用來描述包裹",
+      "note": "英文說雨很大、車很多時用 heavy，不用 big。",
+      "category": "transport",
+      "difficulty": 1
+    },
+    {
+      "id": "w-quiet-adj",
+      "word": "quiet",
+      "pos": "adj.",
+      "ipa": "/ˈkwaɪət/",
+      "zh": "安靜的",
+      "example": {
+        "en": "Please be quiet. The baby is sleeping.",
+        "zh": "請安靜，寶寶在睡覺。"
+      },
+      "collocations": [
+        {
+          "en": "a quiet street",
+          "zh": "安靜的街道"
+        },
+        {
+          "en": "keep quiet",
+          "zh": "保持安靜"
+        }
+      ],
+      "usage": "租屋廣告、飯店介紹環境",
+      "note": "不要和 quite（相當）搞混，兩個字的拼法和發音都不同。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-wide-adj",
+      "word": "wide",
+      "pos": "adj.",
+      "ipa": "/waɪd/",
+      "zh": "寬的",
+      "example": {
+        "en": "Two trucks can pass each other on this wide road.",
+        "zh": "這條路很寬，兩輛卡車可以同時通過。"
+      },
+      "collocations": [
+        {
+          "en": "a wide street",
+          "zh": "寬敞的街道"
+        },
+        {
+          "en": "a wide selection",
+          "zh": "多樣的選擇"
+        }
+      ],
+      "usage": "說明家具尺寸，或廣告中的 a wide selection",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-full-adj",
+      "word": "full",
+      "pos": "adj.",
+      "ipa": "/fʊl/",
+      "zh": "滿的；完整的",
+      "example": {
+        "en": "No more coffee, please. My cup is full.",
+        "zh": "請不要再倒咖啡了，我的杯子已經滿了。"
+      },
+      "collocations": [
+        {
+          "en": "be full of people",
+          "zh": "滿滿都是人"
+        },
+        {
+          "en": "a full refund",
+          "zh": "全額退款"
+        }
+      ],
+      "usage": "說明停車場或班次已滿，以及退款規定",
+      "note": "說「裝滿某物」時，後面加 of，例如 full of water。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-modern-adj",
+      "word": "modern",
+      "pos": "adj.",
+      "ipa": "/ˈmɑːdɚn/",
+      "zh": "現代的",
+      "example": {
+        "en": "Old houses stand beside modern glass buildings in this city.",
+        "zh": "在這座城市裡，老房子旁邊就是現代的玻璃大樓。"
+      },
+      "collocations": [
+        {
+          "en": "modern art",
+          "zh": "現代藝術"
+        },
+        {
+          "en": "a modern office",
+          "zh": "現代化的辦公室"
+        }
+      ],
+      "usage": "博物館展覽、飯店和辦公大樓介紹",
+      "category": "travel",
+      "difficulty": 2
+    }
+  ],
+  "grammar": {
+    "title": "形容詞與副詞的位置",
+    "points": [
+      {
+        "heading": "形容詞：放在名詞前面，或 be 動詞後面",
+        "body": "看到空格後面有名詞，前面通常要放形容詞。be 動詞後面也可以放形容詞，用來說明主詞。look（看起來）、smell（聞起來）、feel（感覺）這類動詞後面也接形容詞，不接副詞。",
+        "examples": [
+          {
+            "en": "This is a quiet room.",
+            "zh": "這是一間安靜的房間。"
+          },
+          {
+            "en": "The boxes are heavy.",
+            "zh": "這些箱子很重。"
+          },
+          {
+            "en": "The cake looks good.",
+            "zh": "這個蛋糕看起來很好吃。"
+          }
+        ]
+      },
+      {
+        "heading": "副詞：說明動作怎麼做",
+        "body": "很多副詞是形容詞加 ly，例如 careful 變 carefully。副詞常放在動詞後面；動詞後面如果有受詞，就放在受詞後面。quickly 這類副詞也可以放在動詞前面，但不要放在動詞和受詞中間。也有例外：fast 和 hard 當副詞時不加 ly，good 的副詞是 well，friendly 雖然有 ly，卻是形容詞。",
+        "examples": [
+          {
+            "en": "The team works quickly.",
+            "zh": "這個團隊工作很快。"
+          },
+          {
+            "en": "She reads every email carefully.",
+            "zh": "她仔細閱讀每封電子郵件。"
+          },
+          {
+            "en": "He quickly opens the box.",
+            "zh": "他很快地打開箱子。"
+          }
+        ]
+      },
+      {
+        "heading": "very、usually 這類副詞的位置",
+        "body": "very 和 really 可以加強形容詞的意思，要放在形容詞前面。usually、always、often 說明多久發生一次，通常放在 be 動詞後面、一般動詞前面。",
+        "examples": [
+          {
+            "en": "The station is very crowded.",
+            "zh": "車站非常擁擠。"
+          },
+          {
+            "en": "Our manager is usually busy.",
+            "zh": "我們經理通常很忙。"
+          },
+          {
+            "en": "We often eat outdoors.",
+            "zh": "我們常常在戶外用餐。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d08-g1",
+        "stem": "The library has a ___ room for reading.",
+        "options": [
+          "quietly",
+          "quiet",
+          "quiets",
+          "to quiet"
+        ],
+        "answer": 1,
+        "explain": "空格後面是名詞 room，要用形容詞 quiet 說明是什麼樣的房間。quietly 是副詞，不能直接說明名詞；quiets 和 to quiet 都是動詞「使安靜」的形式，不能放在 a 和 room 中間。"
+      },
+      {
+        "id": "d08-g2",
+        "stem": "Mr. Okafor checks every file ___.",
+        "options": [
+          "careful",
+          "care",
+          "cares",
+          "carefully"
+        ],
+        "answer": 3,
+        "explain": "空格說明他「怎麼檢查」檔案，要用副詞 carefully，放在受詞 every file 後面。careful 是形容詞，不能說明動詞 checks；care 是名詞或動詞原形，cares 是加 s 的動詞，句子已經有動詞 checks，都不能直接接在後面。"
+      },
+      {
+        "id": "d08-g3",
+        "stem": "The first train is ___ crowded.",
+        "options": [
+          "usual",
+          "use",
+          "usually",
+          "uses"
+        ],
+        "answer": 2,
+        "explain": "這句已經有 be 動詞 is 和形容詞 crowded，中間要放副詞 usually，表示「通常很擁擠」。usual 是形容詞，不能說明另一個形容詞 crowded；use 和 uses 的意思是使用，放在 is 和 crowded 中間不通。"
+      },
+      {
+        "id": "d08-g4",
+        "stem": "This bread looks ___ and smells good.",
+        "options": [
+          "fresh",
+          "freshly",
+          "freshness",
+          "freshen"
+        ],
+        "answer": 0,
+        "explain": "looks 在這裡是「看起來」，後面接形容詞，所以用 fresh，和後面的 smells good 用法相同。freshly 是副詞，不能說明麵包的狀態；freshness 是名詞「新鮮」，不能直接接在 looks 後面；freshen 是動詞，這裡已經有動詞 looks。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d08-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Is this seat free?"
+        }
+      ],
+      "scriptZh": "這個座位是空的嗎？（A）抱歉，這裡有人坐了。（B）是的，她星期五有空。（C）請給我兩張免費的票。",
+      "questions": [
+        {
+          "id": "d08-l1-q1",
+          "options": [
+            "Sorry, it's occupied.",
+            "Yes, she's free on Friday.",
+            "Two free tickets, please."
+          ],
+          "answer": 0,
+          "explain": "這裡的 free 是「沒有人用」的意思，A 說座位已經有人了。B 說的是 she 有沒有空，問句問的是座位，不是某個人；C 的 free 是「免費的」，是在要票，沒有回答座位有沒有人。"
+        }
+      ]
+    },
+    {
+      "id": "d08-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "How is the new cafe downtown?"
+        }
+      ],
+      "scriptZh": "市中心新開的咖啡店怎麼樣？（A）我很好，謝謝。（B）很擠，但東西好吃。（C）走路大約十分鐘。",
+      "questions": [
+        {
+          "id": "d08-l2-q1",
+          "options": [
+            "I'm fine, thank you.",
+            "It's crowded, but the food is good.",
+            "About ten minutes on foot."
+          ],
+          "answer": 1,
+          "explain": "How is 加上店名，是問這家店怎麼樣，B 說明人很多，但東西好吃。A 是回答 How are you，問句問的不是人好不好；C 回答的是走路要多久，問句沒有問距離或時間。"
+        }
+      ]
+    },
+    {
+      "id": "d08-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Which box is empty?"
+        }
+      ],
+      "scriptZh": "哪一個箱子是空的？（A）不，火車滿了。（B）總共十五個箱子。（C）門旁邊那個大的。",
+      "questions": [
+        {
+          "id": "d08-l3-q1",
+          "options": [
+            "No, the train is full.",
+            "Fifteen boxes in total.",
+            "The large one by the door."
+          ],
+          "answer": 2,
+          "explain": "Which box 問是哪一個箱子，C 用 the large one 指出是門旁邊那個大的。A 用了 No，但 Which 問句不能用 Yes 或 No 回答，而且說的是火車；B 回答的是數量，只是重複了 box 這個字。"
+        }
+      ]
+    },
+    {
+      "id": "d08-l4",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Can you describe your lost bag?"
+        }
+      ],
+      "scriptZh": "你可以描述一下你遺失的包包嗎？（A）它是藍色的，而且很大。（B）可以，他今天回來了。（C）最後一班公車誤點了。",
+      "questions": [
+        {
+          "id": "d08-l4-q1",
+          "options": [
+            "It's blue and very large.",
+            "Yes, he's back today.",
+            "The last bus is late."
+          ],
+          "answer": 0,
+          "explain": "對方請你描述包包，A 說明顏色和大小。B 的 he 在問句中沒有對應的人，只是用發音接近 bag 的 back 來混淆；C 說的是公車，只是用發音接近 lost 的 last 來混淆。"
+        }
+      ]
+    },
+    {
+      "id": "d08-l5",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Are you familiar with this area?"
+        }
+      ],
+      "scriptZh": "你對這一帶熟嗎？（A）我的家人都很高。（B）不熟，這是我第一次來。（C）它們看起來很像。",
+      "questions": [
+        {
+          "id": "d08-l5-q1",
+          "options": [
+            "My family is very tall.",
+            "No, this is my first visit.",
+            "They look similar."
+          ],
+          "answer": 1,
+          "explain": "Are you 開頭的問句可以用 Yes 或 No 回答，B 說不熟，因為是第一次來。A 說的是家人的身高，只是用發音接近 familiar 的 family 來混淆；C 的 They 在問句中沒有對應的東西，similar 也只是聽起來像 familiar。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d08-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "advertisement",
+          "text": "NOW OPEN: Brightway Cafe\n\nBrightway Foods has a new cafe downtown! You can find us next to the Crestview Books store.\n\n- Fresh bread every morning\n- Affordable lunches with local vegetables\n- A quiet garden for eating outdoors\n\nThis week only: Buy any lunch and get a free coffee!\n\nOpen daily from 7:00 A.M. to 6:00 P.M.\n\nDo you need a table for a large group? Please call our manager, Mei-Ling Chou, at 555-0142."
+        }
+      ],
+      "documentZh": "新開幕：Brightway Cafe。Brightway Foods 在市中心開了一家新的咖啡店！我們就在 Crestview Books 書店旁邊。每天早上供應新鮮麵包；價格合理的午餐，使用當地蔬菜；還有安靜的花園，可以在戶外用餐。只限本週：購買任一份午餐，就送一杯免費咖啡！每天上午 7 點到下午 6 點營業。人數較多、需要訂位嗎？請撥 555-0142 聯絡我們的經理 Mei-Ling Chou。",
+      "questions": [
+        {
+          "id": "d08-r1-q1",
+          "stem": "What is the advertisement for?",
+          "options": [
+            "A cooking class",
+            "A garden tour",
+            "A new cafe",
+            "A vegetable market"
+          ],
+          "answer": 2,
+          "explain": "文中寫 Brightway Foods has a new cafe downtown，所以是新咖啡店的廣告。烹飪課沒有提到；花園只是店裡可以用餐的地方，不是導覽行程；蔬菜是午餐的食材，不是在介紹菜市場。"
+        },
+        {
+          "id": "d08-r1-q2",
+          "stem": "Where is Brightway Cafe?",
+          "options": [
+            "Beside a bookstore",
+            "Inside a hotel",
+            "Behind a school",
+            "Across from a park"
+          ],
+          "answer": 0,
+          "explain": "文中寫 next to the Crestview Books store，意思是在書店旁邊，beside 和 next to 的意思相同。飯店、學校和公園在文中都沒有提到。"
+        },
+        {
+          "id": "d08-r1-q3",
+          "stem": "How can customers get a free coffee?",
+          "options": [
+            "By calling the manager",
+            "By buying lunch",
+            "By arriving before 7:00 A.M.",
+            "By bringing a large group"
+          ],
+          "answer": 1,
+          "explain": "文中寫 Buy any lunch and get a free coffee，所以買午餐就能得到免費咖啡。打電話給經理是人多需要訂位時才做的事，不會因此送咖啡；早上 7 點是開門時間，7 點前還沒營業；帶很多人來也沒有送咖啡的優惠。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d08-p1",
+      "stem": "The doctors at Pinewood Clinic are very ___.",
+      "options": [
+        "profession",
+        "professionally",
+        "professional",
+        "professions"
+      ],
+      "answer": 2,
+      "explain": "空格在 are very 後面，用來說明醫師，所以用形容詞 professional。profession 和 professions 是名詞「職業」，前面不能加 very；professionally 是副詞，不能用來說明主詞 doctors。"
+    },
+    {
+      "id": "d08-p2",
+      "stem": "This box is ___. There is nothing in it.",
+      "options": [
+        "full",
+        "crowded",
+        "occupied",
+        "empty"
+      ],
+      "answer": 3,
+      "explain": "後句說裡面什麼都沒有，所以箱子是空的，用 empty。full 是滿的，意思正好相反；crowded 是擠滿人或東西，occupied 是有人使用，都不符合「裡面沒有東西」。"
+    },
+    {
+      "id": "d08-p3",
+      "stem": "Mr. Kumar ___ answers every email from customers.",
+      "options": [
+        "quick",
+        "quickly",
+        "quickness",
+        "quickens"
+      ],
+      "answer": 1,
+      "explain": "空格說明他「怎麼回覆」，要用副詞 quickly，放在動詞 answers 前面。quick 是形容詞，不能說明動詞；quickness 是名詞「快速」，不能放在主詞和動詞中間；quickens 是動詞「加快」，但句子已經有動詞 answers。"
+    },
+    {
+      "id": "d08-p4",
+      "stem": "Ms. Adeyemi is ___ with this part of town.",
+      "options": [
+        "familiar",
+        "similar",
+        "several",
+        "various"
+      ],
+      "answer": 0,
+      "explain": "be familiar with 是「熟悉」，這句說她對城裡這一帶很熟。similar 是相似的，後面要加 to，不加 with；several 是幾個，various 是各式各樣的，都要搭配複數的人或物，不能用來說明一個人。"
+    },
+    {
+      "id": "d08-p5",
+      "stem": "It's sunny today, so let's eat ___.",
+      "options": [
+        "outdoor",
+        "crowded",
+        "outdoors",
+        "affordable"
+      ],
+      "answer": 2,
+      "explain": "空格說明在哪裡吃，要用副詞 outdoors「在戶外」，放在動詞 eat 後面。outdoor 少了 s，是形容詞，要放在名詞前面；crowded 是擁擠的，affordable 是價格合理的，兩個都是形容詞，不能說明動詞 eat。"
+    },
+    {
+      "id": "d08-p6",
+      "stem": "The meeting room is ___ now, so we can use it.",
+      "options": [
+        "occupied",
+        "available",
+        "crowded",
+        "difficult"
+      ],
+      "answer": 1,
+      "explain": "後句說可以使用會議室，所以會議室現在是空著的，用 available。occupied 是有人在使用，crowded 是擠滿人，都和可以使用矛盾；difficult 是困難的，用來說問題或工作，不用來說房間。"
+    }
+  ]
+}

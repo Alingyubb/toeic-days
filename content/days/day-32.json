@@ -1,0 +1,904 @@
+{
+  "day": 32,
+  "title": "產品與設備",
+  "goal": "能看懂產品介紹和使用說明，並正確使用 if（如果）和 unless（除非）說明條件。",
+  "words": [
+    {
+      "id": "w-machine-n",
+      "word": "machine",
+      "pos": "n.",
+      "ipa": "/məˈʃiːn/",
+      "zh": "機器",
+      "example": {
+        "en": "This machine washes and dries clothes in two hours.",
+        "zh": "這台機器兩小時就能把衣服洗好、烘乾。"
+      },
+      "collocations": [
+        { "en": "a washing machine", "zh": "洗衣機" },
+        { "en": "a vending machine", "zh": "自動販賣機" },
+        { "en": "a coffee machine", "zh": "咖啡機" }
+      ],
+      "usage": "Part 1 描述操作機器的照片、辦公室設備故障的對話",
+      "note": "ch 在這個字裡唸 /ʃ/，重音在第二音節。",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-device-n",
+      "word": "device",
+      "pos": "n.",
+      "ipa": "/dɪˈvaɪs/",
+      "zh": "裝置",
+      "example": {
+        "en": "Small devices like phones and cameras are easy to lose.",
+        "zh": "手機和相機這類小型裝置很容易弄丟。"
+      },
+      "collocations": [
+        { "en": "a mobile device", "zh": "行動裝置" },
+        { "en": "a medical device", "zh": "醫療器材" }
+      ],
+      "usage": "產品介紹、開會或搭機前請大家關閉裝置的公告",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-operate-v",
+      "word": "operate",
+      "pos": "v.",
+      "ipa": "/ˈɑːpəreɪt/",
+      "zh": "操作、經營",
+      "example": {
+        "en": "You need special training to operate this large printer.",
+        "zh": "你需要受過專門訓練，才能操作這台大型印表機。"
+      },
+      "collocations": [
+        { "en": "operate a machine", "zh": "操作機器" },
+        { "en": "operate a business", "zh": "經營事業" }
+      ],
+      "usage": "使用手冊、工廠的安全規定",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-operation-n",
+      "word": "operation",
+      "pos": "n.",
+      "ipa": "/ˌɑːpəˈreɪʃn/",
+      "zh": "營運、運轉",
+      "example": {
+        "en": "Daily operations stopped when the factory lost power.",
+        "zh": "工廠停電時，日常營運都停了下來。"
+      },
+      "collocations": [
+        { "en": "hours of operation", "zh": "營業時間" },
+        { "en": "be in operation", "zh": "運轉中、營運中" }
+      ],
+      "usage": "商店公告的營業時間、公司介紹中的營運狀況",
+      "note": "指公司的日常營運時，常用複數 operations。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-manual-n",
+      "word": "manual",
+      "pos": "n. / adj.",
+      "ipa": "/ˈmænjuəl/",
+      "zh": "使用手冊；手動的",
+      "example": {
+        "en": "The manual explains how to clean the coffee maker.",
+        "zh": "使用手冊說明了如何清潔咖啡機。"
+      },
+      "collocations": [
+        { "en": "read the manual", "zh": "閱讀手冊" },
+        { "en": "a user manual", "zh": "使用手冊" },
+        { "en": "manual work", "zh": "體力工作、手工作業" }
+      ],
+      "usage": "產品包裝內容、請同事查閱操作方式的對話",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-feature-n",
+      "word": "feature",
+      "pos": "n. / v.",
+      "ipa": "/ˈfiːtʃɚ/",
+      "zh": "特色、特點；以…為特色",
+      "example": {
+        "en": "My favorite feature of this phone is its camera.",
+        "zh": "這支手機我最喜歡的特點是它的相機。"
+      },
+      "collocations": [
+        { "en": "a new feature", "zh": "新功能" },
+        { "en": "a special feature", "zh": "特殊設計、特殊功能" },
+        { "en": "safety features", "zh": "安全設計" }
+      ],
+      "usage": "產品網頁條列產品特色的標題",
+      "note": "介紹產品時也常譯成「功能」，指吸引人的特點；function 則強調東西的用途。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-function-n",
+      "word": "function",
+      "pos": "n. / v.",
+      "ipa": "/ˈfʌŋkʃn/",
+      "zh": "功能；運作",
+      "example": {
+        "en": "What is the function of this red switch?",
+        "zh": "這個紅色開關的功能是什麼？"
+      },
+      "collocations": [
+        { "en": "the main function", "zh": "主要功能" },
+        { "en": "function properly", "zh": "正常運作" }
+      ],
+      "usage": "說明機器的用途、回報設備無法正常運作",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-software-n",
+      "word": "software",
+      "pos": "n.",
+      "ipa": "/ˈsɔːftwer/",
+      "zh": "軟體",
+      "example": {
+        "en": "With this software, anyone can design a website.",
+        "zh": "有了這套軟體，任何人都能設計網站。"
+      },
+      "collocations": [
+        { "en": "design software", "zh": "設計軟體" },
+        { "en": "update the software", "zh": "更新軟體" },
+        { "en": "a piece of software", "zh": "一套軟體" }
+      ],
+      "usage": "Part 3 同事詢問電腦問題的對話",
+      "note": "不可數名詞，不加 s。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-hardware-n",
+      "word": "hardware",
+      "pos": "n.",
+      "ipa": "/ˈhɑːrdwer/",
+      "zh": "硬體",
+      "example": {
+        "en": "Keyboards and screens are types of computer hardware.",
+        "zh": "鍵盤和螢幕都屬於電腦硬體。"
+      },
+      "collocations": [
+        { "en": "computer hardware", "zh": "電腦硬體" },
+        { "en": "a hardware store", "zh": "五金行" }
+      ],
+      "usage": "資訊部門的通知；hardware store（五金行）也常出現在對話中",
+      "note": "不可數名詞，不加 s。也可以指五金用品。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-install-v",
+      "word": "install",
+      "pos": "v.",
+      "ipa": "/ɪnˈstɔːl/",
+      "zh": "安裝",
+      "example": {
+        "en": "It took two men to install the air conditioner.",
+        "zh": "動用了兩個人才把冷氣安裝好。"
+      },
+      "collocations": [
+        { "en": "install software", "zh": "安裝軟體" },
+        { "en": "install new lights", "zh": "安裝新的燈" }
+      ],
+      "usage": "Part 1 裝設設備的照片、更換辦公室設備的通知",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-connect-v",
+      "word": "connect",
+      "pos": "v.",
+      "ipa": "/kəˈnekt/",
+      "zh": "連接",
+      "example": {
+        "en": "Can you connect this laptop to the projector?",
+        "zh": "你可以把這台筆電連接到投影機嗎？"
+      },
+      "collocations": [
+        { "en": "connect to the Internet", "zh": "連上網路" },
+        { "en": "connect the cable", "zh": "接上連接線" }
+      ],
+      "usage": "會議前準備設備、產品使用步驟",
+      "note": "常用句型是 connect A to B，把 A 連接到 B。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-replace-v",
+      "word": "replace",
+      "pos": "v.",
+      "ipa": "/rɪˈpleɪs/",
+      "zh": "更換、取代",
+      "example": {
+        "en": "We replaced the broken window with a new one.",
+        "zh": "我們把破掉的窗戶換成了新的。"
+      },
+      "collocations": [
+        { "en": "replace the battery", "zh": "更換電池" },
+        { "en": "replace an old machine", "zh": "汰換舊機器" }
+      ],
+      "usage": "維修對話、說明何時要換零件的使用手冊",
+      "note": "replace A with B 是「把 A 換成 B」，A 是舊的。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-access-n",
+      "word": "access",
+      "pos": "n.",
+      "ipa": "/ˈækses/",
+      "zh": "使用權限、通道",
+      "example": {
+        "en": "Only managers have access to the storage room.",
+        "zh": "只有經理有進入儲藏室的權限。"
+      },
+      "collocations": [
+        { "en": "have access to the files", "zh": "有權限使用檔案" },
+        { "en": "Internet access", "zh": "網路連線" }
+      ],
+      "usage": "Part 5 考 have access to、飯店介紹提供的網路",
+      "note": "不可數名詞，後面常用 to 接可以使用或進入的東西。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-compatible-adj",
+      "word": "compatible",
+      "pos": "adj.",
+      "ipa": "/kəmˈpætəbl/",
+      "zh": "相容的",
+      "example": {
+        "en": "The game isn't compatible with old computers, so it won't open.",
+        "zh": "這款遊戲和舊電腦不相容，所以打不開。"
+      },
+      "collocations": [
+        { "en": "be compatible with", "zh": "和…相容" },
+        { "en": "a compatible printer", "zh": "相容的印表機" }
+      ],
+      "usage": "軟體或配件的產品說明，列出可搭配的機型",
+      "note": "介系詞用 with。",
+      "category": "shopping",
+      "difficulty": 4
+    },
+    {
+      "id": "w-automatic-adj",
+      "word": "automatic",
+      "pos": "adj.",
+      "ipa": "/ˌɔːtəˈmætɪk/",
+      "zh": "自動的",
+      "example": {
+        "en": "Nobody touched the automatic doors; they opened by themselves.",
+        "zh": "沒有人碰那道自動門，它自己打開了。"
+      },
+      "collocations": [
+        { "en": "automatic doors", "zh": "自動門" },
+        { "en": "automatic payment", "zh": "自動扣款" }
+      ],
+      "usage": "家電功能介紹、銀行自動扣款服務",
+      "note": "副詞是 automatically，意思是「自動地」。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-appliance-n",
+      "word": "appliance",
+      "pos": "n.",
+      "ipa": "/əˈplaɪəns/",
+      "zh": "家電、電器",
+      "example": {
+        "en": "Appliances such as refrigerators are on the fourth floor.",
+        "zh": "冰箱這類的家電在四樓。"
+      },
+      "collocations": [
+        { "en": "kitchen appliances", "zh": "廚房電器" },
+        { "en": "an appliance store", "zh": "電器行" }
+      ],
+      "usage": "百貨公司廣播、電器行特賣廣告",
+      "note": "通常指洗衣機、冰箱等家裡用的電器。不要和 application（申請）搞混。",
+      "category": "shopping",
+      "difficulty": 4
+    },
+    {
+      "id": "w-battery-n",
+      "word": "battery",
+      "pos": "n.",
+      "ipa": "/ˈbætəri/",
+      "zh": "電池",
+      "example": {
+        "en": "My phone battery is low, so let's talk later.",
+        "zh": "我的手機電池快沒電了，我們晚點再聊。"
+      },
+      "collocations": [
+        { "en": "battery life", "zh": "電池續航力" },
+        { "en": "charge the battery", "zh": "幫電池充電" }
+      ],
+      "usage": "產品規格中的電池續航時間、裝置沒電的對話",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-wireless-adj",
+      "word": "wireless",
+      "pos": "adj.",
+      "ipa": "/ˈwaɪɚləs/",
+      "zh": "無線的",
+      "example": {
+        "en": "I bought a wireless mouse because I hate cables.",
+        "zh": "我買了無線滑鼠，因為我討厭連接線。"
+      },
+      "collocations": [
+        { "en": "wireless headphones", "zh": "無線耳機" },
+        { "en": "wireless Internet", "zh": "無線網路" }
+      ],
+      "usage": "耳機、鍵盤等產品廣告、飯店的網路服務說明",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-portable-adj",
+      "word": "portable",
+      "pos": "adj.",
+      "ipa": "/ˈpɔːrtəbl/",
+      "zh": "可攜式的",
+      "example": {
+        "en": "She carries a portable fan in her bag every summer.",
+        "zh": "她每年夏天都在包包裡帶一台可攜式電風扇。"
+      },
+      "collocations": [
+        { "en": "a portable speaker", "zh": "可攜式喇叭" },
+        { "en": "a portable charger", "zh": "行動電源" }
+      ],
+      "usage": "強調產品小巧、方便帶出門的廣告",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-specification-n",
+      "word": "specification",
+      "pos": "n.",
+      "ipa": "/ˌspesɪfɪˈkeɪʃn/",
+      "zh": "規格",
+      "example": {
+        "en": "Check the product specifications for the size and weight.",
+        "zh": "請查看產品規格，了解尺寸和重量。"
+      },
+      "collocations": [
+        { "en": "product specifications", "zh": "產品規格" },
+        { "en": "meet the specifications", "zh": "符合規格" }
+      ],
+      "usage": "產品網頁的規格表、向供應商訂製產品的信件",
+      "note": "常用複數 specifications，口語會縮短成 specs。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-installation-n",
+      "word": "installation",
+      "pos": "n.",
+      "ipa": "/ˌɪnstəˈleɪʃn/",
+      "zh": "安裝作業",
+      "example": {
+        "en": "How long will the installation of the new lights take?",
+        "zh": "安裝新的燈需要多久時間？"
+      },
+      "collocations": [
+        { "en": "free installation", "zh": "免費安裝" },
+        { "en": "an installation fee", "zh": "安裝費" }
+      ],
+      "usage": "家電廣告中的免費安裝服務、施工通知",
+      "note": "動詞是 install，Part 5 可能會考怎麼分辨這兩個字的詞性。",
+      "category": "shopping",
+      "difficulty": 4
+    },
+    {
+      "id": "w-accessory-n",
+      "word": "accessory",
+      "pos": "n.",
+      "ipa": "/əkˈsesəri/",
+      "zh": "配件",
+      "example": {
+        "en": "This phone case is our best-selling accessory.",
+        "zh": "這款手機殼是我們賣得最好的配件。"
+      },
+      "collocations": [
+        { "en": "phone accessories", "zh": "手機配件" },
+        { "en": "fashion accessories", "zh": "服飾配件" }
+      ],
+      "usage": "商店樓層介紹、加購配件的廣告",
+      "note": "複數把 y 改成 ies，寫成 accessories。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-upgrade-v",
+      "word": "upgrade",
+      "pos": "v.",
+      "ipa": "/ˌʌpˈɡreɪd/",
+      "zh": "升級",
+      "example": {
+        "en": "Let's upgrade our slow computers to a faster model.",
+        "zh": "我們把速度慢的電腦升級成更快的機型吧。"
+      },
+      "collocations": [
+        { "en": "upgrade the software", "zh": "升級軟體" },
+        { "en": "upgrade to a suite", "zh": "升等為套房" }
+      ],
+      "usage": "系統升級通知、飯店升等房型或機票升等",
+      "note": "當名詞時，重音通常移到第一音節：/ˈʌpɡreɪd/。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-electronic-adj",
+      "word": "electronic",
+      "pos": "adj.",
+      "ipa": "/ɪˌlekˈtrɑːnɪk/",
+      "zh": "電子的",
+      "example": {
+        "en": "Electronic books are lighter than paper ones.",
+        "zh": "電子書比紙本書輕。"
+      },
+      "collocations": [
+        { "en": "electronic devices", "zh": "電子裝置" },
+        { "en": "an electronic ticket", "zh": "電子票券" }
+      ],
+      "usage": "考場或劇院請大家關閉電子裝置的公告",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-unless-conj",
+      "word": "unless",
+      "pos": "conj.",
+      "ipa": "/ənˈles/",
+      "zh": "除非",
+      "example": {
+        "en": "Don't call me at night unless it is urgent.",
+        "zh": "除非有急事，否則晚上不要打電話給我。"
+      },
+      "collocations": [
+        { "en": "unless you call first", "zh": "除非你先打電話" },
+        { "en": "unless there is a problem", "zh": "除非有問題" }
+      ],
+      "usage": "Part 5 考連接詞、退貨規定的例外情況",
+      "note": "本身已經有「如果不」的意思，後面通常不再加 not。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-turn-on-phr",
+      "word": "turn on",
+      "pos": "phr.",
+      "ipa": "/ˌtɝːn ˈɑːn/",
+      "zh": "打開（電器、燈）",
+      "example": {
+        "en": "It's getting dark. Could you turn on the lights?",
+        "zh": "天色變暗了，你可以把燈打開嗎？"
+      },
+      "collocations": [
+        { "en": "turn on the computer", "zh": "打開電腦" },
+        { "en": "turn on the air conditioner", "zh": "打開冷氣" }
+      ],
+      "usage": "設備操作步驟、Part 2 請同事幫忙的問句",
+      "note": "受詞是 it 或 them 時要放中間：turn it on。打開門窗要用 open。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-turn-off-phr",
+      "word": "turn off",
+      "pos": "phr.",
+      "ipa": "/ˌtɝːn ˈɔːf/",
+      "zh": "關掉（電器、燈）",
+      "example": {
+        "en": "Always turn off the stove before you leave home.",
+        "zh": "出門前一定要關掉爐火。"
+      },
+      "collocations": [
+        { "en": "turn off your phone", "zh": "關閉手機" },
+        { "en": "turn off the engine", "zh": "關掉引擎" }
+      ],
+      "usage": "表演開始前的廣播、下班前的檢查提醒",
+      "note": "受詞是 it 或 them 時要放中間：turn it off。關門窗要用 close。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-plug-in-phr",
+      "word": "plug in",
+      "pos": "phr.",
+      "ipa": "/ˌplʌɡ ˈɪn/",
+      "zh": "插上電源",
+      "example": {
+        "en": "Nothing happened because I forgot to plug in the toaster.",
+        "zh": "什麼反應都沒有，因為我忘了幫烤麵包機插電。"
+      },
+      "collocations": [
+        { "en": "plug in the charger", "zh": "插上充電器" },
+        { "en": "plug in the power cord", "zh": "插上電源線" }
+      ],
+      "usage": "使用說明的第一個步驟、檢查機器為什麼不動",
+      "note": "受詞是 it 或 them 時要放中間：plug it in。拔掉插頭是 unplug。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-button-n",
+      "word": "button",
+      "pos": "n.",
+      "ipa": "/ˈbʌtn/",
+      "zh": "按鈕、鈕扣",
+      "example": {
+        "en": "To open the gate, press the green button.",
+        "zh": "要打開大門，請按綠色按鈕。"
+      },
+      "collocations": [
+        { "en": "press a button", "zh": "按下按鈕" },
+        { "en": "the power button", "zh": "電源鍵" }
+      ],
+      "usage": "機器操作說明、Part 1 按電梯按鈕的照片",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-be-made-of-phr",
+      "word": "be made of",
+      "pos": "phr.",
+      "ipa": "/bi ˈmeɪd əv/",
+      "zh": "由…製成",
+      "example": {
+        "en": "These cups are made of paper, not plastic.",
+        "zh": "這些杯子是紙做的，不是塑膠做的。"
+      },
+      "collocations": [
+        { "en": "be made of wood", "zh": "由木頭製成" },
+        { "en": "be made of metal", "zh": "由金屬製成" }
+      ],
+      "usage": "家具、包包和餐具的材質說明",
+      "note": "看得出材料時常用 of；材料已經改變、看不出來時常用 from，例如 Wine is made from grapes.",
+      "category": "shopping",
+      "difficulty": 2
+    }
+  ],
+  "grammar": {
+    "title": "if 條件句與 unless",
+    "points": [
+      {
+        "heading": "if 這一邊用現在式，另一邊用 will",
+        "body": "說「如果…，就會…」時，先找 if 在哪一邊。if 後面的句子就算講的是未來，動詞也通常用現在式，不加 will；另一邊說結果，才用 will。如果看到 if 加過去式、另一邊用 would，那是在說想像的情況，今天先不練習。",
+        "examples": [
+          { "en": "If it rains tomorrow, we will stay home.", "zh": "如果明天下雨，我們會待在家裡。" },
+          { "en": "If you press this button, the machine will start.", "zh": "如果你按下這個按鈕，機器就會啟動。" },
+          { "en": "She will be happy if you call her.", "zh": "如果你打電話給她，她會很高興。" }
+        ]
+      },
+      {
+        "heading": "結果那一邊也可以是指示或建議",
+        "body": "使用說明和客服信件很常用「If＋現在式, 原形動詞」，意思是「如果…，請…」。另一邊也可以用 can、should、must。if 放在句首時，兩個句子中間要加逗號；if 放在後面時，通常不用逗號。",
+        "examples": [
+          { "en": "If the light is red, replace the battery.", "zh": "如果燈是紅色的，請更換電池。" },
+          { "en": "You can return the bag if you have the receipt.", "zh": "如果你有收據，就可以退這個包包。" }
+        ]
+      },
+      {
+        "heading": "unless 的意思接近 if…not",
+        "body": "unless 的意思是「除非」，也就是「如果不」。它後面同樣用現在式。因為 unless 已經有否定的意思，後面通常不再加 not。做題時，先把 if（如果）和 unless（除非）分別代進去翻成中文，看哪一個合理。",
+        "examples": [
+          { "en": "You can't enter unless you have a ticket.", "zh": "除非你有票，否則不能進場。" },
+          { "en": "You can't enter if you don't have a ticket.", "zh": "如果你沒有票，就不能進場。" },
+          { "en": "We will be late unless we leave now.", "zh": "除非現在就出發，否則我們會遲到。" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d32-g1",
+        "stem": "If the battery ___ low, a red light will come on.",
+        "options": ["will be", "was", "is", "being"],
+        "answer": 2,
+        "explain": "後半句用 will 說結果，if 這一邊要用現在式，所以選 is。will be 是未來式，if 這一邊不加 will；was 是過去式，和後面的 will 不搭配；being 不能單獨當句子的動詞。"
+      },
+      {
+        "id": "d32-g2",
+        "stem": "If you buy two printers today, you ___ a 10 percent discount.",
+        "options": ["will get", "got", "getting", "to get"],
+        "answer": 0,
+        "explain": "if 這一邊已經用現在式 buy，另一邊說明結果，所以用 will get。got 是過去式，但條件說的是今天接下來的事；getting 和 to get 都不能單獨當句子的動詞。"
+      },
+      {
+        "id": "d32-g3",
+        "stem": "This door is always locked. You cannot get in ___ you have a key.",
+        "options": ["if", "because", "so", "unless"],
+        "answer": 3,
+        "explain": "門一直鎖著，「除非」有鑰匙，否則進不去，所以選 unless。if 會變成「如果有鑰匙就進不去」，because 會變成「因為有鑰匙所以進不去」，意思都相反；so 是「所以」，進不去的結果並不是有鑰匙。"
+      },
+      {
+        "id": "d32-g4",
+        "stem": "Your new washing machine will arrive on Friday unless there ___ a problem with the truck.",
+        "options": ["isn't", "is", "will be", "won't be"],
+        "answer": 1,
+        "explain": "句意是「除非貨車有問題，否則星期五會送到」，unless 後面用現在式，所以選 is。isn't 多了一個否定，會變成「除非貨車沒問題，否則會送到」，不合理；will be 和 won't be 都用了 will，但 unless 這一邊要用現在式。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d32-l1",
+      "part": 3,
+      "script": [
+        { "speaker": "W1", "text": "Hi, I'm looking for a printer for my home office. I print a lot of contracts, so it has to be fast." },
+        { "speaker": "M1", "text": "Then I'd recommend the PrintMax 300. It's wireless, so you can even print from your phone." },
+        { "speaker": "W1", "text": "That sounds useful, but it looks really big. There isn't much space on my desk." },
+        { "speaker": "M1", "text": "Well, if you don't need a scanner, the PrintMax 100 is half that size. It's fast and wireless, too." },
+        { "speaker": "W1", "text": "I already have a scanner, so that one should be fine. Is it difficult to set up?" },
+        { "speaker": "M1", "text": "Not at all. You just plug it in and connect it to the Internet." },
+        { "speaker": "W1", "text": "Good. I'm not very good with machines." },
+        { "speaker": "M1", "text": "Don't worry. If you have a few minutes, I can show you how it works right now." }
+      ],
+      "scriptZh": "女：你好，我想找一台放在家裡辦公室用的印表機。我要印很多合約，所以速度一定要快。男：那我推薦 PrintMax 300。它是無線的，所以你甚至可以用手機列印。女：聽起來很實用，不過它看起來真的很大。我的桌上沒什麼空間。男：嗯，如果你不需要掃描器，PrintMax 100 只有那台的一半大。它也很快，也是無線的。女：我已經有掃描器了，所以那台應該可以。它很難設定嗎？男：一點也不難。你只要插上電源，再連上網路就好。女：太好了，我不太會用機器。男：別擔心。如果你有幾分鐘的時間，我現在就可以示範給你看怎麼使用。",
+      "questions": [
+        {
+          "id": "d32-l1-q1",
+          "stem": "What does the woman often print?",
+          "options": ["Photographs", "Contracts", "Tickets", "Posters"],
+          "answer": 1,
+          "explain": "女子說 I print a lot of contracts，所以她常印合約，選 B。A 的照片、C 的票券和 D 的海報，對話中都沒有提到。"
+        },
+        {
+          "id": "d32-l1-q2",
+          "stem": "Why does the woman not want the first printer?",
+          "options": ["It is too slow.", "It is too expensive.", "It cannot print from a phone.", "It is too large."],
+          "answer": 3,
+          "explain": "男子先推薦 PrintMax 300，女子說 it looks really big，而且桌上空間不多，所以選 D。A 不對，她要快的印表機，這台正是因此被推薦的；B 的價格沒有提到；C 和對話相反，男子說這台可以用手機列印。"
+        },
+        {
+          "id": "d32-l1-q3",
+          "stem": "What does the man offer to do?",
+          "options": ["Demonstrate a product", "Deliver an item today", "Repair the woman's scanner", "Look for a larger model"],
+          "answer": 0,
+          "explain": "男子最後說 I can show you how it works right now，也就是示範產品，選 A。B 的送貨沒有提到；C 的掃描器只說女子已經有一台，沒有說壞掉；D 相反，女子想要的是比較小的機型。"
+        }
+      ]
+    },
+    {
+      "id": "d32-l2",
+      "part": 3,
+      "script": [
+        { "speaker": "W2", "text": "Marco, do you have a minute? I'm trying to install the new design software, but it keeps stopping halfway." },
+        { "speaker": "M2", "text": "Let me take a look, Chloe. Ah, your laptop doesn't have enough free space for it." },
+        { "speaker": "W2", "text": "I see. Should I delete these old video files?" },
+        { "speaker": "M2", "text": "Don't delete anything unless you're sure nobody needs it. Just move the videos to the shared drive." },
+        { "speaker": "W2", "text": "OK, I can do that. And then I just start the installation again?" },
+        { "speaker": "M2", "text": "Yes, but restart your computer first." },
+        { "speaker": "W2", "text": "Great. How long will it take? I'm meeting a client at two o'clock." },
+        { "speaker": "M2", "text": "About ten minutes. If you have any more trouble, just call me." }
+      ],
+      "scriptZh": "女：Marco，你有空嗎？我想安裝新的設計軟體，可是每次裝到一半就停住。男：我來看看，Chloe。啊，你的筆電可用空間不夠裝它。女：原來如此。我該刪掉這些舊的影片檔嗎？男：除非你確定沒有人需要，否則什麼都不要刪。把影片移到共用硬碟就好。女：好，這我會。然後我再重新開始安裝就可以了嗎？男：對，不過要先重新開機。女：太好了。要花多久時間？我兩點要和客戶見面。男：大概十分鐘。如果還有其他問題，打電話給我就好。",
+      "questions": [
+        {
+          "id": "d32-l2-q1",
+          "stem": "What does the woman need help with?",
+          "options": ["Connecting to the Internet", "Replacing a battery", "Installing some software", "Finding a video file"],
+          "answer": 2,
+          "explain": "女子說 I'm trying to install the new design software，但一直裝到一半就停住，所以選 C。A 的網路和 B 的電池都沒有提到；D 的影片檔就在她的筆電裡，她不需要找。"
+        },
+        {
+          "id": "d32-l2-q2",
+          "stem": "What does the man tell the woman to do with the video files?",
+          "options": ["Move them to a shared drive", "Send them to a client", "Delete them right away", "Copy them onto a phone"],
+          "answer": 0,
+          "explain": "男子說 Just move the videos to the shared drive，所以選 A。B 的客戶只是女子兩點要見的人，和影片無關；C 是女子自己提出的想法，男子說除非確定沒人需要，否則不要刪；D 的手機沒有提到。"
+        },
+        {
+          "id": "d32-l2-q3",
+          "stem": "What will the woman do at two o'clock?",
+          "options": ["Call the man", "Order a new laptop", "Attend a training session", "Meet with a client"],
+          "answer": 3,
+          "explain": "女子說 I'm meeting a client at two o'clock，所以選 D。A 是還有問題時才需要打電話，沒有約定時間；B 的訂購新筆電和 C 的訓練課程都沒有提到。"
+        }
+      ]
+    },
+    {
+      "id": "d32-l3",
+      "part": 4,
+      "script": [
+        { "speaker": "M1", "text": "Good afternoon, everyone, and welcome to Summit Electronics." },
+        { "speaker": "M1", "text": "Today I'd like to show you the CleanBot, our newest robot vacuum cleaner." },
+        { "speaker": "M1", "text": "It's very easy to operate because it has only one button." },
+        { "speaker": "M1", "text": "What our customers like most is how quiet it is. You can watch TV or talk on the phone while it cleans." },
+        { "speaker": "M1", "text": "When the battery gets low, the CleanBot goes back to its base and charges by itself." },
+        { "speaker": "M1", "text": "The regular price is two hundred and fifty dollars, but if you buy one today, you'll get twenty percent off." },
+        { "speaker": "M1", "text": "Now, I'm going to drop some rice on this carpet and turn on the machine." },
+        { "speaker": "M1", "text": "Please come a little closer so that you can see how well it works." }
+      ],
+      "scriptZh": "大家午安，歡迎來到 Summit Electronics。今天我想為各位介紹 CleanBot，我們最新的掃地機器人。它很容易操作，因為只有一個按鈕。顧客最喜歡的一點是它非常安靜。它在打掃時，您可以看電視或講電話。電池電量變低時，CleanBot 會自己回到充電座充電。原價是兩百五十美元，但如果您今天購買，就可以打八折。現在，我要在這塊地毯上撒一些米，然後啟動機器。請靠近一點，這樣就能看到它的效果有多好。",
+      "questions": [
+        {
+          "id": "d32-l3-q1",
+          "stem": "What is the speaker mainly doing?",
+          "options": ["Training new employees", "Introducing a product", "Announcing a store opening", "Explaining a return policy"],
+          "answer": 1,
+          "explain": "說話者說 I'd like to show you the CleanBot，接著介紹它的特點和價格，所以選 B。A 不對，聽眾是來店裡的顧客，他還說今天買有折扣；C 的開幕和 D 的退貨規定都沒有提到。"
+        },
+        {
+          "id": "d32-l3-q2",
+          "stem": "According to the speaker, what do customers like most about the CleanBot?",
+          "options": ["It is light.", "It is inexpensive.", "It charges quickly.", "It is quiet."],
+          "answer": 3,
+          "explain": "說話者說 What our customers like most is how quiet it is，所以選 D。A 的重量沒有提到；B 的價格只提到今天打八折，沒有說顧客最喜歡它便宜；C 只說它會自己充電，沒有說充得快。"
+        },
+        {
+          "id": "d32-l3-q3",
+          "stem": "What does the speaker ask the listeners to do?",
+          "options": ["Press a button", "Take off their shoes", "Move closer", "Turn off their phones"],
+          "answer": 2,
+          "explain": "最後一句說 Please come a little closer，請大家靠近一點，所以選 C。A 的按鈕只是說機器只有一個按鈕，沒有請聽眾按；B 的脫鞋沒有提到；D 的電話是說機器很安靜，它打掃時顧客也能講電話，不是要大家關手機。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d32-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "instructions",
+          "text": "PureBreeze Air Purifier\nHow to Use Your Machine\n\nThank you for choosing PureBreeze. You will enjoy cleaner air if you [1] these steps.\n\n1. Place the air purifier on a flat floor, at least 30 centimeters from the wall. [2]\n2. Plug in the power cord and press the green button to turn on the machine.\n3. Choose a speed from 1 to 3. In [3] mode, the machine changes its speed by itself when the air gets dirty.\n4. When the red light comes on, replace the filter. Most customers do this every six months. New filters and other accessories are available on our website.\n\nFor your safety, do not open the back cover [4] the power cord is unplugged. If the machine stops working, do not try to repair it yourself. Call our service center at 555-0142 instead."
+        }
+      ],
+      "documentZh": "PureBreeze 空氣清淨機使用方式。感謝您選擇 PureBreeze。如果您遵照以下步驟，就能享受更乾淨的空氣。1. 把空氣清淨機放在平坦的地板上，距離牆壁至少 30 公分。它的四周需要有空間讓空氣流動。2. 插上電源線，按下綠色按鈕啟動機器。3. 從 1 到 3 選擇風速。在自動模式下，空氣變髒時，機器會自己改變風速。4. 紅燈亮起時，請更換濾網。大部分的顧客每六個月更換一次。新的濾網和其他配件可在我們的網站購買。為了您的安全，除非電源線已經拔掉，否則請不要打開背蓋。如果機器停止運作，請不要自行修理，請撥打 555-0142 聯絡我們的服務中心。",
+      "questions": [
+        {
+          "id": "d32-r1-q1",
+          "stem": "[1]",
+          "options": ["will follow", "followed", "follow", "following"],
+          "answer": 2,
+          "explain": "前面用 You will enjoy 說結果，if 這一邊要用現在式，所以選 follow。will follow 是未來式，if 這一邊不加 will；followed 是過去式，和前面的 will 不搭配；following 不能單獨當句子的動詞。"
+        },
+        {
+          "id": "d32-r1-q2",
+          "stem": "[2]",
+          "options": ["The machine needs space for air to move around it.", "You can also choose from three different colors.", "The wall was painted only a few weeks ago.", "Your order will be delivered in two or three days."],
+          "answer": 0,
+          "explain": "前一句說機器要離牆壁至少 30 公分，接著說明原因：四周要有空間讓空氣流動，所以選 The machine needs space for air to move around it。選顏色是購買前的事，和擺放位置無關；牆壁幾週前才粉刷只是重複 wall，和使用機器無關；訂單送達的時間也不對，因為讀者已經拿到機器了。"
+        },
+        {
+          "id": "d32-r1-q3",
+          "stem": "[3]",
+          "options": ["portable", "fragile", "compatible", "automatic"],
+          "answer": 3,
+          "explain": "後面說機器會 by itself（自己）改變風速，所以是「自動」模式，選 automatic。portable 是可攜式的、fragile 是易碎的、compatible 是相容的，都不能說明機器自己改變風速的模式。"
+        },
+        {
+          "id": "d32-r1-q4",
+          "stem": "[4]",
+          "options": ["if", "unless", "despite", "so"],
+          "answer": 1,
+          "explain": "句意是「除非電源線已經拔掉，否則不要打開背蓋」，所以選 unless。if 會變成「如果已經拔掉電源線，就不要打開」，和安全的做法相反；despite 後面要接名詞，不能接句子；so 是「所以」，前後沒有這種因果關係。"
+        }
+      ]
+    },
+    {
+      "id": "d32-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "web page",
+          "text": "Summit Electronics\nHome > Audio > Headphones\n\nSoundLite 5 Wireless Headphones\nPrice: $79\n\nTake your music anywhere! The SoundLite 5 is the lightest of all our headphones, so it is comfortable even on long flights.\n\nFeatures\n- Battery: Enjoy up to 30 hours of music. If you are in a hurry, a 10-minute charge gives you 3 hours.\n- Connection: The headphones are compatible with most phones, tablets, and laptops.\n- Controls: Use one button to answer calls or stop the music.\n- Material: The ear pads are made of soft cotton. You can take them off and wash them.\n\nIn the box\nHeadphones, a charging cable, and a user manual. A travel case is sold separately for $12.\n\nShipping and returns\nStandard shipping is free. Next-day delivery costs $8 unless you are a Summit Club member. If you are not satisfied, you can return the headphones within 30 days with your receipt."
+        }
+      ],
+      "documentZh": "Summit Electronics。首頁 > 音響 > 耳機。SoundLite 5 無線耳機，價格：79 美元。帶著音樂到處走！SoundLite 5 是我們所有耳機中最輕的一款，所以即使搭長途飛機也很舒適。特色：電池，最長可播放 30 小時的音樂；趕時間的話，充電 10 分鐘就能聽 3 小時。連線，本耳機和大部分的手機、平板電腦及筆電相容。操作，用一個按鈕就能接聽電話或停止音樂。材質，耳罩由柔軟的棉布製成，可以拆下來清洗。盒內物品：耳機、充電線和使用手冊。旅行收納盒另售，售價 12 美元。運送與退貨：標準運送免費。隔日到貨需加 8 美元，除非您是 Summit Club 會員。如果您不滿意，可以在 30 天內憑收據退回耳機。",
+      "questions": [
+        {
+          "id": "d32-r2-q1",
+          "stem": "What is the main purpose of the web page?",
+          "options": ["To explain how to repair a device", "To announce the opening of a store", "To ask customers for their opinions", "To give information about a product"],
+          "answer": 3,
+          "explain": "網頁列出無線耳機的價格、特色和盒內物品，目的是介紹產品。文中沒有教人修理裝置，也沒有提到商店開幕，更沒有請顧客提供意見。"
+        },
+        {
+          "id": "d32-r2-q2",
+          "stem": "What is indicated about the SoundLite 5?",
+          "options": ["It can be used only with phones.", "It is lighter than the store's other headphones.", "Its battery needs 30 hours to charge.", "Its ear pads cannot be washed."],
+          "answer": 1,
+          "explain": "文中說它是 the lightest of all our headphones，也就是比店裡其他耳機都輕。它和平板電腦、筆電也相容，不是只能配手機；30 小時是播放音樂的時間，不是充電時間；耳罩可以拆下來清洗，所以 cannot be washed 和文中相反。"
+        },
+        {
+          "id": "d32-r2-q3",
+          "stem": "What must customers buy separately?",
+          "options": ["A charging cable", "A user manual", "A travel case", "A set of ear pads"],
+          "answer": 2,
+          "explain": "文中寫 A travel case is sold separately for $12，所以旅行收納盒要另外買。charging cable 和 user manual 都在盒子裡；ear pads 是耳機的一部分，文中沒有說要另外購買。"
+        },
+        {
+          "id": "d32-r2-q4",
+          "stem": "Who does not have to pay for next-day delivery?",
+          "options": ["Summit Club members", "First-time customers", "Customers who buy two items", "Customers who have a receipt"],
+          "answer": 0,
+          "explain": "文中說 Next-day delivery costs $8 unless you are a Summit Club member，意思是會員不用付這 8 美元。第一次購買的顧客和買兩件商品的顧客都沒有提到；收據是退貨時需要的，和隔日到貨的費用無關。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d32-p1",
+      "stem": "___ you have any questions about the installation, please call our service center.",
+      "options": ["Unless", "If", "Despite", "During"],
+      "answer": 1,
+      "explain": "句意是「如果對安裝有任何問題，請打電話給服務中心」，所以選 If。Unless 會變成「除非有問題，否則請打電話」，意思相反；Despite（儘管）和 During（在…期間）後面要接名詞，不能接有主詞和動詞的句子。"
+    },
+    {
+      "id": "d32-p2",
+      "stem": "If we ___ the old copier with a new one, we will save a lot of time.",
+      "options": ["will replace", "replacing", "replace", "replaced"],
+      "answer": 2,
+      "explain": "後半句用 will save 說結果，if 這一邊要用現在式，所以選 replace。will replace 是未來式，if 這一邊不加 will；replacing 不能單獨當句子的動詞；replaced 是過去式，和後面的 will 不搭配。"
+    },
+    {
+      "id": "d32-p3",
+      "stem": "The new app is ___ with most phones, so you do not need to buy a new phone.",
+      "options": ["compatible", "portable", "automatic", "electronic"],
+      "answer": 0,
+      "explain": "be compatible with 是「和…相容」，應用程式能在大部分手機上使用，所以不用買新手機。portable 是可攜式的、automatic 是自動的、electronic 是電子的，都不會用 with 接手機，意思也和後半句連不起來。"
+    },
+    {
+      "id": "d32-p4",
+      "stem": "Mr. Nguyen will ___ the new software on your laptop this afternoon.",
+      "options": ["installation", "installing", "installed", "install"],
+      "answer": 3,
+      "explain": "助動詞 will 後面要接原形動詞，所以選 install。installation 是名詞；installing 前面需要 be 動詞；installed 是過去式或過去分詞，不能直接接在 will 後面。"
+    },
+    {
+      "id": "d32-p5",
+      "stem": "If the screen suddenly goes black, ___ the power cord first.",
+      "options": ["checking", "check", "checks", "checked"],
+      "answer": 1,
+      "explain": "if 的句子後面是給讀者的指示，意思是「請先檢查電源線」，祈使句用原形動詞 check。checking 不能單獨當句子的動詞；checks 和 checked 前面都需要主詞，但逗號後面沒有主詞。"
+    },
+    {
+      "id": "d32-p6",
+      "stem": "Employees must not use this machine ___ they have completed the safety training.",
+      "options": ["if", "because", "despite", "unless"],
+      "answer": 3,
+      "explain": "句意是「除非完成安全訓練，否則員工不可以使用這台機器」，所以選 unless。if 和 because 會變成「如果（因為）完成了訓練，就不能使用」，意思相反；despite 後面要接名詞，不能接句子。"
+    },
+    {
+      "id": "d32-p7",
+      "stem": "Kitchen ___, such as refrigerators and ovens, are 15 percent off this week.",
+      "options": ["appliances", "batteries", "operations", "specifications"],
+      "answer": 0,
+      "explain": "冰箱和烤箱是廚房「電器」，所以選 appliances。batteries 是電池、operations 是營運、specifications 是規格，冰箱和烤箱都不屬於這些東西。"
+    },
+    {
+      "id": "d32-p8",
+      "stem": "Before you buy a camera, compare the ___ of several models.",
+      "options": ["specify", "specific", "specifications", "specifically"],
+      "answer": 2,
+      "explain": "空格在 the 和 of 中間，要放名詞，specifications 是「規格」。specify 是動詞（明確說明）；specific 是形容詞（特定的），後面少了名詞；specifically 是副詞。"
+    },
+    {
+      "id": "d32-p9",
+      "stem": "Only members of the payroll team have ___ to the salary records.",
+      "options": ["function", "access", "hardware", "feature"],
+      "answer": 1,
+      "explain": "have access to 是「有使用…的權限」，這裡指只有薪資小組能看薪資紀錄。function（功能）和 feature（特色）是可數名詞，前面少了 a，意思也不通；hardware 是硬體，不會接 to 表示權限。"
+    },
+    {
+      "id": "d32-p10",
+      "stem": "If nobody is using the meeting room, please ___ off the lights.",
+      "options": ["plug", "connect", "operate", "turn"],
+      "answer": 3,
+      "explain": "turn off 是「關掉」，沒有人用會議室時請關燈。plug 要和 in 一起用，表示插上電源；connect 是連接，常和 to 一起用；operate 是操作，後面直接接機器，這三個字都不和 off 搭配表示關燈。"
+    }
+  ]
+}

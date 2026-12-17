@@ -1,0 +1,10584 @@
+[
+ {
+  "day": 1,
+  "title": "認識公司裡的人",
+  "grammar": "be 動詞：am、is、are"
+ },
+ {
+  "day": 2,
+  "title": "每天都會做的事",
+  "grammar": "現在簡單式與 do／does",
+  "listening": {
+   "2": 5
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 6,
+  "listeningNotes": [],
+  "readingNotes": [
+   "Part 7 email：新員工告訴朋友自己每天的工作內容"
+  ],
+  "words": [
+   {
+    "id": "w-need-v",
+    "word": "need",
+    "pos": "v.",
+    "zh": "需要"
+   },
+   {
+    "id": "w-help-v",
+    "word": "help",
+    "pos": "v.",
+    "zh": "幫助"
+   },
+   {
+    "id": "w-make-v",
+    "word": "make",
+    "pos": "v.",
+    "zh": "製作、使得"
+   },
+   {
+    "id": "w-get-v",
+    "word": "get",
+    "pos": "v.",
+    "zh": "取得、收到"
+   },
+   {
+    "id": "w-give-v",
+    "word": "give",
+    "pos": "v.",
+    "zh": "給予"
+   },
+   {
+    "id": "w-take-v",
+    "word": "take",
+    "pos": "v.",
+    "zh": "拿取、花費"
+   },
+   {
+    "id": "w-use-v",
+    "word": "use",
+    "pos": "v.",
+    "zh": "使用"
+   },
+   {
+    "id": "w-find-v",
+    "word": "find",
+    "pos": "v.",
+    "zh": "找到"
+   },
+   {
+    "id": "w-call-v",
+    "word": "call",
+    "pos": "v.",
+    "zh": "打電話"
+   },
+   {
+    "id": "w-check-v",
+    "word": "check",
+    "pos": "v.",
+    "zh": "檢查"
+   },
+   {
+    "id": "w-bring-v",
+    "word": "bring",
+    "pos": "v.",
+    "zh": "帶來"
+   },
+   {
+    "id": "w-keep-v",
+    "word": "keep",
+    "pos": "v.",
+    "zh": "保留"
+   },
+   {
+    "id": "w-show-v",
+    "word": "show",
+    "pos": "v.",
+    "zh": "出示、展示"
+   },
+   {
+    "id": "w-move-v",
+    "word": "move",
+    "pos": "v.",
+    "zh": "搬動、移動"
+   },
+   {
+    "id": "w-share-v",
+    "word": "share",
+    "pos": "v. / n.",
+    "zh": "分享；股份",
+    "phrase": "share a taxi",
+    "phraseZh": "共乘計程車"
+   },
+   {
+    "id": "w-follow-v",
+    "word": "follow",
+    "pos": "v.",
+    "zh": "遵守；跟隨",
+    "phrase": "follow the rules",
+    "phraseZh": "遵守規則"
+   },
+   {
+    "id": "w-continue-v",
+    "word": "continue",
+    "pos": "v.",
+    "zh": "繼續",
+    "phrase": "continue working",
+    "phraseZh": "繼續工作"
+   },
+   {
+    "id": "w-shake-hands-phr",
+    "word": "shake hands",
+    "pos": "phr.",
+    "zh": "握手",
+    "phrase": "They are shaking hands.",
+    "phraseZh": "他們正在握手"
+   },
+   {
+    "id": "w-face-v",
+    "word": "face",
+    "pos": "v. / n.",
+    "zh": "面向；臉",
+    "phrase": "face each other",
+    "phraseZh": "面對面"
+   },
+   {
+    "id": "w-mop-v",
+    "word": "mop",
+    "pos": "v. / n.",
+    "zh": "拖地；拖把",
+    "phrase": "mop the hallway",
+    "phraseZh": "拖走廊"
+   },
+   {
+    "id": "w-water-v",
+    "word": "water",
+    "pos": "v. / n.",
+    "zh": "澆水；水",
+    "phrase": "water the plants",
+    "phraseZh": "幫植物澆水"
+   },
+   {
+    "id": "w-plant-v",
+    "word": "plant",
+    "pos": "v. / n.",
+    "zh": "種植；植物；工廠",
+    "phrase": "plant a tree",
+    "phraseZh": "種樹"
+   },
+   {
+    "id": "w-pack-v",
+    "word": "pack",
+    "pos": "v.",
+    "zh": "打包",
+    "phrase": "pack a lunch",
+    "phraseZh": "打包午餐"
+   },
+   {
+    "id": "w-gather-v",
+    "word": "gather",
+    "pos": "v.",
+    "zh": "聚集；收集",
+    "phrase": "gather around the table",
+    "phraseZh": "聚在桌子旁"
+   },
+   {
+    "id": "w-line-up-phr",
+    "word": "line up",
+    "pos": "phr.",
+    "zh": "排隊；排成一列",
+    "phrase": "People are lining up.",
+    "phraseZh": "人們正在排隊"
+   },
+   {
+    "id": "w-stroll-v",
+    "word": "stroll",
+    "pos": "v. / n.",
+    "zh": "散步",
+    "phrase": "stroll along the beach",
+    "phraseZh": "沿著海灘散步"
+   },
+   {
+    "id": "w-take-care-of-phr",
+    "word": "take care of",
+    "pos": "phr."
+   },
+   {
+    "id": "w-look-for-phr",
+    "word": "look for",
+    "pos": "phr."
+   },
+   {
+    "id": "w-wake-up-phr",
+    "word": "wake up",
+    "pos": "phr."
+   },
+   {
+    "id": "w-enjoy-v",
+    "word": "enjoy",
+    "pos": "v."
+   }
+  ]
+ },
+ {
+  "day": 3,
+  "title": "桌上和房間裡的東西",
+  "grammar": "名詞單複數與冠詞 a／an／the",
+  "listening": {
+   "2": 5
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 6,
+  "listeningNotes": [],
+  "readingNotes": [
+   "Part 7 advertisement：二手辦公桌椅出售"
+  ],
+  "words": [
+   {
+    "id": "w-computer-n",
+    "word": "computer",
+    "pos": "n.",
+    "zh": "電腦"
+   },
+   {
+    "id": "w-phone-n",
+    "word": "phone",
+    "pos": "n.",
+    "zh": "電話"
+   },
+   {
+    "id": "w-desk-n",
+    "word": "desk",
+    "pos": "n.",
+    "zh": "書桌、辦公桌"
+   },
+   {
+    "id": "w-chair-n",
+    "word": "chair",
+    "pos": "n.",
+    "zh": "椅子"
+   },
+   {
+    "id": "w-file-n",
+    "word": "file",
+    "pos": "n. / v.",
+    "zh": "檔案；歸檔",
+    "phrase": "open a file",
+    "phraseZh": "打開檔案"
+   },
+   {
+    "id": "w-document-n",
+    "word": "document",
+    "pos": "n.",
+    "zh": "文件",
+    "phrase": "read a document",
+    "phraseZh": "閱讀文件"
+   },
+   {
+    "id": "w-paper-n",
+    "word": "paper",
+    "pos": "n.",
+    "zh": "紙張"
+   },
+   {
+    "id": "w-printer-n",
+    "word": "printer",
+    "pos": "n.",
+    "zh": "印表機",
+    "phrase": "a color printer",
+    "phraseZh": "彩色印表機"
+   },
+   {
+    "id": "w-room-n",
+    "word": "room",
+    "pos": "n.",
+    "zh": "房間、室"
+   },
+   {
+    "id": "w-key-n",
+    "word": "key",
+    "pos": "n.",
+    "zh": "鑰匙"
+   },
+   {
+    "id": "w-keyboard-n",
+    "word": "keyboard",
+    "pos": "n.",
+    "zh": "鍵盤"
+   },
+   {
+    "id": "w-folder-n",
+    "word": "folder",
+    "pos": "n.",
+    "zh": "資料夾",
+    "phrase": "a folder on the desk",
+    "phraseZh": "桌上的資料夾"
+   },
+   {
+    "id": "w-envelope-n",
+    "word": "envelope",
+    "pos": "n.",
+    "zh": "信封",
+    "phrase": "open the envelope",
+    "phraseZh": "打開信封"
+   },
+   {
+    "id": "w-notebook-n",
+    "word": "notebook",
+    "pos": "n.",
+    "zh": "筆記本"
+   },
+   {
+    "id": "w-scanner-n",
+    "word": "scanner",
+    "pos": "n.",
+    "zh": "掃描器"
+   },
+   {
+    "id": "w-curtain-n",
+    "word": "curtain",
+    "pos": "n.",
+    "zh": "窗簾",
+    "phrase": "close the curtains",
+    "phraseZh": "拉上窗簾"
+   },
+   {
+    "id": "w-tray-n",
+    "word": "tray",
+    "pos": "n.",
+    "zh": "托盤",
+    "phrase": "carry a tray",
+    "phraseZh": "端著托盤"
+   },
+   {
+    "id": "w-plate-n",
+    "word": "plate",
+    "pos": "n.",
+    "zh": "盤子",
+    "phrase": "a clean plate",
+    "phraseZh": "乾淨的盤子"
+   },
+   {
+    "id": "w-bowl-n",
+    "word": "bowl",
+    "pos": "n.",
+    "zh": "碗",
+    "phrase": "a bowl of soup",
+    "phraseZh": "一碗湯"
+   },
+   {
+    "id": "w-napkin-n",
+    "word": "napkin",
+    "pos": "n.",
+    "zh": "餐巾",
+    "phrase": "a paper napkin",
+    "phraseZh": "紙巾"
+   },
+   {
+    "id": "w-basket-n",
+    "word": "basket",
+    "pos": "n.",
+    "zh": "籃子",
+    "phrase": "a basket of fruit",
+    "phraseZh": "一籃水果"
+   },
+   {
+    "id": "w-bucket-n",
+    "word": "bucket",
+    "pos": "n.",
+    "zh": "水桶",
+    "phrase": "fill a bucket",
+    "phraseZh": "裝滿水桶"
+   },
+   {
+    "id": "w-broom-n",
+    "word": "broom",
+    "pos": "n.",
+    "zh": "掃把",
+    "phrase": "hold a broom",
+    "phraseZh": "拿著掃把"
+   },
+   {
+    "id": "w-hose-n",
+    "word": "hose",
+    "pos": "n.",
+    "zh": "水管",
+    "phrase": "a garden hose",
+    "phraseZh": "澆花水管"
+   },
+   {
+    "id": "w-apron-n",
+    "word": "apron",
+    "pos": "n.",
+    "zh": "圍裙",
+    "phrase": "a cook in an apron",
+    "phraseZh": "穿圍裙的廚師"
+   },
+   {
+    "id": "w-microphone-n",
+    "word": "microphone",
+    "pos": "n.",
+    "zh": "麥克風",
+    "phrase": "speak into a microphone",
+    "phraseZh": "對著麥克風說話"
+   },
+   {
+    "id": "w-vase-n",
+    "word": "vase",
+    "pos": "n.",
+    "zh": "花瓶",
+    "phrase": "flowers in a vase",
+    "phraseZh": "花瓶裡的花"
+   },
+   {
+    "id": "w-pile-n",
+    "word": "pile",
+    "pos": "n. / v.",
+    "zh": "一堆；堆",
+    "phrase": "a pile of papers",
+    "phraseZh": "一堆紙"
+   },
+   {
+    "id": "w-row-n",
+    "word": "row",
+    "pos": "n.",
+    "zh": "一排",
+    "phrase": "in a row",
+    "phraseZh": "排成一排"
+   },
+   {
+    "id": "w-mirror-n",
+    "word": "mirror",
+    "pos": "n."
+   }
+  ]
+ },
+ {
+  "day": 4,
+  "title": "日期與時間",
+  "grammar": "時間介系詞 in／on／at",
+  "listening": {
+   "2": 5
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 6,
+  "listeningNotes": [],
+  "readingNotes": [
+   "Part 7 schedule：社區活動中心的一週課表"
+  ],
+  "words": [
+   {
+    "id": "w-morning-n",
+    "word": "morning",
+    "pos": "n.",
+    "zh": "早上"
+   },
+   {
+    "id": "w-afternoon-n",
+    "word": "afternoon",
+    "pos": "n.",
+    "zh": "下午"
+   },
+   {
+    "id": "w-evening-n",
+    "word": "evening",
+    "pos": "n.",
+    "zh": "傍晚、晚上"
+   },
+   {
+    "id": "w-today-adv",
+    "word": "today",
+    "pos": "adv.",
+    "zh": "今天"
+   },
+   {
+    "id": "w-tomorrow-adv",
+    "word": "tomorrow",
+    "pos": "adv.",
+    "zh": "明天"
+   },
+   {
+    "id": "w-yesterday-adv",
+    "word": "yesterday",
+    "pos": "adv.",
+    "zh": "昨天"
+   },
+   {
+    "id": "w-week-n",
+    "word": "week",
+    "pos": "n.",
+    "zh": "星期"
+   },
+   {
+    "id": "w-month-n",
+    "word": "month",
+    "pos": "n.",
+    "zh": "月份"
+   },
+   {
+    "id": "w-date-n",
+    "word": "date",
+    "pos": "n.",
+    "zh": "日期"
+   },
+   {
+    "id": "w-hour-n",
+    "word": "hour",
+    "pos": "n.",
+    "zh": "小時"
+   },
+   {
+    "id": "w-minute-n",
+    "word": "minute",
+    "pos": "n.",
+    "zh": "分鐘"
+   },
+   {
+    "id": "w-noon-n",
+    "word": "noon",
+    "pos": "n.",
+    "zh": "中午十二點",
+    "phrase": "at noon",
+    "phraseZh": "在中午"
+   },
+   {
+    "id": "w-midnight-n",
+    "word": "midnight",
+    "pos": "n.",
+    "zh": "午夜"
+   },
+   {
+    "id": "w-decade-n",
+    "word": "decade",
+    "pos": "n.",
+    "zh": "十年"
+   },
+   {
+    "id": "w-quarter-n",
+    "word": "quarter",
+    "pos": "n.",
+    "zh": "季度；四分之一",
+    "phrase": "the first quarter",
+    "phraseZh": "第一季"
+   },
+   {
+    "id": "w-soon-adv",
+    "word": "soon",
+    "pos": "adv.",
+    "zh": "很快、不久",
+    "phrase": "See you soon.",
+    "phraseZh": "很快再見"
+   },
+   {
+    "id": "w-until-prep",
+    "word": "until",
+    "pos": "prep. / conj.",
+    "zh": "直到",
+    "phrase": "open until nine",
+    "phraseZh": "營業到九點"
+   },
+   {
+    "id": "w-during-prep",
+    "word": "during",
+    "pos": "prep.",
+    "zh": "在…期間",
+    "phrase": "during the meeting",
+    "phraseZh": "會議期間"
+   },
+   {
+    "id": "w-weekday-n",
+    "word": "weekday",
+    "pos": "n.",
+    "zh": "平日（週一到週五）",
+    "phrase": "open on weekdays",
+    "phraseZh": "平日營業"
+   },
+   {
+    "id": "w-within-prep",
+    "word": "within",
+    "pos": "prep.",
+    "zh": "在…之內",
+    "phrase": "within three days",
+    "phraseZh": "三天之內"
+   },
+   {
+    "id": "w-throughout-prep",
+    "word": "throughout",
+    "pos": "prep.",
+    "zh": "遍及；整個期間",
+    "phrase": "throughout the year",
+    "phraseZh": "一整年"
+   },
+   {
+    "id": "w-except-prep",
+    "word": "except",
+    "pos": "prep.",
+    "zh": "除了…以外（不含）",
+    "phrase": "every day except Sunday",
+    "phraseZh": "週日以外的每一天"
+   },
+   {
+    "id": "w-weekend-n",
+    "word": "weekend",
+    "pos": "n."
+   },
+   {
+    "id": "w-daily-adj",
+    "word": "daily",
+    "pos": "adj."
+   },
+   {
+    "id": "w-by-prep",
+    "word": "by",
+    "pos": "prep."
+   },
+   {
+    "id": "w-once-adv",
+    "word": "once",
+    "pos": "adv."
+   },
+   {
+    "id": "w-right-away-phr",
+    "word": "right away",
+    "pos": "phr."
+   },
+   {
+    "id": "w-on-time-phr",
+    "word": "on time",
+    "pos": "phr."
+   },
+   {
+    "id": "w-so-far-phr",
+    "word": "so far",
+    "pos": "phr."
+   },
+   {
+    "id": "w-ago-adv",
+    "word": "ago",
+    "pos": "adv."
+   }
+  ]
+ },
+ {
+  "day": 5,
+  "title": "地點與方向",
+  "grammar": "地點介系詞與 there is／are",
+  "listening": {
+   "2": 5
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 6,
+  "listeningNotes": [],
+  "readingNotes": [
+   "Part 7 notice：告訴訪客如何找到新辦公室"
+  ],
+  "words": [
+   {
+    "id": "w-near-prep",
+    "word": "near",
+    "pos": "prep.",
+    "zh": "靠近"
+   },
+   {
+    "id": "w-behind-prep",
+    "word": "behind",
+    "pos": "prep.",
+    "zh": "在後面"
+   },
+   {
+    "id": "w-between-prep",
+    "word": "between",
+    "pos": "prep.",
+    "zh": "在（兩者）之間",
+    "phrase": "between two cars",
+    "phraseZh": "在兩台車之間"
+   },
+   {
+    "id": "w-inside-prep",
+    "word": "inside",
+    "pos": "prep.",
+    "zh": "在裡面"
+   },
+   {
+    "id": "w-outside-prep",
+    "word": "outside",
+    "pos": "prep.",
+    "zh": "在外面"
+   },
+   {
+    "id": "w-across-prep",
+    "word": "across",
+    "pos": "prep.",
+    "zh": "橫越；在對面",
+    "phrase": "across the street",
+    "phraseZh": "在對街"
+   },
+   {
+    "id": "w-left-n",
+    "word": "left",
+    "pos": "n.",
+    "zh": "左邊"
+   },
+   {
+    "id": "w-right-n",
+    "word": "right",
+    "pos": "n.",
+    "zh": "右邊"
+   },
+   {
+    "id": "w-floor-n",
+    "word": "floor",
+    "pos": "n.",
+    "zh": "樓層；地板",
+    "phrase": "on the third floor",
+    "phraseZh": "在三樓"
+   },
+   {
+    "id": "w-entrance-n",
+    "word": "entrance",
+    "pos": "n.",
+    "zh": "入口",
+    "phrase": "the main entrance",
+    "phraseZh": "正門"
+   },
+   {
+    "id": "w-opposite-prep",
+    "word": "opposite",
+    "pos": "prep. / adj.",
+    "zh": "在…對面；相反的",
+    "phrase": "opposite the bank",
+    "phraseZh": "在銀行對面"
+   },
+   {
+    "id": "w-corner-n",
+    "word": "corner",
+    "pos": "n.",
+    "zh": "轉角、角落",
+    "phrase": "on the corner",
+    "phraseZh": "在轉角處"
+   },
+   {
+    "id": "w-stairs-n",
+    "word": "stairs",
+    "pos": "n.",
+    "zh": "樓梯",
+    "phrase": "go up the stairs",
+    "phraseZh": "上樓梯"
+   },
+   {
+    "id": "w-hallway-n",
+    "word": "hallway",
+    "pos": "n.",
+    "zh": "走廊",
+    "phrase": "down the hallway",
+    "phraseZh": "沿著走廊"
+   },
+   {
+    "id": "w-exit-n",
+    "word": "exit",
+    "pos": "n. / v.",
+    "zh": "出口；離開",
+    "phrase": "an emergency exit",
+    "phraseZh": "緊急出口"
+   },
+   {
+    "id": "w-beside-prep",
+    "word": "beside",
+    "pos": "prep.",
+    "zh": "在…旁邊",
+    "phrase": "beside the window",
+    "phraseZh": "在窗戶旁"
+   },
+   {
+    "id": "w-above-prep",
+    "word": "above",
+    "pos": "prep.",
+    "zh": "在…上方",
+    "phrase": "above the door",
+    "phraseZh": "在門的上方"
+   },
+   {
+    "id": "w-against-prep",
+    "word": "against",
+    "pos": "prep.",
+    "zh": "靠著；反對",
+    "phrase": "against the wall",
+    "phraseZh": "靠著牆"
+   },
+   {
+    "id": "w-doorway-n",
+    "word": "doorway",
+    "pos": "n.",
+    "zh": "門口",
+    "phrase": "stand in the doorway",
+    "phraseZh": "站在門口"
+   },
+   {
+    "id": "w-bench-n",
+    "word": "bench",
+    "pos": "n.",
+    "zh": "長椅",
+    "phrase": "sit on a bench",
+    "phraseZh": "坐在長椅上"
+   },
+   {
+    "id": "w-path-n",
+    "word": "path",
+    "pos": "n.",
+    "zh": "小徑",
+    "phrase": "walk along the path",
+    "phraseZh": "沿著小徑走"
+   },
+   {
+    "id": "w-straight-adv",
+    "word": "straight",
+    "pos": "adv. / adj.",
+    "zh": "直直地；直的",
+    "phrase": "go straight",
+    "phraseZh": "直走"
+   },
+   {
+    "id": "w-block-n",
+    "word": "block",
+    "pos": "n. / v.",
+    "zh": "街區；擋住",
+    "phrase": "two blocks away",
+    "phraseZh": "兩個街區外"
+   },
+   {
+    "id": "w-downtown-n",
+    "word": "downtown",
+    "pos": "n. / adv.",
+    "zh": "市中心",
+    "phrase": "live downtown",
+    "phraseZh": "住在市中心"
+   },
+   {
+    "id": "w-bakery-n",
+    "word": "bakery",
+    "pos": "n.",
+    "zh": "麵包店",
+    "phrase": "a local bakery",
+    "phraseZh": "當地的麵包店"
+   },
+   {
+    "id": "w-cafeteria-n",
+    "word": "cafeteria",
+    "pos": "n.",
+    "zh": "員工餐廳、自助餐廳",
+    "phrase": "the company cafeteria",
+    "phraseZh": "公司餐廳"
+   },
+   {
+    "id": "w-diner-n",
+    "word": "diner",
+    "pos": "n.",
+    "zh": "用餐的人；小餐館",
+    "phrase": "Diners are eating outside.",
+    "phraseZh": "用餐的客人在外面吃飯"
+   },
+   {
+    "id": "w-neighborhood-n",
+    "word": "neighborhood",
+    "pos": "n.",
+    "zh": "社區、鄰近地區",
+    "phrase": "a quiet neighborhood",
+    "phraseZh": "安靜的社區"
+   },
+   {
+    "id": "w-through-prep",
+    "word": "through",
+    "pos": "prep.",
+    "zh": "穿過；透過",
+    "phrase": "walk through the park",
+    "phraseZh": "走過公園"
+   },
+   {
+    "id": "w-among-prep",
+    "word": "among",
+    "pos": "prep.",
+    "zh": "在（三者以上）之中",
+    "phrase": "among the students",
+    "phraseZh": "在學生之中"
+   }
+  ]
+ },
+ {
+  "day": 6,
+  "title": "約定與行程",
+  "grammar": "未來式 will 與 be going to",
+  "listening": {
+   "2": 5
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 6,
+  "listeningNotes": [],
+  "readingNotes": [
+   "Part 7 text message：兩個人約時間見面"
+  ],
+  "words": [
+   {
+    "id": "w-appointment-n",
+    "word": "appointment",
+    "pos": "n.",
+    "zh": "（看診、會面的）預約",
+    "phrase": "make an appointment",
+    "phraseZh": "預約時間"
+   },
+   {
+    "id": "w-plan-n",
+    "word": "plan",
+    "pos": "n.",
+    "zh": "計畫"
+   },
+   {
+    "id": "w-visit-v",
+    "word": "visit",
+    "pos": "v.",
+    "zh": "拜訪、參觀"
+   },
+   {
+    "id": "w-arrive-v",
+    "word": "arrive",
+    "pos": "v.",
+    "zh": "抵達",
+    "phrase": "arrive at the airport",
+    "phraseZh": "抵達機場"
+   },
+   {
+    "id": "w-leave-v",
+    "word": "leave",
+    "pos": "v.",
+    "zh": "離開；留下",
+    "phrase": "leave the office",
+    "phraseZh": "離開辦公室"
+   },
+   {
+    "id": "w-start-v",
+    "word": "start",
+    "pos": "v.",
+    "zh": "開始"
+   },
+   {
+    "id": "w-finish-v",
+    "word": "finish",
+    "pos": "v.",
+    "zh": "完成"
+   },
+   {
+    "id": "w-early-adj",
+    "word": "early",
+    "pos": "adj. / adv.",
+    "zh": "早的；提早",
+    "phrase": "arrive early",
+    "phraseZh": "提早到"
+   },
+   {
+    "id": "w-late-adj",
+    "word": "late",
+    "pos": "adj.",
+    "zh": "遲到的、晚的"
+   },
+   {
+    "id": "w-busy-adj",
+    "word": "busy",
+    "pos": "adj.",
+    "zh": "忙碌的"
+   },
+   {
+    "id": "w-remind-v",
+    "word": "remind",
+    "pos": "v.",
+    "zh": "提醒",
+    "phrase": "remind him to call",
+    "phraseZh": "提醒他打電話"
+   },
+   {
+    "id": "w-invite-v",
+    "word": "invite",
+    "pos": "v.",
+    "zh": "邀請",
+    "phrase": "invite some friends",
+    "phraseZh": "邀請幾個朋友"
+   },
+   {
+    "id": "w-join-v",
+    "word": "join",
+    "pos": "v.",
+    "zh": "參加、加入"
+   },
+   {
+    "id": "w-checklist-n",
+    "word": "checklist",
+    "pos": "n.",
+    "zh": "檢查清單"
+   },
+   {
+    "id": "w-set-up-v",
+    "word": "set up",
+    "pos": "v.",
+    "zh": "設置、籌備"
+   },
+   {
+    "id": "w-executive-n",
+    "word": "executive",
+    "pos": "n. / adj.",
+    "zh": "主管、高層；行政的",
+    "phrase": "a company executive",
+    "phraseZh": "公司高層"
+   },
+   {
+    "id": "w-administrator-n",
+    "word": "administrator",
+    "pos": "n.",
+    "zh": "行政人員"
+   },
+   {
+    "id": "w-consultant-n",
+    "word": "consultant",
+    "pos": "n.",
+    "zh": "顧問"
+   },
+   {
+    "id": "w-trip-n",
+    "word": "trip",
+    "pos": "n.",
+    "zh": "旅程",
+    "phrase": "a business trip",
+    "phraseZh": "出差"
+   },
+   {
+    "id": "w-museum-n",
+    "word": "museum",
+    "pos": "n.",
+    "zh": "博物館",
+    "phrase": "visit the museum",
+    "phraseZh": "參觀博物館"
+   },
+   {
+    "id": "w-gallery-n",
+    "word": "gallery",
+    "pos": "n.",
+    "zh": "畫廊、美術館",
+    "phrase": "visit a gallery",
+    "phraseZh": "參觀畫廊"
+   },
+   {
+    "id": "w-theater-n",
+    "word": "theater",
+    "pos": "n.",
+    "zh": "劇院、電影院",
+    "phrase": "a movie theater",
+    "phraseZh": "電影院"
+   },
+   {
+    "id": "w-without-prep",
+    "word": "without",
+    "pos": "prep.",
+    "zh": "沒有",
+    "phrase": "without a ticket",
+    "phraseZh": "沒有票"
+   },
+   {
+    "id": "w-look-forward-to-phr",
+    "word": "look forward to",
+    "pos": "phr."
+   },
+   {
+    "id": "w-show-up-phr",
+    "word": "show up",
+    "pos": "phr."
+   },
+   {
+    "id": "w-take-part-in-phr",
+    "word": "take part in",
+    "pos": "phr."
+   },
+   {
+    "id": "w-wait-for-phr",
+    "word": "wait for",
+    "pos": "phr."
+   },
+   {
+    "id": "w-drop-by-phr",
+    "word": "drop by",
+    "pos": "phr."
+   },
+   {
+    "id": "w-in-time-phr",
+    "word": "in time",
+    "pos": "phr."
+   },
+   {
+    "id": "w-holiday-n",
+    "word": "holiday",
+    "pos": "n."
+   }
+  ]
+ },
+ {
+  "day": 8,
+  "title": "描述人事物",
+  "grammar": "形容詞與副詞的位置",
+  "listening": {
+   "2": 5
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 6,
+  "listeningNotes": [],
+  "readingNotes": [
+   "Part 7 advertisement：新開幕的咖啡店"
+  ],
+  "words": [
+   {
+    "id": "w-important-adj",
+    "word": "important",
+    "pos": "adj.",
+    "zh": "重要的",
+    "phrase": "an important email",
+    "phraseZh": "重要的郵件"
+   },
+   {
+    "id": "w-easy-adj",
+    "word": "easy",
+    "pos": "adj.",
+    "zh": "容易的"
+   },
+   {
+    "id": "w-difficult-adj",
+    "word": "difficult",
+    "pos": "adj.",
+    "zh": "困難的"
+   },
+   {
+    "id": "w-ready-adj",
+    "word": "ready",
+    "pos": "adj.",
+    "zh": "準備好的"
+   },
+   {
+    "id": "w-free-adj",
+    "word": "free",
+    "pos": "adj.",
+    "zh": "免費的、空閒的"
+   },
+   {
+    "id": "w-available-adj",
+    "word": "available",
+    "pos": "adj.",
+    "zh": "有空的；可取得的",
+    "phrase": "Are you available today?",
+    "phraseZh": "你今天有空嗎？"
+   },
+   {
+    "id": "w-different-adj",
+    "word": "different",
+    "pos": "adj.",
+    "zh": "不同的"
+   },
+   {
+    "id": "w-same-adj",
+    "word": "same",
+    "pos": "adj.",
+    "zh": "相同的"
+   },
+   {
+    "id": "w-new-adj",
+    "word": "new",
+    "pos": "adj.",
+    "zh": "新的"
+   },
+   {
+    "id": "w-large-adj",
+    "word": "large",
+    "pos": "adj.",
+    "zh": "大的"
+   },
+   {
+    "id": "w-local-adj",
+    "word": "local",
+    "pos": "adj.",
+    "zh": "當地的"
+   },
+   {
+    "id": "w-convenient-adj",
+    "word": "convenient",
+    "pos": "adj.",
+    "zh": "方便的",
+    "phrase": "a convenient location",
+    "phraseZh": "方便的地點"
+   },
+   {
+    "id": "w-affordable-adj",
+    "word": "affordable",
+    "pos": "adj.",
+    "zh": "價格合理的"
+   },
+   {
+    "id": "w-well-suited-adj",
+    "word": "well-suited",
+    "pos": "adj.",
+    "zh": "非常適合的"
+   },
+   {
+    "id": "w-professional-adj",
+    "word": "professional",
+    "pos": "adj. / n.",
+    "zh": "專業的；專業人士",
+    "phrase": "professional advice",
+    "phraseZh": "專業建議"
+   },
+   {
+    "id": "w-empty-adj",
+    "word": "empty",
+    "pos": "adj.",
+    "zh": "空的",
+    "phrase": "an empty box",
+    "phraseZh": "一個空箱子"
+   },
+   {
+    "id": "w-describe-v",
+    "word": "describe",
+    "pos": "v.",
+    "zh": "描述",
+    "phrase": "describe the picture",
+    "phraseZh": "描述這張圖"
+   },
+   {
+    "id": "w-fresh-adj",
+    "word": "fresh",
+    "pos": "adj.",
+    "zh": "新鮮的",
+    "phrase": "fresh fruit",
+    "phraseZh": "新鮮水果"
+   },
+   {
+    "id": "w-occupied-adj",
+    "word": "occupied",
+    "pos": "adj.",
+    "zh": "使用中的、有人的",
+    "phrase": "The seat is occupied.",
+    "phraseZh": "這個座位有人"
+   },
+   {
+    "id": "w-outdoors-adv",
+    "word": "outdoors",
+    "pos": "adv.",
+    "zh": "在戶外",
+    "phrase": "eat outdoors",
+    "phraseZh": "在戶外用餐"
+   },
+   {
+    "id": "w-crowded-adj",
+    "word": "crowded",
+    "pos": "adj.",
+    "zh": "擁擠的",
+    "phrase": "a crowded train",
+    "phraseZh": "擁擠的火車"
+   },
+   {
+    "id": "w-several-adj",
+    "word": "several",
+    "pos": "adj.",
+    "zh": "幾個、數個",
+    "phrase": "several times",
+    "phraseZh": "好幾次"
+   },
+   {
+    "id": "w-various-adj",
+    "word": "various",
+    "pos": "adj.",
+    "zh": "各式各樣的",
+    "phrase": "for various reasons",
+    "phraseZh": "因為各種原因"
+   },
+   {
+    "id": "w-similar-adj",
+    "word": "similar",
+    "pos": "adj.",
+    "zh": "相似的（＋to）",
+    "phrase": "similar to this one",
+    "phraseZh": "和這個相似"
+   },
+   {
+    "id": "w-familiar-adj",
+    "word": "familiar",
+    "pos": "adj.",
+    "zh": "熟悉的（＋with）",
+    "phrase": "be familiar with the area",
+    "phraseZh": "熟悉這一帶"
+   },
+   {
+    "id": "w-heavy-adj",
+    "word": "heavy",
+    "pos": "adj."
+   },
+   {
+    "id": "w-quiet-adj",
+    "word": "quiet",
+    "pos": "adj."
+   },
+   {
+    "id": "w-wide-adj",
+    "word": "wide",
+    "pos": "adj."
+   },
+   {
+    "id": "w-full-adj",
+    "word": "full",
+    "pos": "adj."
+   },
+   {
+    "id": "w-modern-adj",
+    "word": "modern",
+    "pos": "adj."
+   }
+  ]
+ },
+ {
+  "day": 9,
+  "title": "正在做的動作",
+  "grammar": "現在進行式",
+  "listening": {
+   "2": 5
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 6,
+  "listeningNotes": [],
+  "readingNotes": [
+   "Part 7 instructions：茶水間咖啡機使用步驟"
+  ],
+  "words": [
+   {
+    "id": "w-provide-v",
+    "word": "provide",
+    "pos": "v.",
+    "zh": "提供",
+    "phrase": "provide free parking",
+    "phraseZh": "提供免費停車"
+   },
+   {
+    "id": "w-buy-v",
+    "word": "buy",
+    "pos": "v.",
+    "zh": "購買"
+   },
+   {
+    "id": "w-sell-v",
+    "word": "sell",
+    "pos": "v.",
+    "zh": "販售"
+   },
+   {
+    "id": "w-send-v",
+    "word": "send",
+    "pos": "v.",
+    "zh": "寄送"
+   },
+   {
+    "id": "w-receive-v",
+    "word": "receive",
+    "pos": "v.",
+    "zh": "收到",
+    "phrase": "receive a letter",
+    "phraseZh": "收到一封信"
+   },
+   {
+    "id": "w-return-v",
+    "word": "return",
+    "pos": "v. / n.",
+    "zh": "退還；返回",
+    "phrase": "return an item",
+    "phraseZh": "退貨"
+   },
+   {
+    "id": "w-pay-v",
+    "word": "pay",
+    "pos": "v. / n.",
+    "zh": "付錢；薪資",
+    "phrase": "pay for lunch",
+    "phraseZh": "付午餐錢"
+   },
+   {
+    "id": "w-order-v",
+    "word": "order",
+    "pos": "v. / n.",
+    "zh": "點餐；訂購；訂單",
+    "phrase": "take your order",
+    "phraseZh": "為您點餐"
+   },
+   {
+    "id": "w-open-v",
+    "word": "open",
+    "pos": "v.",
+    "zh": "打開、營業"
+   },
+   {
+    "id": "w-close-v",
+    "word": "close",
+    "pos": "v.",
+    "zh": "關閉、結束營業"
+   },
+   {
+    "id": "w-collect-v",
+    "word": "collect",
+    "pos": "v.",
+    "zh": "收集"
+   },
+   {
+    "id": "w-enclose-v",
+    "word": "enclose",
+    "pos": "v.",
+    "zh": "隨函附上"
+   },
+   {
+    "id": "w-settle-v",
+    "word": "settle",
+    "pos": "v.",
+    "zh": "解決、結清"
+   },
+   {
+    "id": "w-handle-v",
+    "word": "handle",
+    "pos": "v. / n.",
+    "zh": "處理；把手",
+    "phrase": "handle the problem",
+    "phraseZh": "處理問題"
+   },
+   {
+    "id": "w-carry-v",
+    "word": "carry",
+    "pos": "v.",
+    "zh": "搬、提",
+    "phrase": "carry a bag",
+    "phraseZh": "提著袋子"
+   },
+   {
+    "id": "w-lift-v",
+    "word": "lift",
+    "pos": "v.",
+    "zh": "舉起、抬起",
+    "phrase": "lift a box",
+    "phraseZh": "抬起箱子"
+   },
+   {
+    "id": "w-push-v",
+    "word": "push",
+    "pos": "v.",
+    "zh": "推",
+    "phrase": "push a cart",
+    "phraseZh": "推著推車"
+   },
+   {
+    "id": "w-pull-v",
+    "word": "pull",
+    "pos": "v.",
+    "zh": "拉",
+    "phrase": "pull a suitcase",
+    "phraseZh": "拉著行李箱"
+   },
+   {
+    "id": "w-lean-v",
+    "word": "lean",
+    "pos": "v.",
+    "zh": "倚靠；傾身",
+    "phrase": "lean against the wall",
+    "phraseZh": "靠在牆上"
+   },
+   {
+    "id": "w-bend-v",
+    "word": "bend",
+    "pos": "v.",
+    "zh": "彎腰；彎曲",
+    "phrase": "bend down",
+    "phraseZh": "彎下腰"
+   },
+   {
+    "id": "w-kneel-v",
+    "word": "kneel",
+    "pos": "v.",
+    "zh": "跪（k 不發音）",
+    "phrase": "kneel on the floor",
+    "phraseZh": "跪在地上"
+   },
+   {
+    "id": "w-climb-v",
+    "word": "climb",
+    "pos": "v.",
+    "zh": "爬（b 不發音）",
+    "phrase": "climb a ladder",
+    "phraseZh": "爬梯子"
+   },
+   {
+    "id": "w-point-v",
+    "word": "point",
+    "pos": "v. / n.",
+    "zh": "指；重點",
+    "phrase": "point at the screen",
+    "phraseZh": "指著螢幕"
+   },
+   {
+    "id": "w-hold-v",
+    "word": "hold",
+    "pos": "v.",
+    "zh": "握著；舉辦；（電話）稍等",
+    "phrase": "Please hold.",
+    "phraseZh": "請稍等"
+   },
+   {
+    "id": "w-wear-v",
+    "word": "wear",
+    "pos": "v.",
+    "zh": "穿著、戴著（狀態）",
+    "phrase": "wear a tie",
+    "phraseZh": "打著領帶"
+   },
+   {
+    "id": "w-put-on-phr",
+    "word": "put on",
+    "pos": "phr.",
+    "zh": "穿上、戴上（動作）",
+    "phrase": "put on a coat",
+    "phraseZh": "穿上外套"
+   },
+   {
+    "id": "w-pour-v",
+    "word": "pour",
+    "pos": "v.",
+    "zh": "倒（液體）",
+    "phrase": "pour some water",
+    "phraseZh": "倒水"
+   },
+   {
+    "id": "w-hang-v",
+    "word": "hang",
+    "pos": "v.",
+    "zh": "懸掛",
+    "phrase": "hang a picture",
+    "phraseZh": "掛一幅畫"
+   },
+   {
+    "id": "w-wipe-v",
+    "word": "wipe",
+    "pos": "v.",
+    "zh": "擦拭",
+    "phrase": "wipe the table",
+    "phraseZh": "擦桌子"
+   },
+   {
+    "id": "w-sweep-v",
+    "word": "sweep",
+    "pos": "v.",
+    "zh": "掃",
+    "phrase": "sweep the floor",
+    "phraseZh": "掃地"
+   }
+  ]
+ },
+ {
+  "day": 10,
+  "title": "購物與金錢",
+  "grammar": "可數與不可數：how many／how much",
+  "listening": {
+   "2": 5
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 6,
+  "listeningNotes": [],
+  "readingNotes": [
+   "Part 7 coupon：超市優惠券與使用規則"
+  ],
+  "words": [
+   {
+    "id": "w-price-n",
+    "word": "price",
+    "pos": "n.",
+    "zh": "價格",
+    "phrase": "a low price",
+    "phraseZh": "低價"
+   },
+   {
+    "id": "w-cost-v",
+    "word": "cost",
+    "pos": "v. / n.",
+    "zh": "花費；成本",
+    "phrase": "How much does it cost?",
+    "phraseZh": "這要多少錢？"
+   },
+   {
+    "id": "w-money-n",
+    "word": "money",
+    "pos": "n.",
+    "zh": "金錢"
+   },
+   {
+    "id": "w-cash-n",
+    "word": "cash",
+    "pos": "n.",
+    "zh": "現金",
+    "phrase": "pay in cash",
+    "phraseZh": "付現金"
+   },
+   {
+    "id": "w-card-n",
+    "word": "card",
+    "pos": "n.",
+    "zh": "卡片"
+   },
+   {
+    "id": "w-store-n",
+    "word": "store",
+    "pos": "n.",
+    "zh": "商店"
+   },
+   {
+    "id": "w-shop-n",
+    "word": "shop",
+    "pos": "n.",
+    "zh": "商店"
+   },
+   {
+    "id": "w-sale-n",
+    "word": "sale",
+    "pos": "n.",
+    "zh": "銷售；特價",
+    "phrase": "on sale",
+    "phraseZh": "特價中"
+   },
+   {
+    "id": "w-discount-n",
+    "word": "discount",
+    "pos": "n.",
+    "zh": "折扣",
+    "phrase": "a 20% discount",
+    "phraseZh": "八折優惠"
+   },
+   {
+    "id": "w-receipt-n",
+    "word": "receipt",
+    "pos": "n.",
+    "zh": "收據（p 不發音）",
+    "phrase": "keep your receipt",
+    "phraseZh": "保留收據"
+   },
+   {
+    "id": "w-amount-n",
+    "word": "amount",
+    "pos": "n.",
+    "zh": "金額、數量",
+    "phrase": "a large amount",
+    "phraseZh": "大量"
+   },
+   {
+    "id": "w-coupon-n",
+    "word": "coupon",
+    "pos": "n.",
+    "zh": "優惠券",
+    "phrase": "use a coupon",
+    "phraseZh": "使用優惠券"
+   },
+   {
+    "id": "w-checkout-n",
+    "word": "checkout",
+    "pos": "n.",
+    "zh": "結帳"
+   },
+   {
+    "id": "w-sales-tax-n",
+    "word": "sales tax",
+    "pos": "n.",
+    "zh": "銷售稅"
+   },
+   {
+    "id": "w-wallet-n",
+    "word": "wallet",
+    "pos": "n.",
+    "zh": "錢包"
+   },
+   {
+    "id": "w-clerk-n",
+    "word": "clerk",
+    "pos": "n.",
+    "zh": "店員、職員",
+    "phrase": "a store clerk",
+    "phraseZh": "店員"
+   },
+   {
+    "id": "w-cashier-n",
+    "word": "cashier",
+    "pos": "n.",
+    "zh": "收銀員",
+    "phrase": "pay the cashier",
+    "phraseZh": "付錢給收銀員"
+   },
+   {
+    "id": "w-grocery-n",
+    "word": "grocery",
+    "pos": "n.",
+    "zh": "食品雜貨",
+    "phrase": "a grocery store",
+    "phraseZh": "雜貨超市"
+   },
+   {
+    "id": "w-fit-v",
+    "word": "fit",
+    "pos": "v.",
+    "zh": "合身、適合",
+    "phrase": "These shoes don't fit.",
+    "phraseZh": "這雙鞋不合腳"
+   },
+   {
+    "id": "w-try-on-phr",
+    "word": "try on",
+    "pos": "phr.",
+    "zh": "試穿",
+    "phrase": "try on a jacket",
+    "phraseZh": "試穿外套"
+   },
+   {
+    "id": "w-cart-n",
+    "word": "cart",
+    "pos": "n.",
+    "zh": "推車",
+    "phrase": "a shopping cart",
+    "phraseZh": "購物車"
+   },
+   {
+    "id": "w-counter-n",
+    "word": "counter",
+    "pos": "n.",
+    "zh": "櫃檯",
+    "phrase": "at the counter",
+    "phraseZh": "在櫃檯"
+   },
+   {
+    "id": "w-clothing-n",
+    "word": "clothing",
+    "pos": "n.",
+    "zh": "衣服（總稱）",
+    "phrase": "a clothing store",
+    "phraseZh": "服飾店"
+   },
+   {
+    "id": "w-jewelry-n",
+    "word": "jewelry",
+    "pos": "n.",
+    "zh": "珠寶",
+    "phrase": "a jewelry shop",
+    "phraseZh": "珠寶店"
+   },
+   {
+    "id": "w-expensive-adj",
+    "word": "expensive",
+    "pos": "adj.",
+    "zh": "昂貴的",
+    "phrase": "too expensive",
+    "phraseZh": "太貴"
+   },
+   {
+    "id": "w-choose-v",
+    "word": "choose",
+    "pos": "v.",
+    "zh": "選擇",
+    "phrase": "choose a color",
+    "phraseZh": "選一個顏色"
+   },
+   {
+    "id": "w-choice-n",
+    "word": "choice",
+    "pos": "n.",
+    "zh": "選擇",
+    "phrase": "a good choice",
+    "phraseZh": "好選擇"
+   },
+   {
+    "id": "w-total-n",
+    "word": "total",
+    "pos": "n. / adj.",
+    "zh": "總數；總共的",
+    "phrase": "the total price",
+    "phraseZh": "總價"
+   },
+   {
+    "id": "w-save-v",
+    "word": "save",
+    "pos": "v.",
+    "zh": "節省；儲存",
+    "phrase": "save time",
+    "phraseZh": "節省時間"
+   },
+   {
+    "id": "w-spend-v",
+    "word": "spend",
+    "pos": "v.",
+    "zh": "花（錢、時間）",
+    "phrase": "spend two hours",
+    "phraseZh": "花兩小時"
+   }
+  ]
+ },
+ {
+  "day": 11,
+  "title": "交通工具",
+  "grammar": "過去簡單式",
+  "listening": {
+   "2": 6
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 8,
+  "listeningNotes": [],
+  "readingNotes": [
+   "Part 7 schedule：往返市區與機場的公車時刻表"
+  ],
+  "words": [
+   {
+    "id": "w-train-n",
+    "word": "train",
+    "pos": "n.",
+    "zh": "火車"
+   },
+   {
+    "id": "w-bus-n",
+    "word": "bus",
+    "pos": "n.",
+    "zh": "公車"
+   },
+   {
+    "id": "w-car-n",
+    "word": "car",
+    "pos": "n.",
+    "zh": "汽車"
+   },
+   {
+    "id": "w-taxi-n",
+    "word": "taxi",
+    "pos": "n.",
+    "zh": "計程車"
+   },
+   {
+    "id": "w-airport-n",
+    "word": "airport",
+    "pos": "n.",
+    "zh": "機場"
+   },
+   {
+    "id": "w-station-n",
+    "word": "station",
+    "pos": "n.",
+    "zh": "車站"
+   },
+   {
+    "id": "w-ticket-n",
+    "word": "ticket",
+    "pos": "n.",
+    "zh": "票"
+   },
+   {
+    "id": "w-road-n",
+    "word": "road",
+    "pos": "n.",
+    "zh": "道路"
+   },
+   {
+    "id": "w-traffic-n",
+    "word": "traffic",
+    "pos": "n.",
+    "zh": "交通、車流",
+    "phrase": "heavy traffic",
+    "phraseZh": "車流量大"
+   },
+   {
+    "id": "w-passenger-n",
+    "word": "passenger",
+    "pos": "n.",
+    "zh": "乘客",
+    "phrase": "All passengers must wait.",
+    "phraseZh": "所有乘客都必須等候"
+   },
+   {
+    "id": "w-subway-n",
+    "word": "subway",
+    "pos": "n.",
+    "zh": "地鐵",
+    "phrase": "take the subway",
+    "phraseZh": "搭地鐵"
+   },
+   {
+    "id": "w-driver-n",
+    "word": "driver",
+    "pos": "n.",
+    "zh": "駕駛"
+   },
+   {
+    "id": "w-automobile-n",
+    "word": "automobile",
+    "pos": "n.",
+    "zh": "汽車"
+   },
+   {
+    "id": "w-pedestrian-n",
+    "word": "pedestrian",
+    "pos": "n.",
+    "zh": "行人",
+    "phrase": "Pedestrians are crossing the street.",
+    "phraseZh": "行人正在過馬路"
+   },
+   {
+    "id": "w-crosswalk-n",
+    "word": "crosswalk",
+    "pos": "n.",
+    "zh": "斑馬線",
+    "phrase": "use the crosswalk",
+    "phraseZh": "走斑馬線"
+   },
+   {
+    "id": "w-seat-n",
+    "word": "seat",
+    "pos": "n.",
+    "zh": "座位",
+    "phrase": "a window seat",
+    "phraseZh": "靠窗座位"
+   },
+   {
+    "id": "w-ferry-n",
+    "word": "ferry",
+    "pos": "n.",
+    "zh": "渡輪",
+    "phrase": "take a ferry",
+    "phraseZh": "搭渡輪"
+   },
+   {
+    "id": "w-truck-n",
+    "word": "truck",
+    "pos": "n.",
+    "zh": "卡車",
+    "phrase": "a delivery truck",
+    "phraseZh": "送貨卡車"
+   },
+   {
+    "id": "w-parking-lot-n",
+    "word": "parking lot",
+    "pos": "n.",
+    "zh": "停車場",
+    "phrase": "an empty parking lot",
+    "phraseZh": "空的停車場"
+   },
+   {
+    "id": "w-park-v",
+    "word": "park",
+    "pos": "v. / n.",
+    "zh": "停車；公園",
+    "phrase": "park on the street",
+    "phraseZh": "停在路邊"
+   },
+   {
+    "id": "w-bridge-n",
+    "word": "bridge",
+    "pos": "n.",
+    "zh": "橋",
+    "phrase": "cross the bridge",
+    "phraseZh": "過橋"
+   },
+   {
+    "id": "w-traffic-light-n",
+    "word": "traffic light",
+    "pos": "n.",
+    "zh": "紅綠燈",
+    "phrase": "stop at the traffic light",
+    "phraseZh": "在紅綠燈前停下"
+   },
+   {
+    "id": "w-tire-n",
+    "word": "tire",
+    "pos": "n.",
+    "zh": "輪胎",
+    "phrase": "change a tire",
+    "phraseZh": "換輪胎"
+   },
+   {
+    "id": "w-bicycle-n",
+    "word": "bicycle",
+    "pos": "n."
+   },
+   {
+    "id": "w-get-on-phr",
+    "word": "get on",
+    "pos": "phr."
+   },
+   {
+    "id": "w-get-off-phr",
+    "word": "get off",
+    "pos": "phr."
+   },
+   {
+    "id": "w-speed-n",
+    "word": "speed",
+    "pos": "n."
+   },
+   {
+    "id": "w-traffic-jam-n",
+    "word": "traffic jam",
+    "pos": "n."
+   },
+   {
+    "id": "w-cross-v",
+    "word": "cross",
+    "pos": "v."
+   },
+   {
+    "id": "w-on-foot-phr",
+    "word": "on foot",
+    "pos": "phr."
+   }
+  ]
+ },
+ {
+  "day": 12,
+  "title": "辦公室環境",
+  "grammar": "代名詞：主格、受格、所有格",
+  "listening": {
+   "2": 6
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 8,
+  "listeningNotes": [],
+  "readingNotes": [
+   "Part 7 memo：新影印機的使用規定"
+  ],
+  "words": [
+   {
+    "id": "w-colleague-n",
+    "word": "colleague",
+    "pos": "n.",
+    "zh": "同事",
+    "phrase": "work with a colleague",
+    "phraseZh": "和同事一起工作"
+   },
+   {
+    "id": "w-supervisor-n",
+    "word": "supervisor",
+    "pos": "n.",
+    "zh": "主管",
+    "phrase": "ask your supervisor",
+    "phraseZh": "問你的主管"
+   },
+   {
+    "id": "w-branch-n",
+    "word": "branch",
+    "pos": "n.",
+    "zh": "分店、分公司",
+    "phrase": "open a branch office",
+    "phraseZh": "開設分公司"
+   },
+   {
+    "id": "w-headquarters-n",
+    "word": "headquarters",
+    "pos": "n.",
+    "zh": "總部",
+    "phrase": "move the headquarters",
+    "phraseZh": "搬遷總部"
+   },
+   {
+    "id": "w-equipment-n",
+    "word": "equipment",
+    "pos": "n.",
+    "zh": "設備（不可數）",
+    "phrase": "office equipment",
+    "phraseZh": "辦公設備"
+   },
+   {
+    "id": "w-furniture-n",
+    "word": "furniture",
+    "pos": "n.",
+    "zh": "家具（不可數）",
+    "phrase": "move the furniture",
+    "phraseZh": "搬家具"
+   },
+   {
+    "id": "w-cabinet-n",
+    "word": "cabinet",
+    "pos": "n.",
+    "zh": "櫃子",
+    "phrase": "a filing cabinet",
+    "phraseZh": "檔案櫃"
+   },
+   {
+    "id": "w-drawer-n",
+    "word": "drawer",
+    "pos": "n.",
+    "zh": "抽屜",
+    "phrase": "open the top drawer",
+    "phraseZh": "打開最上面的抽屜"
+   },
+   {
+    "id": "w-badge-n",
+    "word": "badge",
+    "pos": "n.",
+    "zh": "識別證"
+   },
+   {
+    "id": "w-workspace-n",
+    "word": "workspace",
+    "pos": "n.",
+    "zh": "工作空間"
+   },
+   {
+    "id": "w-elevator-n",
+    "word": "elevator",
+    "pos": "n.",
+    "zh": "電梯",
+    "phrase": "take the elevator",
+    "phraseZh": "搭電梯"
+   },
+   {
+    "id": "w-shelf-n",
+    "word": "shelf",
+    "pos": "n.",
+    "zh": "架子（複數 shelves）",
+    "phrase": "on the top shelf",
+    "phraseZh": "在架子最上層"
+   },
+   {
+    "id": "w-stationery-n",
+    "word": "stationery",
+    "pos": "n.",
+    "zh": "文具"
+   },
+   {
+    "id": "w-extension-n",
+    "word": "extension",
+    "pos": "n.",
+    "zh": "分機；延長",
+    "phrase": "dial extension 205",
+    "phraseZh": "撥分機 205"
+   },
+   {
+    "id": "w-conference-room-n",
+    "word": "conference room",
+    "pos": "n.",
+    "zh": "會議室"
+   },
+   {
+    "id": "w-storage-n",
+    "word": "storage",
+    "pos": "n.",
+    "zh": "儲藏空間"
+   },
+   {
+    "id": "w-workstation-n",
+    "word": "workstation",
+    "pos": "n.",
+    "zh": "工作站"
+   },
+   {
+    "id": "w-outlet-n",
+    "word": "outlet",
+    "pos": "n.",
+    "zh": "插座"
+   },
+   {
+    "id": "w-copier-n",
+    "word": "copier",
+    "pos": "n.",
+    "zh": "影印機",
+    "phrase": "use the copier",
+    "phraseZh": "使用影印機"
+   },
+   {
+    "id": "w-supplies-n",
+    "word": "supplies",
+    "pos": "n.",
+    "zh": "用品、耗材",
+    "phrase": "order office supplies",
+    "phraseZh": "訂購辦公用品"
+   },
+   {
+    "id": "w-laptop-n",
+    "word": "laptop",
+    "pos": "n.",
+    "zh": "筆記型電腦",
+    "phrase": "bring your laptop",
+    "phraseZh": "帶你的筆電"
+   },
+   {
+    "id": "w-carpet-n",
+    "word": "carpet",
+    "pos": "n.",
+    "zh": "地毯",
+    "phrase": "clean the carpet",
+    "phraseZh": "清理地毯"
+   },
+   {
+    "id": "w-air-conditioner-n",
+    "word": "air conditioner",
+    "pos": "n."
+   },
+   {
+    "id": "w-trash-can-n",
+    "word": "trash can",
+    "pos": "n."
+   },
+   {
+    "id": "w-whiteboard-n",
+    "word": "whiteboard",
+    "pos": "n."
+   },
+   {
+    "id": "w-bulletin-board-n",
+    "word": "bulletin board",
+    "pos": "n."
+   },
+   {
+    "id": "w-stapler-n",
+    "word": "stapler",
+    "pos": "n."
+   },
+   {
+    "id": "w-neat-adj",
+    "word": "neat",
+    "pos": "adj."
+   },
+   {
+    "id": "w-put-away-phr",
+    "word": "put away",
+    "pos": "phr."
+   },
+   {
+    "id": "w-run-out-of-phr",
+    "word": "run out of",
+    "pos": "phr."
+   }
+  ]
+ },
+ {
+  "day": 13,
+  "title": "會議與討論",
+  "grammar": "助動詞 can／should／must",
+  "listening": {
+   "2": 6
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 8,
+  "listeningNotes": [],
+  "readingNotes": [
+   "Part 7 agenda：部門月會議程"
+  ],
+  "words": [
+   {
+    "id": "w-agenda-n",
+    "word": "agenda",
+    "pos": "n.",
+    "zh": "議程",
+    "phrase": "the first item on the agenda",
+    "phraseZh": "議程的第一項"
+   },
+   {
+    "id": "w-attend-v",
+    "word": "attend",
+    "pos": "v.",
+    "zh": "參加、出席",
+    "phrase": "attend a meeting",
+    "phraseZh": "參加會議"
+   },
+   {
+    "id": "w-discuss-v",
+    "word": "discuss",
+    "pos": "v.",
+    "zh": "討論（後面不加 about）",
+    "phrase": "discuss the plan",
+    "phraseZh": "討論計畫"
+   },
+   {
+    "id": "w-present-v",
+    "word": "present",
+    "pos": "v.",
+    "zh": "報告、呈現"
+   },
+   {
+    "id": "w-presentation-n",
+    "word": "presentation",
+    "pos": "n.",
+    "zh": "簡報",
+    "phrase": "give a presentation",
+    "phraseZh": "做簡報"
+   },
+   {
+    "id": "w-conference-n",
+    "word": "conference",
+    "pos": "n.",
+    "zh": "大型會議、研討會",
+    "phrase": "a conference room",
+    "phraseZh": "會議室"
+   },
+   {
+    "id": "w-participant-n",
+    "word": "participant",
+    "pos": "n.",
+    "zh": "參加者",
+    "phrase": "all participants",
+    "phraseZh": "所有參加者"
+   },
+   {
+    "id": "w-topic-n",
+    "word": "topic",
+    "pos": "n.",
+    "zh": "主題",
+    "phrase": "today's topic",
+    "phraseZh": "今天的主題"
+   },
+   {
+    "id": "w-question-n",
+    "word": "question",
+    "pos": "n.",
+    "zh": "問題"
+   },
+   {
+    "id": "w-answer-n",
+    "word": "answer",
+    "pos": "n.",
+    "zh": "答案"
+   },
+   {
+    "id": "w-opinion-n",
+    "word": "opinion",
+    "pos": "n.",
+    "zh": "意見",
+    "phrase": "in my opinion",
+    "phraseZh": "依我看"
+   },
+   {
+    "id": "w-suggest-v",
+    "word": "suggest",
+    "pos": "v.",
+    "zh": "建議",
+    "phrase": "suggest a new idea",
+    "phraseZh": "提出新點子"
+   },
+   {
+    "id": "w-decide-v",
+    "word": "decide",
+    "pos": "v.",
+    "zh": "決定",
+    "phrase": "decide to stay",
+    "phraseZh": "決定留下"
+   },
+   {
+    "id": "w-agree-v",
+    "word": "agree",
+    "pos": "v.",
+    "zh": "同意",
+    "phrase": "I agree with you.",
+    "phraseZh": "我同意你的看法"
+   },
+   {
+    "id": "w-minutes-n",
+    "word": "minutes",
+    "pos": "n.",
+    "zh": "會議紀錄"
+   },
+   {
+    "id": "w-disagree-v",
+    "word": "disagree",
+    "pos": "v.",
+    "zh": "不同意"
+   },
+   {
+    "id": "w-summarize-v",
+    "word": "summarize",
+    "pos": "v.",
+    "zh": "摘要"
+   },
+   {
+    "id": "w-conclusion-n",
+    "word": "conclusion",
+    "pos": "n.",
+    "zh": "結論"
+   },
+   {
+    "id": "w-committee-n",
+    "word": "committee",
+    "pos": "n.",
+    "zh": "委員會"
+   },
+   {
+    "id": "w-consensus-n",
+    "word": "consensus",
+    "pos": "n.",
+    "zh": "共識"
+   },
+   {
+    "id": "w-resolution-n",
+    "word": "resolution",
+    "pos": "n.",
+    "zh": "決議"
+   },
+   {
+    "id": "w-attendance-n",
+    "word": "attendance",
+    "pos": "n.",
+    "zh": "出席情形"
+   },
+   {
+    "id": "w-clarify-v",
+    "word": "clarify",
+    "pos": "v.",
+    "zh": "釐清"
+   },
+   {
+    "id": "w-discussion-n",
+    "word": "discussion",
+    "pos": "n.",
+    "zh": "討論",
+    "phrase": "a short discussion",
+    "phraseZh": "簡短的討論"
+   },
+   {
+    "id": "w-suggestion-n",
+    "word": "suggestion",
+    "pos": "n.",
+    "zh": "建議",
+    "phrase": "make a suggestion",
+    "phraseZh": "提出建議"
+   },
+   {
+    "id": "w-decision-n",
+    "word": "decision",
+    "pos": "n.",
+    "zh": "決定",
+    "phrase": "make a decision",
+    "phraseZh": "做決定"
+   },
+   {
+    "id": "w-screen-n",
+    "word": "screen",
+    "pos": "n.",
+    "zh": "螢幕",
+    "phrase": "a large screen",
+    "phraseZh": "大螢幕"
+   },
+   {
+    "id": "w-projector-n",
+    "word": "projector",
+    "pos": "n.",
+    "zh": "投影機",
+    "phrase": "turn on the projector",
+    "phraseZh": "打開投影機"
+   },
+   {
+    "id": "w-handout-n",
+    "word": "handout",
+    "pos": "n.",
+    "zh": "講義",
+    "phrase": "pass out handouts",
+    "phraseZh": "發講義"
+   },
+   {
+    "id": "w-explain-v",
+    "word": "explain",
+    "pos": "v.",
+    "zh": "解釋",
+    "phrase": "explain the problem",
+    "phraseZh": "解釋問題"
+   }
+  ]
+ },
+ {
+  "day": 15,
+  "title": "電子郵件與聯絡",
+  "grammar": "祈使句與禮貌請求",
+  "listening": {
+   "2": 4,
+   "3": 1
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 8,
+  "listeningNotes": [
+   "Part 3 同事請對方重寄附件"
+  ],
+  "readingNotes": [
+   "Part 7 email：向供應商索取產品目錄"
+  ],
+  "words": [
+   {
+    "id": "w-message-n",
+    "word": "message",
+    "pos": "n.",
+    "zh": "訊息、留言",
+    "phrase": "leave a message",
+    "phraseZh": "留言"
+   },
+   {
+    "id": "w-reply-v",
+    "word": "reply",
+    "pos": "v. / n.",
+    "zh": "回覆（＋to）",
+    "phrase": "reply to an email",
+    "phraseZh": "回覆電子郵件"
+   },
+   {
+    "id": "w-forward-v",
+    "word": "forward",
+    "pos": "v. / adv.",
+    "zh": "轉寄；向前",
+    "phrase": "forward an email",
+    "phraseZh": "轉寄郵件"
+   },
+   {
+    "id": "w-attach-v",
+    "word": "attach",
+    "pos": "v.",
+    "zh": "附上",
+    "phrase": "attach a file",
+    "phraseZh": "附上檔案"
+   },
+   {
+    "id": "w-attachment-n",
+    "word": "attachment",
+    "pos": "n.",
+    "zh": "附件",
+    "phrase": "see the attachment",
+    "phraseZh": "請見附件"
+   },
+   {
+    "id": "w-contact-v",
+    "word": "contact",
+    "pos": "v. / n.",
+    "zh": "聯絡",
+    "phrase": "contact us by phone",
+    "phraseZh": "用電話聯絡我們"
+   },
+   {
+    "id": "w-confirm-v",
+    "word": "confirm",
+    "pos": "v.",
+    "zh": "確認",
+    "phrase": "confirm the date",
+    "phraseZh": "確認日期"
+   },
+   {
+    "id": "w-request-n",
+    "word": "request",
+    "pos": "n. / v.",
+    "zh": "要求、請求",
+    "phrase": "request a refund",
+    "phraseZh": "要求退款"
+   },
+   {
+    "id": "w-information-n",
+    "word": "information",
+    "pos": "n.",
+    "zh": "資訊（不可數）",
+    "phrase": "more information",
+    "phraseZh": "更多資訊"
+   },
+   {
+    "id": "w-detail-n",
+    "word": "detail",
+    "pos": "n.",
+    "zh": "細節",
+    "phrase": "for more details",
+    "phraseZh": "想知道更多細節"
+   },
+   {
+    "id": "w-subject-n",
+    "word": "subject",
+    "pos": "n.",
+    "zh": "主旨"
+   },
+   {
+    "id": "w-address-n",
+    "word": "address",
+    "pos": "n. / v.",
+    "zh": "地址；處理（問題）",
+    "phrase": "your home address",
+    "phraseZh": "你家的地址"
+   },
+   {
+    "id": "w-notify-v",
+    "word": "notify",
+    "pos": "v.",
+    "zh": "通知"
+   },
+   {
+    "id": "w-respond-v",
+    "word": "respond",
+    "pos": "v.",
+    "zh": "回應（＋to）",
+    "phrase": "respond quickly",
+    "phraseZh": "很快回應"
+   },
+   {
+    "id": "w-regarding-prep",
+    "word": "regarding",
+    "pos": "prep.",
+    "zh": "關於",
+    "phrase": "regarding your order",
+    "phraseZh": "關於您的訂單"
+   },
+   {
+    "id": "w-inbox-n",
+    "word": "inbox",
+    "pos": "n.",
+    "zh": "收件匣"
+   },
+   {
+    "id": "w-sender-n",
+    "word": "sender",
+    "pos": "n.",
+    "zh": "寄件者"
+   },
+   {
+    "id": "w-recipient-n",
+    "word": "recipient",
+    "pos": "n.",
+    "zh": "收件者"
+   },
+   {
+    "id": "w-delete-v",
+    "word": "delete",
+    "pos": "v.",
+    "zh": "刪除"
+   },
+   {
+    "id": "w-subscribe-v",
+    "word": "subscribe",
+    "pos": "v.",
+    "zh": "訂閱"
+   },
+   {
+    "id": "w-unsubscribe-v",
+    "word": "unsubscribe",
+    "pos": "v.",
+    "zh": "取消訂閱"
+   },
+   {
+    "id": "w-correspondence-n",
+    "word": "correspondence",
+    "pos": "n.",
+    "zh": "往來信件"
+   },
+   {
+    "id": "w-response-n",
+    "word": "response",
+    "pos": "n.",
+    "zh": "回應",
+    "phrase": "a quick response",
+    "phraseZh": "快速的回應"
+   },
+   {
+    "id": "w-mail-n",
+    "word": "mail",
+    "pos": "n. / v.",
+    "zh": "郵件；郵寄",
+    "phrase": "check the mail",
+    "phraseZh": "查看信件"
+   },
+   {
+    "id": "w-stamp-n",
+    "word": "stamp",
+    "pos": "n.",
+    "zh": "郵票；印章",
+    "phrase": "buy some stamps",
+    "phraseZh": "買幾張郵票"
+   },
+   {
+    "id": "w-reach-v",
+    "word": "reach",
+    "pos": "v.",
+    "zh": "聯絡到；抵達；伸手拿",
+    "phrase": "reach me by email",
+    "phraseZh": "用電子郵件聯絡我"
+   },
+   {
+    "id": "w-online-adj",
+    "word": "online",
+    "pos": "adj."
+   },
+   {
+    "id": "w-website-n",
+    "word": "website",
+    "pos": "n."
+   },
+   {
+    "id": "w-as-soon-as-possible-phr",
+    "word": "as soon as possible",
+    "pos": "phr."
+   },
+   {
+    "id": "w-sincerely-adv",
+    "word": "sincerely",
+    "pos": "adv."
+   }
+  ]
+ },
+ {
+  "day": 16,
+  "title": "工作行程與期限",
+  "grammar": "主詞與動詞一致",
+  "listening": {
+   "2": 4,
+   "3": 1
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 8,
+  "listeningNotes": [
+   "Part 3 兩人改會議時間"
+  ],
+  "readingNotes": [
+   "Part 7 text message：同事討論趕報告期限"
+  ],
+  "words": [
+   {
+    "id": "w-deadline-n",
+    "word": "deadline",
+    "pos": "n.",
+    "zh": "截止期限",
+    "phrase": "meet the deadline",
+    "phraseZh": "趕上期限"
+   },
+   {
+    "id": "w-arrange-v",
+    "word": "arrange",
+    "pos": "v.",
+    "zh": "安排；排列",
+    "phrase": "arrange a meeting",
+    "phraseZh": "安排會議"
+   },
+   {
+    "id": "w-postpone-v",
+    "word": "postpone",
+    "pos": "v.",
+    "zh": "延期",
+    "phrase": "postpone the meeting",
+    "phraseZh": "把會議延期"
+   },
+   {
+    "id": "w-delay-n",
+    "word": "delay",
+    "pos": "n. / v.",
+    "zh": "延誤",
+    "phrase": "a two-hour delay",
+    "phraseZh": "延誤兩小時"
+   },
+   {
+    "id": "w-reschedule-v",
+    "word": "reschedule",
+    "pos": "v.",
+    "zh": "改時間",
+    "phrase": "reschedule the interview",
+    "phraseZh": "更改面試時間"
+   },
+   {
+    "id": "w-calendar-n",
+    "word": "calendar",
+    "pos": "n.",
+    "zh": "行事曆",
+    "phrase": "check the calendar",
+    "phraseZh": "查看行事曆"
+   },
+   {
+    "id": "w-period-n",
+    "word": "period",
+    "pos": "n.",
+    "zh": "期間",
+    "phrase": "a three-month period",
+    "phraseZh": "三個月的期間"
+   },
+   {
+    "id": "w-duration-n",
+    "word": "duration",
+    "pos": "n.",
+    "zh": "持續時間"
+   },
+   {
+    "id": "w-priority-n",
+    "word": "priority",
+    "pos": "n.",
+    "zh": "優先事項"
+   },
+   {
+    "id": "w-urgent-adj",
+    "word": "urgent",
+    "pos": "adj.",
+    "zh": "緊急的",
+    "phrase": "an urgent message",
+    "phraseZh": "緊急訊息"
+   },
+   {
+    "id": "w-promptly-adv",
+    "word": "promptly",
+    "pos": "adv.",
+    "zh": "迅速地"
+   },
+   {
+    "id": "w-advance-n",
+    "word": "advance",
+    "pos": "n.",
+    "zh": "提前"
+   },
+   {
+    "id": "w-occasion-n",
+    "word": "occasion",
+    "pos": "n.",
+    "zh": "場合"
+   },
+   {
+    "id": "w-regular-adj",
+    "word": "regular",
+    "pos": "adj.",
+    "zh": "定期的、規律的"
+   },
+   {
+    "id": "w-immediate-adj",
+    "word": "immediate",
+    "pos": "adj.",
+    "zh": "立即的"
+   },
+   {
+    "id": "w-pending-adj",
+    "word": "pending",
+    "pos": "adj.",
+    "zh": "待處理的"
+   },
+   {
+    "id": "w-weekly-adj",
+    "word": "weekly",
+    "pos": "adj. / adv.",
+    "zh": "每週的",
+    "phrase": "a weekly report",
+    "phraseZh": "週報"
+   },
+   {
+    "id": "w-monthly-adj",
+    "word": "monthly",
+    "pos": "adj. / adv.",
+    "zh": "每月的",
+    "phrase": "a monthly fee",
+    "phraseZh": "月費"
+   },
+   {
+    "id": "w-flexible-adj",
+    "word": "flexible",
+    "pos": "adj.",
+    "zh": "彈性的"
+   },
+   {
+    "id": "w-scheduling-n",
+    "word": "scheduling",
+    "pos": "n.",
+    "zh": "排程"
+   },
+   {
+    "id": "w-punctual-adj",
+    "word": "punctual",
+    "pos": "adj.",
+    "zh": "準時的"
+   },
+   {
+    "id": "w-timely-adj",
+    "word": "timely",
+    "pos": "adj.",
+    "zh": "及時的"
+   },
+   {
+    "id": "w-time-frame-n",
+    "word": "time frame",
+    "pos": "n.",
+    "zh": "時間範圍"
+   },
+   {
+    "id": "w-interval-n",
+    "word": "interval",
+    "pos": "n.",
+    "zh": "間隔"
+   },
+   {
+    "id": "w-sequence-n",
+    "word": "sequence",
+    "pos": "n.",
+    "zh": "順序"
+   },
+   {
+    "id": "w-immediately-adv",
+    "word": "immediately",
+    "pos": "adv.",
+    "zh": "立刻",
+    "phrase": "call me immediately",
+    "phraseZh": "立刻打給我"
+   },
+   {
+    "id": "w-previous-adj",
+    "word": "previous",
+    "pos": "adj.",
+    "zh": "先前的",
+    "phrase": "my previous job",
+    "phraseZh": "我上一份工作"
+   },
+   {
+    "id": "w-in-advance-phr",
+    "word": "in advance",
+    "pos": "phr.",
+    "zh": "事先、提前",
+    "phrase": "book in advance",
+    "phraseZh": "提前預訂"
+   },
+   {
+    "id": "w-ahead-of-schedule-phr",
+    "word": "ahead of schedule",
+    "pos": "phr."
+   },
+   {
+    "id": "w-behind-schedule-phr",
+    "word": "behind schedule",
+    "pos": "phr."
+   }
+  ]
+ },
+ {
+  "day": 17,
+  "title": "報告與文件",
+  "grammar": "詞性判斷：名詞字尾",
+  "listening": {
+   "2": 4,
+   "3": 1
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 8,
+  "listeningNotes": [
+   "Part 3 主管請員工修正報告數字"
+  ],
+  "readingNotes": [
+   "Part 7 form：公司車輛借用申請表"
+  ],
+  "words": [
+   {
+    "id": "w-report-n",
+    "word": "report",
+    "pos": "n. / v.",
+    "zh": "報告",
+    "phrase": "write a report",
+    "phraseZh": "寫報告"
+   },
+   {
+    "id": "w-form-n",
+    "word": "form",
+    "pos": "n.",
+    "zh": "表格",
+    "phrase": "fill out a form",
+    "phraseZh": "填寫表格"
+   },
+   {
+    "id": "w-record-n",
+    "word": "record",
+    "pos": "n.",
+    "zh": "紀錄"
+   },
+   {
+    "id": "w-data-n",
+    "word": "data",
+    "pos": "n.",
+    "zh": "資料"
+   },
+   {
+    "id": "w-chart-n",
+    "word": "chart",
+    "pos": "n.",
+    "zh": "圖表",
+    "phrase": "look at the chart",
+    "phraseZh": "看這張圖表"
+   },
+   {
+    "id": "w-graph-n",
+    "word": "graph",
+    "pos": "n.",
+    "zh": "統計圖"
+   },
+   {
+    "id": "w-summary-n",
+    "word": "summary",
+    "pos": "n.",
+    "zh": "摘要",
+    "phrase": "a short summary",
+    "phraseZh": "簡短的摘要"
+   },
+   {
+    "id": "w-section-n",
+    "word": "section",
+    "pos": "n.",
+    "zh": "章節、部分"
+   },
+   {
+    "id": "w-page-n",
+    "word": "page",
+    "pos": "n.",
+    "zh": "頁"
+   },
+   {
+    "id": "w-signature-n",
+    "word": "signature",
+    "pos": "n.",
+    "zh": "簽名",
+    "phrase": "We need your signature.",
+    "phraseZh": "我們需要你的簽名"
+   },
+   {
+    "id": "w-submit-v",
+    "word": "submit",
+    "pos": "v.",
+    "zh": "提交",
+    "phrase": "submit a report",
+    "phraseZh": "交報告"
+   },
+   {
+    "id": "w-review-v",
+    "word": "review",
+    "pos": "v. / n.",
+    "zh": "檢視；評論",
+    "phrase": "review the contract",
+    "phraseZh": "檢視合約"
+   },
+   {
+    "id": "w-update-v",
+    "word": "update",
+    "pos": "v. / n.",
+    "zh": "更新",
+    "phrase": "update the website",
+    "phraseZh": "更新網站"
+   },
+   {
+    "id": "w-accurate-adj",
+    "word": "accurate",
+    "pos": "adj.",
+    "zh": "準確的"
+   },
+   {
+    "id": "w-copy-n",
+    "word": "copy",
+    "pos": "n. / v.",
+    "zh": "影本；影印",
+    "phrase": "make a copy",
+    "phraseZh": "影印一份"
+   },
+   {
+    "id": "w-paragraph-n",
+    "word": "paragraph",
+    "pos": "n.",
+    "zh": "段落"
+   },
+   {
+    "id": "w-figure-n",
+    "word": "figure",
+    "pos": "n.",
+    "zh": "圖表、數字"
+   },
+   {
+    "id": "w-proofread-v",
+    "word": "proofread",
+    "pos": "v.",
+    "zh": "校對"
+   },
+   {
+    "id": "w-format-n",
+    "word": "format",
+    "pos": "n.",
+    "zh": "格式"
+   },
+   {
+    "id": "w-proof-n",
+    "word": "proof",
+    "pos": "n.",
+    "zh": "證明、校樣"
+   },
+   {
+    "id": "w-outline-n",
+    "word": "outline",
+    "pos": "n.",
+    "zh": "大綱"
+   },
+   {
+    "id": "w-print-v",
+    "word": "print",
+    "pos": "v.",
+    "zh": "列印",
+    "phrase": "print ten pages",
+    "phraseZh": "列印十頁"
+   },
+   {
+    "id": "w-sign-v",
+    "word": "sign",
+    "pos": "v. / n.",
+    "zh": "簽名；標誌",
+    "phrase": "sign the form",
+    "phraseZh": "在表格上簽名"
+   },
+   {
+    "id": "w-note-n",
+    "word": "note",
+    "pos": "n. / v.",
+    "zh": "筆記；注意",
+    "phrase": "take notes",
+    "phraseZh": "做筆記"
+   },
+   {
+    "id": "w-incorrect-adj",
+    "word": "incorrect",
+    "pos": "adj.",
+    "zh": "不正確的",
+    "phrase": "an incorrect address",
+    "phraseZh": "錯誤的地址"
+   },
+   {
+    "id": "w-mistake-n",
+    "word": "mistake",
+    "pos": "n.",
+    "zh": "錯誤",
+    "phrase": "make a mistake",
+    "phraseZh": "犯錯"
+   },
+   {
+    "id": "w-error-n",
+    "word": "error",
+    "pos": "n.",
+    "zh": "錯誤",
+    "phrase": "a billing error",
+    "phraseZh": "帳單錯誤"
+   },
+   {
+    "id": "w-fill-out-phr",
+    "word": "fill out",
+    "pos": "phr."
+   },
+   {
+    "id": "w-look-over-phr",
+    "word": "look over",
+    "pos": "phr."
+   },
+   {
+    "id": "w-list-n",
+    "word": "list",
+    "pos": "n."
+   }
+  ]
+ },
+ {
+  "day": 18,
+  "title": "求職與面試",
+  "grammar": "詞性判斷：形容詞字尾",
+  "listening": {
+   "2": 4,
+   "3": 1
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 8,
+  "listeningNotes": [
+   "Part 3 應徵者打電話確認面試時間"
+  ],
+  "readingNotes": [
+   "Part 7 job advertisement：旅行社徵行政助理"
+  ],
+  "words": [
+   {
+    "id": "w-apply-v",
+    "word": "apply",
+    "pos": "v.",
+    "zh": "申請、應徵（＋for）",
+    "phrase": "apply for a job",
+    "phraseZh": "應徵工作"
+   },
+   {
+    "id": "w-application-n",
+    "word": "application",
+    "pos": "n.",
+    "zh": "申請（書）",
+    "phrase": "an application form",
+    "phraseZh": "申請表"
+   },
+   {
+    "id": "w-applicant-n",
+    "word": "applicant",
+    "pos": "n.",
+    "zh": "應徵者",
+    "phrase": "three applicants",
+    "phraseZh": "三位應徵者"
+   },
+   {
+    "id": "w-resume-n",
+    "word": "resume",
+    "pos": "n.",
+    "zh": "履歷表（也寫成 résumé）",
+    "phrase": "send your resume",
+    "phraseZh": "寄出你的履歷"
+   },
+   {
+    "id": "w-position-n",
+    "word": "position",
+    "pos": "n.",
+    "zh": "職位",
+    "phrase": "a manager position",
+    "phraseZh": "經理職位"
+   },
+   {
+    "id": "w-vacancy-n",
+    "word": "vacancy",
+    "pos": "n.",
+    "zh": "職缺"
+   },
+   {
+    "id": "w-interview-n",
+    "word": "interview",
+    "pos": "n. / v.",
+    "zh": "面試",
+    "phrase": "a job interview",
+    "phraseZh": "工作面試"
+   },
+   {
+    "id": "w-hire-v",
+    "word": "hire",
+    "pos": "v.",
+    "zh": "雇用",
+    "phrase": "hire more workers",
+    "phraseZh": "雇用更多員工"
+   },
+   {
+    "id": "w-recruit-v",
+    "word": "recruit",
+    "pos": "v.",
+    "zh": "招募"
+   },
+   {
+    "id": "w-qualified-adj",
+    "word": "qualified",
+    "pos": "adj.",
+    "zh": "符合資格的",
+    "phrase": "a qualified engineer",
+    "phraseZh": "合格的工程師"
+   },
+   {
+    "id": "w-experience-n",
+    "word": "experience",
+    "pos": "n.",
+    "zh": "經驗",
+    "phrase": "work experience",
+    "phraseZh": "工作經驗"
+   },
+   {
+    "id": "w-skill-n",
+    "word": "skill",
+    "pos": "n.",
+    "zh": "技能",
+    "phrase": "computer skills",
+    "phraseZh": "電腦技能"
+   },
+   {
+    "id": "w-career-n",
+    "word": "career",
+    "pos": "n.",
+    "zh": "職業生涯",
+    "phrase": "start a career",
+    "phraseZh": "開始職業生涯"
+   },
+   {
+    "id": "w-candidate-n",
+    "word": "candidate",
+    "pos": "n.",
+    "zh": "候選人、人選",
+    "phrase": "the best candidate",
+    "phraseZh": "最佳人選"
+   },
+   {
+    "id": "w-reference-n",
+    "word": "reference",
+    "pos": "n.",
+    "zh": "推薦人；參考",
+    "phrase": "a list of references",
+    "phraseZh": "推薦人名單"
+   },
+   {
+    "id": "w-recruitment-n",
+    "word": "recruitment",
+    "pos": "n.",
+    "zh": "招募"
+   },
+   {
+    "id": "w-qualification-n",
+    "word": "qualification",
+    "pos": "n.",
+    "zh": "資格、條件",
+    "phrase": "job qualifications",
+    "phraseZh": "工作資格"
+   },
+   {
+    "id": "w-interviewer-n",
+    "word": "interviewer",
+    "pos": "n.",
+    "zh": "面試官"
+   },
+   {
+    "id": "w-employment-n",
+    "word": "employment",
+    "pos": "n.",
+    "zh": "僱用"
+   },
+   {
+    "id": "w-internship-n",
+    "word": "internship",
+    "pos": "n.",
+    "zh": "實習"
+   },
+   {
+    "id": "w-job-seeker-n",
+    "word": "job seeker",
+    "pos": "n.",
+    "zh": "求職者"
+   },
+   {
+    "id": "w-interviewee-n",
+    "word": "interviewee",
+    "pos": "n.",
+    "zh": "受訪者、應徵面試者"
+   },
+   {
+    "id": "w-vacant-adj",
+    "word": "vacant",
+    "pos": "adj.",
+    "zh": "空缺的"
+   },
+   {
+    "id": "w-employ-v",
+    "word": "employ",
+    "pos": "v.",
+    "zh": "雇用"
+   },
+   {
+    "id": "w-opening-n",
+    "word": "opening",
+    "pos": "n.",
+    "zh": "職缺",
+    "phrase": "a job opening",
+    "phraseZh": "職缺"
+   },
+   {
+    "id": "w-degree-n",
+    "word": "degree",
+    "pos": "n.",
+    "zh": "學位；度數",
+    "phrase": "a college degree",
+    "phraseZh": "大學學位"
+   },
+   {
+    "id": "w-graduate-v",
+    "word": "graduate",
+    "pos": "v. / n.",
+    "zh": "畢業；畢業生",
+    "phrase": "graduate from college",
+    "phraseZh": "大學畢業"
+   },
+   {
+    "id": "w-background-n",
+    "word": "background",
+    "pos": "n."
+   },
+   {
+    "id": "w-be-interested-in-phr",
+    "word": "be interested in",
+    "pos": "phr."
+   },
+   {
+    "id": "w-fluent-adj",
+    "word": "fluent",
+    "pos": "adj."
+   }
+  ]
+ },
+ {
+  "day": 19,
+  "title": "薪資與福利",
+  "grammar": "詞性判斷：副詞 -ly",
+  "listening": {
+   "2": 4,
+   "3": 1
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 8,
+  "listeningNotes": [
+   "Part 3 員工向人資詢問特休"
+  ],
+  "readingNotes": [
+   "Part 7 web page：員工福利常見問答"
+  ],
+  "words": [
+   {
+    "id": "w-salary-n",
+    "word": "salary",
+    "pos": "n.",
+    "zh": "薪水",
+    "phrase": "a monthly salary",
+    "phraseZh": "月薪"
+   },
+   {
+    "id": "w-wage-n",
+    "word": "wage",
+    "pos": "n.",
+    "zh": "工資"
+   },
+   {
+    "id": "w-bonus-n",
+    "word": "bonus",
+    "pos": "n.",
+    "zh": "獎金"
+   },
+   {
+    "id": "w-benefit-n",
+    "word": "benefit",
+    "pos": "n.",
+    "zh": "福利；好處",
+    "phrase": "employee benefits",
+    "phraseZh": "員工福利"
+   },
+   {
+    "id": "w-insurance-n",
+    "word": "insurance",
+    "pos": "n.",
+    "zh": "保險",
+    "phrase": "health insurance",
+    "phraseZh": "健康保險"
+   },
+   {
+    "id": "w-pension-n",
+    "word": "pension",
+    "pos": "n.",
+    "zh": "退休金"
+   },
+   {
+    "id": "w-income-n",
+    "word": "income",
+    "pos": "n.",
+    "zh": "收入",
+    "phrase": "monthly income",
+    "phraseZh": "每月收入"
+   },
+   {
+    "id": "w-overtime-n",
+    "word": "overtime",
+    "pos": "n. / adv.",
+    "zh": "加班",
+    "phrase": "work overtime",
+    "phraseZh": "加班"
+   },
+   {
+    "id": "w-shift-n",
+    "word": "shift",
+    "pos": "n.",
+    "zh": "輪班",
+    "phrase": "the night shift",
+    "phraseZh": "夜班"
+   },
+   {
+    "id": "w-absence-n",
+    "word": "absence",
+    "pos": "n.",
+    "zh": "缺席、請假"
+   },
+   {
+    "id": "w-vacation-n",
+    "word": "vacation",
+    "pos": "n.",
+    "zh": "休假",
+    "phrase": "on vacation",
+    "phraseZh": "休假中"
+   },
+   {
+    "id": "w-promotion-n",
+    "word": "promotion",
+    "pos": "n.",
+    "zh": "升遷；促銷",
+    "phrase": "get a promotion",
+    "phraseZh": "獲得升遷"
+   },
+   {
+    "id": "w-retire-v",
+    "word": "retire",
+    "pos": "v.",
+    "zh": "退休",
+    "phrase": "retire next year",
+    "phraseZh": "明年退休"
+   },
+   {
+    "id": "w-contract-n",
+    "word": "contract",
+    "pos": "n.",
+    "zh": "合約",
+    "phrase": "a one-year contract",
+    "phraseZh": "一年合約"
+   },
+   {
+    "id": "w-payroll-n",
+    "word": "payroll",
+    "pos": "n.",
+    "zh": "薪資名冊、薪資總額"
+   },
+   {
+    "id": "w-compensation-n",
+    "word": "compensation",
+    "pos": "n.",
+    "zh": "薪酬、補償"
+   },
+   {
+    "id": "w-allowance-n",
+    "word": "allowance",
+    "pos": "n.",
+    "zh": "津貼"
+   },
+   {
+    "id": "w-retirement-n",
+    "word": "retirement",
+    "pos": "n.",
+    "zh": "退休"
+   },
+   {
+    "id": "w-reimburse-v",
+    "word": "reimburse",
+    "pos": "v.",
+    "zh": "報銷"
+   },
+   {
+    "id": "w-premium-n",
+    "word": "premium",
+    "pos": "n.",
+    "zh": "保險費"
+   },
+   {
+    "id": "w-commission-n",
+    "word": "commission",
+    "pos": "n.",
+    "zh": "佣金"
+   },
+   {
+    "id": "w-raise-n",
+    "word": "raise",
+    "pos": "n."
+   },
+   {
+    "id": "w-day-off-n",
+    "word": "day off",
+    "pos": "n."
+   },
+   {
+    "id": "w-sick-leave-n",
+    "word": "sick leave",
+    "pos": "n."
+   },
+   {
+    "id": "w-earn-v",
+    "word": "earn",
+    "pos": "v."
+   },
+   {
+    "id": "w-hourly-adj",
+    "word": "hourly",
+    "pos": "adj."
+   },
+   {
+    "id": "w-deserve-v",
+    "word": "deserve",
+    "pos": "v."
+   },
+   {
+    "id": "w-reward-n",
+    "word": "reward",
+    "pos": "n."
+   },
+   {
+    "id": "w-cover-v",
+    "word": "cover",
+    "pos": "v."
+   },
+   {
+    "id": "w-work-from-home-phr",
+    "word": "work from home",
+    "pos": "phr."
+   }
+  ]
+ },
+ {
+  "day": 20,
+  "title": "教育與訓練",
+  "grammar": "動名詞與不定詞（一）",
+  "listening": {
+   "2": 4,
+   "3": 1
+  },
+  "reading": {
+   "7": 1
+  },
+  "practice": 8,
+  "listeningNotes": [
+   "Part 3 兩人討論報名工作坊"
+  ],
+  "readingNotes": [
+   "Part 7 brochure：夜間電腦課程簡介"
+  ],
+  "words": [
+   {
+    "id": "w-training-n",
+    "word": "training",
+    "pos": "n.",
+    "zh": "訓練",
+    "phrase": "a training program",
+    "phraseZh": "訓練課程"
+   },
+   {
+    "id": "w-course-n",
+    "word": "course",
+    "pos": "n.",
+    "zh": "課程"
+   },
+   {
+    "id": "w-workshop-n",
+    "word": "workshop",
+    "pos": "n.",
+    "zh": "工作坊"
+   },
+   {
+    "id": "w-seminar-n",
+    "word": "seminar",
+    "pos": "n.",
+    "zh": "研討會"
+   },
+   {
+    "id": "w-instructor-n",
+    "word": "instructor",
+    "pos": "n.",
+    "zh": "講師"
+   },
+   {
+    "id": "w-learn-v",
+    "word": "learn",
+    "pos": "v.",
+    "zh": "學習"
+   },
+   {
+    "id": "w-practice-v",
+    "word": "practice",
+    "pos": "v.",
+    "zh": "練習"
+   },
+   {
+    "id": "w-improve-v",
+    "word": "improve",
+    "pos": "v.",
+    "zh": "改善",
+    "phrase": "improve our service",
+    "phraseZh": "改善我們的服務"
+   },
+   {
+    "id": "w-develop-v",
+    "word": "develop",
+    "pos": "v.",
+    "zh": "開發、發展",
+    "phrase": "develop an app",
+    "phraseZh": "開發 App"
+   },
+   {
+    "id": "w-knowledge-n",
+    "word": "knowledge",
+    "pos": "n.",
+    "zh": "知識"
+   },
+   {
+    "id": "w-certificate-n",
+    "word": "certificate",
+    "pos": "n.",
+    "zh": "證書"
+   },
+   {
+    "id": "w-material-n",
+    "word": "material",
+    "pos": "n.",
+    "zh": "材料；資料",
+    "phrase": "raw materials",
+    "phraseZh": "原料"
+   },
+   {
+    "id": "w-lesson-n",
+    "word": "lesson",
+    "pos": "n.",
+    "zh": "課、教訓"
+   },
+   {
+    "id": "w-ability-n",
+    "word": "ability",
+    "pos": "n.",
+    "zh": "能力"
+   },
+   {
+    "id": "w-instruction-n",
+    "word": "instruction",
+    "pos": "n.",
+    "zh": "說明、指示",
+    "phrase": "follow the instructions",
+    "phraseZh": "依照說明"
+   },
+   {
+    "id": "w-trainee-n",
+    "word": "trainee",
+    "pos": "n.",
+    "zh": "受訓者、實習生",
+    "phrase": "new trainees",
+    "phraseZh": "新的受訓人員"
+   },
+   {
+    "id": "w-tutorial-n",
+    "word": "tutorial",
+    "pos": "n.",
+    "zh": "教學課程"
+   },
+   {
+    "id": "w-performance-n",
+    "word": "performance",
+    "pos": "n.",
+    "zh": "表現；表演",
+    "phrase": "job performance",
+    "phraseZh": "工作表現"
+   },
+   {
+    "id": "w-curriculum-n",
+    "word": "curriculum",
+    "pos": "n.",
+    "zh": "課程大綱"
+   },
+   {
+    "id": "w-orientation-n",
+    "word": "orientation",
+    "pos": "n.",
+    "zh": "新人訓練"
+   },
+   {
+    "id": "w-proficiency-n",
+    "word": "proficiency",
+    "pos": "n.",
+    "zh": "熟練程度"
+   },
+   {
+    "id": "w-scholarship-n",
+    "word": "scholarship",
+    "pos": "n.",
+    "zh": "獎學金"
+   },
+   {
+    "id": "w-assessment-n",
+    "word": "assessment",
+    "pos": "n.",
+    "zh": "評量、評估"
+   },
+   {
+    "id": "w-sign-up-for-phr",
+    "word": "sign up for",
+    "pos": "phr."
+   },
+   {
+    "id": "w-session-n",
+    "word": "session",
+    "pos": "n."
+   },
+   {
+    "id": "w-exam-n",
+    "word": "exam",
+    "pos": "n."
+   },
+   {
+    "id": "w-pass-v",
+    "word": "pass",
+    "pos": "v."
+   },
+   {
+    "id": "w-beginner-n",
+    "word": "beginner",
+    "pos": "n."
+   },
+   {
+    "id": "w-advanced-adj",
+    "word": "advanced",
+    "pos": "adj."
+   },
+   {
+    "id": "w-level-n",
+    "word": "level",
+    "pos": "n."
+   }
+  ]
+ },
+ {
+  "day": 22,
+  "title": "專案管理",
+  "grammar": "現在完成式",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "7": 2
+  },
+  "practice": 8,
+  "listeningNotes": [
+   "Part 3 確認專案進度",
+   "Part 4 會議摘要：專案進度報告"
+  ],
+  "readingNotes": [
+   "Part 7 email：向客戶說明專案進度",
+   "Part 7 schedule：網站改版的時程表"
+  ],
+  "words": [
+   {
+    "id": "w-project-n",
+    "word": "project",
+    "pos": "n.",
+    "zh": "專案",
+    "phrase": "start a new project",
+    "phraseZh": "開始新專案"
+   },
+   {
+    "id": "w-task-n",
+    "word": "task",
+    "pos": "n.",
+    "zh": "任務、工作",
+    "phrase": "an easy task",
+    "phraseZh": "簡單的任務"
+   },
+   {
+    "id": "w-progress-n",
+    "word": "progress",
+    "pos": "n.",
+    "zh": "進度"
+   },
+   {
+    "id": "w-goal-n",
+    "word": "goal",
+    "pos": "n.",
+    "zh": "目標",
+    "phrase": "reach our goal",
+    "phraseZh": "達成我們的目標"
+   },
+   {
+    "id": "w-result-n",
+    "word": "result",
+    "pos": "n.",
+    "zh": "結果",
+    "phrase": "the test results",
+    "phraseZh": "測試結果"
+   },
+   {
+    "id": "w-responsible-adj",
+    "word": "responsible",
+    "pos": "adj.",
+    "zh": "負責的（＋for）",
+    "phrase": "be responsible for sales",
+    "phraseZh": "負責業務"
+   },
+   {
+    "id": "w-manage-v",
+    "word": "manage",
+    "pos": "v.",
+    "zh": "管理；設法做到",
+    "phrase": "manage a store",
+    "phraseZh": "管理一家店"
+   },
+   {
+    "id": "w-complete-v",
+    "word": "complete",
+    "pos": "v. / adj.",
+    "zh": "完成；完整的",
+    "phrase": "complete the project",
+    "phraseZh": "完成專案"
+   },
+   {
+    "id": "w-prepare-v",
+    "word": "prepare",
+    "pos": "v.",
+    "zh": "準備",
+    "phrase": "prepare for the exam",
+    "phraseZh": "準備考試"
+   },
+   {
+    "id": "w-organize-v",
+    "word": "organize",
+    "pos": "v.",
+    "zh": "籌辦；整理",
+    "phrase": "organize an event",
+    "phraseZh": "籌辦活動"
+   },
+   {
+    "id": "w-assign-v",
+    "word": "assign",
+    "pos": "v.",
+    "zh": "分派",
+    "phrase": "assign a task",
+    "phraseZh": "分派工作"
+   },
+   {
+    "id": "w-monitor-v",
+    "word": "monitor",
+    "pos": "v.",
+    "zh": "監控、追蹤"
+   },
+   {
+    "id": "w-evaluate-v",
+    "word": "evaluate",
+    "pos": "v.",
+    "zh": "評估"
+   },
+   {
+    "id": "w-achieve-v",
+    "word": "achieve",
+    "pos": "v.",
+    "zh": "達成",
+    "phrase": "achieve a goal",
+    "phraseZh": "達成目標"
+   },
+   {
+    "id": "w-objective-n",
+    "word": "objective",
+    "pos": "n.",
+    "zh": "目標"
+   },
+   {
+    "id": "w-milestone-n",
+    "word": "milestone",
+    "pos": "n.",
+    "zh": "里程碑"
+   },
+   {
+    "id": "w-resource-n",
+    "word": "resource",
+    "pos": "n.",
+    "zh": "資源"
+   },
+   {
+    "id": "w-allocate-v",
+    "word": "allocate",
+    "pos": "v.",
+    "zh": "分配"
+   },
+   {
+    "id": "w-coordinate-v",
+    "word": "coordinate",
+    "pos": "v.",
+    "zh": "協調"
+   },
+   {
+    "id": "w-implement-v",
+    "word": "implement",
+    "pos": "v.",
+    "zh": "實施"
+   },
+   {
+    "id": "w-challenge-n",
+    "word": "challenge",
+    "pos": "n.",
+    "zh": "挑戰"
+   },
+   {
+    "id": "w-outcome-n",
+    "word": "outcome",
+    "pos": "n.",
+    "zh": "成果"
+   },
+   {
+    "id": "w-assignment-n",
+    "word": "assignment",
+    "pos": "n.",
+    "zh": "指派的工作；作業",
+    "phrase": "a new assignment",
+    "phraseZh": "新的任務"
+   },
+   {
+    "id": "w-lead-v",
+    "word": "lead",
+    "pos": "v.",
+    "zh": "帶領",
+    "phrase": "lead a team",
+    "phraseZh": "帶領團隊"
+   },
+   {
+    "id": "w-teamwork-n",
+    "word": "teamwork",
+    "pos": "n.",
+    "zh": "團隊合作",
+    "phrase": "good teamwork",
+    "phraseZh": "良好的團隊合作"
+   },
+   {
+    "id": "w-effort-n",
+    "word": "effort",
+    "pos": "n.",
+    "zh": "努力",
+    "phrase": "make an effort",
+    "phraseZh": "付出努力"
+   },
+   {
+    "id": "w-responsibility-n",
+    "word": "responsibility",
+    "pos": "n.",
+    "zh": "責任、職責",
+    "phrase": "take responsibility",
+    "phraseZh": "負起責任"
+   },
+   {
+    "id": "w-success-n",
+    "word": "success",
+    "pos": "n.",
+    "zh": "成功",
+    "phrase": "a great success",
+    "phraseZh": "非常成功"
+   },
+   {
+    "id": "w-since-prep",
+    "word": "since",
+    "pos": "prep. / conj.",
+    "zh": "自從；因為",
+    "phrase": "since 2020",
+    "phraseZh": "從 2020 年以來"
+   },
+   {
+    "id": "w-in-charge-of-phr",
+    "word": "in charge of",
+    "pos": "phr."
+   }
+  ]
+ },
+ {
+  "day": 23,
+  "title": "顧客服務",
+  "grammar": "比較級",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 8,
+  "listeningNotes": [
+   "Part 3 顧客退回有問題的商品",
+   "Part 4 電話留言：客服回電說明處理方式"
+  ],
+  "readingNotes": [
+   "Part 6 letter：回覆顧客投訴",
+   "Part 7 review：網路上的商店評論"
+  ],
+  "words": [
+   {
+    "id": "w-service-n",
+    "word": "service",
+    "pos": "n.",
+    "zh": "服務"
+   },
+   {
+    "id": "w-complaint-n",
+    "word": "complaint",
+    "pos": "n.",
+    "zh": "投訴",
+    "phrase": "a customer complaint",
+    "phraseZh": "顧客投訴"
+   },
+   {
+    "id": "w-solve-v",
+    "word": "solve",
+    "pos": "v.",
+    "zh": "解決",
+    "phrase": "solve a problem",
+    "phraseZh": "解決問題"
+   },
+   {
+    "id": "w-issue-n",
+    "word": "issue",
+    "pos": "n. / v.",
+    "zh": "問題；發行",
+    "phrase": "a technical issue",
+    "phraseZh": "技術問題"
+   },
+   {
+    "id": "w-support-v",
+    "word": "support",
+    "pos": "v. / n.",
+    "zh": "支援、支持",
+    "phrase": "technical support",
+    "phraseZh": "技術支援"
+   },
+   {
+    "id": "w-satisfy-v",
+    "word": "satisfy",
+    "pos": "v.",
+    "zh": "使滿意"
+   },
+   {
+    "id": "w-satisfaction-n",
+    "word": "satisfaction",
+    "pos": "n.",
+    "zh": "滿意度"
+   },
+   {
+    "id": "w-refund-n",
+    "word": "refund",
+    "pos": "n. / v.",
+    "zh": "退款",
+    "phrase": "get a full refund",
+    "phraseZh": "全額退款"
+   },
+   {
+    "id": "w-exchange-v",
+    "word": "exchange",
+    "pos": "v. / n.",
+    "zh": "更換；交換",
+    "phrase": "exchange this shirt",
+    "phraseZh": "換這件襯衫"
+   },
+   {
+    "id": "w-policy-n",
+    "word": "policy",
+    "pos": "n.",
+    "zh": "政策、規定",
+    "phrase": "a new company policy",
+    "phraseZh": "公司新規定"
+   },
+   {
+    "id": "w-guarantee-v",
+    "word": "guarantee",
+    "pos": "v. / n.",
+    "zh": "保證",
+    "phrase": "a money-back guarantee",
+    "phraseZh": "退款保證"
+   },
+   {
+    "id": "w-warranty-n",
+    "word": "warranty",
+    "pos": "n.",
+    "zh": "保固",
+    "phrase": "a two-year warranty",
+    "phraseZh": "兩年保固"
+   },
+   {
+    "id": "w-assist-v",
+    "word": "assist",
+    "pos": "v.",
+    "zh": "協助",
+    "phrase": "assist customers",
+    "phraseZh": "協助顧客"
+   },
+   {
+    "id": "w-apologize-v",
+    "word": "apologize",
+    "pos": "v.",
+    "zh": "道歉（＋for）",
+    "phrase": "apologize for the delay",
+    "phraseZh": "為延誤道歉"
+   },
+   {
+    "id": "w-resolve-v",
+    "word": "resolve",
+    "pos": "v.",
+    "zh": "解決"
+   },
+   {
+    "id": "w-feedback-n",
+    "word": "feedback",
+    "pos": "n.",
+    "zh": "意見回饋",
+    "phrase": "give feedback",
+    "phraseZh": "給意見"
+   },
+   {
+    "id": "w-courtesy-n",
+    "word": "courtesy",
+    "pos": "n.",
+    "zh": "禮貌"
+   },
+   {
+    "id": "w-representative-n",
+    "word": "representative",
+    "pos": "n.",
+    "zh": "代表、客服人員"
+   },
+   {
+    "id": "w-assistance-n",
+    "word": "assistance",
+    "pos": "n.",
+    "zh": "協助"
+   },
+   {
+    "id": "w-inconvenience-n",
+    "word": "inconvenience",
+    "pos": "n.",
+    "zh": "不便"
+   },
+   {
+    "id": "w-courteous-adj",
+    "word": "courteous",
+    "pos": "adj.",
+    "zh": "有禮貌的"
+   },
+   {
+    "id": "w-patient-n",
+    "word": "patient",
+    "pos": "n. / adj.",
+    "zh": "病人；有耐心的",
+    "phrase": "Please be patient.",
+    "phraseZh": "請耐心等候"
+   },
+   {
+    "id": "w-follow-up-n",
+    "word": "follow-up",
+    "pos": "n.",
+    "zh": "後續追蹤"
+   },
+   {
+    "id": "w-complain-v",
+    "word": "complain",
+    "pos": "v.",
+    "zh": "抱怨、投訴",
+    "phrase": "complain about the noise",
+    "phraseZh": "抱怨噪音"
+   },
+   {
+    "id": "w-apology-n",
+    "word": "apology",
+    "pos": "n.",
+    "zh": "道歉",
+    "phrase": "accept my apology",
+    "phraseZh": "接受我的道歉"
+   },
+   {
+    "id": "w-solution-n",
+    "word": "solution",
+    "pos": "n.",
+    "zh": "解決方法",
+    "phrase": "find a solution",
+    "phraseZh": "找到解決方法"
+   },
+   {
+    "id": "w-satisfied-adj",
+    "word": "satisfied",
+    "pos": "adj.",
+    "zh": "滿意的（＋with）",
+    "phrase": "satisfied customers",
+    "phraseZh": "滿意的顧客"
+   },
+   {
+    "id": "w-helpful-adj",
+    "word": "helpful",
+    "pos": "adj."
+   },
+   {
+    "id": "w-polite-adj",
+    "word": "polite",
+    "pos": "adj."
+   },
+   {
+    "id": "w-deal-with-phr",
+    "word": "deal with",
+    "pos": "phr."
+   }
+  ]
+ },
+ {
+  "day": 24,
+  "title": "搭車與路線",
+  "grammar": "最高級與 as…as",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "7": 2
+  },
+  "practice": 8,
+  "listeningNotes": [
+   "Part 3 在車站詢問哪班車最快",
+   "Part 4 列車上的廣播"
+  ],
+  "readingNotes": [
+   "Part 7 notice：公車路線因施工改道",
+   "Part 7 web page：飯店接駁車說明"
+  ],
+  "words": [
+   {
+    "id": "w-transportation-n",
+    "word": "transportation",
+    "pos": "n.",
+    "zh": "交通運輸",
+    "phrase": "public transportation",
+    "phraseZh": "大眾運輸"
+   },
+   {
+    "id": "w-depart-v",
+    "word": "depart",
+    "pos": "v.",
+    "zh": "出發",
+    "phrase": "depart at noon",
+    "phraseZh": "中午出發"
+   },
+   {
+    "id": "w-departure-n",
+    "word": "departure",
+    "pos": "n.",
+    "zh": "出發",
+    "phrase": "departure time",
+    "phraseZh": "出發時間"
+   },
+   {
+    "id": "w-arrival-n",
+    "word": "arrival",
+    "pos": "n.",
+    "zh": "抵達",
+    "phrase": "arrival time",
+    "phraseZh": "抵達時間"
+   },
+   {
+    "id": "w-platform-n",
+    "word": "platform",
+    "pos": "n.",
+    "zh": "月台",
+    "phrase": "wait on the platform",
+    "phraseZh": "在月台等"
+   },
+   {
+    "id": "w-route-n",
+    "word": "route",
+    "pos": "n.",
+    "zh": "路線",
+    "phrase": "a bus route",
+    "phraseZh": "公車路線"
+   },
+   {
+    "id": "w-direction-n",
+    "word": "direction",
+    "pos": "n.",
+    "zh": "方向；（複數）指路",
+    "phrase": "ask for directions",
+    "phraseZh": "問路"
+   },
+   {
+    "id": "w-transfer-v",
+    "word": "transfer",
+    "pos": "v. / n.",
+    "zh": "轉乘；調職；轉帳",
+    "phrase": "transfer to another train",
+    "phraseZh": "轉乘另一班火車"
+   },
+   {
+    "id": "w-commute-v",
+    "word": "commute",
+    "pos": "v. / n.",
+    "zh": "通勤",
+    "phrase": "commute by bus",
+    "phraseZh": "搭公車通勤"
+   },
+   {
+    "id": "w-fare-n",
+    "word": "fare",
+    "pos": "n.",
+    "zh": "車資、票價",
+    "phrase": "bus fare",
+    "phraseZh": "公車票價"
+   },
+   {
+    "id": "w-vehicle-n",
+    "word": "vehicle",
+    "pos": "n.",
+    "zh": "車輛",
+    "phrase": "park a vehicle",
+    "phraseZh": "停車"
+   },
+   {
+    "id": "w-parking-n",
+    "word": "parking",
+    "pos": "n.",
+    "zh": "停車"
+   },
+   {
+    "id": "w-intersection-n",
+    "word": "intersection",
+    "pos": "n.",
+    "zh": "十字路口",
+    "phrase": "a busy intersection",
+    "phraseZh": "繁忙的路口"
+   },
+   {
+    "id": "w-destination-n",
+    "word": "destination",
+    "pos": "n.",
+    "zh": "目的地",
+    "phrase": "a popular destination",
+    "phraseZh": "熱門目的地"
+   },
+   {
+    "id": "w-transport-v",
+    "word": "transport",
+    "pos": "v.",
+    "zh": "運送"
+   },
+   {
+    "id": "w-detour-n",
+    "word": "detour",
+    "pos": "n.",
+    "zh": "繞道",
+    "phrase": "take a detour",
+    "phraseZh": "繞道"
+   },
+   {
+    "id": "w-timetable-n",
+    "word": "timetable",
+    "pos": "n.",
+    "zh": "時刻表"
+   },
+   {
+    "id": "w-congestion-n",
+    "word": "congestion",
+    "pos": "n.",
+    "zh": "壅塞"
+   },
+   {
+    "id": "w-sidewalk-n",
+    "word": "sidewalk",
+    "pos": "n.",
+    "zh": "人行道",
+    "phrase": "walk on the sidewalk",
+    "phraseZh": "走在人行道上"
+   },
+   {
+    "id": "w-railway-n",
+    "word": "railway",
+    "pos": "n.",
+    "zh": "鐵路"
+   },
+   {
+    "id": "w-toll-n",
+    "word": "toll",
+    "pos": "n.",
+    "zh": "通行費"
+   },
+   {
+    "id": "w-ride-n",
+    "word": "ride",
+    "pos": "n.",
+    "zh": "車程"
+   },
+   {
+    "id": "w-shuttle-n",
+    "word": "shuttle",
+    "pos": "n.",
+    "zh": "接駁車",
+    "phrase": "a free shuttle bus",
+    "phraseZh": "免費接駁車"
+   },
+   {
+    "id": "w-pick-up-phr",
+    "word": "pick up",
+    "pos": "phr.",
+    "zh": "接（人）；拿取",
+    "phrase": "pick up a client",
+    "phraseZh": "接客戶"
+   },
+   {
+    "id": "w-drop-off-phr",
+    "word": "drop off",
+    "pos": "phr.",
+    "zh": "放下（人）；送交",
+    "phrase": "drop off a package",
+    "phraseZh": "送交包裹"
+   },
+   {
+    "id": "w-highway-n",
+    "word": "highway",
+    "pos": "n.",
+    "zh": "公路、快速道路",
+    "phrase": "on the highway",
+    "phraseZh": "在公路上"
+   },
+   {
+    "id": "w-distance-n",
+    "word": "distance",
+    "pos": "n.",
+    "zh": "距離",
+    "phrase": "a short distance",
+    "phraseZh": "短距離"
+   },
+   {
+    "id": "w-express-adj",
+    "word": "express",
+    "pos": "adj. / v.",
+    "zh": "快速的；表達",
+    "phrase": "express mail",
+    "phraseZh": "快遞郵件"
+   },
+   {
+    "id": "w-rush-hour-n",
+    "word": "rush hour",
+    "pos": "n."
+   },
+   {
+    "id": "w-miss-v",
+    "word": "miss",
+    "pos": "v."
+   }
+  ]
+ },
+ {
+  "day": 25,
+  "title": "機場與旅行",
+  "grammar": "被動式：現在與過去",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 8,
+  "listeningNotes": [
+   "Part 3 在航空公司櫃檯報到",
+   "Part 4 登機門廣播班機延誤"
+  ],
+  "readingNotes": [
+   "Part 6 email：航空公司通知航班時間變更",
+   "Part 7 itinerary：三天出差行程表"
+  ],
+  "words": [
+   {
+    "id": "w-flight-n",
+    "word": "flight",
+    "pos": "n.",
+    "zh": "航班",
+    "phrase": "miss a flight",
+    "phraseZh": "錯過班機"
+   },
+   {
+    "id": "w-airline-n",
+    "word": "airline",
+    "pos": "n.",
+    "zh": "航空公司",
+    "phrase": "an airline ticket",
+    "phraseZh": "機票"
+   },
+   {
+    "id": "w-boarding-n",
+    "word": "boarding",
+    "pos": "n.",
+    "zh": "登機"
+   },
+   {
+    "id": "w-gate-n",
+    "word": "gate",
+    "pos": "n.",
+    "zh": "登機門；大門",
+    "phrase": "Gate 12",
+    "phraseZh": "12 號登機門"
+   },
+   {
+    "id": "w-luggage-n",
+    "word": "luggage",
+    "pos": "n.",
+    "zh": "行李（不可數）",
+    "phrase": "carry-on luggage",
+    "phraseZh": "隨身行李"
+   },
+   {
+    "id": "w-baggage-n",
+    "word": "baggage",
+    "pos": "n.",
+    "zh": "行李"
+   },
+   {
+    "id": "w-passport-n",
+    "word": "passport",
+    "pos": "n.",
+    "zh": "護照",
+    "phrase": "a valid passport",
+    "phraseZh": "有效的護照"
+   },
+   {
+    "id": "w-reservation-n",
+    "word": "reservation",
+    "pos": "n.",
+    "zh": "預訂（飯店、餐廳）",
+    "phrase": "make a reservation",
+    "phraseZh": "訂位、訂房"
+   },
+   {
+    "id": "w-book-v",
+    "word": "book",
+    "pos": "v.",
+    "zh": "預訂",
+    "phrase": "book a room",
+    "phraseZh": "訂房"
+   },
+   {
+    "id": "w-travel-v",
+    "word": "travel",
+    "pos": "v. / n.",
+    "zh": "旅行",
+    "phrase": "travel by train",
+    "phraseZh": "搭火車旅行"
+   },
+   {
+    "id": "w-itinerary-n",
+    "word": "itinerary",
+    "pos": "n.",
+    "zh": "行程規劃表",
+    "phrase": "a travel itinerary",
+    "phraseZh": "旅遊行程表"
+   },
+   {
+    "id": "w-journey-n",
+    "word": "journey",
+    "pos": "n.",
+    "zh": "旅程"
+   },
+   {
+    "id": "w-domestic-adj",
+    "word": "domestic",
+    "pos": "adj.",
+    "zh": "國內的"
+   },
+   {
+    "id": "w-international-adj",
+    "word": "international",
+    "pos": "adj.",
+    "zh": "國際的"
+   },
+   {
+    "id": "w-cancel-v",
+    "word": "cancel",
+    "pos": "v.",
+    "zh": "取消",
+    "phrase": "cancel an order",
+    "phraseZh": "取消訂單"
+   },
+   {
+    "id": "w-terminal-n",
+    "word": "terminal",
+    "pos": "n.",
+    "zh": "航廈",
+    "phrase": "Terminal 2",
+    "phraseZh": "第二航廈"
+   },
+   {
+    "id": "w-visa-n",
+    "word": "visa",
+    "pos": "n.",
+    "zh": "簽證"
+   },
+   {
+    "id": "w-customs-n",
+    "word": "customs",
+    "pos": "n.",
+    "zh": "海關",
+    "phrase": "go through customs",
+    "phraseZh": "通過海關"
+   },
+   {
+    "id": "w-boarding-pass-n",
+    "word": "boarding pass",
+    "pos": "n.",
+    "zh": "登機證",
+    "phrase": "show your boarding pass",
+    "phraseZh": "出示登機證"
+   },
+   {
+    "id": "w-layover-n",
+    "word": "layover",
+    "pos": "n.",
+    "zh": "中途轉機停留"
+   },
+   {
+    "id": "w-carry-on-n",
+    "word": "carry-on",
+    "pos": "n.",
+    "zh": "隨身行李"
+   },
+   {
+    "id": "w-round-trip-adj",
+    "word": "round-trip",
+    "pos": "adj.",
+    "zh": "往返的"
+   },
+   {
+    "id": "w-one-way-adj",
+    "word": "one-way",
+    "pos": "adj.",
+    "zh": "單程的"
+   },
+   {
+    "id": "w-check-in-counter-n",
+    "word": "check-in counter",
+    "pos": "n.",
+    "zh": "報到櫃台"
+   },
+   {
+    "id": "w-tourism-n",
+    "word": "tourism",
+    "pos": "n.",
+    "zh": "觀光業"
+   },
+   {
+    "id": "w-suitcase-n",
+    "word": "suitcase",
+    "pos": "n.",
+    "zh": "行李箱",
+    "phrase": "pack a suitcase",
+    "phraseZh": "打包行李箱"
+   },
+   {
+    "id": "w-board-v",
+    "word": "board",
+    "pos": "v. / n.",
+    "zh": "登機、上車；板子；董事會",
+    "phrase": "board the plane",
+    "phraseZh": "登機"
+   },
+   {
+    "id": "w-land-v",
+    "word": "land",
+    "pos": "v. / n.",
+    "zh": "降落；土地",
+    "phrase": "The plane has landed.",
+    "phraseZh": "飛機已降落"
+   },
+   {
+    "id": "w-take-off-phr",
+    "word": "take off",
+    "pos": "phr.",
+    "zh": "起飛；脫下",
+    "phrase": "The plane will take off soon.",
+    "phraseZh": "飛機即將起飛"
+   },
+   {
+    "id": "w-aisle-n",
+    "word": "aisle",
+    "pos": "n.",
+    "zh": "走道（s 不發音）",
+    "phrase": "an aisle seat",
+    "phraseZh": "靠走道座位"
+   }
+  ]
+ },
+ {
+  "day": 26,
+  "title": "飯店住宿",
+  "grammar": "介系詞搭配（一）",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "7": 2
+  },
+  "practice": 8,
+  "listeningNotes": [
+   "Part 3 客人在飯店櫃檯要求換房",
+   "Part 4 飯店的電話語音說明"
+  ],
+  "readingNotes": [
+   "Part 7 web page：海邊飯店介紹",
+   "Part 7 comment card：房客意見卡"
+  ],
+  "words": [
+   {
+    "id": "w-hotel-n",
+    "word": "hotel",
+    "pos": "n.",
+    "zh": "飯店"
+   },
+   {
+    "id": "w-accommodation-n",
+    "word": "accommodation",
+    "pos": "n.",
+    "zh": "住宿"
+   },
+   {
+    "id": "w-reserve-v",
+    "word": "reserve",
+    "pos": "v.",
+    "zh": "預訂、保留",
+    "phrase": "reserve a table",
+    "phraseZh": "預訂餐桌"
+   },
+   {
+    "id": "w-reception-n",
+    "word": "reception",
+    "pos": "n.",
+    "zh": "接待處"
+   },
+   {
+    "id": "w-lobby-n",
+    "word": "lobby",
+    "pos": "n.",
+    "zh": "大廳",
+    "phrase": "wait in the lobby",
+    "phraseZh": "在大廳等"
+   },
+   {
+    "id": "w-guest-n",
+    "word": "guest",
+    "pos": "n.",
+    "zh": "客人、房客",
+    "phrase": "hotel guests",
+    "phraseZh": "飯店房客"
+   },
+   {
+    "id": "w-suite-n",
+    "word": "suite",
+    "pos": "n.",
+    "zh": "套房"
+   },
+   {
+    "id": "w-facility-n",
+    "word": "facility",
+    "pos": "n.",
+    "zh": "設施、場所",
+    "phrase": "sports facilities",
+    "phraseZh": "運動設施"
+   },
+   {
+    "id": "w-amenity-n",
+    "word": "amenity",
+    "pos": "n.",
+    "zh": "便利設施、備品"
+   },
+   {
+    "id": "w-concierge-n",
+    "word": "concierge",
+    "pos": "n.",
+    "zh": "飯店禮賓人員"
+   },
+   {
+    "id": "w-complimentary-adj",
+    "word": "complimentary",
+    "pos": "adj.",
+    "zh": "免費贈送的"
+   },
+   {
+    "id": "w-availability-n",
+    "word": "availability",
+    "pos": "n.",
+    "zh": "空房狀況、可用性"
+   },
+   {
+    "id": "w-housekeeping-n",
+    "word": "housekeeping",
+    "pos": "n.",
+    "zh": "客房清潔服務"
+   },
+   {
+    "id": "w-double-room-n",
+    "word": "double room",
+    "pos": "n.",
+    "zh": "雙人房"
+   },
+   {
+    "id": "w-single-room-n",
+    "word": "single room",
+    "pos": "n.",
+    "zh": "單人房"
+   },
+   {
+    "id": "w-laundry-service-n",
+    "word": "laundry service",
+    "pos": "n.",
+    "zh": "洗衣服務"
+   },
+   {
+    "id": "w-room-service-n",
+    "word": "room service",
+    "pos": "n.",
+    "zh": "客房服務"
+   },
+   {
+    "id": "w-late-checkout-n",
+    "word": "late checkout",
+    "pos": "n.",
+    "zh": "延後退房"
+   },
+   {
+    "id": "w-wake-up-call-n",
+    "word": "wake-up call",
+    "pos": "n.",
+    "zh": "晨間叫醒服務"
+   },
+   {
+    "id": "w-front-desk-n",
+    "word": "front desk",
+    "pos": "n.",
+    "zh": "飯店櫃檯",
+    "phrase": "call the front desk",
+    "phraseZh": "打給櫃檯"
+   },
+   {
+    "id": "w-check-in-phr",
+    "word": "check in",
+    "pos": "phr.",
+    "zh": "辦理入住；報到",
+    "phrase": "check in at three",
+    "phraseZh": "三點入住"
+   },
+   {
+    "id": "w-check-out-phr",
+    "word": "check out",
+    "pos": "phr.",
+    "zh": "退房；借書",
+    "phrase": "check out before noon",
+    "phraseZh": "中午前退房"
+   },
+   {
+    "id": "w-stay-v",
+    "word": "stay",
+    "pos": "v. / n.",
+    "zh": "停留、住宿",
+    "phrase": "stay two nights",
+    "phraseZh": "住兩晚"
+   },
+   {
+    "id": "w-view-n",
+    "word": "view",
+    "pos": "n. / v.",
+    "zh": "景色；觀看",
+    "phrase": "a view of the sea",
+    "phraseZh": "海景"
+   },
+   {
+    "id": "w-comfortable-adj",
+    "word": "comfortable",
+    "pos": "adj.",
+    "zh": "舒適的",
+    "phrase": "a comfortable bed",
+    "phraseZh": "舒適的床"
+   },
+   {
+    "id": "w-nearby-adj",
+    "word": "nearby",
+    "pos": "adj. / adv.",
+    "zh": "附近的",
+    "phrase": "a nearby hotel",
+    "phraseZh": "附近的飯店"
+   },
+   {
+    "id": "w-catering-n",
+    "word": "catering",
+    "pos": "n.",
+    "zh": "外燴",
+    "phrase": "a catering service",
+    "phraseZh": "外燴服務"
+   },
+   {
+    "id": "w-refreshments-n",
+    "word": "refreshments",
+    "pos": "n.",
+    "zh": "茶點",
+    "phrase": "Refreshments will be served.",
+    "phraseZh": "現場會提供茶點"
+   },
+   {
+    "id": "w-banquet-n",
+    "word": "banquet",
+    "pos": "n.",
+    "zh": "宴會",
+    "phrase": "a company banquet",
+    "phraseZh": "公司宴會"
+   },
+   {
+    "id": "w-towel-n",
+    "word": "towel",
+    "pos": "n."
+   }
+  ]
+ },
+ {
+  "day": 27,
+  "title": "餐廳用餐",
+  "grammar": "不定詞表目的",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 8,
+  "listeningNotes": [
+   "Part 3 在餐廳點餐並詢問素食",
+   "Part 4 餐廳的廣播廣告"
+  ],
+  "readingNotes": [
+   "Part 6 advertisement：義大利餐廳開幕",
+   "Part 7 menu：午間套餐與注意事項"
+  ],
+  "words": [
+   {
+    "id": "w-restaurant-n",
+    "word": "restaurant",
+    "pos": "n.",
+    "zh": "餐廳"
+   },
+   {
+    "id": "w-menu-n",
+    "word": "menu",
+    "pos": "n.",
+    "zh": "菜單",
+    "phrase": "a lunch menu",
+    "phraseZh": "午餐菜單"
+   },
+   {
+    "id": "w-dish-n",
+    "word": "dish",
+    "pos": "n.",
+    "zh": "一道菜；盤子",
+    "phrase": "the main dish",
+    "phraseZh": "主菜"
+   },
+   {
+    "id": "w-meal-n",
+    "word": "meal",
+    "pos": "n.",
+    "zh": "一餐",
+    "phrase": "a light meal",
+    "phraseZh": "輕食"
+   },
+   {
+    "id": "w-breakfast-n",
+    "word": "breakfast",
+    "pos": "n.",
+    "zh": "早餐"
+   },
+   {
+    "id": "w-lunch-n",
+    "word": "lunch",
+    "pos": "n.",
+    "zh": "午餐"
+   },
+   {
+    "id": "w-dinner-n",
+    "word": "dinner",
+    "pos": "n.",
+    "zh": "晚餐"
+   },
+   {
+    "id": "w-waiter-n",
+    "word": "waiter",
+    "pos": "n.",
+    "zh": "服務生"
+   },
+   {
+    "id": "w-serve-v",
+    "word": "serve",
+    "pos": "v.",
+    "zh": "供應；服務",
+    "phrase": "serve breakfast",
+    "phraseZh": "供應早餐"
+   },
+   {
+    "id": "w-beverage-n",
+    "word": "beverage",
+    "pos": "n.",
+    "zh": "飲料（正式用字）",
+    "phrase": "hot beverages",
+    "phraseZh": "熱飲"
+   },
+   {
+    "id": "w-bill-n",
+    "word": "bill",
+    "pos": "n.",
+    "zh": "帳單",
+    "phrase": "pay the phone bill",
+    "phraseZh": "繳電話費"
+   },
+   {
+    "id": "w-tip-n",
+    "word": "tip",
+    "pos": "n.",
+    "zh": "小費；訣竅",
+    "phrase": "leave a tip",
+    "phraseZh": "留小費"
+   },
+   {
+    "id": "w-vegetarian-adj",
+    "word": "vegetarian",
+    "pos": "adj. / n.",
+    "zh": "素食的；素食者",
+    "phrase": "a vegetarian meal",
+    "phraseZh": "素食餐"
+   },
+   {
+    "id": "w-recommend-v",
+    "word": "recommend",
+    "pos": "v.",
+    "zh": "推薦",
+    "phrase": "recommend a book",
+    "phraseZh": "推薦一本書"
+   },
+   {
+    "id": "w-dine-v",
+    "word": "dine",
+    "pos": "v.",
+    "zh": "用餐"
+   },
+   {
+    "id": "w-appetizer-n",
+    "word": "appetizer",
+    "pos": "n.",
+    "zh": "開胃菜"
+   },
+   {
+    "id": "w-entree-n",
+    "word": "entrée",
+    "pos": "n.",
+    "zh": "主餐"
+   },
+   {
+    "id": "w-dessert-n",
+    "word": "dessert",
+    "pos": "n.",
+    "zh": "甜點",
+    "phrase": "have dessert",
+    "phraseZh": "吃甜點"
+   },
+   {
+    "id": "w-ingredient-n",
+    "word": "ingredient",
+    "pos": "n.",
+    "zh": "食材、原料",
+    "phrase": "fresh ingredients",
+    "phraseZh": "新鮮食材"
+   },
+   {
+    "id": "w-allergy-n",
+    "word": "allergy",
+    "pos": "n.",
+    "zh": "過敏"
+   },
+   {
+    "id": "w-portion-n",
+    "word": "portion",
+    "pos": "n.",
+    "zh": "份量"
+   },
+   {
+    "id": "w-eat-out-v",
+    "word": "eat out",
+    "pos": "v.",
+    "zh": "外出用餐"
+   },
+   {
+    "id": "w-cuisine-n",
+    "word": "cuisine",
+    "pos": "n.",
+    "zh": "料理、菜系"
+   },
+   {
+    "id": "w-chef-n",
+    "word": "chef",
+    "pos": "n.",
+    "zh": "主廚",
+    "phrase": "a famous chef",
+    "phraseZh": "知名主廚"
+   },
+   {
+    "id": "w-delicious-adj",
+    "word": "delicious",
+    "pos": "adj.",
+    "zh": "美味的",
+    "phrase": "a delicious dinner",
+    "phraseZh": "美味的晚餐"
+   },
+   {
+    "id": "w-vegetable-n",
+    "word": "vegetable",
+    "pos": "n.",
+    "zh": "蔬菜",
+    "phrase": "grow vegetables",
+    "phraseZh": "種蔬菜"
+   },
+   {
+    "id": "w-seafood-n",
+    "word": "seafood",
+    "pos": "n.",
+    "zh": "海鮮",
+    "phrase": "a seafood restaurant",
+    "phraseZh": "海鮮餐廳"
+   },
+   {
+    "id": "w-recipe-n",
+    "word": "recipe",
+    "pos": "n.",
+    "zh": "食譜",
+    "phrase": "follow a recipe",
+    "phraseZh": "照著食譜做"
+   },
+   {
+    "id": "w-taste-v",
+    "word": "taste",
+    "pos": "v. / n.",
+    "zh": "嚐起來；味道",
+    "phrase": "It tastes good.",
+    "phraseZh": "嚐起來不錯"
+   },
+   {
+    "id": "w-flavor-n",
+    "word": "flavor",
+    "pos": "n.",
+    "zh": "口味",
+    "phrase": "a new flavor",
+    "phraseZh": "新口味"
+   }
+  ]
+ },
+ {
+  "day": 29,
+  "title": "活動與展覽",
+  "grammar": "對等連接詞：and／but／or／so 與 both…and、either…or",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 8,
+  "listeningNotes": [
+   "Part 3 同事籌備公司週年活動",
+   "Part 4 攝影展的開幕致詞"
+  ],
+  "readingNotes": [
+   "Part 6 invitation：新產品展示會邀請函",
+   "Part 7 article：地方報導社區美食節"
+  ],
+  "words": [
+   {
+    "id": "w-event-n",
+    "word": "event",
+    "pos": "n.",
+    "zh": "活動",
+    "phrase": "a special event",
+    "phraseZh": "特別活動"
+   },
+   {
+    "id": "w-exhibition-n",
+    "word": "exhibition",
+    "pos": "n.",
+    "zh": "展覽",
+    "phrase": "an art exhibition",
+    "phraseZh": "藝術展"
+   },
+   {
+    "id": "w-display-v",
+    "word": "display",
+    "pos": "v. / n.",
+    "zh": "陳列、展示",
+    "phrase": "on display",
+    "phraseZh": "展示中"
+   },
+   {
+    "id": "w-booth-n",
+    "word": "booth",
+    "pos": "n.",
+    "zh": "攤位"
+   },
+   {
+    "id": "w-venue-n",
+    "word": "venue",
+    "pos": "n.",
+    "zh": "活動場地",
+    "phrase": "change the venue",
+    "phraseZh": "更換場地"
+   },
+   {
+    "id": "w-audience-n",
+    "word": "audience",
+    "pos": "n.",
+    "zh": "觀眾、聽眾",
+    "phrase": "a large audience",
+    "phraseZh": "很多觀眾"
+   },
+   {
+    "id": "w-speaker-n",
+    "word": "speaker",
+    "pos": "n.",
+    "zh": "演講者；喇叭",
+    "phrase": "a guest speaker",
+    "phraseZh": "客座講者"
+   },
+   {
+    "id": "w-invitation-n",
+    "word": "invitation",
+    "pos": "n.",
+    "zh": "邀請（函）",
+    "phrase": "send an invitation",
+    "phraseZh": "寄邀請函"
+   },
+   {
+    "id": "w-register-v",
+    "word": "register",
+    "pos": "v.",
+    "zh": "報名、登記（＋for）",
+    "phrase": "register for a class",
+    "phraseZh": "報名課程"
+   },
+   {
+    "id": "w-registration-n",
+    "word": "registration",
+    "pos": "n.",
+    "zh": "報名、登記",
+    "phrase": "registration fee",
+    "phraseZh": "報名費"
+   },
+   {
+    "id": "w-ceremony-n",
+    "word": "ceremony",
+    "pos": "n.",
+    "zh": "典禮",
+    "phrase": "an opening ceremony",
+    "phraseZh": "開幕典禮"
+   },
+   {
+    "id": "w-exhibit-n",
+    "word": "exhibit",
+    "pos": "n.",
+    "zh": "展品"
+   },
+   {
+    "id": "w-admission-n",
+    "word": "admission",
+    "pos": "n.",
+    "zh": "入場（費）；錄取",
+    "phrase": "free admission",
+    "phraseZh": "免費入場"
+   },
+   {
+    "id": "w-sponsor-n",
+    "word": "sponsor",
+    "pos": "n. / v.",
+    "zh": "贊助商；贊助",
+    "phrase": "sponsor a game",
+    "phraseZh": "贊助比賽"
+   },
+   {
+    "id": "w-attendee-n",
+    "word": "attendee",
+    "pos": "n.",
+    "zh": "出席者",
+    "phrase": "over 200 attendees",
+    "phraseZh": "超過兩百位出席者"
+   },
+   {
+    "id": "w-organizer-n",
+    "word": "organizer",
+    "pos": "n.",
+    "zh": "主辦單位"
+   },
+   {
+    "id": "w-keynote-n",
+    "word": "keynote",
+    "pos": "n.",
+    "zh": "主題演講"
+   },
+   {
+    "id": "w-spectator-n",
+    "word": "spectator",
+    "pos": "n.",
+    "zh": "觀眾"
+   },
+   {
+    "id": "w-exhibitor-n",
+    "word": "exhibitor",
+    "pos": "n.",
+    "zh": "參展者"
+   },
+   {
+    "id": "w-brochure-n",
+    "word": "brochure",
+    "pos": "n.",
+    "zh": "小冊子",
+    "phrase": "a travel brochure",
+    "phraseZh": "旅遊手冊"
+   },
+   {
+    "id": "w-flyer-n",
+    "word": "flyer",
+    "pos": "n.",
+    "zh": "傳單"
+   },
+   {
+    "id": "w-networking-n",
+    "word": "networking",
+    "pos": "n.",
+    "zh": "建立人脈"
+   },
+   {
+    "id": "w-press-release-n",
+    "word": "press release",
+    "pos": "n.",
+    "zh": "新聞稿"
+   },
+   {
+    "id": "w-celebrate-v",
+    "word": "celebrate",
+    "pos": "v.",
+    "zh": "慶祝",
+    "phrase": "celebrate a birthday",
+    "phraseZh": "慶生"
+   },
+   {
+    "id": "w-celebration-n",
+    "word": "celebration",
+    "pos": "n.",
+    "zh": "慶祝（活動）",
+    "phrase": "a holiday celebration",
+    "phraseZh": "節慶活動"
+   },
+   {
+    "id": "w-festival-n",
+    "word": "festival",
+    "pos": "n.",
+    "zh": "節慶",
+    "phrase": "a music festival",
+    "phraseZh": "音樂節"
+   },
+   {
+    "id": "w-host-v",
+    "word": "host",
+    "pos": "v. / n.",
+    "zh": "主辦；主持人",
+    "phrase": "host a party",
+    "phraseZh": "舉辦派對"
+   },
+   {
+    "id": "w-both-adj",
+    "word": "both",
+    "pos": "adj. / pron.",
+    "zh": "兩者都（both A and B）",
+    "phrase": "both Tom and Amy",
+    "phraseZh": "Tom 和 Amy 兩人都"
+   },
+   {
+    "id": "w-either-adj",
+    "word": "either",
+    "pos": "adj. / conj.",
+    "zh": "兩者之一（either A or B）",
+    "phrase": "either today or tomorrow",
+    "phraseZh": "今天或明天"
+   },
+   {
+    "id": "w-neither-adj",
+    "word": "neither",
+    "pos": "adj. / conj.",
+    "zh": "兩者都不（neither A nor B）",
+    "phrase": "neither hot nor cold",
+    "phraseZh": "不熱也不冷"
+   }
+  ]
+ },
+ {
+  "day": 30,
+  "title": "商品與訂購",
+  "grammar": "時間連接詞 when／while／before／after",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "7": 2
+  },
+  "practice": 8,
+  "listeningNotes": [
+   "Part 3 打電話訂購辦公椅",
+   "Part 4 賣場特賣廣播"
+  ],
+  "readingNotes": [
+   "Part 7 order form：文具訂購單",
+   "Part 7 email：顧客詢問訂單內容"
+  ],
+  "words": [
+   {
+    "id": "w-product-n",
+    "word": "product",
+    "pos": "n.",
+    "zh": "產品",
+    "phrase": "a new product",
+    "phraseZh": "新產品"
+   },
+   {
+    "id": "w-item-n",
+    "word": "item",
+    "pos": "n.",
+    "zh": "品項、物品",
+    "phrase": "a sale item",
+    "phraseZh": "特價品"
+   },
+   {
+    "id": "w-purchase-v",
+    "word": "purchase",
+    "pos": "v. / n.",
+    "zh": "購買",
+    "phrase": "purchase a ticket",
+    "phraseZh": "買票"
+   },
+   {
+    "id": "w-quantity-n",
+    "word": "quantity",
+    "pos": "n.",
+    "zh": "數量",
+    "phrase": "a large quantity",
+    "phraseZh": "大量"
+   },
+   {
+    "id": "w-stock-n",
+    "word": "stock",
+    "pos": "n. / v.",
+    "zh": "庫存；進貨",
+    "phrase": "in stock",
+    "phraseZh": "有庫存"
+   },
+   {
+    "id": "w-inventory-n",
+    "word": "inventory",
+    "pos": "n.",
+    "zh": "庫存（清單）",
+    "phrase": "check the inventory",
+    "phraseZh": "盤點庫存"
+   },
+   {
+    "id": "w-catalog-n",
+    "word": "catalog",
+    "pos": "n.",
+    "zh": "產品目錄"
+   },
+   {
+    "id": "w-brand-n",
+    "word": "brand",
+    "pos": "n.",
+    "zh": "品牌",
+    "phrase": "a famous brand",
+    "phraseZh": "知名品牌"
+   },
+   {
+    "id": "w-model-n",
+    "word": "model",
+    "pos": "n.",
+    "zh": "型號、模型"
+   },
+   {
+    "id": "w-size-n",
+    "word": "size",
+    "pos": "n.",
+    "zh": "尺寸"
+   },
+   {
+    "id": "w-color-n",
+    "word": "color",
+    "pos": "n.",
+    "zh": "顏色"
+   },
+   {
+    "id": "w-selection-n",
+    "word": "selection",
+    "pos": "n.",
+    "zh": "選擇、商品種類"
+   },
+   {
+    "id": "w-wholesale-adj",
+    "word": "wholesale",
+    "pos": "adj.",
+    "zh": "批發的"
+   },
+   {
+    "id": "w-retail-n",
+    "word": "retail",
+    "pos": "n.",
+    "zh": "零售"
+   },
+   {
+    "id": "w-supplier-n",
+    "word": "supplier",
+    "pos": "n.",
+    "zh": "供應商",
+    "phrase": "find a new supplier",
+    "phraseZh": "找新的供應商"
+   },
+   {
+    "id": "w-productivity-n",
+    "word": "productivity",
+    "pos": "n.",
+    "zh": "生產力"
+   },
+   {
+    "id": "w-variety-n",
+    "word": "variety",
+    "pos": "n.",
+    "zh": "多樣性"
+   },
+   {
+    "id": "w-reorder-v",
+    "word": "reorder",
+    "pos": "v.",
+    "zh": "再次訂購"
+   },
+   {
+    "id": "w-restock-v",
+    "word": "restock",
+    "pos": "v.",
+    "zh": "補貨"
+   },
+   {
+    "id": "w-barcode-n",
+    "word": "barcode",
+    "pos": "n.",
+    "zh": "條碼"
+   },
+   {
+    "id": "w-bulk-order-n",
+    "word": "bulk order",
+    "pos": "n.",
+    "zh": "大宗訂單"
+   },
+   {
+    "id": "w-unit-price-n",
+    "word": "unit price",
+    "pos": "n.",
+    "zh": "單價"
+   },
+   {
+    "id": "w-sold-out-phr",
+    "word": "sold out",
+    "pos": "phr.",
+    "zh": "賣完的",
+    "phrase": "The tickets are sold out.",
+    "phraseZh": "票賣完了"
+   },
+   {
+    "id": "w-compare-v",
+    "word": "compare",
+    "pos": "v.",
+    "zh": "比較",
+    "phrase": "compare prices",
+    "phraseZh": "比價"
+   },
+   {
+    "id": "w-worth-adj",
+    "word": "worth",
+    "pos": "adj.",
+    "zh": "值得的",
+    "phrase": "worth the money",
+    "phraseZh": "值這個錢"
+   },
+   {
+    "id": "w-popular-adj",
+    "word": "popular",
+    "pos": "adj.",
+    "zh": "受歡迎的",
+    "phrase": "a popular restaurant",
+    "phraseZh": "熱門餐廳"
+   },
+   {
+    "id": "w-browse-v",
+    "word": "browse",
+    "pos": "v.",
+    "zh": "瀏覽、隨意看看",
+    "phrase": "browse in a store",
+    "phraseZh": "在店裡逛"
+   },
+   {
+    "id": "w-out-of-stock-phr",
+    "word": "out of stock",
+    "pos": "phr.",
+    "zh": "缺貨",
+    "phrase": "This item is out of stock.",
+    "phraseZh": "這項商品缺貨"
+   },
+   {
+    "id": "w-while-conj",
+    "word": "while",
+    "pos": "conj.",
+    "zh": "當…的時候；然而",
+    "phrase": "while you were out",
+    "phraseZh": "你外出的時候"
+   },
+   {
+    "id": "w-as-soon-as-phr",
+    "word": "as soon as",
+    "pos": "phr.",
+    "zh": "一…就…",
+    "phrase": "as soon as he arrives",
+    "phraseZh": "他一到就…"
+   }
+  ]
+ },
+ {
+  "day": 31,
+  "title": "物流與配送",
+  "grammar": "because／although 與 because of／despite",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 顧客詢問遺失的包裹",
+   "Part 4 電話留言：安排送貨時間"
+  ],
+  "readingNotes": [
+   "Part 6 notice：週末配送規定",
+   "Part 7 text message：司機與倉庫人員聯絡"
+  ],
+  "words": [
+   {
+    "id": "w-delivery-n",
+    "word": "delivery",
+    "pos": "n.",
+    "zh": "遞送",
+    "phrase": "free delivery",
+    "phraseZh": "免費配送"
+   },
+   {
+    "id": "w-shipment-n",
+    "word": "shipment",
+    "pos": "n.",
+    "zh": "一批貨；運送",
+    "phrase": "a late shipment",
+    "phraseZh": "遲到的貨"
+   },
+   {
+    "id": "w-ship-v",
+    "word": "ship",
+    "pos": "v. / n.",
+    "zh": "運送；船",
+    "phrase": "ship the order today",
+    "phraseZh": "今天出貨"
+   },
+   {
+    "id": "w-package-n",
+    "word": "package",
+    "pos": "n.",
+    "zh": "包裹；套裝",
+    "phrase": "open the package",
+    "phraseZh": "打開包裹"
+   },
+   {
+    "id": "w-parcel-n",
+    "word": "parcel",
+    "pos": "n.",
+    "zh": "包裹"
+   },
+   {
+    "id": "w-warehouse-n",
+    "word": "warehouse",
+    "pos": "n.",
+    "zh": "倉庫",
+    "phrase": "store goods in a warehouse",
+    "phraseZh": "把貨存放在倉庫"
+   },
+   {
+    "id": "w-distribute-v",
+    "word": "distribute",
+    "pos": "v.",
+    "zh": "分發、配送"
+   },
+   {
+    "id": "w-distribution-n",
+    "word": "distribution",
+    "pos": "n.",
+    "zh": "配送、分銷"
+   },
+   {
+    "id": "w-carrier-n",
+    "word": "carrier",
+    "pos": "n.",
+    "zh": "運輸業者"
+   },
+   {
+    "id": "w-tracking-n",
+    "word": "tracking",
+    "pos": "n.",
+    "zh": "追蹤"
+   },
+   {
+    "id": "w-load-v",
+    "word": "load",
+    "pos": "v. / n.",
+    "zh": "裝載",
+    "phrase": "load a truck",
+    "phraseZh": "把貨裝上卡車"
+   },
+   {
+    "id": "w-unload-v",
+    "word": "unload",
+    "pos": "v.",
+    "zh": "卸貨",
+    "phrase": "unload boxes",
+    "phraseZh": "卸下箱子"
+   },
+   {
+    "id": "w-freight-n",
+    "word": "freight",
+    "pos": "n.",
+    "zh": "貨運、運費"
+   },
+   {
+    "id": "w-container-n",
+    "word": "container",
+    "pos": "n.",
+    "zh": "貨櫃、容器"
+   },
+   {
+    "id": "w-logistics-n",
+    "word": "logistics",
+    "pos": "n.",
+    "zh": "物流"
+   },
+   {
+    "id": "w-packaging-n",
+    "word": "packaging",
+    "pos": "n.",
+    "zh": "包裝"
+   },
+   {
+    "id": "w-label-n",
+    "word": "label",
+    "pos": "n. / v.",
+    "zh": "標籤；貼標籤",
+    "phrase": "read the label",
+    "phraseZh": "看標籤"
+   },
+   {
+    "id": "w-courier-n",
+    "word": "courier",
+    "pos": "n.",
+    "zh": "快遞員"
+   },
+   {
+    "id": "w-shipping-address-n",
+    "word": "shipping address",
+    "pos": "n.",
+    "zh": "收貨地址"
+   },
+   {
+    "id": "w-loading-dock-n",
+    "word": "loading dock",
+    "pos": "n.",
+    "zh": "卸貨碼頭"
+   },
+   {
+    "id": "w-dispatch-v",
+    "word": "dispatch",
+    "pos": "v.",
+    "zh": "派送"
+   },
+   {
+    "id": "w-cargo-n",
+    "word": "cargo",
+    "pos": "n.",
+    "zh": "貨物"
+   },
+   {
+    "id": "w-track-n",
+    "word": "track",
+    "pos": "n. / v.",
+    "zh": "軌道；追蹤",
+    "phrase": "track a package",
+    "phraseZh": "追蹤包裹"
+   },
+   {
+    "id": "w-stack-v",
+    "word": "stack",
+    "pos": "v. / n.",
+    "zh": "堆疊；一疊",
+    "phrase": "stack the chairs",
+    "phraseZh": "把椅子疊起來"
+   },
+   {
+    "id": "w-dock-n",
+    "word": "dock",
+    "pos": "n. / v.",
+    "zh": "碼頭；停靠",
+    "phrase": "a boat at the dock",
+    "phraseZh": "停在碼頭的船"
+   },
+   {
+    "id": "w-fragile-adj",
+    "word": "fragile",
+    "pos": "adj.",
+    "zh": "易碎的",
+    "phrase": "fragile items",
+    "phraseZh": "易碎物品"
+   },
+   {
+    "id": "w-weigh-v",
+    "word": "weigh",
+    "pos": "v.",
+    "zh": "秤重；重達",
+    "phrase": "weigh the package",
+    "phraseZh": "秤包裹的重量"
+   },
+   {
+    "id": "w-weight-n",
+    "word": "weight",
+    "pos": "n.",
+    "zh": "重量",
+    "phrase": "the weight limit",
+    "phraseZh": "重量限制"
+   },
+   {
+    "id": "w-missing-adj",
+    "word": "missing",
+    "pos": "adj.",
+    "zh": "缺少的、遺失的",
+    "phrase": "a missing part",
+    "phraseZh": "缺少的零件"
+   },
+   {
+    "id": "w-because-of-phr",
+    "word": "because of",
+    "pos": "phr.",
+    "zh": "因為（後接名詞）",
+    "phrase": "because of the storm",
+    "phraseZh": "因為暴風雨"
+   }
+  ]
+ },
+ {
+  "day": 32,
+  "title": "產品與設備",
+  "grammar": "if 條件句與 unless",
+  "listening": {
+   "3": 2,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 顧客挑選印表機",
+   "Part 3 同事協助安裝軟體",
+   "Part 4 產品展示說明"
+  ],
+  "readingNotes": [
+   "Part 6 instructions：空氣清淨機使用說明",
+   "Part 7 web page：無線耳機的產品介紹"
+  ],
+  "words": [
+   {
+    "id": "w-machine-n",
+    "word": "machine",
+    "pos": "n.",
+    "zh": "機器",
+    "phrase": "a washing machine",
+    "phraseZh": "洗衣機"
+   },
+   {
+    "id": "w-device-n",
+    "word": "device",
+    "pos": "n.",
+    "zh": "裝置",
+    "phrase": "a mobile device",
+    "phraseZh": "行動裝置"
+   },
+   {
+    "id": "w-operate-v",
+    "word": "operate",
+    "pos": "v.",
+    "zh": "操作；營運",
+    "phrase": "operate a machine",
+    "phraseZh": "操作機器"
+   },
+   {
+    "id": "w-operation-n",
+    "word": "operation",
+    "pos": "n.",
+    "zh": "操作、營運"
+   },
+   {
+    "id": "w-manual-n",
+    "word": "manual",
+    "pos": "n. / adj.",
+    "zh": "使用手冊；手動的",
+    "phrase": "read the manual",
+    "phraseZh": "閱讀手冊"
+   },
+   {
+    "id": "w-feature-n",
+    "word": "feature",
+    "pos": "n. / v.",
+    "zh": "特色、功能；以…為特色",
+    "phrase": "a new feature",
+    "phraseZh": "新功能"
+   },
+   {
+    "id": "w-function-n",
+    "word": "function",
+    "pos": "n. / v.",
+    "zh": "功能；運作",
+    "phrase": "the main function",
+    "phraseZh": "主要功能"
+   },
+   {
+    "id": "w-software-n",
+    "word": "software",
+    "pos": "n.",
+    "zh": "軟體"
+   },
+   {
+    "id": "w-hardware-n",
+    "word": "hardware",
+    "pos": "n.",
+    "zh": "硬體"
+   },
+   {
+    "id": "w-install-v",
+    "word": "install",
+    "pos": "v.",
+    "zh": "安裝",
+    "phrase": "install software",
+    "phraseZh": "安裝軟體"
+   },
+   {
+    "id": "w-connect-v",
+    "word": "connect",
+    "pos": "v.",
+    "zh": "連接",
+    "phrase": "connect to the Internet",
+    "phraseZh": "連上網路"
+   },
+   {
+    "id": "w-replace-v",
+    "word": "replace",
+    "pos": "v.",
+    "zh": "更換、取代",
+    "phrase": "replace the battery",
+    "phraseZh": "更換電池"
+   },
+   {
+    "id": "w-access-n",
+    "word": "access",
+    "pos": "n.",
+    "zh": "存取權限、通道"
+   },
+   {
+    "id": "w-compatible-adj",
+    "word": "compatible",
+    "pos": "adj.",
+    "zh": "相容的"
+   },
+   {
+    "id": "w-automatic-adj",
+    "word": "automatic",
+    "pos": "adj.",
+    "zh": "自動的"
+   },
+   {
+    "id": "w-appliance-n",
+    "word": "appliance",
+    "pos": "n.",
+    "zh": "電器"
+   },
+   {
+    "id": "w-battery-n",
+    "word": "battery",
+    "pos": "n.",
+    "zh": "電池"
+   },
+   {
+    "id": "w-wireless-adj",
+    "word": "wireless",
+    "pos": "adj.",
+    "zh": "無線的"
+   },
+   {
+    "id": "w-portable-adj",
+    "word": "portable",
+    "pos": "adj.",
+    "zh": "可攜式的"
+   },
+   {
+    "id": "w-specification-n",
+    "word": "specification",
+    "pos": "n.",
+    "zh": "規格"
+   },
+   {
+    "id": "w-installation-n",
+    "word": "installation",
+    "pos": "n.",
+    "zh": "安裝",
+    "phrase": "free installation",
+    "phraseZh": "免費安裝"
+   },
+   {
+    "id": "w-accessory-n",
+    "word": "accessory",
+    "pos": "n.",
+    "zh": "配件"
+   },
+   {
+    "id": "w-upgrade-v",
+    "word": "upgrade",
+    "pos": "v.",
+    "zh": "升級"
+   },
+   {
+    "id": "w-electronic-adj",
+    "word": "electronic",
+    "pos": "adj.",
+    "zh": "電子的",
+    "phrase": "electronic devices",
+    "phraseZh": "電子裝置"
+   },
+   {
+    "id": "w-unless-conj",
+    "word": "unless",
+    "pos": "conj.",
+    "zh": "除非",
+    "phrase": "unless you call first",
+    "phraseZh": "除非你先打電話"
+   },
+   {
+    "id": "w-turn-on-phr",
+    "word": "turn on",
+    "pos": "phr."
+   },
+   {
+    "id": "w-turn-off-phr",
+    "word": "turn off",
+    "pos": "phr."
+   },
+   {
+    "id": "w-plug-in-phr",
+    "word": "plug in",
+    "pos": "phr."
+   },
+   {
+    "id": "w-button-n",
+    "word": "button",
+    "pos": "n."
+   },
+   {
+    "id": "w-be-made-of-phr",
+    "word": "be made of",
+    "pos": "phr."
+   }
+  ]
+ },
+ {
+  "day": 33,
+  "title": "維修與問題",
+  "grammar": "關係代名詞 who／which／that",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 打電話請技術人員來修冷氣",
+   "Part 4 電話留言：維修中心通知取件"
+  ],
+  "readingNotes": [
+   "Part 6 memo：電梯停用通知",
+   "Part 7 form：維修申請單"
+  ],
+  "words": [
+   {
+    "id": "w-repair-v",
+    "word": "repair",
+    "pos": "v. / n.",
+    "zh": "修理",
+    "phrase": "repair the computer",
+    "phraseZh": "修理電腦"
+   },
+   {
+    "id": "w-maintenance-n",
+    "word": "maintenance",
+    "pos": "n.",
+    "zh": "維護、保養",
+    "phrase": "maintenance work",
+    "phraseZh": "維護工程"
+   },
+   {
+    "id": "w-inspect-v",
+    "word": "inspect",
+    "pos": "v.",
+    "zh": "檢查",
+    "phrase": "inspect the machine",
+    "phraseZh": "檢查機器"
+   },
+   {
+    "id": "w-inspection-n",
+    "word": "inspection",
+    "pos": "n.",
+    "zh": "檢查",
+    "phrase": "a safety inspection",
+    "phraseZh": "安全檢查"
+   },
+   {
+    "id": "w-damage-v",
+    "word": "damage",
+    "pos": "v. / n.",
+    "zh": "損壞",
+    "phrase": "water damage",
+    "phraseZh": "泡水損壞"
+   },
+   {
+    "id": "w-broken-adj",
+    "word": "broken",
+    "pos": "adj.",
+    "zh": "壞掉的"
+   },
+   {
+    "id": "w-fault-n",
+    "word": "fault",
+    "pos": "n.",
+    "zh": "故障、缺點"
+   },
+   {
+    "id": "w-fix-v",
+    "word": "fix",
+    "pos": "v.",
+    "zh": "修復"
+   },
+   {
+    "id": "w-technician-n",
+    "word": "technician",
+    "pos": "n.",
+    "zh": "技術人員",
+    "phrase": "call a technician",
+    "phraseZh": "請技術人員來"
+   },
+   {
+    "id": "w-tool-n",
+    "word": "tool",
+    "pos": "n.",
+    "zh": "工具",
+    "phrase": "a box of tools",
+    "phraseZh": "一箱工具"
+   },
+   {
+    "id": "w-spare-adj",
+    "word": "spare",
+    "pos": "adj.",
+    "zh": "備用的"
+   },
+   {
+    "id": "w-component-n",
+    "word": "component",
+    "pos": "n.",
+    "zh": "零件、組件"
+   },
+   {
+    "id": "w-test-v",
+    "word": "test",
+    "pos": "v. / n.",
+    "zh": "測試",
+    "phrase": "test the product",
+    "phraseZh": "測試產品"
+   },
+   {
+    "id": "w-troubleshoot-v",
+    "word": "troubleshoot",
+    "pos": "v.",
+    "zh": "排除故障"
+   },
+   {
+    "id": "w-malfunction-n",
+    "word": "malfunction",
+    "pos": "n.",
+    "zh": "故障"
+   },
+   {
+    "id": "w-defect-n",
+    "word": "defect",
+    "pos": "n.",
+    "zh": "瑕疵"
+   },
+   {
+    "id": "w-breakdown-n",
+    "word": "breakdown",
+    "pos": "n.",
+    "zh": "故障"
+   },
+   {
+    "id": "w-mechanic-n",
+    "word": "mechanic",
+    "pos": "n.",
+    "zh": "技工、修車師傅",
+    "phrase": "call a mechanic",
+    "phraseZh": "打給修車師傅"
+   },
+   {
+    "id": "w-spare-part-n",
+    "word": "spare part",
+    "pos": "n.",
+    "zh": "備用零件"
+   },
+   {
+    "id": "w-faulty-adj",
+    "word": "faulty",
+    "pos": "adj.",
+    "zh": "有故障的"
+   },
+   {
+    "id": "w-service-center-n",
+    "word": "service center",
+    "pos": "n.",
+    "zh": "維修中心"
+   },
+   {
+    "id": "w-paint-v",
+    "word": "paint",
+    "pos": "v. / n.",
+    "zh": "粉刷、畫；油漆",
+    "phrase": "paint the wall",
+    "phraseZh": "粉刷牆壁"
+   },
+   {
+    "id": "w-examine-v",
+    "word": "examine",
+    "pos": "v.",
+    "zh": "仔細查看",
+    "phrase": "examine a document",
+    "phraseZh": "仔細看文件"
+   },
+   {
+    "id": "w-out-of-order-phr",
+    "word": "out of order",
+    "pos": "phr."
+   },
+   {
+    "id": "w-leak-n",
+    "word": "leak",
+    "pos": "n."
+   },
+   {
+    "id": "w-crack-n",
+    "word": "crack",
+    "pos": "n."
+   },
+   {
+    "id": "w-replacement-n",
+    "word": "replacement",
+    "pos": "n."
+   },
+   {
+    "id": "w-electrician-n",
+    "word": "electrician",
+    "pos": "n."
+   },
+   {
+    "id": "w-plumber-n",
+    "word": "plumber",
+    "pos": "n."
+   },
+   {
+    "id": "w-look-into-phr",
+    "word": "look into",
+    "pos": "phr."
+   }
+  ]
+ },
+ {
+  "day": 34,
+  "title": "付款與發票",
+  "grammar": "被動式進階：will be／has been＋p.p.",
+  "listening": {
+   "3": 2,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 向廠商反映發票金額錯誤",
+   "Part 3 顧客詢問分期付款",
+   "Part 4 帳款提醒的語音訊息"
+  ],
+  "readingNotes": [
+   "Part 6 letter：逾期付款提醒",
+   "Part 7 invoice：印刷公司請款單"
+  ],
+  "words": [
+   {
+    "id": "w-invoice-n",
+    "word": "invoice",
+    "pos": "n.",
+    "zh": "請款單、商業發票",
+    "phrase": "send an invoice",
+    "phraseZh": "寄出請款單"
+   },
+   {
+    "id": "w-payment-n",
+    "word": "payment",
+    "pos": "n.",
+    "zh": "付款",
+    "phrase": "make a payment",
+    "phraseZh": "付款"
+   },
+   {
+    "id": "w-account-n",
+    "word": "account",
+    "pos": "n.",
+    "zh": "帳戶",
+    "phrase": "a bank account",
+    "phraseZh": "銀行帳戶"
+   },
+   {
+    "id": "w-balance-n",
+    "word": "balance",
+    "pos": "n.",
+    "zh": "餘額；平衡",
+    "phrase": "check your balance",
+    "phraseZh": "查詢餘額"
+   },
+   {
+    "id": "w-charge-v",
+    "word": "charge",
+    "pos": "v. / n.",
+    "zh": "收費；充電",
+    "phrase": "free of charge",
+    "phraseZh": "免費"
+   },
+   {
+    "id": "w-fee-n",
+    "word": "fee",
+    "pos": "n.",
+    "zh": "費用（服務、入會）",
+    "phrase": "an entrance fee",
+    "phraseZh": "入場費"
+   },
+   {
+    "id": "w-deposit-n",
+    "word": "deposit",
+    "pos": "n. / v.",
+    "zh": "押金；存款",
+    "phrase": "pay a deposit",
+    "phraseZh": "付押金"
+   },
+   {
+    "id": "w-transaction-n",
+    "word": "transaction",
+    "pos": "n.",
+    "zh": "交易"
+   },
+   {
+    "id": "w-credit-n",
+    "word": "credit",
+    "pos": "n.",
+    "zh": "信用、貸方"
+   },
+   {
+    "id": "w-debit-n",
+    "word": "debit",
+    "pos": "n.",
+    "zh": "借記、扣款"
+   },
+   {
+    "id": "w-budget-n",
+    "word": "budget",
+    "pos": "n.",
+    "zh": "預算",
+    "phrase": "a small budget",
+    "phraseZh": "少少的預算"
+   },
+   {
+    "id": "w-expense-n",
+    "word": "expense",
+    "pos": "n.",
+    "zh": "開銷",
+    "phrase": "travel expenses",
+    "phraseZh": "差旅費"
+   },
+   {
+    "id": "w-quotation-n",
+    "word": "quotation",
+    "pos": "n.",
+    "zh": "報價單"
+   },
+   {
+    "id": "w-overdue-adj",
+    "word": "overdue",
+    "pos": "adj.",
+    "zh": "逾期未付的"
+   },
+   {
+    "id": "w-billing-n",
+    "word": "billing",
+    "pos": "n.",
+    "zh": "帳單處理"
+   },
+   {
+    "id": "w-installment-n",
+    "word": "installment",
+    "pos": "n.",
+    "zh": "分期付款"
+   },
+   {
+    "id": "w-purchase-order-n",
+    "word": "purchase order",
+    "pos": "n.",
+    "zh": "採購訂單"
+   },
+   {
+    "id": "w-payment-method-n",
+    "word": "payment method",
+    "pos": "n.",
+    "zh": "付款方式"
+   },
+   {
+    "id": "w-late-fee-n",
+    "word": "late fee",
+    "pos": "n.",
+    "zh": "滯納金"
+   },
+   {
+    "id": "w-bank-transfer-n",
+    "word": "bank transfer",
+    "pos": "n.",
+    "zh": "銀行轉帳"
+   },
+   {
+    "id": "w-outstanding-balance-n",
+    "word": "outstanding balance",
+    "pos": "n.",
+    "zh": "未付餘額"
+   },
+   {
+    "id": "w-credit-card-n",
+    "word": "credit card",
+    "pos": "n.",
+    "zh": "信用卡",
+    "phrase": "pay by credit card",
+    "phraseZh": "刷信用卡"
+   },
+   {
+    "id": "w-afford-v",
+    "word": "afford",
+    "pos": "v.",
+    "zh": "負擔得起",
+    "phrase": "I can't afford it.",
+    "phraseZh": "我負擔不起"
+   },
+   {
+    "id": "w-due-adj",
+    "word": "due",
+    "pos": "adj.",
+    "zh": "到期的、應付的",
+    "phrase": "The bill is due today.",
+    "phraseZh": "帳單今天到期"
+   },
+   {
+    "id": "w-owe-v",
+    "word": "owe",
+    "pos": "v.",
+    "zh": "欠",
+    "phrase": "I owe you ten dollars.",
+    "phraseZh": "我欠你十塊"
+   },
+   {
+    "id": "w-value-n",
+    "word": "value",
+    "pos": "n.",
+    "zh": "價值",
+    "phrase": "good value",
+    "phraseZh": "很划算"
+   },
+   {
+    "id": "w-statement-n",
+    "word": "statement",
+    "pos": "n."
+   },
+   {
+    "id": "w-due-date-n",
+    "word": "due date",
+    "pos": "n."
+   },
+   {
+    "id": "w-calculate-v",
+    "word": "calculate",
+    "pos": "v."
+   },
+   {
+    "id": "w-in-full-phr",
+    "word": "in full",
+    "pos": "phr."
+   }
+  ]
+ },
+ {
+  "day": 36,
+  "title": "銀行與預算",
+  "grammar": "時態綜合辨識",
+  "listening": {
+   "3": 2,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 顧客在銀行開戶",
+   "Part 3 兩位主管討論部門預算",
+   "Part 4 廣播財經短訊"
+  ],
+  "readingNotes": [
+   "Part 6 letter：銀行通知客戶更新資料",
+   "Part 7 web page：三種存款帳戶比較"
+  ],
+  "words": [
+   {
+    "id": "w-bank-n",
+    "word": "bank",
+    "pos": "n.",
+    "zh": "銀行"
+   },
+   {
+    "id": "w-financial-adj",
+    "word": "financial",
+    "pos": "adj.",
+    "zh": "財務的",
+    "phrase": "a financial report",
+    "phraseZh": "財務報告"
+   },
+   {
+    "id": "w-finance-n",
+    "word": "finance",
+    "pos": "n.",
+    "zh": "財務、金融"
+   },
+   {
+    "id": "w-loan-n",
+    "word": "loan",
+    "pos": "n.",
+    "zh": "貸款",
+    "phrase": "a bank loan",
+    "phraseZh": "銀行貸款"
+   },
+   {
+    "id": "w-interest-n",
+    "word": "interest",
+    "pos": "n.",
+    "zh": "利息"
+   },
+   {
+    "id": "w-rate-n",
+    "word": "rate",
+    "pos": "n. / v.",
+    "zh": "費率；比率；評分",
+    "phrase": "room rates",
+    "phraseZh": "房價"
+   },
+   {
+    "id": "w-profit-n",
+    "word": "profit",
+    "pos": "n.",
+    "zh": "利潤",
+    "phrase": "make a profit",
+    "phraseZh": "獲利"
+   },
+   {
+    "id": "w-revenue-n",
+    "word": "revenue",
+    "pos": "n.",
+    "zh": "營收"
+   },
+   {
+    "id": "w-earnings-n",
+    "word": "earnings",
+    "pos": "n.",
+    "zh": "收益"
+   },
+   {
+    "id": "w-loss-n",
+    "word": "loss",
+    "pos": "n.",
+    "zh": "損失、虧損"
+   },
+   {
+    "id": "w-investment-n",
+    "word": "investment",
+    "pos": "n.",
+    "zh": "投資"
+   },
+   {
+    "id": "w-fund-n",
+    "word": "fund",
+    "pos": "n.",
+    "zh": "基金、資金"
+   },
+   {
+    "id": "w-tax-n",
+    "word": "tax",
+    "pos": "n.",
+    "zh": "稅",
+    "phrase": "including tax",
+    "phraseZh": "含稅"
+   },
+   {
+    "id": "w-annual-adj",
+    "word": "annual",
+    "pos": "adj.",
+    "zh": "一年一度的",
+    "phrase": "the annual party",
+    "phraseZh": "年度派對"
+   },
+   {
+    "id": "w-quarterly-adj",
+    "word": "quarterly",
+    "pos": "adj.",
+    "zh": "每季的"
+   },
+   {
+    "id": "w-accountant-n",
+    "word": "accountant",
+    "pos": "n.",
+    "zh": "會計師、會計人員"
+   },
+   {
+    "id": "w-accounting-n",
+    "word": "accounting",
+    "pos": "n.",
+    "zh": "會計"
+   },
+   {
+    "id": "w-auditor-n",
+    "word": "auditor",
+    "pos": "n.",
+    "zh": "稽核人員"
+   },
+   {
+    "id": "w-asset-n",
+    "word": "asset",
+    "pos": "n.",
+    "zh": "資產"
+   },
+   {
+    "id": "w-capital-n",
+    "word": "capital",
+    "pos": "n.",
+    "zh": "資本"
+   },
+   {
+    "id": "w-cash-flow-n",
+    "word": "cash flow",
+    "pos": "n.",
+    "zh": "現金流"
+   },
+   {
+    "id": "w-forecast-n",
+    "word": "forecast",
+    "pos": "n. / v.",
+    "zh": "預報、預測",
+    "phrase": "the weather forecast",
+    "phraseZh": "天氣預報"
+   },
+   {
+    "id": "w-savings-n",
+    "word": "savings",
+    "pos": "n."
+   },
+   {
+    "id": "w-borrow-v",
+    "word": "borrow",
+    "pos": "v."
+   },
+   {
+    "id": "w-lend-v",
+    "word": "lend",
+    "pos": "v."
+   },
+   {
+    "id": "w-economy-n",
+    "word": "economy",
+    "pos": "n."
+   },
+   {
+    "id": "w-economic-adj",
+    "word": "economic",
+    "pos": "adj."
+   },
+   {
+    "id": "w-currency-n",
+    "word": "currency",
+    "pos": "n."
+   },
+   {
+    "id": "w-risk-n",
+    "word": "risk",
+    "pos": "n."
+   },
+   {
+    "id": "w-percentage-n",
+    "word": "percentage",
+    "pos": "n."
+   }
+  ]
+ },
+ {
+  "day": 37,
+  "title": "銷售與行銷",
+  "grammar": "分詞當形容詞：-ed 與 -ing",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 討論新飲料的廣告點子",
+   "Part 4 廣播廣告：運動鞋特賣"
+  ],
+  "readingNotes": [
+   "Part 6 advertisement：線上行銷課程",
+   "Part 7 article：小公司用社群媒體成功行銷"
+  ],
+  "words": [
+   {
+    "id": "w-marketing-n",
+    "word": "marketing",
+    "pos": "n.",
+    "zh": "行銷"
+   },
+   {
+    "id": "w-advertisement-n",
+    "word": "advertisement",
+    "pos": "n.",
+    "zh": "廣告",
+    "phrase": "a TV advertisement",
+    "phraseZh": "電視廣告"
+   },
+   {
+    "id": "w-advertise-v",
+    "word": "advertise",
+    "pos": "v.",
+    "zh": "打廣告",
+    "phrase": "advertise online",
+    "phraseZh": "在網路上打廣告"
+   },
+   {
+    "id": "w-campaign-n",
+    "word": "campaign",
+    "pos": "n.",
+    "zh": "（宣傳）活動",
+    "phrase": "an ad campaign",
+    "phraseZh": "廣告活動"
+   },
+   {
+    "id": "w-sales-n",
+    "word": "sales",
+    "pos": "n.",
+    "zh": "銷售額、業務"
+   },
+   {
+    "id": "w-market-n",
+    "word": "market",
+    "pos": "n. / v.",
+    "zh": "市場；行銷",
+    "phrase": "the Asian market",
+    "phraseZh": "亞洲市場"
+   },
+   {
+    "id": "w-consumer-n",
+    "word": "consumer",
+    "pos": "n.",
+    "zh": "消費者"
+   },
+   {
+    "id": "w-demand-n",
+    "word": "demand",
+    "pos": "n.",
+    "zh": "需求"
+   },
+   {
+    "id": "w-competitor-n",
+    "word": "competitor",
+    "pos": "n.",
+    "zh": "競爭對手",
+    "phrase": "our main competitor",
+    "phraseZh": "我們的主要對手"
+   },
+   {
+    "id": "w-strategy-n",
+    "word": "strategy",
+    "pos": "n.",
+    "zh": "策略",
+    "phrase": "a marketing strategy",
+    "phraseZh": "行銷策略"
+   },
+   {
+    "id": "w-launch-v",
+    "word": "launch",
+    "pos": "v. / n.",
+    "zh": "推出、上市",
+    "phrase": "launch a new product",
+    "phraseZh": "推出新產品"
+   },
+   {
+    "id": "w-expand-v",
+    "word": "expand",
+    "pos": "v.",
+    "zh": "擴大",
+    "phrase": "expand the business",
+    "phraseZh": "擴大事業"
+   },
+   {
+    "id": "w-target-n",
+    "word": "target",
+    "pos": "n. / v.",
+    "zh": "目標；鎖定",
+    "phrase": "a sales target",
+    "phraseZh": "銷售目標"
+   },
+   {
+    "id": "w-survey-n",
+    "word": "survey",
+    "pos": "n.",
+    "zh": "問卷調查",
+    "phrase": "a customer survey",
+    "phraseZh": "顧客問卷"
+   },
+   {
+    "id": "w-trend-n",
+    "word": "trend",
+    "pos": "n.",
+    "zh": "趨勢"
+   },
+   {
+    "id": "w-promote-v",
+    "word": "promote",
+    "pos": "v.",
+    "zh": "升職；促銷",
+    "phrase": "She was promoted.",
+    "phraseZh": "她升職了"
+   },
+   {
+    "id": "w-advertiser-n",
+    "word": "advertiser",
+    "pos": "n.",
+    "zh": "廣告主"
+   },
+   {
+    "id": "w-target-audience-n",
+    "word": "target audience",
+    "pos": "n.",
+    "zh": "目標受眾"
+   },
+   {
+    "id": "w-market-share-n",
+    "word": "market share",
+    "pos": "n.",
+    "zh": "市占率"
+   },
+   {
+    "id": "w-customer-loyalty-n",
+    "word": "customer loyalty",
+    "pos": "n.",
+    "zh": "顧客忠誠度"
+   },
+   {
+    "id": "w-publicity-n",
+    "word": "publicity",
+    "pos": "n.",
+    "zh": "宣傳"
+   },
+   {
+    "id": "w-introduce-v",
+    "word": "introduce",
+    "pos": "v.",
+    "zh": "推出、介紹"
+   },
+   {
+    "id": "w-slogan-n",
+    "word": "slogan",
+    "pos": "n.",
+    "zh": "標語"
+   },
+   {
+    "id": "w-brand-awareness-n",
+    "word": "brand awareness",
+    "pos": "n.",
+    "zh": "品牌知名度"
+   },
+   {
+    "id": "w-research-n",
+    "word": "research",
+    "pos": "n. / v.",
+    "zh": "研究",
+    "phrase": "market research",
+    "phraseZh": "市場研究"
+   },
+   {
+    "id": "w-competition-n",
+    "word": "competition",
+    "pos": "n.",
+    "zh": "競爭；比賽",
+    "phrase": "strong competition",
+    "phraseZh": "激烈的競爭"
+   },
+   {
+    "id": "w-reputation-n",
+    "word": "reputation",
+    "pos": "n.",
+    "zh": "名聲",
+    "phrase": "a good reputation",
+    "phraseZh": "好名聲"
+   },
+   {
+    "id": "w-social-media-n",
+    "word": "social media",
+    "pos": "n."
+   },
+   {
+    "id": "w-logo-n",
+    "word": "logo",
+    "pos": "n."
+   },
+   {
+    "id": "w-attract-v",
+    "word": "attract",
+    "pos": "v."
+   }
+  ]
+ },
+ {
+  "day": 38,
+  "title": "合約與合作",
+  "grammar": "名詞子句 that／whether",
+  "listening": {
+   "3": 2,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 討論合約條件",
+   "Part 3 比較兩家清潔公司",
+   "Part 4 會議摘要：新的合作夥伴"
+  ],
+  "readingNotes": [
+   "Part 6 email：合約續約提醒",
+   "Part 7 letter：餐飲公司的合作提案"
+  ],
+  "words": [
+   {
+    "id": "w-agreement-n",
+    "word": "agreement",
+    "pos": "n.",
+    "zh": "協議；同意",
+    "phrase": "sign an agreement",
+    "phraseZh": "簽協議"
+   },
+   {
+    "id": "w-partner-n",
+    "word": "partner",
+    "pos": "n.",
+    "zh": "夥伴、合夥人",
+    "phrase": "a business partner",
+    "phraseZh": "生意夥伴"
+   },
+   {
+    "id": "w-partnership-n",
+    "word": "partnership",
+    "pos": "n.",
+    "zh": "夥伴關係、合作"
+   },
+   {
+    "id": "w-negotiate-v",
+    "word": "negotiate",
+    "pos": "v.",
+    "zh": "協商"
+   },
+   {
+    "id": "w-negotiation-n",
+    "word": "negotiation",
+    "pos": "n.",
+    "zh": "協商"
+   },
+   {
+    "id": "w-proposal-n",
+    "word": "proposal",
+    "pos": "n.",
+    "zh": "提案"
+   },
+   {
+    "id": "w-approve-v",
+    "word": "approve",
+    "pos": "v.",
+    "zh": "批准",
+    "phrase": "approve the plan",
+    "phraseZh": "批准計畫"
+   },
+   {
+    "id": "w-approval-n",
+    "word": "approval",
+    "pos": "n.",
+    "zh": "批准",
+    "phrase": "get approval",
+    "phraseZh": "得到批准"
+   },
+   {
+    "id": "w-term-n",
+    "word": "term",
+    "pos": "n.",
+    "zh": "條款、期限"
+   },
+   {
+    "id": "w-condition-n",
+    "word": "condition",
+    "pos": "n.",
+    "zh": "條件"
+   },
+   {
+    "id": "w-requirement-n",
+    "word": "requirement",
+    "pos": "n.",
+    "zh": "要求、必要條件"
+   },
+   {
+    "id": "w-legal-adj",
+    "word": "legal",
+    "pos": "adj.",
+    "zh": "法律的、合法的"
+   },
+   {
+    "id": "w-renew-v",
+    "word": "renew",
+    "pos": "v.",
+    "zh": "續約、更新"
+   },
+   {
+    "id": "w-expire-v",
+    "word": "expire",
+    "pos": "v.",
+    "zh": "到期、失效"
+   },
+   {
+    "id": "w-contractor-n",
+    "word": "contractor",
+    "pos": "n.",
+    "zh": "承包商"
+   },
+   {
+    "id": "w-clause-n",
+    "word": "clause",
+    "pos": "n.",
+    "zh": "條款"
+   },
+   {
+    "id": "w-renewal-n",
+    "word": "renewal",
+    "pos": "n.",
+    "zh": "續約、更新"
+   },
+   {
+    "id": "w-vendor-n",
+    "word": "vendor",
+    "pos": "n.",
+    "zh": "供應商"
+   },
+   {
+    "id": "w-terms-and-conditions-n",
+    "word": "terms and conditions",
+    "pos": "n.",
+    "zh": "條款與細則"
+   },
+   {
+    "id": "w-mutual-adj",
+    "word": "mutual",
+    "pos": "adj.",
+    "zh": "共同的、相互的"
+   },
+   {
+    "id": "w-confidential-adj",
+    "word": "confidential",
+    "pos": "adj.",
+    "zh": "機密的"
+   },
+   {
+    "id": "w-compliance-n",
+    "word": "compliance",
+    "pos": "n.",
+    "zh": "法規遵循"
+   },
+   {
+    "id": "w-reject-v",
+    "word": "reject",
+    "pos": "v.",
+    "zh": "拒絕",
+    "phrase": "reject the plan",
+    "phraseZh": "否決計畫"
+   },
+   {
+    "id": "w-whether-conj",
+    "word": "whether",
+    "pos": "conj.",
+    "zh": "是否",
+    "phrase": "I'm not sure whether he's coming.",
+    "phraseZh": "我不確定他會不會來"
+   },
+   {
+    "id": "w-deal-n",
+    "word": "deal",
+    "pos": "n."
+   },
+   {
+    "id": "w-lawyer-n",
+    "word": "lawyer",
+    "pos": "n."
+   },
+   {
+    "id": "w-cooperate-v",
+    "word": "cooperate",
+    "pos": "v."
+   },
+   {
+    "id": "w-relationship-n",
+    "word": "relationship",
+    "pos": "n."
+   },
+   {
+    "id": "w-on-behalf-of-phr",
+    "word": "on behalf of",
+    "pos": "phr."
+   },
+   {
+    "id": "w-draft-n",
+    "word": "draft",
+    "pos": "n."
+   }
+  ]
+ },
+ {
+  "day": 39,
+  "title": "工廠與安全",
+  "grammar": "數量詞 each／every／most／few／little",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 新員工領取安全裝備",
+   "Part 4 工廠參觀前的說明"
+  ],
+  "readingNotes": [
+   "Part 6 memo：新的安全規定",
+   "Part 7 notice：消防演習通知"
+  ],
+  "words": [
+   {
+    "id": "w-factory-n",
+    "word": "factory",
+    "pos": "n.",
+    "zh": "工廠",
+    "phrase": "a shoe factory",
+    "phraseZh": "鞋廠"
+   },
+   {
+    "id": "w-production-n",
+    "word": "production",
+    "pos": "n.",
+    "zh": "生產",
+    "phrase": "start production",
+    "phraseZh": "開始生產"
+   },
+   {
+    "id": "w-manufacture-v",
+    "word": "manufacture",
+    "pos": "v.",
+    "zh": "（大量）製造",
+    "phrase": "manufacture toys",
+    "phraseZh": "製造玩具"
+   },
+   {
+    "id": "w-manufacturer-n",
+    "word": "manufacturer",
+    "pos": "n.",
+    "zh": "製造商",
+    "phrase": "a computer manufacturer",
+    "phraseZh": "電腦製造商"
+   },
+   {
+    "id": "w-safety-n",
+    "word": "safety",
+    "pos": "n.",
+    "zh": "安全",
+    "phrase": "safety rules",
+    "phraseZh": "安全規定"
+   },
+   {
+    "id": "w-protect-v",
+    "word": "protect",
+    "pos": "v.",
+    "zh": "保護"
+   },
+   {
+    "id": "w-protective-adj",
+    "word": "protective",
+    "pos": "adj.",
+    "zh": "防護用的"
+   },
+   {
+    "id": "w-hazard-n",
+    "word": "hazard",
+    "pos": "n.",
+    "zh": "危害、危險源"
+   },
+   {
+    "id": "w-warning-n",
+    "word": "warning",
+    "pos": "n.",
+    "zh": "警告"
+   },
+   {
+    "id": "w-procedure-n",
+    "word": "procedure",
+    "pos": "n.",
+    "zh": "程序、步驟"
+   },
+   {
+    "id": "w-standard-n",
+    "word": "standard",
+    "pos": "n.",
+    "zh": "標準"
+   },
+   {
+    "id": "w-quality-n",
+    "word": "quality",
+    "pos": "n.",
+    "zh": "品質",
+    "phrase": "high quality",
+    "phraseZh": "高品質"
+   },
+   {
+    "id": "w-efficient-adj",
+    "word": "efficient",
+    "pos": "adj.",
+    "zh": "有效率的",
+    "phrase": "an efficient worker",
+    "phraseZh": "有效率的員工"
+   },
+   {
+    "id": "w-output-n",
+    "word": "output",
+    "pos": "n.",
+    "zh": "產量、輸出"
+   },
+   {
+    "id": "w-raw-material-n",
+    "word": "raw material",
+    "pos": "n.",
+    "zh": "原料"
+   },
+   {
+    "id": "w-assembly-n",
+    "word": "assembly",
+    "pos": "n.",
+    "zh": "組裝"
+   },
+   {
+    "id": "w-helmet-n",
+    "word": "helmet",
+    "pos": "n.",
+    "zh": "安全帽",
+    "phrase": "wear a helmet",
+    "phraseZh": "戴安全帽"
+   },
+   {
+    "id": "w-machinery-n",
+    "word": "machinery",
+    "pos": "n.",
+    "zh": "機械設備"
+   },
+   {
+    "id": "w-protective-gear-n",
+    "word": "protective gear",
+    "pos": "n.",
+    "zh": "防護裝備"
+   },
+   {
+    "id": "w-emergency-drill-n",
+    "word": "emergency drill",
+    "pos": "n.",
+    "zh": "緊急演練"
+   },
+   {
+    "id": "w-inspection-report-n",
+    "word": "inspection report",
+    "pos": "n.",
+    "zh": "檢查報告"
+   },
+   {
+    "id": "w-assembly-line-n",
+    "word": "assembly line",
+    "pos": "n.",
+    "zh": "裝配線"
+   },
+   {
+    "id": "w-ladder-n",
+    "word": "ladder",
+    "pos": "n.",
+    "zh": "梯子",
+    "phrase": "stand on a ladder",
+    "phraseZh": "站在梯子上"
+   },
+   {
+    "id": "w-gloves-n",
+    "word": "gloves",
+    "pos": "n.",
+    "zh": "手套",
+    "phrase": "a pair of gloves",
+    "phraseZh": "一雙手套"
+   },
+   {
+    "id": "w-uniform-n",
+    "word": "uniform",
+    "pos": "n.",
+    "zh": "制服",
+    "phrase": "wear a uniform",
+    "phraseZh": "穿制服"
+   },
+   {
+    "id": "w-railing-n",
+    "word": "railing",
+    "pos": "n.",
+    "zh": "欄杆、扶手",
+    "phrase": "hold the railing",
+    "phraseZh": "扶著欄杆"
+   },
+   {
+    "id": "w-produce-v",
+    "word": "produce",
+    "pos": "v. / n.",
+    "zh": "生產；農產品",
+    "phrase": "produce cars",
+    "phraseZh": "生產汽車"
+   },
+   {
+    "id": "w-assemble-v",
+    "word": "assemble",
+    "pos": "v.",
+    "zh": "組裝；集合",
+    "phrase": "assemble a desk",
+    "phraseZh": "組裝書桌"
+   },
+   {
+    "id": "w-metal-n",
+    "word": "metal",
+    "pos": "n.",
+    "zh": "金屬",
+    "phrase": "made of metal",
+    "phraseZh": "金屬製的"
+   },
+   {
+    "id": "w-accident-n",
+    "word": "accident",
+    "pos": "n."
+   }
+  ]
+ },
+ {
+  "day": 40,
+  "title": "建築與設施",
+  "grammar": "介系詞搭配（二）",
+  "listening": {
+   "3": 2,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 仲介帶客戶看辦公室",
+   "Part 3 三人討論大廳整修的噪音（兩男一女或兩女一男）",
+   "Part 4 大樓管理處給住戶的通知"
+  ],
+  "readingNotes": [
+   "Part 6 notice：停車場整修公告",
+   "Part 7 advertisement：辦公室出租"
+  ],
+  "words": [
+   {
+    "id": "w-building-n",
+    "word": "building",
+    "pos": "n.",
+    "zh": "建築物",
+    "phrase": "an office building",
+    "phraseZh": "辦公大樓"
+   },
+   {
+    "id": "w-construction-n",
+    "word": "construction",
+    "pos": "n.",
+    "zh": "施工、建造",
+    "phrase": "under construction",
+    "phraseZh": "施工中"
+   },
+   {
+    "id": "w-renovation-n",
+    "word": "renovation",
+    "pos": "n.",
+    "zh": "整修",
+    "phrase": "closed for renovation",
+    "phraseZh": "整修停業中"
+   },
+   {
+    "id": "w-property-n",
+    "word": "property",
+    "pos": "n.",
+    "zh": "房地產；財產",
+    "phrase": "private property",
+    "phraseZh": "私人財產"
+   },
+   {
+    "id": "w-rent-n",
+    "word": "rent",
+    "pos": "n. / v.",
+    "zh": "租金；租",
+    "phrase": "pay the rent",
+    "phraseZh": "付房租"
+   },
+   {
+    "id": "w-lease-n",
+    "word": "lease",
+    "pos": "n.",
+    "zh": "租約"
+   },
+   {
+    "id": "w-location-n",
+    "word": "location",
+    "pos": "n.",
+    "zh": "地點",
+    "phrase": "a new store location",
+    "phraseZh": "新店地點"
+   },
+   {
+    "id": "w-space-n",
+    "word": "space",
+    "pos": "n.",
+    "zh": "空間"
+   },
+   {
+    "id": "w-area-n",
+    "word": "area",
+    "pos": "n.",
+    "zh": "地區、區域",
+    "phrase": "a waiting area",
+    "phraseZh": "等候區"
+   },
+   {
+    "id": "w-site-n",
+    "word": "site",
+    "pos": "n.",
+    "zh": "地點、工地"
+   },
+   {
+    "id": "w-capacity-n",
+    "word": "capacity",
+    "pos": "n.",
+    "zh": "容量"
+   },
+   {
+    "id": "w-security-n",
+    "word": "security",
+    "pos": "n.",
+    "zh": "安檢；保全",
+    "phrase": "a security guard",
+    "phraseZh": "保全人員"
+   },
+   {
+    "id": "w-utility-n",
+    "word": "utility",
+    "pos": "n.",
+    "zh": "公共設施、能源服務"
+   },
+   {
+    "id": "w-landlord-n",
+    "word": "landlord",
+    "pos": "n.",
+    "zh": "房東",
+    "phrase": "call the landlord",
+    "phraseZh": "打給房東"
+   },
+   {
+    "id": "w-corridor-n",
+    "word": "corridor",
+    "pos": "n.",
+    "zh": "走廊"
+   },
+   {
+    "id": "w-ceiling-n",
+    "word": "ceiling",
+    "pos": "n.",
+    "zh": "天花板",
+    "phrase": "a high ceiling",
+    "phraseZh": "挑高天花板"
+   },
+   {
+    "id": "w-architect-n",
+    "word": "architect",
+    "pos": "n.",
+    "zh": "建築師",
+    "phrase": "hire an architect",
+    "phraseZh": "聘請建築師"
+   },
+   {
+    "id": "w-tenant-n",
+    "word": "tenant",
+    "pos": "n.",
+    "zh": "房客、租戶",
+    "phrase": "a new tenant",
+    "phraseZh": "新房客"
+   },
+   {
+    "id": "w-lease-agreement-n",
+    "word": "lease agreement",
+    "pos": "n.",
+    "zh": "租賃契約"
+   },
+   {
+    "id": "w-floor-plan-n",
+    "word": "floor plan",
+    "pos": "n.",
+    "zh": "平面圖"
+   },
+   {
+    "id": "w-staircase-n",
+    "word": "staircase",
+    "pos": "n.",
+    "zh": "樓梯間"
+   },
+   {
+    "id": "w-apartment-n",
+    "word": "apartment",
+    "pos": "n.",
+    "zh": "公寓",
+    "phrase": "rent an apartment",
+    "phraseZh": "租公寓"
+   },
+   {
+    "id": "w-garage-n",
+    "word": "garage",
+    "pos": "n.",
+    "zh": "車庫；修車廠",
+    "phrase": "a parking garage",
+    "phraseZh": "室內停車場"
+   },
+   {
+    "id": "w-roof-n",
+    "word": "roof",
+    "pos": "n.",
+    "zh": "屋頂",
+    "phrase": "fix the roof",
+    "phraseZh": "修屋頂"
+   },
+   {
+    "id": "w-balcony-n",
+    "word": "balcony",
+    "pos": "n.",
+    "zh": "陽台",
+    "phrase": "stand on the balcony",
+    "phraseZh": "站在陽台上"
+   },
+   {
+    "id": "w-yard-n",
+    "word": "yard",
+    "pos": "n.",
+    "zh": "院子",
+    "phrase": "the front yard",
+    "phraseZh": "前院"
+   },
+   {
+    "id": "w-fence-n",
+    "word": "fence",
+    "pos": "n.",
+    "zh": "圍籬",
+    "phrase": "a wooden fence",
+    "phraseZh": "木圍籬"
+   },
+   {
+    "id": "w-renovate-v",
+    "word": "renovate",
+    "pos": "v.",
+    "zh": "整修",
+    "phrase": "renovate the office",
+    "phraseZh": "整修辦公室"
+   },
+   {
+    "id": "w-spacious-adj",
+    "word": "spacious",
+    "pos": "adj.",
+    "zh": "寬敞的",
+    "phrase": "a spacious room",
+    "phraseZh": "寬敞的房間"
+   },
+   {
+    "id": "w-locate-v",
+    "word": "locate",
+    "pos": "v.",
+    "zh": "使座落於；找出位置",
+    "phrase": "be located downtown",
+    "phraseZh": "位於市中心"
+   }
+  ]
+ },
+ {
+  "day": 41,
+  "title": "通知與公告",
+  "grammar": "動詞後接 V-ing 或 to V",
+  "listening": {
+   "3": 2,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 同事討論研討會的場地變更",
+   "Part 3 詢問圖書館的新開放時間",
+   "Part 4 研討會會場廣播"
+  ],
+  "readingNotes": [
+   "Part 6 announcement：員工餐廳調整時間",
+   "Part 7 newsletter：公司內部通訊"
+  ],
+  "words": [
+   {
+    "id": "w-announcement-n",
+    "word": "announcement",
+    "pos": "n.",
+    "zh": "公告、廣播",
+    "phrase": "make an announcement",
+    "phraseZh": "宣布事情"
+   },
+   {
+    "id": "w-notice-n",
+    "word": "notice",
+    "pos": "n. / v.",
+    "zh": "通知、公告；注意到",
+    "phrase": "put up a notice",
+    "phraseZh": "張貼公告"
+   },
+   {
+    "id": "w-reminder-n",
+    "word": "reminder",
+    "pos": "n.",
+    "zh": "提醒（通知）",
+    "phrase": "send a reminder",
+    "phraseZh": "寄出提醒"
+   },
+   {
+    "id": "w-alert-n",
+    "word": "alert",
+    "pos": "n.",
+    "zh": "警報、警示"
+   },
+   {
+    "id": "w-public-adj",
+    "word": "public",
+    "pos": "adj. / n.",
+    "zh": "公共的；大眾",
+    "phrase": "open to the public",
+    "phraseZh": "對外開放"
+   },
+   {
+    "id": "w-post-v",
+    "word": "post",
+    "pos": "v.",
+    "zh": "張貼、發布"
+   },
+   {
+    "id": "w-publish-v",
+    "word": "publish",
+    "pos": "v.",
+    "zh": "出版、發布"
+   },
+   {
+    "id": "w-deliver-v",
+    "word": "deliver",
+    "pos": "v.",
+    "zh": "遞送",
+    "phrase": "deliver a package",
+    "phraseZh": "送包裹"
+   },
+   {
+    "id": "w-mention-v",
+    "word": "mention",
+    "pos": "v.",
+    "zh": "提到",
+    "phrase": "mention the price",
+    "phraseZh": "提到價格"
+   },
+   {
+    "id": "w-announce-v",
+    "word": "announce",
+    "pos": "v.",
+    "zh": "宣布",
+    "phrase": "announce the winner",
+    "phraseZh": "宣布得獎者"
+   },
+   {
+    "id": "w-emphasize-v",
+    "word": "emphasize",
+    "pos": "v.",
+    "zh": "強調"
+   },
+   {
+    "id": "w-inform-v",
+    "word": "inform",
+    "pos": "v.",
+    "zh": "通知",
+    "phrase": "inform the staff",
+    "phraseZh": "通知員工"
+   },
+   {
+    "id": "w-inquiry-n",
+    "word": "inquiry",
+    "pos": "n.",
+    "zh": "詢問",
+    "phrase": "a customer inquiry",
+    "phraseZh": "顧客詢問"
+   },
+   {
+    "id": "w-frequently-adv",
+    "word": "frequently",
+    "pos": "adv.",
+    "zh": "經常",
+    "phrase": "travel frequently",
+    "phraseZh": "經常旅行"
+   },
+   {
+    "id": "w-additional-adj",
+    "word": "additional",
+    "pos": "adj.",
+    "zh": "額外的",
+    "phrase": "an additional charge",
+    "phraseZh": "額外收費"
+   },
+   {
+    "id": "w-bulletin-n",
+    "word": "bulletin",
+    "pos": "n.",
+    "zh": "公告、簡報"
+   },
+   {
+    "id": "w-official-adj",
+    "word": "official",
+    "pos": "adj.",
+    "zh": "正式的、官方的"
+   },
+   {
+    "id": "w-regulation-n",
+    "word": "regulation",
+    "pos": "n.",
+    "zh": "規章"
+   },
+   {
+    "id": "w-guideline-n",
+    "word": "guideline",
+    "pos": "n.",
+    "zh": "指引"
+   },
+   {
+    "id": "w-notification-n",
+    "word": "notification",
+    "pos": "n.",
+    "zh": "通知訊息"
+   },
+   {
+    "id": "w-press-conference-n",
+    "word": "press conference",
+    "pos": "n.",
+    "zh": "記者會"
+   },
+   {
+    "id": "w-upcoming-adj",
+    "word": "upcoming",
+    "pos": "adj.",
+    "zh": "即將到來的",
+    "phrase": "the upcoming event",
+    "phraseZh": "即將到來的活動"
+   },
+   {
+    "id": "w-according-to-phr",
+    "word": "according to",
+    "pos": "phr.",
+    "zh": "根據",
+    "phrase": "according to the report",
+    "phraseZh": "根據報告"
+   },
+   {
+    "id": "w-attention-n",
+    "word": "attention",
+    "pos": "n."
+   },
+   {
+    "id": "w-newsletter-n",
+    "word": "newsletter",
+    "pos": "n."
+   },
+   {
+    "id": "w-article-n",
+    "word": "article",
+    "pos": "n."
+   },
+   {
+    "id": "w-following-adj",
+    "word": "following",
+    "pos": "adj."
+   },
+   {
+    "id": "w-be-aware-of-phr",
+    "word": "be aware of",
+    "pos": "phr."
+   },
+   {
+    "id": "w-in-person-phr",
+    "word": "in person",
+    "pos": "phr."
+   },
+   {
+    "id": "w-take-effect-phr",
+    "word": "take effect",
+    "pos": "phr."
+   }
+  ]
+ },
+ {
+  "day": 43,
+  "title": "變更與取消",
+  "grammar": "連接副詞 however／therefore",
+  "listening": {
+   "3": 2,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 因天氣取消戶外活動",
+   "Part 3 旅客更改航班",
+   "Part 4 天氣與交通報導"
+  ],
+  "readingNotes": [
+   "Part 6 email：講座改期通知",
+   "Part 7 notice：颱風期間的營業時間"
+  ],
+  "words": [
+   {
+    "id": "w-change-n",
+    "word": "change",
+    "pos": "n.",
+    "zh": "變更"
+   },
+   {
+    "id": "w-adjust-v",
+    "word": "adjust",
+    "pos": "v.",
+    "zh": "調整",
+    "phrase": "adjust the chair",
+    "phraseZh": "調整椅子"
+   },
+   {
+    "id": "w-modify-v",
+    "word": "modify",
+    "pos": "v.",
+    "zh": "修改"
+   },
+   {
+    "id": "w-revise-v",
+    "word": "revise",
+    "pos": "v.",
+    "zh": "修訂"
+   },
+   {
+    "id": "w-remove-v",
+    "word": "remove",
+    "pos": "v.",
+    "zh": "移除"
+   },
+   {
+    "id": "w-reduce-v",
+    "word": "reduce",
+    "pos": "v.",
+    "zh": "降低、減少",
+    "phrase": "reduce waste",
+    "phraseZh": "減少浪費"
+   },
+   {
+    "id": "w-increase-v",
+    "word": "increase",
+    "pos": "v. / n.",
+    "zh": "增加",
+    "phrase": "increase sales",
+    "phraseZh": "增加銷售"
+   },
+   {
+    "id": "w-extend-v",
+    "word": "extend",
+    "pos": "v.",
+    "zh": "延長"
+   },
+   {
+    "id": "w-shorten-v",
+    "word": "shorten",
+    "pos": "v.",
+    "zh": "縮短"
+   },
+   {
+    "id": "w-interrupt-v",
+    "word": "interrupt",
+    "pos": "v.",
+    "zh": "中斷、打擾"
+   },
+   {
+    "id": "w-suspend-v",
+    "word": "suspend",
+    "pos": "v.",
+    "zh": "暫停"
+   },
+   {
+    "id": "w-restart-v",
+    "word": "restart",
+    "pos": "v.",
+    "zh": "重新開始"
+   },
+   {
+    "id": "w-withdraw-v",
+    "word": "withdraw",
+    "pos": "v.",
+    "zh": "提款；撤回",
+    "phrase": "withdraw money",
+    "phraseZh": "提款"
+   },
+   {
+    "id": "w-reopen-v",
+    "word": "reopen",
+    "pos": "v.",
+    "zh": "重新開放"
+   },
+   {
+    "id": "w-relocate-v",
+    "word": "relocate",
+    "pos": "v.",
+    "zh": "搬遷"
+   },
+   {
+    "id": "w-revision-n",
+    "word": "revision",
+    "pos": "n.",
+    "zh": "修訂"
+   },
+   {
+    "id": "w-rearrange-v",
+    "word": "rearrange",
+    "pos": "v.",
+    "zh": "重新安排"
+   },
+   {
+    "id": "w-substitute-v",
+    "word": "substitute",
+    "pos": "v.",
+    "zh": "替換"
+   },
+   {
+    "id": "w-temporary-adj",
+    "word": "temporary",
+    "pos": "adj.",
+    "zh": "暫時的"
+   },
+   {
+    "id": "w-permanent-adj",
+    "word": "permanent",
+    "pos": "adj.",
+    "zh": "永久的"
+   },
+   {
+    "id": "w-storm-n",
+    "word": "storm",
+    "pos": "n.",
+    "zh": "暴風雨",
+    "phrase": "a heavy storm",
+    "phraseZh": "強烈暴風雨"
+   },
+   {
+    "id": "w-remain-v",
+    "word": "remain",
+    "pos": "v.",
+    "zh": "保持；剩下",
+    "phrase": "remain open",
+    "phraseZh": "持續營業"
+   },
+   {
+    "id": "w-weather-n",
+    "word": "weather",
+    "pos": "n."
+   },
+   {
+    "id": "w-unexpected-adj",
+    "word": "unexpected",
+    "pos": "adj."
+   },
+   {
+    "id": "w-unfortunately-adv",
+    "word": "unfortunately",
+    "pos": "adv."
+   },
+   {
+    "id": "w-call-off-phr",
+    "word": "call off",
+    "pos": "phr."
+   },
+   {
+    "id": "w-put-off-phr",
+    "word": "put off",
+    "pos": "phr."
+   },
+   {
+    "id": "w-original-adj",
+    "word": "original",
+    "pos": "adj."
+   },
+   {
+    "id": "w-final-adj",
+    "word": "final",
+    "pos": "adj."
+   },
+   {
+    "id": "w-in-case-of-phr",
+    "word": "in case of",
+    "pos": "phr."
+   }
+  ]
+ },
+ {
+  "day": 44,
+  "title": "原因與結果",
+  "grammar": "連接詞還是介系詞",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "7": 2
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 討論業績下降的原因",
+   "Part 4 會議摘要：顧客流失分析"
+  ],
+  "readingNotes": [
+   "Part 7 report：顧客滿意度摘要",
+   "Part 7 雙篇 survey results＋email"
+  ],
+  "words": [
+   {
+    "id": "w-cause-n",
+    "word": "cause",
+    "pos": "n.",
+    "zh": "原因"
+   },
+   {
+    "id": "w-effect-n",
+    "word": "effect",
+    "pos": "n.",
+    "zh": "影響、效果"
+   },
+   {
+    "id": "w-affect-v",
+    "word": "affect",
+    "pos": "v.",
+    "zh": "影響"
+   },
+   {
+    "id": "w-impact-n",
+    "word": "impact",
+    "pos": "n.",
+    "zh": "影響"
+   },
+   {
+    "id": "w-reason-n",
+    "word": "reason",
+    "pos": "n.",
+    "zh": "原因、理由"
+   },
+   {
+    "id": "w-therefore-adv",
+    "word": "therefore",
+    "pos": "adv.",
+    "zh": "因此",
+    "phrase": "Therefore, we must wait.",
+    "phraseZh": "因此，我們必須等"
+   },
+   {
+    "id": "w-however-adv",
+    "word": "however",
+    "pos": "adv.",
+    "zh": "然而",
+    "phrase": "However, it was too late.",
+    "phraseZh": "然而，已經太遲了"
+   },
+   {
+    "id": "w-although-conj",
+    "word": "although",
+    "pos": "conj.",
+    "zh": "雖然（後接句子，不和 but 並用）",
+    "phrase": "Although it rained, we went out.",
+    "phraseZh": "雖然下雨，我們還是出門了"
+   },
+   {
+    "id": "w-because-conj",
+    "word": "because",
+    "pos": "conj.",
+    "zh": "因為"
+   },
+   {
+    "id": "w-despite-prep",
+    "word": "despite",
+    "pos": "prep.",
+    "zh": "儘管（後接名詞）",
+    "phrase": "despite the rain",
+    "phraseZh": "儘管下雨"
+   },
+   {
+    "id": "w-instead-adv",
+    "word": "instead",
+    "pos": "adv.",
+    "zh": "反而、改為"
+   },
+   {
+    "id": "w-otherwise-adv",
+    "word": "otherwise",
+    "pos": "adv.",
+    "zh": "否則",
+    "phrase": "Hurry, otherwise we'll be late.",
+    "phraseZh": "快點，否則會遲到"
+   },
+   {
+    "id": "w-consequently-adv",
+    "word": "consequently",
+    "pos": "adv.",
+    "zh": "因此、結果"
+   },
+   {
+    "id": "w-likely-adj",
+    "word": "likely",
+    "pos": "adj.",
+    "zh": "可能的"
+   },
+   {
+    "id": "w-possible-adj",
+    "word": "possible",
+    "pos": "adj.",
+    "zh": "可能的"
+   },
+   {
+    "id": "w-prevent-v",
+    "word": "prevent",
+    "pos": "v.",
+    "zh": "預防"
+   },
+   {
+    "id": "w-consequence-n",
+    "word": "consequence",
+    "pos": "n.",
+    "zh": "後果"
+   },
+   {
+    "id": "w-factor-n",
+    "word": "factor",
+    "pos": "n.",
+    "zh": "因素"
+   },
+   {
+    "id": "w-eliminate-v",
+    "word": "eliminate",
+    "pos": "v.",
+    "zh": "消除"
+   },
+   {
+    "id": "w-minimize-v",
+    "word": "minimize",
+    "pos": "v.",
+    "zh": "降到最低"
+   },
+   {
+    "id": "w-as-a-result-adv",
+    "word": "as a result",
+    "pos": "adv.",
+    "zh": "因此"
+   },
+   {
+    "id": "w-nevertheless-adv",
+    "word": "nevertheless",
+    "pos": "adv.",
+    "zh": "然而"
+   },
+   {
+    "id": "w-due-to-phr",
+    "word": "due to",
+    "pos": "phr.",
+    "zh": "由於（後接名詞）",
+    "phrase": "due to bad weather",
+    "phraseZh": "由於天候不佳"
+   },
+   {
+    "id": "w-instead-of-phr",
+    "word": "instead of",
+    "pos": "phr.",
+    "zh": "而不是、代替",
+    "phrase": "tea instead of coffee",
+    "phraseZh": "喝茶而不喝咖啡"
+   },
+   {
+    "id": "w-lead-to-phr",
+    "word": "lead to",
+    "pos": "phr."
+   },
+   {
+    "id": "w-result-in-phr",
+    "word": "result in",
+    "pos": "phr."
+   },
+   {
+    "id": "w-so-that-conj",
+    "word": "so that",
+    "pos": "conj."
+   },
+   {
+    "id": "w-thanks-to-phr",
+    "word": "thanks to",
+    "pos": "phr."
+   },
+   {
+    "id": "w-in-order-to-phr",
+    "word": "in order to",
+    "pos": "phr."
+   },
+   {
+    "id": "w-based-on-phr",
+    "word": "based on",
+    "pos": "phr."
+   }
+  ]
+ },
+ {
+  "day": 45,
+  "title": "常考副詞",
+  "grammar": "副詞的位置與頻率",
+  "listening": {
+   "3": 2,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 同事討論通勤方式",
+   "Part 3 主管詢問報告進度",
+   "Part 4 電話留言：安排新屋參觀"
+  ],
+  "readingNotes": [
+   "Part 6 article：越來越多人騎單車上班",
+   "Part 7 text message：三人討論客戶拜訪"
+  ],
+  "words": [
+   {
+    "id": "w-recent-adj",
+    "word": "recent",
+    "pos": "adj.",
+    "zh": "最近的",
+    "phrase": "a recent change",
+    "phraseZh": "最近的變動"
+   },
+   {
+    "id": "w-currently-adv",
+    "word": "currently",
+    "pos": "adv.",
+    "zh": "目前",
+    "phrase": "currently closed",
+    "phraseZh": "目前關閉中"
+   },
+   {
+    "id": "w-usually-adv",
+    "word": "usually",
+    "pos": "adv.",
+    "zh": "通常"
+   },
+   {
+    "id": "w-particularly-adv",
+    "word": "particularly",
+    "pos": "adv.",
+    "zh": "尤其、特別"
+   },
+   {
+    "id": "w-approximately-adv",
+    "word": "approximately",
+    "pos": "adv.",
+    "zh": "大約（正式用字）",
+    "phrase": "approximately fifty people",
+    "phraseZh": "大約五十人"
+   },
+   {
+    "id": "w-nearly-adv",
+    "word": "nearly",
+    "pos": "adv.",
+    "zh": "將近、幾乎",
+    "phrase": "nearly two hours",
+    "phraseZh": "將近兩小時"
+   },
+   {
+    "id": "w-already-adv",
+    "word": "already",
+    "pos": "adv.",
+    "zh": "已經",
+    "phrase": "It's already done.",
+    "phraseZh": "已經完成了"
+   },
+   {
+    "id": "w-yet-adv",
+    "word": "yet",
+    "pos": "adv.",
+    "zh": "還（沒）",
+    "phrase": "not ready yet",
+    "phraseZh": "還沒準備好"
+   },
+   {
+    "id": "w-probably-adv",
+    "word": "probably",
+    "pos": "adv.",
+    "zh": "很可能"
+   },
+   {
+    "id": "w-exactly-adv",
+    "word": "exactly",
+    "pos": "adv.",
+    "zh": "確切地"
+   },
+   {
+    "id": "w-properly-adv",
+    "word": "properly",
+    "pos": "adv.",
+    "zh": "適當地、正確地"
+   },
+   {
+    "id": "w-carefully-adv",
+    "word": "carefully",
+    "pos": "adv.",
+    "zh": "仔細地"
+   },
+   {
+    "id": "w-significant-adj",
+    "word": "significant",
+    "pos": "adj.",
+    "zh": "重大的、顯著的"
+   },
+   {
+    "id": "w-necessary-adj",
+    "word": "necessary",
+    "pos": "adj.",
+    "zh": "必要的",
+    "phrase": "if necessary",
+    "phraseZh": "如果有必要"
+   },
+   {
+    "id": "w-suitable-adj",
+    "word": "suitable",
+    "pos": "adj.",
+    "zh": "適合的"
+   },
+   {
+    "id": "w-effective-adj",
+    "word": "effective",
+    "pos": "adj.",
+    "zh": "有效的；生效的",
+    "phrase": "an effective method",
+    "phraseZh": "有效的方法"
+   },
+   {
+    "id": "w-efficiently-adv",
+    "word": "efficiently",
+    "pos": "adv.",
+    "zh": "有效率地"
+   },
+   {
+    "id": "w-rarely-adv",
+    "word": "rarely",
+    "pos": "adv.",
+    "zh": "很少"
+   },
+   {
+    "id": "w-recently-adv",
+    "word": "recently",
+    "pos": "adv.",
+    "zh": "最近",
+    "phrase": "I recently moved.",
+    "phraseZh": "我最近搬家了"
+   },
+   {
+    "id": "w-previously-adv",
+    "word": "previously",
+    "pos": "adv.",
+    "zh": "先前"
+   },
+   {
+    "id": "w-completely-adv",
+    "word": "completely",
+    "pos": "adv.",
+    "zh": "完全地"
+   },
+   {
+    "id": "w-occasionally-adv",
+    "word": "occasionally",
+    "pos": "adv.",
+    "zh": "偶爾"
+   },
+   {
+    "id": "w-regularly-adv",
+    "word": "regularly",
+    "pos": "adv.",
+    "zh": "定期地"
+   },
+   {
+    "id": "w-independently-adv",
+    "word": "independently",
+    "pos": "adv.",
+    "zh": "獨立地"
+   },
+   {
+    "id": "w-finally-adv",
+    "word": "finally",
+    "pos": "adv.",
+    "zh": "終於；最後",
+    "phrase": "We finally finished.",
+    "phraseZh": "我們終於完成了"
+   },
+   {
+    "id": "w-especially-adv",
+    "word": "especially",
+    "pos": "adv.",
+    "zh": "尤其、特別",
+    "phrase": "especially in summer",
+    "phraseZh": "尤其在夏天"
+   },
+   {
+    "id": "w-directly-adv",
+    "word": "directly",
+    "pos": "adv."
+   },
+   {
+    "id": "w-clearly-adv",
+    "word": "clearly",
+    "pos": "adv."
+   },
+   {
+    "id": "w-slightly-adv",
+    "word": "slightly",
+    "pos": "adv."
+   },
+   {
+    "id": "w-hardly-adv",
+    "word": "hardly",
+    "pos": "adv."
+   }
+  ]
+ },
+ {
+  "day": 46,
+  "title": "高頻動詞與形容詞",
+  "grammar": "常考動詞搭配",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "7": 2
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 詢問研討會的參加資格",
+   "Part 4 給活動志工的說明"
+  ],
+  "readingNotes": [
+   "Part 7 web page：圖書館借閱規定",
+   "Part 7 雙篇 notice＋email"
+  ],
+  "words": [
+   {
+    "id": "w-conduct-v",
+    "word": "conduct",
+    "pos": "v.",
+    "zh": "進行、執行"
+   },
+   {
+    "id": "w-participate-v",
+    "word": "participate",
+    "pos": "v.",
+    "zh": "參與"
+   },
+   {
+    "id": "w-require-v",
+    "word": "require",
+    "pos": "v.",
+    "zh": "需要、要求",
+    "phrase": "require experience",
+    "phraseZh": "需要經驗"
+   },
+   {
+    "id": "w-include-v",
+    "word": "include",
+    "pos": "v.",
+    "zh": "包含",
+    "phrase": "Breakfast is included.",
+    "phraseZh": "含早餐"
+   },
+   {
+    "id": "w-consider-v",
+    "word": "consider",
+    "pos": "v.",
+    "zh": "考慮（＋Ving）",
+    "phrase": "consider moving",
+    "phraseZh": "考慮搬家"
+   },
+   {
+    "id": "w-expect-v",
+    "word": "expect",
+    "pos": "v.",
+    "zh": "預期、期待",
+    "phrase": "expect a delay",
+    "phraseZh": "預期會延誤"
+   },
+   {
+    "id": "w-offer-v",
+    "word": "offer",
+    "pos": "v. / n.",
+    "zh": "提供；出價、優惠",
+    "phrase": "a special offer",
+    "phraseZh": "特別優惠"
+   },
+   {
+    "id": "w-maintain-v",
+    "word": "maintain",
+    "pos": "v.",
+    "zh": "維持、保養"
+   },
+   {
+    "id": "w-obtain-v",
+    "word": "obtain",
+    "pos": "v.",
+    "zh": "取得"
+   },
+   {
+    "id": "w-ensure-v",
+    "word": "ensure",
+    "pos": "v.",
+    "zh": "確保",
+    "phrase": "ensure safety",
+    "phraseZh": "確保安全"
+   },
+   {
+    "id": "w-avoid-v",
+    "word": "avoid",
+    "pos": "v.",
+    "zh": "避免（＋Ving）",
+    "phrase": "avoid making mistakes",
+    "phraseZh": "避免犯錯"
+   },
+   {
+    "id": "w-allow-v",
+    "word": "allow",
+    "pos": "v.",
+    "zh": "允許",
+    "phrase": "Pets are not allowed.",
+    "phraseZh": "禁止攜帶寵物"
+   },
+   {
+    "id": "w-indicate-v",
+    "word": "indicate",
+    "pos": "v.",
+    "zh": "指出、顯示"
+   },
+   {
+    "id": "w-contribute-v",
+    "word": "contribute",
+    "pos": "v.",
+    "zh": "貢獻"
+   },
+   {
+    "id": "w-represent-v",
+    "word": "represent",
+    "pos": "v.",
+    "zh": "代表"
+   },
+   {
+    "id": "w-reliable-adj",
+    "word": "reliable",
+    "pos": "adj.",
+    "zh": "可靠的"
+   },
+   {
+    "id": "w-relevant-adj",
+    "word": "relevant",
+    "pos": "adj.",
+    "zh": "相關的"
+   },
+   {
+    "id": "w-appropriate-adj",
+    "word": "appropriate",
+    "pos": "adj.",
+    "zh": "適當的"
+   },
+   {
+    "id": "w-sufficient-adj",
+    "word": "sufficient",
+    "pos": "adj.",
+    "zh": "足夠的"
+   },
+   {
+    "id": "w-prior-adj",
+    "word": "prior",
+    "pos": "adj.",
+    "zh": "先前的"
+   },
+   {
+    "id": "w-eligible-adj",
+    "word": "eligible",
+    "pos": "adj.",
+    "zh": "符合資格的"
+   },
+   {
+    "id": "w-mandatory-adj",
+    "word": "mandatory",
+    "pos": "adj.",
+    "zh": "強制的"
+   },
+   {
+    "id": "w-optional-adj",
+    "word": "optional",
+    "pos": "adj.",
+    "zh": "可選的"
+   },
+   {
+    "id": "w-potential-adj",
+    "word": "potential",
+    "pos": "adj.",
+    "zh": "潛在的"
+   },
+   {
+    "id": "w-substantial-adj",
+    "word": "substantial",
+    "pos": "adj.",
+    "zh": "相當大的"
+   },
+   {
+    "id": "w-encourage-v",
+    "word": "encourage",
+    "pos": "v.",
+    "zh": "鼓勵",
+    "phrase": "encourage him to apply",
+    "phraseZh": "鼓勵他去應徵"
+   },
+   {
+    "id": "w-accept-v",
+    "word": "accept",
+    "pos": "v.",
+    "zh": "接受",
+    "phrase": "accept the offer",
+    "phraseZh": "接受提議"
+   },
+   {
+    "id": "w-contain-v",
+    "word": "contain",
+    "pos": "v.",
+    "zh": "含有、裝有",
+    "phrase": "The box contains books.",
+    "phraseZh": "箱子裡裝著書"
+   },
+   {
+    "id": "w-depend-v",
+    "word": "depend",
+    "pos": "v.",
+    "zh": "取決於（＋on）",
+    "phrase": "It depends on the weather.",
+    "phraseZh": "看天氣而定"
+   },
+   {
+    "id": "w-seem-v",
+    "word": "seem",
+    "pos": "v.",
+    "zh": "似乎",
+    "phrase": "You seem busy.",
+    "phraseZh": "你好像很忙"
+   }
+  ]
+ },
+ {
+  "day": 47,
+  "title": "人事制度",
+  "grammar": "所有格與反身代名詞",
+  "listening": {
+   "3": 2,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 恭喜同事升職",
+   "Part 3 三人討論如何訓練新人（兩男一女或兩女一男）",
+   "Part 4 頒獎典禮介紹得獎員工"
+  ],
+  "readingNotes": [
+   "Part 6 memo：人事異動公告",
+   "Part 7 article：年度最佳員工專訪"
+  ],
+  "words": [
+   {
+    "id": "w-personnel-n",
+    "word": "personnel",
+    "pos": "n.",
+    "zh": "人事、員工"
+   },
+   {
+    "id": "w-human-resources-n",
+    "word": "human resources",
+    "pos": "n.",
+    "zh": "人力資源"
+   },
+   {
+    "id": "w-employer-n",
+    "word": "employer",
+    "pos": "n.",
+    "zh": "雇主",
+    "phrase": "my current employer",
+    "phraseZh": "我現在的雇主"
+   },
+   {
+    "id": "w-employee-handbook-n",
+    "word": "employee handbook",
+    "pos": "n.",
+    "zh": "員工手冊"
+   },
+   {
+    "id": "w-probation-n",
+    "word": "probation",
+    "pos": "n.",
+    "zh": "試用期"
+   },
+   {
+    "id": "w-part-time-adj",
+    "word": "part-time",
+    "pos": "adj. / adv.",
+    "zh": "兼職的",
+    "phrase": "work part-time",
+    "phraseZh": "兼職工作"
+   },
+   {
+    "id": "w-full-time-adj",
+    "word": "full-time",
+    "pos": "adj. / adv.",
+    "zh": "全職的",
+    "phrase": "a full-time job",
+    "phraseZh": "全職工作"
+   },
+   {
+    "id": "w-turnover-n",
+    "word": "turnover",
+    "pos": "n.",
+    "zh": "人員流動率"
+   },
+   {
+    "id": "w-resignation-n",
+    "word": "resignation",
+    "pos": "n.",
+    "zh": "辭職"
+   },
+   {
+    "id": "w-job-description-n",
+    "word": "job description",
+    "pos": "n.",
+    "zh": "職務說明"
+   },
+   {
+    "id": "w-workload-n",
+    "word": "workload",
+    "pos": "n.",
+    "zh": "工作量"
+   },
+   {
+    "id": "w-delegate-v",
+    "word": "delegate",
+    "pos": "v.",
+    "zh": "委派"
+   },
+   {
+    "id": "w-supervise-v",
+    "word": "supervise",
+    "pos": "v.",
+    "zh": "監督"
+   },
+   {
+    "id": "w-motivate-v",
+    "word": "motivate",
+    "pos": "v.",
+    "zh": "激勵"
+   },
+   {
+    "id": "w-mentor-v",
+    "word": "mentor",
+    "pos": "v.",
+    "zh": "指導"
+   },
+   {
+    "id": "w-collaborate-v",
+    "word": "collaborate",
+    "pos": "v.",
+    "zh": "合作"
+   },
+   {
+    "id": "w-engage-v",
+    "word": "engage",
+    "pos": "v.",
+    "zh": "參與"
+   },
+   {
+    "id": "w-initiative-n",
+    "word": "initiative",
+    "pos": "n.",
+    "zh": "主動性、倡議"
+   },
+   {
+    "id": "w-leadership-n",
+    "word": "leadership",
+    "pos": "n.",
+    "zh": "領導力"
+   },
+   {
+    "id": "w-recognition-n",
+    "word": "recognition",
+    "pos": "n.",
+    "zh": "肯定、表揚"
+   },
+   {
+    "id": "w-resign-v",
+    "word": "resign",
+    "pos": "v.",
+    "zh": "辭職",
+    "phrase": "decide to resign",
+    "phraseZh": "決定辭職"
+   },
+   {
+    "id": "w-duty-n",
+    "word": "duty",
+    "pos": "n.",
+    "zh": "職責",
+    "phrase": "daily duties",
+    "phraseZh": "日常職責"
+   },
+   {
+    "id": "w-award-n",
+    "word": "award",
+    "pos": "n. / v.",
+    "zh": "獎項；頒發",
+    "phrase": "win an award",
+    "phraseZh": "得獎"
+   },
+   {
+    "id": "w-president-n",
+    "word": "president",
+    "pos": "n."
+   },
+   {
+    "id": "w-appoint-v",
+    "word": "appoint",
+    "pos": "v."
+   },
+   {
+    "id": "w-dedicated-adj",
+    "word": "dedicated",
+    "pos": "adj."
+   },
+   {
+    "id": "w-on-duty-phr",
+    "word": "on duty",
+    "pos": "phr."
+   },
+   {
+    "id": "w-take-over-phr",
+    "word": "take over",
+    "pos": "phr."
+   },
+   {
+    "id": "w-step-down-phr",
+    "word": "step down",
+    "pos": "phr."
+   },
+   {
+    "id": "w-nominate-v",
+    "word": "nominate",
+    "pos": "v."
+   }
+  ]
+ },
+ {
+  "day": 48,
+  "title": "資訊科技",
+  "grammar": "過去進行式與過去完成式",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "7": 2
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 向資訊部門求助登入問題",
+   "Part 4 資訊部門的系統維護留言"
+  ],
+  "readingNotes": [
+   "Part 7 notice：系統維護公告",
+   "Part 7 雙篇 memo＋email"
+  ],
+  "words": [
+   {
+    "id": "w-database-n",
+    "word": "database",
+    "pos": "n.",
+    "zh": "資料庫"
+   },
+   {
+    "id": "w-server-n",
+    "word": "server",
+    "pos": "n.",
+    "zh": "服務生；伺服器",
+    "phrase": "ask the server",
+    "phraseZh": "詢問服務生"
+   },
+   {
+    "id": "w-network-n",
+    "word": "network",
+    "pos": "n.",
+    "zh": "網路"
+   },
+   {
+    "id": "w-program-n",
+    "word": "program",
+    "pos": "n.",
+    "zh": "程式"
+   },
+   {
+    "id": "w-processor-n",
+    "word": "processor",
+    "pos": "n.",
+    "zh": "處理器"
+   },
+   {
+    "id": "w-app-n",
+    "word": "app",
+    "pos": "n.",
+    "zh": "應用程式"
+   },
+   {
+    "id": "w-username-n",
+    "word": "username",
+    "pos": "n.",
+    "zh": "使用者名稱"
+   },
+   {
+    "id": "w-password-reset-n",
+    "word": "password reset",
+    "pos": "n.",
+    "zh": "密碼重設"
+   },
+   {
+    "id": "w-authorization-n",
+    "word": "authorization",
+    "pos": "n.",
+    "zh": "授權"
+   },
+   {
+    "id": "w-backup-n",
+    "word": "backup",
+    "pos": "n.",
+    "zh": "備份"
+   },
+   {
+    "id": "w-recovery-n",
+    "word": "recovery",
+    "pos": "n.",
+    "zh": "復原"
+   },
+   {
+    "id": "w-outage-n",
+    "word": "outage",
+    "pos": "n.",
+    "zh": "服務中斷"
+   },
+   {
+    "id": "w-connection-n",
+    "word": "connection",
+    "pos": "n.",
+    "zh": "連線；關聯",
+    "phrase": "a slow connection",
+    "phraseZh": "緩慢的連線"
+   },
+   {
+    "id": "w-automate-v",
+    "word": "automate",
+    "pos": "v.",
+    "zh": "自動化"
+   },
+   {
+    "id": "w-reboot-v",
+    "word": "reboot",
+    "pos": "v.",
+    "zh": "重新啟動"
+   },
+   {
+    "id": "w-password-n",
+    "word": "password",
+    "pos": "n.",
+    "zh": "密碼",
+    "phrase": "change your password",
+    "phraseZh": "更改密碼"
+   },
+   {
+    "id": "w-technology-n",
+    "word": "technology",
+    "pos": "n.",
+    "zh": "科技",
+    "phrase": "new technology",
+    "phraseZh": "新科技"
+   },
+   {
+    "id": "w-create-v",
+    "word": "create",
+    "pos": "v.",
+    "zh": "創造、建立",
+    "phrase": "create a new file",
+    "phraseZh": "建立新檔案"
+   },
+   {
+    "id": "w-download-v",
+    "word": "download",
+    "pos": "v."
+   },
+   {
+    "id": "w-upload-v",
+    "word": "upload",
+    "pos": "v."
+   },
+   {
+    "id": "w-click-v",
+    "word": "click",
+    "pos": "v."
+   },
+   {
+    "id": "w-search-v",
+    "word": "search",
+    "pos": "v."
+   },
+   {
+    "id": "w-digital-adj",
+    "word": "digital",
+    "pos": "adj."
+   },
+   {
+    "id": "w-user-n",
+    "word": "user",
+    "pos": "n."
+   },
+   {
+    "id": "w-virus-n",
+    "word": "virus",
+    "pos": "n."
+   },
+   {
+    "id": "w-technical-adj",
+    "word": "technical",
+    "pos": "adj."
+   },
+   {
+    "id": "w-log-in-phr",
+    "word": "log in",
+    "pos": "phr."
+   },
+   {
+    "id": "w-link-n",
+    "word": "link",
+    "pos": "n."
+   },
+   {
+    "id": "w-crash-v",
+    "word": "crash",
+    "pos": "v."
+   },
+   {
+    "id": "w-mobile-adj",
+    "word": "mobile",
+    "pos": "adj."
+   }
+  ]
+ },
+ {
+  "day": 50,
+  "title": "健康與公共服務",
+  "grammar": "關係副詞 where／when 與省略",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "7": 2
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 打電話到診所預約",
+   "Part 4 診所的電話語音說明"
+  ],
+  "readingNotes": [
+   "Part 7 brochure：社區免費健康檢查",
+   "Part 7 雙篇 schedule＋email"
+  ],
+  "words": [
+   {
+    "id": "w-clinic-n",
+    "word": "clinic",
+    "pos": "n.",
+    "zh": "診所",
+    "phrase": "a dental clinic",
+    "phraseZh": "牙醫診所"
+   },
+   {
+    "id": "w-pharmacy-n",
+    "word": "pharmacy",
+    "pos": "n.",
+    "zh": "藥局",
+    "phrase": "a 24-hour pharmacy",
+    "phraseZh": "24 小時藥局"
+   },
+   {
+    "id": "w-physician-n",
+    "word": "physician",
+    "pos": "n.",
+    "zh": "醫師"
+   },
+   {
+    "id": "w-nurse-n",
+    "word": "nurse",
+    "pos": "n.",
+    "zh": "護理師"
+   },
+   {
+    "id": "w-prescription-n",
+    "word": "prescription",
+    "pos": "n.",
+    "zh": "處方箋",
+    "phrase": "fill a prescription",
+    "phraseZh": "照處方領藥"
+   },
+   {
+    "id": "w-medicine-n",
+    "word": "medicine",
+    "pos": "n.",
+    "zh": "藥；醫學",
+    "phrase": "take medicine",
+    "phraseZh": "吃藥"
+   },
+   {
+    "id": "w-treatment-n",
+    "word": "treatment",
+    "pos": "n.",
+    "zh": "治療"
+   },
+   {
+    "id": "w-symptom-n",
+    "word": "symptom",
+    "pos": "n.",
+    "zh": "症狀"
+   },
+   {
+    "id": "w-medical-record-n",
+    "word": "medical record",
+    "pos": "n.",
+    "zh": "病歷"
+   },
+   {
+    "id": "w-checkup-n",
+    "word": "checkup",
+    "pos": "n.",
+    "zh": "健康檢查"
+   },
+   {
+    "id": "w-vaccination-n",
+    "word": "vaccination",
+    "pos": "n.",
+    "zh": "疫苗接種"
+   },
+   {
+    "id": "w-insurance-coverage-n",
+    "word": "insurance coverage",
+    "pos": "n.",
+    "zh": "保險保障範圍"
+   },
+   {
+    "id": "w-claim-form-n",
+    "word": "claim form",
+    "pos": "n.",
+    "zh": "理賠申請表"
+   },
+   {
+    "id": "w-community-n",
+    "word": "community",
+    "pos": "n.",
+    "zh": "社區"
+   },
+   {
+    "id": "w-volunteer-n",
+    "word": "volunteer",
+    "pos": "n. / v.",
+    "zh": "志工；自願",
+    "phrase": "We need volunteers.",
+    "phraseZh": "我們需要志工"
+   },
+   {
+    "id": "w-charity-n",
+    "word": "charity",
+    "pos": "n.",
+    "zh": "慈善機構"
+   },
+   {
+    "id": "w-donation-n",
+    "word": "donation",
+    "pos": "n.",
+    "zh": "捐款"
+   },
+   {
+    "id": "w-fundraising-n",
+    "word": "fundraising",
+    "pos": "n.",
+    "zh": "募款"
+   },
+   {
+    "id": "w-permit-n",
+    "word": "permit",
+    "pos": "n.",
+    "zh": "許可證"
+   },
+   {
+    "id": "w-license-n",
+    "word": "license",
+    "pos": "n.",
+    "zh": "執照",
+    "phrase": "a driver's license",
+    "phraseZh": "駕照"
+   },
+   {
+    "id": "w-application-fee-n",
+    "word": "application fee",
+    "pos": "n.",
+    "zh": "申請費"
+   },
+   {
+    "id": "w-public-service-n",
+    "word": "public service",
+    "pos": "n.",
+    "zh": "公共服務"
+   },
+   {
+    "id": "w-resident-n",
+    "word": "resident",
+    "pos": "n.",
+    "zh": "居民",
+    "phrase": "local residents",
+    "phraseZh": "當地居民"
+   },
+   {
+    "id": "w-medical-adj",
+    "word": "medical",
+    "pos": "adj.",
+    "zh": "醫療的",
+    "phrase": "a medical center",
+    "phraseZh": "醫學中心"
+   },
+   {
+    "id": "w-healthy-adj",
+    "word": "healthy",
+    "pos": "adj.",
+    "zh": "健康的",
+    "phrase": "a healthy diet",
+    "phraseZh": "健康的飲食"
+   },
+   {
+    "id": "w-exercise-v",
+    "word": "exercise",
+    "pos": "v. / n.",
+    "zh": "運動",
+    "phrase": "exercise every day",
+    "phraseZh": "每天運動"
+   },
+   {
+    "id": "w-pain-n",
+    "word": "pain",
+    "pos": "n."
+   },
+   {
+    "id": "w-fever-n",
+    "word": "fever",
+    "pos": "n."
+   },
+   {
+    "id": "w-dentist-n",
+    "word": "dentist",
+    "pos": "n."
+   },
+   {
+    "id": "w-recover-v",
+    "word": "recover",
+    "pos": "v."
+   }
+  ]
+ },
+ {
+  "day": 51,
+  "title": "環境與能源",
+  "grammar": "詞性綜合",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 討論辦公室的回收計畫",
+   "Part 4 太陽能設施導覽"
+  ],
+  "readingNotes": [
+   "Part 6 press release：公司改用電動貨車",
+   "Part 7 雙篇 article＋letter to the editor"
+  ],
+  "words": [
+   {
+    "id": "w-renewable-adj",
+    "word": "renewable",
+    "pos": "adj.",
+    "zh": "可再生的"
+   },
+   {
+    "id": "w-sustainable-adj",
+    "word": "sustainable",
+    "pos": "adj.",
+    "zh": "永續的"
+   },
+   {
+    "id": "w-recycle-v",
+    "word": "recycle",
+    "pos": "v.",
+    "zh": "回收"
+   },
+   {
+    "id": "w-conserve-v",
+    "word": "conserve",
+    "pos": "v.",
+    "zh": "節約、保護"
+   },
+   {
+    "id": "w-consumption-n",
+    "word": "consumption",
+    "pos": "n.",
+    "zh": "消耗量"
+   },
+   {
+    "id": "w-emission-n",
+    "word": "emission",
+    "pos": "n.",
+    "zh": "排放"
+   },
+   {
+    "id": "w-pollution-n",
+    "word": "pollution",
+    "pos": "n.",
+    "zh": "污染"
+   },
+   {
+    "id": "w-waste-disposal-n",
+    "word": "waste disposal",
+    "pos": "n.",
+    "zh": "廢棄物處理"
+   },
+   {
+    "id": "w-solar-panel-n",
+    "word": "solar panel",
+    "pos": "n.",
+    "zh": "太陽能板"
+   },
+   {
+    "id": "w-power-supply-n",
+    "word": "power supply",
+    "pos": "n.",
+    "zh": "電力供應"
+   },
+   {
+    "id": "w-electricity-n",
+    "word": "electricity",
+    "pos": "n.",
+    "zh": "電力",
+    "phrase": "save electricity",
+    "phraseZh": "省電"
+   },
+   {
+    "id": "w-water-supply-n",
+    "word": "water supply",
+    "pos": "n.",
+    "zh": "供水"
+   },
+   {
+    "id": "w-energy-efficient-adj",
+    "word": "energy-efficient",
+    "pos": "adj.",
+    "zh": "節能的"
+   },
+   {
+    "id": "w-temperature-control-n",
+    "word": "temperature control",
+    "pos": "n.",
+    "zh": "溫度控制"
+   },
+   {
+    "id": "w-sensor-n",
+    "word": "sensor",
+    "pos": "n.",
+    "zh": "感測器"
+   },
+   {
+    "id": "w-reusable-adj",
+    "word": "reusable",
+    "pos": "adj.",
+    "zh": "可重複使用的"
+   },
+   {
+    "id": "w-environmental-adj",
+    "word": "environmental",
+    "pos": "adj.",
+    "zh": "環境的"
+   },
+   {
+    "id": "w-safety-inspection-n",
+    "word": "safety inspection",
+    "pos": "n.",
+    "zh": "安全檢查"
+   },
+   {
+    "id": "w-fuel-n",
+    "word": "fuel",
+    "pos": "n.",
+    "zh": "燃料",
+    "phrase": "save fuel",
+    "phraseZh": "省油"
+   },
+   {
+    "id": "w-bush-n",
+    "word": "bush",
+    "pos": "n.",
+    "zh": "灌木叢",
+    "phrase": "trim the bushes",
+    "phraseZh": "修剪灌木"
+   },
+   {
+    "id": "w-lawn-n",
+    "word": "lawn",
+    "pos": "n.",
+    "zh": "草坪",
+    "phrase": "mow the lawn",
+    "phraseZh": "割草"
+   },
+   {
+    "id": "w-temperature-n",
+    "word": "temperature",
+    "pos": "n.",
+    "zh": "溫度",
+    "phrase": "a high temperature",
+    "phraseZh": "高溫"
+   },
+   {
+    "id": "w-environment-n",
+    "word": "environment",
+    "pos": "n."
+   },
+   {
+    "id": "w-energy-n",
+    "word": "energy",
+    "pos": "n."
+   },
+   {
+    "id": "w-waste-n",
+    "word": "waste",
+    "pos": "n."
+   },
+   {
+    "id": "w-plastic-n",
+    "word": "plastic",
+    "pos": "n."
+   },
+   {
+    "id": "w-natural-adj",
+    "word": "natural",
+    "pos": "adj."
+   },
+   {
+    "id": "w-climate-n",
+    "word": "climate",
+    "pos": "n."
+   },
+   {
+    "id": "w-source-n",
+    "word": "source",
+    "pos": "n."
+   },
+   {
+    "id": "w-cut-down-on-phr",
+    "word": "cut down on",
+    "pos": "phr."
+   }
+  ]
+ },
+ {
+  "day": 52,
+  "title": "公司經營",
+  "grammar": "時態與語態綜合",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 同事討論公司合併的消息",
+   "Part 4 商業新聞報導"
+  ],
+  "readingNotes": [
+   "Part 6 article：家族企業拓展海外市場",
+   "Part 7 雙篇 press release＋email"
+  ],
+  "words": [
+   {
+    "id": "w-profitability-n",
+    "word": "profitability",
+    "pos": "n.",
+    "zh": "獲利能力"
+   },
+   {
+    "id": "w-expenditure-n",
+    "word": "expenditure",
+    "pos": "n.",
+    "zh": "支出"
+   },
+   {
+    "id": "w-surplus-n",
+    "word": "surplus",
+    "pos": "n.",
+    "zh": "盈餘"
+   },
+   {
+    "id": "w-mortgage-n",
+    "word": "mortgage",
+    "pos": "n.",
+    "zh": "抵押貸款"
+   },
+   {
+    "id": "w-financial-statement-n",
+    "word": "financial statement",
+    "pos": "n.",
+    "zh": "財務報表"
+   },
+   {
+    "id": "w-annual-report-n",
+    "word": "annual report",
+    "pos": "n.",
+    "zh": "年報"
+   },
+   {
+    "id": "w-shareholder-n",
+    "word": "shareholder",
+    "pos": "n.",
+    "zh": "股東"
+   },
+   {
+    "id": "w-merger-n",
+    "word": "merger",
+    "pos": "n.",
+    "zh": "合併"
+   },
+   {
+    "id": "w-acquisition-n",
+    "word": "acquisition",
+    "pos": "n.",
+    "zh": "收購"
+   },
+   {
+    "id": "w-subsidiary-n",
+    "word": "subsidiary",
+    "pos": "n.",
+    "zh": "子公司"
+   },
+   {
+    "id": "w-corporate-office-n",
+    "word": "corporate office",
+    "pos": "n.",
+    "zh": "總公司辦公室"
+   },
+   {
+    "id": "w-branch-office-n",
+    "word": "branch office",
+    "pos": "n.",
+    "zh": "分公司"
+   },
+   {
+    "id": "w-expansion-n",
+    "word": "expansion",
+    "pos": "n.",
+    "zh": "擴張",
+    "phrase": "an expansion plan",
+    "phraseZh": "擴張計畫"
+   },
+   {
+    "id": "w-cost-effective-adj",
+    "word": "cost-effective",
+    "pos": "adj.",
+    "zh": "符合成本效益的"
+   },
+   {
+    "id": "w-long-term-adj",
+    "word": "long-term",
+    "pos": "adj.",
+    "zh": "長期的"
+   },
+   {
+    "id": "w-owner-n",
+    "word": "owner",
+    "pos": "n.",
+    "zh": "老闆、擁有者",
+    "phrase": "the store owner",
+    "phraseZh": "店老闆"
+   },
+   {
+    "id": "w-industry-n",
+    "word": "industry",
+    "pos": "n.",
+    "zh": "產業",
+    "phrase": "the food industry",
+    "phraseZh": "食品業"
+   },
+   {
+    "id": "w-grow-v",
+    "word": "grow",
+    "pos": "v.",
+    "zh": "成長；種植",
+    "phrase": "grow quickly",
+    "phraseZh": "快速成長"
+   },
+   {
+    "id": "w-growth-n",
+    "word": "growth",
+    "pos": "n.",
+    "zh": "成長",
+    "phrase": "sales growth",
+    "phraseZh": "銷售成長"
+   },
+   {
+    "id": "w-successful-adj",
+    "word": "successful",
+    "pos": "adj.",
+    "zh": "成功的",
+    "phrase": "a successful event",
+    "phraseZh": "成功的活動"
+   },
+   {
+    "id": "w-corporate-adj",
+    "word": "corporate",
+    "pos": "adj.",
+    "zh": "公司的、企業的",
+    "phrase": "a corporate event",
+    "phraseZh": "企業活動"
+   },
+   {
+    "id": "w-merge-v",
+    "word": "merge",
+    "pos": "v.",
+    "zh": "合併",
+    "phrase": "The two companies merged.",
+    "phraseZh": "兩家公司合併了"
+   },
+   {
+    "id": "w-decrease-v",
+    "word": "decrease",
+    "pos": "v. / n.",
+    "zh": "減少",
+    "phrase": "a decrease in cost",
+    "phraseZh": "成本下降"
+   },
+   {
+    "id": "w-global-adj",
+    "word": "global",
+    "pos": "adj."
+   },
+   {
+    "id": "w-invest-v",
+    "word": "invest",
+    "pos": "v."
+   },
+   {
+    "id": "w-average-n",
+    "word": "average",
+    "pos": "n."
+   },
+   {
+    "id": "w-rapid-adj",
+    "word": "rapid",
+    "pos": "adj."
+   },
+   {
+    "id": "w-steady-adj",
+    "word": "steady",
+    "pos": "adj."
+   },
+   {
+    "id": "w-estimate-n",
+    "word": "estimate",
+    "pos": "n."
+   },
+   {
+    "id": "w-founder-n",
+    "word": "founder",
+    "pos": "n."
+   }
+  ]
+ },
+ {
+  "day": 53,
+  "title": "法規與商務差旅",
+  "grammar": "介系詞與連接詞綜合",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 詢問出差費用如何報帳",
+   "Part 4 市區觀光導遊說明"
+  ],
+  "readingNotes": [
+   "Part 6 memo：出差規定更新",
+   "Part 7 三篇 itinerary＋email＋receipt"
+  ],
+  "words": [
+   {
+    "id": "w-copyright-n",
+    "word": "copyright",
+    "pos": "n.",
+    "zh": "著作權"
+   },
+   {
+    "id": "w-trademark-n",
+    "word": "trademark",
+    "pos": "n.",
+    "zh": "商標"
+   },
+   {
+    "id": "w-patent-n",
+    "word": "patent",
+    "pos": "n.",
+    "zh": "專利"
+   },
+   {
+    "id": "w-intellectual-property-n",
+    "word": "intellectual property",
+    "pos": "n.",
+    "zh": "智慧財產權"
+   },
+   {
+    "id": "w-consent-n",
+    "word": "consent",
+    "pos": "n.",
+    "zh": "同意"
+   },
+   {
+    "id": "w-verify-v",
+    "word": "verify",
+    "pos": "v.",
+    "zh": "查證"
+   },
+   {
+    "id": "w-certify-v",
+    "word": "certify",
+    "pos": "v.",
+    "zh": "證明、認證"
+   },
+   {
+    "id": "w-comply-v",
+    "word": "comply",
+    "pos": "v.",
+    "zh": "遵守"
+   },
+   {
+    "id": "w-excursion-n",
+    "word": "excursion",
+    "pos": "n.",
+    "zh": "短途旅行"
+   },
+   {
+    "id": "w-sightseeing-n",
+    "word": "sightseeing",
+    "pos": "n.",
+    "zh": "觀光"
+   },
+   {
+    "id": "w-landmark-n",
+    "word": "landmark",
+    "pos": "n.",
+    "zh": "地標"
+   },
+   {
+    "id": "w-attraction-n",
+    "word": "attraction",
+    "pos": "n.",
+    "zh": "景點"
+   },
+   {
+    "id": "w-travel-agency-n",
+    "word": "travel agency",
+    "pos": "n.",
+    "zh": "旅行社"
+   },
+   {
+    "id": "w-tour-guide-n",
+    "word": "tour guide",
+    "pos": "n.",
+    "zh": "導遊"
+   },
+   {
+    "id": "w-package-tour-n",
+    "word": "package tour",
+    "pos": "n.",
+    "zh": "套裝旅遊"
+   },
+   {
+    "id": "w-flight-connection-n",
+    "word": "flight connection",
+    "pos": "n.",
+    "zh": "轉機航班"
+   },
+   {
+    "id": "w-jet-lag-n",
+    "word": "jet lag",
+    "pos": "n.",
+    "zh": "時差反應"
+   },
+   {
+    "id": "w-exchange-rate-n",
+    "word": "exchange rate",
+    "pos": "n.",
+    "zh": "匯率"
+   },
+   {
+    "id": "w-foreign-currency-n",
+    "word": "foreign currency",
+    "pos": "n.",
+    "zh": "外幣"
+   },
+   {
+    "id": "w-business-trip-n",
+    "word": "business trip",
+    "pos": "n.",
+    "zh": "出差"
+   },
+   {
+    "id": "w-expense-report-n",
+    "word": "expense report",
+    "pos": "n.",
+    "zh": "費用報告"
+   },
+   {
+    "id": "w-tour-n",
+    "word": "tour",
+    "pos": "n. / v.",
+    "zh": "導覽、參觀",
+    "phrase": "a factory tour",
+    "phraseZh": "工廠參觀"
+   },
+   {
+    "id": "w-tourist-n",
+    "word": "tourist",
+    "pos": "n.",
+    "zh": "觀光客",
+    "phrase": "a tourist attraction",
+    "phraseZh": "觀光景點"
+   },
+   {
+    "id": "w-guide-n",
+    "word": "guide",
+    "pos": "n. / v.",
+    "zh": "導遊；指南；引導",
+    "phrase": "a tour guide",
+    "phraseZh": "導遊"
+   },
+   {
+    "id": "w-souvenir-n",
+    "word": "souvenir",
+    "pos": "n.",
+    "zh": "紀念品",
+    "phrase": "a souvenir shop",
+    "phraseZh": "紀念品店"
+   },
+   {
+    "id": "w-abroad-adv",
+    "word": "abroad",
+    "pos": "adv.",
+    "zh": "在國外、到國外",
+    "phrase": "study abroad",
+    "phraseZh": "出國讀書"
+   },
+   {
+    "id": "w-crew-n",
+    "word": "crew",
+    "pos": "n.",
+    "zh": "全體機組員、工作人員",
+    "phrase": "the flight crew",
+    "phraseZh": "機組人員"
+   },
+   {
+    "id": "w-fountain-n",
+    "word": "fountain",
+    "pos": "n.",
+    "zh": "噴泉；飲水機",
+    "phrase": "near the fountain",
+    "phraseZh": "噴泉附近"
+   },
+   {
+    "id": "w-statue-n",
+    "word": "statue",
+    "pos": "n.",
+    "zh": "雕像",
+    "phrase": "a stone statue",
+    "phraseZh": "石雕像"
+   },
+   {
+    "id": "w-law-n",
+    "word": "law",
+    "pos": "n."
+   }
+  ]
+ },
+ {
+  "day": 55,
+  "title": "品質與評估",
+  "grammar": "比較與數量綜合",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 討論產品測試結果",
+   "Part 4 會議摘要：品質改善計畫"
+  ],
+  "readingNotes": [
+   "Part 6 email：邀請顧客填寫問卷",
+   "Part 7 三篇 product review＋reply＋web page"
+  ],
+  "words": [
+   {
+    "id": "w-manufacturing-n",
+    "word": "manufacturing",
+    "pos": "n.",
+    "zh": "製造業"
+   },
+   {
+    "id": "w-quality-control-n",
+    "word": "quality control",
+    "pos": "n.",
+    "zh": "品質管制"
+   },
+   {
+    "id": "w-defective-adj",
+    "word": "defective",
+    "pos": "adj.",
+    "zh": "有瑕疵的",
+    "phrase": "a defective product",
+    "phraseZh": "瑕疵品"
+   },
+   {
+    "id": "w-durability-n",
+    "word": "durability",
+    "pos": "n.",
+    "zh": "耐用性"
+   },
+   {
+    "id": "w-precision-n",
+    "word": "precision",
+    "pos": "n.",
+    "zh": "精確度"
+   },
+   {
+    "id": "w-product-line-n",
+    "word": "product line",
+    "pos": "n.",
+    "zh": "產品線"
+   },
+   {
+    "id": "w-batch-n",
+    "word": "batch",
+    "pos": "n.",
+    "zh": "批次"
+   },
+   {
+    "id": "w-assembly-worker-n",
+    "word": "assembly worker",
+    "pos": "n.",
+    "zh": "組裝工人"
+   },
+   {
+    "id": "w-innovative-adj",
+    "word": "innovative",
+    "pos": "adj.",
+    "zh": "創新的"
+   },
+   {
+    "id": "w-prerequisite-n",
+    "word": "prerequisite",
+    "pos": "n.",
+    "zh": "先決條件"
+   },
+   {
+    "id": "w-recommendation-n",
+    "word": "recommendation",
+    "pos": "n.",
+    "zh": "推薦、建議"
+   },
+   {
+    "id": "w-expectation-n",
+    "word": "expectation",
+    "pos": "n.",
+    "zh": "期望"
+   },
+   {
+    "id": "w-preference-n",
+    "word": "preference",
+    "pos": "n.",
+    "zh": "偏好"
+   },
+   {
+    "id": "w-comparison-n",
+    "word": "comparison",
+    "pos": "n.",
+    "zh": "比較"
+   },
+   {
+    "id": "w-alternative-n",
+    "word": "alternative",
+    "pos": "n.",
+    "zh": "替代方案"
+   },
+   {
+    "id": "w-advantage-n",
+    "word": "advantage",
+    "pos": "n.",
+    "zh": "優點"
+   },
+   {
+    "id": "w-disadvantage-n",
+    "word": "disadvantage",
+    "pos": "n.",
+    "zh": "缺點"
+   },
+   {
+    "id": "w-efficiency-n",
+    "word": "efficiency",
+    "pos": "n.",
+    "zh": "效率"
+   },
+   {
+    "id": "w-product-review-n",
+    "word": "product review",
+    "pos": "n.",
+    "zh": "產品評測"
+   },
+   {
+    "id": "w-scheduling-conflict-n",
+    "word": "scheduling conflict",
+    "pos": "n.",
+    "zh": "行程衝突"
+   },
+   {
+    "id": "w-onboarding-n",
+    "word": "onboarding",
+    "pos": "n.",
+    "zh": "到職訓練"
+   },
+   {
+    "id": "w-improvement-n",
+    "word": "improvement",
+    "pos": "n.",
+    "zh": "改善",
+    "phrase": "a big improvement",
+    "phraseZh": "很大的進步"
+   },
+   {
+    "id": "w-design-v",
+    "word": "design",
+    "pos": "v. / n.",
+    "zh": "設計",
+    "phrase": "design a logo",
+    "phraseZh": "設計標誌"
+   },
+   {
+    "id": "w-development-n",
+    "word": "development",
+    "pos": "n.",
+    "zh": "開發、發展",
+    "phrase": "product development",
+    "phraseZh": "產品開發"
+   },
+   {
+    "id": "w-durable-adj",
+    "word": "durable",
+    "pos": "adj.",
+    "zh": "耐用的",
+    "phrase": "durable materials",
+    "phraseZh": "耐用的材料"
+   },
+   {
+    "id": "w-measure-v",
+    "word": "measure",
+    "pos": "v."
+   },
+   {
+    "id": "w-opportunity-n",
+    "word": "opportunity",
+    "pos": "n."
+   },
+   {
+    "id": "w-useful-adj",
+    "word": "useful",
+    "pos": "adj."
+   },
+   {
+    "id": "w-creative-adj",
+    "word": "creative",
+    "pos": "adj."
+   },
+   {
+    "id": "w-exceed-v",
+    "word": "exceed",
+    "pos": "v."
+   }
+  ]
+ },
+ {
+  "day": 57,
+  "title": "轉折與連接",
+  "grammar": "Part 5 解題順序總整理",
+  "listening": {
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "reading": {
+   "6": 1,
+   "7": 1
+  },
+  "practice": 10,
+  "listeningNotes": [
+   "Part 3 三人決定年會場地（兩男一女或兩女一男）",
+   "Part 4 公司創辦人的致詞"
+  ],
+  "readingNotes": [
+   "Part 6 letter：感謝長期客戶",
+   "Part 7 三篇 advertisement＋email＋form"
+  ],
+  "words": [
+   {
+    "id": "w-alternatively-adv",
+    "word": "alternatively",
+    "pos": "adv.",
+    "zh": "或者、改採其他方式"
+   },
+   {
+    "id": "w-moreover-adv",
+    "word": "moreover",
+    "pos": "adv.",
+    "zh": "此外"
+   },
+   {
+    "id": "w-furthermore-adv",
+    "word": "furthermore",
+    "pos": "adv.",
+    "zh": "此外、而且"
+   },
+   {
+    "id": "w-rather-adv",
+    "word": "rather",
+    "pos": "adv.",
+    "zh": "反而、寧可"
+   },
+   {
+    "id": "w-meanwhile-adv",
+    "word": "meanwhile",
+    "pos": "adv.",
+    "zh": "同時"
+   },
+   {
+    "id": "w-accordingly-adv",
+    "word": "accordingly",
+    "pos": "adv.",
+    "zh": "因此、相應地"
+   },
+   {
+    "id": "w-regardless-adv",
+    "word": "regardless",
+    "pos": "adv.",
+    "zh": "不論如何"
+   },
+   {
+    "id": "w-considerable-adj",
+    "word": "considerable",
+    "pos": "adj.",
+    "zh": "相當大的"
+   },
+   {
+    "id": "w-noticeable-adj",
+    "word": "noticeable",
+    "pos": "adj.",
+    "zh": "明顯的"
+   },
+   {
+    "id": "w-reasonable-adj",
+    "word": "reasonable",
+    "pos": "adj.",
+    "zh": "（價格）合理的",
+    "phrase": "a reasonable price",
+    "phraseZh": "合理的價格"
+   },
+   {
+    "id": "w-competitive-adj",
+    "word": "competitive",
+    "pos": "adj.",
+    "zh": "有競爭力的",
+    "phrase": "competitive prices",
+    "phraseZh": "有競爭力的價格"
+   },
+   {
+    "id": "w-accessible-adj",
+    "word": "accessible",
+    "pos": "adj.",
+    "zh": "容易取得的"
+   },
+   {
+    "id": "w-consistent-adj",
+    "word": "consistent",
+    "pos": "adj.",
+    "zh": "一致的、穩定的"
+   },
+   {
+    "id": "w-comprehensive-adj",
+    "word": "comprehensive",
+    "pos": "adj.",
+    "zh": "全面的"
+   },
+   {
+    "id": "w-practical-adj",
+    "word": "practical",
+    "pos": "adj.",
+    "zh": "實用的"
+   },
+   {
+    "id": "w-besides-prep",
+    "word": "besides",
+    "pos": "prep. / adv.",
+    "zh": "除了…還有；而且",
+    "phrase": "besides English",
+    "phraseZh": "除了英文之外還有"
+   },
+   {
+    "id": "w-as-well-as-phr",
+    "word": "as well as",
+    "pos": "phr.",
+    "zh": "以及",
+    "phrase": "lunch as well as dinner",
+    "phraseZh": "午餐以及晚餐"
+   },
+   {
+    "id": "w-in-addition-phr",
+    "word": "in addition",
+    "pos": "phr."
+   },
+   {
+    "id": "w-for-example-phr",
+    "word": "for example",
+    "pos": "phr."
+   },
+   {
+    "id": "w-in-fact-phr",
+    "word": "in fact",
+    "pos": "phr."
+   },
+   {
+    "id": "w-on-the-other-hand-phr",
+    "word": "on the other hand",
+    "pos": "phr."
+   },
+   {
+    "id": "w-even-though-conj",
+    "word": "even though",
+    "pos": "conj."
+   },
+   {
+    "id": "w-such-as-phr",
+    "word": "such as",
+    "pos": "phr."
+   },
+   {
+    "id": "w-rather-than-phr",
+    "word": "rather than",
+    "pos": "phr."
+   },
+   {
+    "id": "w-in-spite-of-phr",
+    "word": "in spite of",
+    "pos": "phr."
+   },
+   {
+    "id": "w-not-only-phr",
+    "word": "not only",
+    "pos": "phr."
+   },
+   {
+    "id": "w-in-general-phr",
+    "word": "in general",
+    "pos": "phr."
+   },
+   {
+    "id": "w-overall-adj",
+    "word": "overall",
+    "pos": "adj."
+   },
+   {
+    "id": "w-in-other-words-phr",
+    "word": "in other words",
+    "pos": "phr."
+   },
+   {
+    "id": "w-above-all-phr",
+    "word": "above all",
+    "pos": "phr."
+   }
+  ]
+ }
+]

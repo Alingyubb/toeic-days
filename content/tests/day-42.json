@@ -1,0 +1,1912 @@
+{
+  "day": 42,
+  "title": "半套模擬測驗（一）",
+  "goal": "100 題，約 60 分鐘。作答時不要查單字，練習控制每一題的時間。",
+  "listening": [
+    {
+      "id": "t42-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Who's going to pick up the clients at the airport?"
+        }
+      ],
+      "scriptZh": "誰要去機場接客戶？（A）搭接駁巴士。（B）Thomas 主動說要去。（C）他們的班機在第二航廈降落。",
+      "questions": [
+        {
+          "id": "t42-l1-q1",
+          "options": [
+            "By shuttle bus.",
+            "Thomas offered to do it.",
+            "Their flight lands at Terminal 2."
+          ],
+          "answer": 1,
+          "explain": "Who 問的是人，B 說 Thomas 主動要去（offer to do 是主動提議做某事）。A 回答的是交通方式，C 說的是班機在哪個航廈降落，兩者都只是和機場有關，沒有說誰要去。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "When will the new catalogs be delivered?"
+        }
+      ],
+      "scriptZh": "新的型錄什麼時候會送到？（A）送到主要倉庫。（B）大約兩百本。（C）這個星期結束以前。",
+      "questions": [
+        {
+          "id": "t42-l2-q1",
+          "options": [
+            "To the main warehouse.",
+            "About two hundred copies.",
+            "By the end of the week."
+          ],
+          "answer": 2,
+          "explain": "When 問時間，C 的 by the end of the week 說明最晚在這週結束前送到。A 回答送到哪裡，B 回答數量，都沒有說時間。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Where should I put these empty boxes?"
+        }
+      ],
+      "scriptZh": "這些空箱子我該放在哪裡？（A）儲藏室還有一些空間。（B）大約十個。（C）是的，箱子已經空了。",
+      "questions": [
+        {
+          "id": "t42-l3-q1",
+          "options": [
+            "The storage room has some space.",
+            "About ten of them.",
+            "Yes, the boxes are already empty."
+          ],
+          "answer": 0,
+          "explain": "Where 問地點，A 說儲藏室還有空間，意思就是可以放在那裡。B 回答的是數量；C 重複 boxes 和 empty 來混淆，而且 Where 問句不能用 Yes 回答。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l4",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Did you finish the budget report?"
+        }
+      ],
+      "scriptZh": "你完成預算報告了嗎？（A）那家飯店沒有我們預期的那麼貴。（B）我還在等一些銷售數字。（C）是的，他是記者。",
+      "questions": [
+        {
+          "id": "t42-l4-q1",
+          "options": [
+            "The hotel wasn't as expensive as we expected.",
+            "I'm still waiting for some sales figures.",
+            "Yes, he's a reporter."
+          ],
+          "answer": 1,
+          "explain": "B 沒有直接說 No，但還在等銷售數字，就表示報告還沒完成，這是間接回答。A 說的是飯店價格，只是讓人從 budget（預算）聯想到花費；C 雖然有 Yes，但用發音相近的 reporter 混淆 report，he 也沒有對應的人。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l5",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "How often are the machines inspected?"
+        }
+      ],
+      "scriptZh": "這些機器多久檢查一次？（A）每三個月一次。（B）由安全小組負責。（C）在工廠後面。",
+      "questions": [
+        {
+          "id": "t42-l5-q1",
+          "options": [
+            "Every three months.",
+            "By the safety team.",
+            "Behind the factory."
+          ],
+          "answer": 0,
+          "explain": "How often 問頻率，所以回答每三個月一次。B 回答的是由誰檢查，C 回答的是地點，都不是頻率。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l6",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "What time does the last express train leave?"
+        }
+      ],
+      "scriptZh": "最後一班特快車幾點開？（A）從第六月台。（B）售票櫃檯旁邊有時刻表。（C）花了將近兩個小時。",
+      "questions": [
+        {
+          "id": "t42-l6-q1",
+          "options": [
+            "From Platform 6.",
+            "There's a timetable by the ticket counter.",
+            "It took almost two hours."
+          ],
+          "answer": 1,
+          "explain": "B 沒有說出時間，但告訴對方去哪裡看時刻表，這是常見的間接回答。A 回答的是在哪裡上車；C 說的是花了多久，不是幾點開車。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l7",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Could you help me move this cabinet?"
+        }
+      ],
+      "scriptZh": "你可以幫我搬這個櫃子嗎？（A）它是用金屬做的。（B）我們三年前搬到這裡。（C）當然，先讓我寫完這封電子郵件。",
+      "questions": [
+        {
+          "id": "t42-l7-q1",
+          "options": [
+            "It's made of metal.",
+            "We moved here three years ago.",
+            "Sure, just let me finish this email."
+          ],
+          "answer": 2,
+          "explain": "Could you 是請求幫忙，C 用 Sure 答應，並說先寫完郵件。A 說的是櫃子的材質，沒有回應請求；B 的 moved 是搬家的意思，只是重複 move 這個字。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l8",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "The workshop starts at one, doesn't it?"
+        }
+      ],
+      "scriptZh": "工作坊一點開始，不是嗎？（A）不，改到三點了。（B）是的，那家店在這條街上。（C）在訓練室。",
+      "questions": [
+        {
+          "id": "t42-l8-q1",
+          "options": [
+            "No, it was moved to three.",
+            "Yes, the shop is down the street.",
+            "In the training room."
+          ],
+          "answer": 0,
+          "explain": "附加問句是在確認開始時間，A 說不對，已經改到三點。B 用 shop 混淆 workshop，而且說的是商店位置；C 回答的是地點，對方問的是時間對不對。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l9",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Why is the front entrance closed today?"
+        }
+      ],
+      "scriptZh": "前面的入口今天為什麼關閉？（A）到五點為止。（B）離車站很近。（C）工人正在油漆門。",
+      "questions": [
+        {
+          "id": "t42-l9-q1",
+          "options": [
+            "Until five o'clock.",
+            "It's quite close to the station.",
+            "Workers are painting the doors."
+          ],
+          "answer": 2,
+          "explain": "Why 問原因，C 說工人正在油漆門，所以入口關閉；回答原因不一定要有 because。A 回答的是關到什麼時候；B 的 close 是「近的」，和 closed（關閉的）只是拼字和發音相近。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l10",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Would you like to meet in person or online?"
+        }
+      ],
+      "scriptZh": "你想當面談還是線上談？（A）是的，她人很好。（B）視訊通話對我來說比較方便。（C）我上星期在網路上買的。",
+      "questions": [
+        {
+          "id": "t42-l10-q1",
+          "options": [
+            "Yes, she's a very nice person.",
+            "A video call would be easier for me.",
+            "I bought it online last week."
+          ],
+          "answer": 1,
+          "explain": "對方請你二選一，B 的 video call 就是選擇線上，只是換了說法。A 重複 person，而且選擇問句通常不用 Yes 回答；C 重複 online，但說的是買東西。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l11",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "The copier on the third floor is out of order again."
+        }
+      ],
+      "scriptZh": "三樓的影印機又故障了。（A）我會打電話給技術人員。（B）不，我還沒點餐。（C）這棟大樓有五層樓。",
+      "questions": [
+        {
+          "id": "t42-l11-q1",
+          "options": [
+            "I'll call the technician.",
+            "No, I haven't ordered yet.",
+            "The building has five floors."
+          ],
+          "answer": 0,
+          "explain": "對方說影印機又故障（out of order），A 提出解決辦法，回應最自然。B 的 ordered 是點餐或訂購，只是和 order 發音相近；C 重複 floor，但沒有回應故障的問題。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l12",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Which hotel did you book for the conference?"
+        }
+      ],
+      "scriptZh": "你為這次研討會訂了哪一家飯店？（A）住三個晚上。（B）那是一本很有趣的書。（C）車站對面的那一家。",
+      "questions": [
+        {
+          "id": "t42-l12-q1",
+          "options": [
+            "For three nights.",
+            "It's a very interesting book.",
+            "The one across from the station."
+          ],
+          "answer": 2,
+          "explain": "Which hotel 問哪一家飯店，C 的 the one 代替 the hotel，指車站對面那一家。A 回答的是住多久；B 的 book 是名詞「書」，問句裡的 book 是動詞「預訂」。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l13",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Have you met the new marketing director?"
+        }
+      ],
+      "scriptZh": "你見過新的行銷總監了嗎？（A）市場八點開門。（B）見過，昨天午餐的時候。（C）直走，然後左轉。",
+      "questions": [
+        {
+          "id": "t42-l13-q1",
+          "options": [
+            "The market opens at eight.",
+            "Yes, at lunch yesterday.",
+            "Go straight and turn left."
+          ],
+          "answer": 1,
+          "explain": "Have you 開頭的問句可以用 Yes 或 No 回答，B 說見過，並補充是昨天午餐時。A 用 market 混淆 marketing，說的是營業時間；C 是在指路，用 direction（方向）的聯想混淆 director。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l14",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "How much will it cost to ship this package?"
+        }
+      ],
+      "scriptZh": "寄這個包裹要多少錢？（A）要看重量。（B）用隔日快遞。（C）它星期二到的。",
+      "questions": [
+        {
+          "id": "t42-l14-q1",
+          "options": [
+            "That depends on the weight.",
+            "By overnight courier.",
+            "It arrived on Tuesday."
+          ],
+          "answer": 0,
+          "explain": "How much 問價錢，A 說要看重量才能決定，是間接回答。B 回答的是寄送方式，C 說的是到達的日子，都沒有回答費用。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l15",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Good morning, sales department. This is Priya. How can I help you?"
+        },
+        {
+          "speaker": "M1",
+          "text": "Hi, this is Paul Fischer from Maplewood Bank. I'd like to order twenty boxes of printer paper and two large whiteboards."
+        },
+        {
+          "speaker": "W1",
+          "text": "Let me check our inventory. The paper is ready to ship, but I'm sorry, we've run out of those whiteboards. We won't have more until next Wednesday."
+        },
+        {
+          "speaker": "M1",
+          "text": "Oh, no. We need them for a training session this Friday."
+        },
+        {
+          "speaker": "W1",
+          "text": "In that case, I can offer you a similar model from another brand. It's slightly wider, but the price is the same."
+        },
+        {
+          "speaker": "M1",
+          "text": "That might work. Could you email me a photo of it? I have to check with my manager before I decide."
+        },
+        {
+          "speaker": "W1",
+          "text": "Of course. I'll do that right away."
+        }
+      ],
+      "scriptZh": "女：早安，業務部，我是 Priya。有什麼我能幫忙的嗎？男：你好，我是 Maplewood 銀行的 Paul Fischer。我想訂二十箱印表機用紙和兩塊大白板。女：我查一下庫存。紙可以馬上出貨，但是很抱歉，那款白板已經沒貨了，要到下星期三才會有。男：糟糕，我們這個星期五的訓練課程要用。女：這樣的話，我可以提供另一個品牌的類似款式。它稍微寬一點，但是價格一樣。男：那也許可以。你能用電子郵件寄一張照片給我嗎？我要先問過經理才能決定。女：當然，我馬上寄。",
+      "questions": [
+        {
+          "id": "t42-l15-q1",
+          "stem": "What problem does the woman mention?",
+          "options": [
+            "A payment is overdue.",
+            "An item is not available.",
+            "A delivery was damaged.",
+            "A price has gone up."
+          ],
+          "answer": 1,
+          "explain": "女子說 we've run out of those whiteboards，表示白板缺貨，也就是 not available。A 付款逾期和 C 送貨損壞都沒有提到；D 說漲價，但女子說另一款的價格一樣。"
+        },
+        {
+          "id": "t42-l15-q2",
+          "stem": "What does the woman say about the other whiteboard?",
+          "options": [
+            "It is easier to clean.",
+            "It is smaller.",
+            "It costs the same.",
+            "It will arrive next Wednesday."
+          ],
+          "answer": 2,
+          "explain": "女子說 the price is the same，換句話說就是 It costs the same。A 好不好清潔沒有提到；B 相反，它稍微寬一點；D 的下星期三是原本那款白板到貨的時間。"
+        },
+        {
+          "id": "t42-l15-q3",
+          "stem": "What does the man ask the woman to do?",
+          "options": [
+            "Send him a photo",
+            "Call his manager",
+            "Change the shipping address",
+            "Cancel the paper order"
+          ],
+          "answer": 0,
+          "explain": "男子說 Could you email me a photo of it，請對方寄照片。B 是男子自己要去問經理，不是請女子打電話；C 改寄送地址和 D 取消訂紙都沒有提到。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l16",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Thank you for calling the front desk at the Harborview Hotel. This is Marco."
+        },
+        {
+          "speaker": "W2",
+          "text": "Hello, this is Fatima Hassan in room 312. I have a single room, but my sister has decided to join me tomorrow. Could I change to a double room?"
+        },
+        {
+          "speaker": "M2",
+          "text": "Let me see. Yes, we have one on the eighth floor. It's thirty dollars more per night."
+        },
+        {
+          "speaker": "W2",
+          "text": "That's fine. Can we move in tomorrow morning?"
+        },
+        {
+          "speaker": "M2",
+          "text": "I'm afraid the room won't be ready until noon. The guests who are staying there now are checking out tomorrow morning."
+        },
+        {
+          "speaker": "W2",
+          "text": "That's not a problem. My sister's flight doesn't land until three."
+        },
+        {
+          "speaker": "M2",
+          "text": "Perfect. Then please stop by the front desk anytime after noon tomorrow to get your new key."
+        }
+      ],
+      "scriptZh": "男：感謝您致電 Harborview 飯店櫃檯，我是 Marco。女：你好，我是 312 號房的 Fatima Hassan。我住的是單人房，但是我妹妹決定明天來和我一起住。可以換成雙人房嗎？男：我看看。可以，八樓有一間，每晚多三十美元。女：沒問題。我們明天早上可以搬進去嗎？男：房間恐怕要到中午才會準備好，現在住在裡面的客人明天早上才退房。女：沒關係，我妹妹的班機三點才降落。男：太好了。那請您明天中午以後隨時到櫃檯領取新的鑰匙。",
+      "questions": [
+        {
+          "id": "t42-l16-q1",
+          "stem": "Why does the woman want a different room?",
+          "options": [
+            "Her room is too noisy.",
+            "She wants to pay less.",
+            "Her air conditioner is broken.",
+            "A family member is coming."
+          ],
+          "answer": 3,
+          "explain": "女子說 my sister has decided to join me，妹妹是家人，所以選 D。A 太吵和 C 冷氣壞掉都沒有提到；B 相反，新房間每晚要多付三十美元。"
+        },
+        {
+          "id": "t42-l16-q2",
+          "stem": "What does the man say about the new room?",
+          "options": [
+            "It costs more.",
+            "It is on the third floor.",
+            "It is ready now.",
+            "It has a large balcony."
+          ],
+          "answer": 0,
+          "explain": "男子說 thirty dollars more per night，表示比較貴。B 的三樓是女子現在的 312 號房，新房間在八樓；C 不對，房間明天中午才會準備好；D 陽台沒有提到。"
+        },
+        {
+          "id": "t42-l16-q3",
+          "stem": "What does the man ask the woman to do tomorrow?",
+          "options": [
+            "Order room service",
+            "Call housekeeping",
+            "Pick up a key",
+            "Go to the airport"
+          ],
+          "answer": 2,
+          "explain": "男子請她明天中午以後到櫃檯 get your new key，也就是領鑰匙。A 客房送餐服務和 B 打電話給房務部都沒有提到；D 只是因為提到妹妹的班機，男子沒有請她去機場。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l17",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Kenji, do you have a minute? I'm looking at Monday's training schedule for the new employees."
+        },
+        {
+          "speaker": "M1",
+          "text": "Sure, Aisha. Is something wrong?"
+        },
+        {
+          "speaker": "W1",
+          "text": "Well, Hannah is going to explain the company benefits, but she has an important appointment that afternoon. She's only free in the morning."
+        },
+        {
+          "speaker": "M1",
+          "text": "I'm leading the session on computer systems. Why don't I switch times with her?"
+        },
+        {
+          "speaker": "W1",
+          "text": "Are you sure? That would be a big help."
+        },
+        {
+          "speaker": "M1",
+          "text": "It's no trouble. I'll be in the office all day anyway."
+        },
+        {
+          "speaker": "W1",
+          "text": "Great, thanks. I'll update the schedule now and email it to everyone."
+        }
+      ],
+      "scriptZh": "女：Kenji，你有空嗎？我正在看星期一新進員工的訓練時間表。男：有啊，Aisha。有什麼問題嗎？女：Hannah 要說明公司福利，可是她那天下午有重要的約，只有早上有空。男：我負責電腦系統那一場。不如我和她交換時間吧？女：你確定嗎？那真是幫了大忙。男：不麻煩，反正我整天都會在辦公室。女：太好了，謝謝。我現在就更新時間表，用電子郵件寄給大家。\n圖表：新進員工訓練，星期一。上午 9:00 安全規定；上午 10:30 電腦系統；下午 1:00 顧客服務；下午 2:30 公司福利。",
+      "graphic": "New Employee Training: Monday\nTime | Session\n9:00 A.M. | Safety Rules\n10:30 A.M. | Computer Systems\n1:00 P.M. | Customer Service\n2:30 P.M. | Company Benefits",
+      "questions": [
+        {
+          "id": "t42-l17-q1",
+          "stem": "What problem does the woman mention?",
+          "options": [
+            "The training room is already reserved.",
+            "A speaker is busy in the afternoon.",
+            "Some new employees will arrive late.",
+            "The computers are not working."
+          ],
+          "answer": 1,
+          "explain": "女子說 Hannah 下午有約，只有早上有空，所以是講者下午沒空。A 訓練室被訂走和 C 新員工遲到都沒有提到；D 的電腦只是男子那一場的主題，沒有說電腦故障。"
+        },
+        {
+          "id": "t42-l17-q2",
+          "stem": "Look at the graphic. When will the man lead his session?",
+          "options": [
+            "At 9:00 A.M.",
+            "At 10:30 A.M.",
+            "At 1:00 P.M.",
+            "At 2:30 P.M."
+          ],
+          "answer": 3,
+          "explain": "男子要和說明公司福利的 Hannah 交換時間。圖表上 Company Benefits 是下午 2:30，所以交換後男子在 2:30 主持他的課程。A 是安全規定；B 是男子原本的時間，交換後變成 Hannah 的；C 是顧客服務，沒有更動。"
+        },
+        {
+          "id": "t42-l17-q3",
+          "stem": "What will the woman most likely do next?",
+          "options": [
+            "Send a new schedule",
+            "Make an appointment",
+            "Print some handouts",
+            "Interview a job seeker"
+          ],
+          "answer": 0,
+          "explain": "女子最後說要更新時間表，並用電子郵件寄給大家，所以選 A。B 的 appointment 是 Hannah 已經有的約；C 印講義和 D 面試求職者都沒有提到。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l18",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Excuse me. I bought this coffee maker here eight months ago, and now it's leaking. Could you take a look at it?"
+        },
+        {
+          "speaker": "W2",
+          "text": "I'm sorry to hear that. Do you have your receipt with you?"
+        },
+        {
+          "speaker": "M2",
+          "text": "Yes, here it is. Will I have to pay for the repair?"
+        },
+        {
+          "speaker": "W2",
+          "text": "No, this brand comes with a two-year warranty, so there's no charge. But we don't do repairs here. We'll send it to the service center, and that usually takes about ten days."
+        },
+        {
+          "speaker": "M2",
+          "text": "Ten days? I use it every morning."
+        },
+        {
+          "speaker": "W2",
+          "text": "I understand. We can lend you another machine until yours is fixed, if you'd like."
+        },
+        {
+          "speaker": "M2",
+          "text": "That would be great. Thank you."
+        },
+        {
+          "speaker": "W2",
+          "text": "You're welcome. Please fill out this form while I go and get it."
+        }
+      ],
+      "scriptZh": "男：不好意思，我八個月前在這裡買了這台咖啡機，現在它會漏水。你可以看一下嗎？女：很抱歉聽到這件事。您有帶收據嗎？男：有，在這裡。修理要付錢嗎？女：不用，這個品牌有兩年保固，所以不收費。不過我們這裡不做維修，會把它送到服務中心，通常大約需要十天。男：十天？我每天早上都要用。女：我明白。如果您願意，在您的機器修好以前，我們可以借您另一台。男：那太好了，謝謝。女：不客氣。我去拿機器的時候，請您填寫這張表格。",
+      "questions": [
+        {
+          "id": "t42-l18-q1",
+          "stem": "What does the woman say about the coffee maker?",
+          "options": [
+            "It was used incorrectly.",
+            "It is no longer sold.",
+            "It is still under warranty.",
+            "It can be repaired in the store."
+          ],
+          "answer": 2,
+          "explain": "咖啡機買了八個月，而女子說這個品牌有兩年保固，所以還在保固期內。A 使用不當和 B 已停售都沒有提到；D 相反，女子說店裡不做維修，要送到服務中心。"
+        },
+        {
+          "id": "t42-l18-q2",
+          "stem": "Why does the man say, \"I use it every morning\"?",
+          "options": [
+            "He is worried about the wait.",
+            "He is explaining how it broke.",
+            "He is recommending the product.",
+            "He is asking for a refund."
+          ],
+          "answer": 0,
+          "explain": "女子說大約要十天，男子先反問「Ten days?」，再說每天早上都要用，表示擔心太久沒有咖啡機可用。B 不對，他在回應等待時間，不是說明故障原因；C 他是來修理的，不是在推薦產品；D 對話中沒有要求退款。"
+        },
+        {
+          "id": "t42-l18-q3",
+          "stem": "What does the woman offer to do?",
+          "options": [
+            "Give the man a discount",
+            "Call the man in ten days",
+            "Visit the service center",
+            "Lend the man a machine"
+          ],
+          "answer": 3,
+          "explain": "女子說 We can lend you another machine，願意借他另一台。A 折扣沒有提到；B 的十天是維修時間，她沒有說要打電話；C 是把咖啡機送去服務中心，她沒有說要親自去。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l19",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Tony, Yuki, we need to choose a moving company for our office move next month. What have you found?"
+        },
+        {
+          "speaker": "M1",
+          "text": "I got two quotations. City Movers is cheaper, but they don't work on weekends."
+        },
+        {
+          "speaker": "W2",
+          "text": "Hmm. If we move on a weekday, we'll lose a whole day of work."
+        },
+        {
+          "speaker": "W1",
+          "text": "You're right, Yuki. We can't do that. What about the other company?"
+        },
+        {
+          "speaker": "M1",
+          "text": "FastTrack Moving charges two hundred dollars more, but they can come on a Saturday. They'll also give us free boxes."
+        },
+        {
+          "speaker": "W2",
+          "text": "My friend at Oakridge Furniture used them last year. She said they were quick and careful."
+        },
+        {
+          "speaker": "W1",
+          "text": "Then let's go with FastTrack. Tony, could you contact them and set a date?"
+        },
+        {
+          "speaker": "M1",
+          "text": "Sure. I'll call them right after lunch."
+        }
+      ],
+      "scriptZh": "女一：Tony、Yuki，我們下個月辦公室要搬遷，得選一家搬家公司。你們查得怎麼樣？男：我拿到兩份報價。City Movers 比較便宜，但是他們週末不工作。女二：嗯，如果我們在平日搬，就會損失一整天的工作時間。女一：你說得對，Yuki。我們不能這樣。另一家呢？男：FastTrack 搬家公司多收兩百美元，但是他們星期六可以來，還會免費給我們箱子。女二：我在 Oakridge 家具公司的朋友去年用過他們，她說他們動作快又小心。女一：那就選 FastTrack 吧。Tony，你可以聯絡他們，把日期定下來嗎？男：好，我吃完午餐就打給他們。",
+      "questions": [
+        {
+          "id": "t42-l19-q1",
+          "stem": "Why do the women decide not to use City Movers?",
+          "options": [
+            "It charges too much.",
+            "It damaged some furniture.",
+            "It is closed on weekends.",
+            "It is too far away."
+          ],
+          "answer": 2,
+          "explain": "男子說 City Movers 週末不工作，兩位女子都認為平日搬會損失一天的工作時間，所以不選。A 相反，City Movers 比較便宜；B 損壞家具沒有提到，Oakridge Furniture 只是朋友的公司；D 距離也沒有提到。"
+        },
+        {
+          "id": "t42-l19-q2",
+          "stem": "What does the man say about FastTrack Moving?",
+          "options": [
+            "It has the lowest price.",
+            "It will provide boxes.",
+            "It has several new trucks.",
+            "It only works on weekdays."
+          ],
+          "answer": 1,
+          "explain": "男子說 They'll also give us free boxes，give 換成 provide，意思相同。A 不對，FastTrack 貴兩百美元；C 卡車沒有提到；D 不對，他們星期六也可以來。"
+        },
+        {
+          "id": "t42-l19-q3",
+          "stem": "What will the man most likely do after lunch?",
+          "options": [
+            "Make a phone call",
+            "Pack some boxes",
+            "Visit a friend",
+            "Compare more quotations"
+          ],
+          "answer": 0,
+          "explain": "男子最後說 I'll call them right after lunch，所以會打電話。B 箱子是搬家公司會提供的東西，他沒有說要打包；C 的朋友是 Yuki 的朋友，也沒有說要去拜訪；D 報價已經比較完，也決定好公司了。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l20",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Welcome back, Ms. Walsh. How was the car?"
+        },
+        {
+          "speaker": "W2",
+          "text": "It was very comfortable, thanks. I parked it in space fourteen, and here's the key."
+        },
+        {
+          "speaker": "M1",
+          "text": "Thank you. And did you fill up the tank on your way here?"
+        },
+        {
+          "speaker": "W2",
+          "text": "Actually, I couldn't find a gas station nearby. Do I have to pay extra?"
+        },
+        {
+          "speaker": "M1",
+          "text": "I'm afraid so. I'll add a forty-dollar fuel charge to your bill."
+        },
+        {
+          "speaker": "W2",
+          "text": "That's fine. Could you email me the receipt? I need it for my expense report next week."
+        },
+        {
+          "speaker": "M1",
+          "text": "Certainly. By the way, if you're going to the airport, our free shuttle stops right outside. The next one leaves in five minutes."
+        },
+        {
+          "speaker": "W2",
+          "text": "Oh, perfect. I'll go and wait for it now."
+        }
+      ],
+      "scriptZh": "男：歡迎回來，Walsh 女士。這輛車開起來怎麼樣？女：非常舒適，謝謝。我把它停在十四號車位，鑰匙在這裡。男：謝謝。您來的路上有把油加滿嗎？女：其實我在附近找不到加油站。我需要多付錢嗎？男：恐怕是的。我會在您的帳單上加收四十美元的油費。女：沒關係。可以用電子郵件把收據寄給我嗎？我下星期報帳要用。男：當然可以。對了，如果您要去機場，我們的免費接駁車在門口就可以搭，下一班五分鐘後開。女：太好了，我現在就去等車。",
+      "questions": [
+        {
+          "id": "t42-l20-q1",
+          "stem": "Where most likely are the speakers?",
+          "options": [
+            "At a gas station",
+            "At a car rental office",
+            "At an airport gate",
+            "At an auto repair shop"
+          ],
+          "answer": 1,
+          "explain": "女子交還鑰匙，男子問有沒有加滿油並結算費用，這是在租車公司還車。A 女子說找不到加油站；C 不對，她還要搭接駁車才能到機場；D 對話中沒有提到修車。"
+        },
+        {
+          "id": "t42-l20-q2",
+          "stem": "Why does the woman have to pay extra?",
+          "options": [
+            "She returned the car late.",
+            "She lost a car key.",
+            "She parked in the wrong space.",
+            "She did not buy fuel."
+          ],
+          "answer": 3,
+          "explain": "女子說找不到加油站，所以沒有加油，男子因此加收油費（fuel charge）。A 遲還車沒有提到；B 不對，她已經交還鑰匙；C 她停在十四號車位，男子沒有說停錯。"
+        },
+        {
+          "id": "t42-l20-q3",
+          "stem": "What will the woman most likely do next?",
+          "options": [
+            "Write an expense report",
+            "Look for a gas station",
+            "Wait for a shuttle",
+            "Print a receipt"
+          ],
+          "answer": 2,
+          "explain": "女子最後說 I'll go and wait for it now，it 指五分鐘後開的接駁車。A 報帳是下星期的事；B 她已經同意付油費，不用再找加油站；D 收據由男子用電子郵件寄出，不是她要列印。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l21",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Attention, all passengers on Flight 482 to Singapore."
+        },
+        {
+          "speaker": "M1",
+          "text": "Because of heavy rain, your flight has been delayed and will now depart at 4:15 this afternoon."
+        },
+        {
+          "speaker": "M1",
+          "text": "The gate has also been changed from Gate 7 to Gate 12."
+        },
+        {
+          "speaker": "M1",
+          "text": "Boarding will begin at 3:30, so please be there by that time."
+        },
+        {
+          "speaker": "M1",
+          "text": "While you wait, you can get a free sandwich and a drink at the Sky Café."
+        },
+        {
+          "speaker": "M1",
+          "text": "Just show your boarding pass to the cashier."
+        },
+        {
+          "speaker": "M1",
+          "text": "If you need to catch another flight in Singapore, please speak to a staff member at the service desk now."
+        },
+        {
+          "speaker": "M1",
+          "text": "We apologize for the inconvenience and thank you for your patience."
+        }
+      ],
+      "scriptZh": "搭乘 482 號班機前往新加坡的所有旅客請注意。由於大雨，您的班機延誤，現在將於今天下午 4 點 15 分起飛。登機門也從 7 號改為 12 號。登機將於 3 點 30 分開始，請在那之前抵達登機門。等候期間，您可以在 Sky Café 免費領取一份三明治和一杯飲料，只要向收銀員出示登機證即可。如果您需要在新加坡轉搭其他班機，請現在就到服務櫃檯和工作人員說明。造成不便，我們深感抱歉，也謝謝您的耐心等候。",
+      "questions": [
+        {
+          "id": "t42-l21-q1",
+          "stem": "Why has the flight been delayed?",
+          "options": [
+            "A passenger is missing.",
+            "The weather is bad.",
+            "The plane needs repairs.",
+            "The crew is late."
+          ],
+          "answer": 1,
+          "explain": "廣播說 Because of heavy rain，延誤的原因是大雨，也就是天氣不好。A 的旅客失蹤、C 的飛機需要維修、D 的機組人員遲到，廣播中都沒有提到。"
+        },
+        {
+          "id": "t42-l21-q2",
+          "stem": "How can passengers get free food and a drink?",
+          "options": [
+            "By filling out a form",
+            "By going to the service desk",
+            "By using a coupon",
+            "By showing a boarding pass"
+          ],
+          "answer": 3,
+          "explain": "廣播說 Just show your boarding pass to the cashier，出示登機證就可以領取。A 的填表格和 C 的優惠券都沒有提到；B 的服務櫃檯是給要轉機的旅客去的，餐點要在 Sky Café 領取。"
+        },
+        {
+          "id": "t42-l21-q3",
+          "stem": "Who should speak to a staff member now?",
+          "options": [
+            "Passengers with a connecting flight",
+            "Passengers who want a refund",
+            "Passengers with heavy suitcases",
+            "Passengers traveling with children"
+          ],
+          "answer": 0,
+          "explain": "廣播請需要在新加坡 catch another flight 的旅客現在去找工作人員，connecting flight 就是要轉乘的班機。B 想退費、C 行李很重、D 帶小孩的旅客，廣播中都沒有提到。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l22",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Hello, this is a message for Ryan Murphy."
+        },
+        {
+          "speaker": "W2",
+          "text": "My name is Karen Olsen, and I'm calling from Bright Smile Dental Clinic."
+        },
+        {
+          "speaker": "W2",
+          "text": "You have an appointment with Dr. Evans at ten o'clock this Thursday morning."
+        },
+        {
+          "speaker": "W2",
+          "text": "Unfortunately, he has to attend a conference that day, so we need to find another time for you."
+        },
+        {
+          "speaker": "W2",
+          "text": "He can see you at ten o'clock on Friday or at two o'clock next Monday."
+        },
+        {
+          "speaker": "W2",
+          "text": "Please call us back at 555-0163 by five o'clock tomorrow and tell us which time is better."
+        },
+        {
+          "speaker": "W2",
+          "text": "Also, when you come in, please arrive ten minutes early to fill out a new insurance form."
+        },
+        {
+          "speaker": "W2",
+          "text": "Thank you, and we look forward to seeing you."
+        }
+      ],
+      "scriptZh": "您好，這是給 Ryan Murphy 的留言。我是 Karen Olsen，從 Bright Smile 牙醫診所打來。您預約了這個星期四早上十點看 Evans 醫師。很遺憾，他那天必須參加一場研討會，所以我們需要替您另外找時間。他可以在星期五十點，或下星期一兩點為您看診。請在明天五點以前回電 555-0163，告訴我們哪個時間比較方便。另外，您來看診時，請提早十分鐘到，填寫一份新的保險表格。謝謝您，期待見到您。",
+      "questions": [
+        {
+          "id": "t42-l22-q1",
+          "stem": "Why is the speaker calling?",
+          "options": [
+            "To ask for a late payment",
+            "To offer the listener a job",
+            "To reschedule an appointment",
+            "To introduce a new dentist"
+          ],
+          "answer": 2,
+          "explain": "留言說醫師星期四不在，we need to find another time for you，所以目的是更改預約時間。A 的逾期付款和 B 的提供工作都沒有提到；D 也不對，Evans 醫師是原本就約好的醫師，不是要介紹新的牙醫。"
+        },
+        {
+          "id": "t42-l22-q2",
+          "stem": "Why is Dr. Evans unavailable on Thursday?",
+          "options": [
+            "He will be at a conference.",
+            "He will be on vacation.",
+            "He is feeling sick.",
+            "He is moving to another clinic."
+          ],
+          "answer": 0,
+          "explain": "留言說 he has to attend a conference that day，他那天要參加研討會。B 的休假、C 的身體不舒服、D 的換到別家診所，留言中都沒有提到。"
+        },
+        {
+          "id": "t42-l22-q3",
+          "stem": "What should the listener do by five o'clock tomorrow?",
+          "options": [
+            "Complete a form",
+            "Return a phone call",
+            "Visit the clinic",
+            "Send an email"
+          ],
+          "answer": 1,
+          "explain": "留言說 Please call us back ... by five o'clock tomorrow，要在明天五點前回電。A 的填表格是看診當天提早十分鐘到時才做的事；C 的到診所是星期五或下星期一；D 的寄電子郵件沒有提到。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l23",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Before we finish today's meeting, I'd like to introduce our new online leave system."
+        },
+        {
+          "speaker": "M2",
+          "text": "Starting on June 1, we will no longer accept paper forms for vacation or sick leave."
+        },
+        {
+          "speaker": "M2",
+          "text": "Instead, you'll log in to the employee website, choose your dates, and click the Submit button."
+        },
+        {
+          "speaker": "M2",
+          "text": "Your supervisor will get an email right away and should reply within two days."
+        },
+        {
+          "speaker": "M2",
+          "text": "Another good thing is that you can check how many vacation days you have left at any time."
+        },
+        {
+          "speaker": "M2",
+          "text": "Grace Adeyemi from the IT department will give a short training session this Friday at three."
+        },
+        {
+          "speaker": "M2",
+          "text": "If you can't attend, don't worry."
+        },
+        {
+          "speaker": "M2",
+          "text": "I'll email everyone a video about the system this afternoon."
+        }
+      ],
+      "scriptZh": "在結束今天的會議之前，我想介紹我們新的線上請假系統。從 6 月 1 日開始，我們不再接受紙本的休假或病假單。你們要改成登入員工網站，選擇日期，然後按下「送出」按鈕。你的主管會馬上收到電子郵件，並應該在兩天內回覆。另一個好處是，你隨時可以查詢自己還剩幾天休假。資訊部的 Grace Adeyemi 會在這個星期五三點舉辦一場簡短的訓練。如果你不能參加，別擔心，我今天下午會把一支介紹這個系統的影片用電子郵件寄給大家。",
+      "questions": [
+        {
+          "id": "t42-l23-q1",
+          "stem": "What is the talk mainly about?",
+          "options": [
+            "A change in office hours",
+            "A plan to hire more workers",
+            "A new way to request time off",
+            "A problem with the company website"
+          ],
+          "answer": 2,
+          "explain": "說話者一開始就說要介紹 our new online leave system，也就是新的請假方式。A 的上班時間改變和 B 的增加人手都沒有提到；談話中提到員工網站，是說明要在那裡請假，沒有說 D 的網站有問題。"
+        },
+        {
+          "id": "t42-l23-q2",
+          "stem": "What does the speaker say is good about the system?",
+          "options": [
+            "Users will receive extra vacation days.",
+            "Users can see their remaining vacation days.",
+            "Supervisors do not need to reply to requests.",
+            "Users can call the IT department at any time."
+          ],
+          "answer": 1,
+          "explain": "說話者說 you can check how many vacation days you have left，可以查詢剩下的休假天數。A 說會得到額外的休假，意思不同；C 和內容相反，主管應該在兩天內回覆；D 借用了 at any time 和 IT department，但談話沒有說可以隨時打電話給資訊部。"
+        },
+        {
+          "id": "t42-l23-q3",
+          "stem": "What will the speaker do this afternoon?",
+          "options": [
+            "Lead a training session",
+            "Meet with supervisors",
+            "Collect paper forms",
+            "Send a video"
+          ],
+          "answer": 3,
+          "explain": "說話者說 I'll email everyone a video ... this afternoon，下午會寄影片。A 的訓練是星期五由 Grace Adeyemi 主持；B 的和主管開會沒有提到；C 也不對，談話只說 6 月 1 日起不再接受紙本表格。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l24",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Maple Tree Furniture is turning twenty this month, and we want you to celebrate with us!"
+        },
+        {
+          "speaker": "W1",
+          "text": "From now until Sunday, you can save on sofas, tables, beds, and lamps."
+        },
+        {
+          "speaker": "W1",
+          "text": "Our beautiful tables are made by local workers, and they're perfect for family meals."
+        },
+        {
+          "speaker": "W1",
+          "text": "And if your bedroom needs a fresh look, don't miss the new beds that arrived just this week."
+        },
+        {
+          "speaker": "W1",
+          "text": "Spend more than five hundred dollars, and we'll deliver your order for free."
+        },
+        {
+          "speaker": "W1",
+          "text": "You can see photos of every item on our website."
+        },
+        {
+          "speaker": "W1",
+          "text": "We're on Park Street, across from the train station, and we're open until nine every night."
+        },
+        {
+          "speaker": "W1",
+          "text": "Come and visit us today!"
+        }
+      ],
+      "scriptZh": "Maple Tree 家具店這個月滿二十歲了，我們想邀請您一起慶祝！從現在到星期日，購買沙發、桌子、床和燈具都有優惠。我們漂亮的桌子由本地工人製作，非常適合全家一起用餐。如果您的臥室需要新的樣貌，別錯過這個星期才剛到貨的新床。消費超過五百美元，我們就免費為您送貨。您可以在我們的網站上看到每一件商品的照片。我們在公園街，火車站對面，每天晚上營業到九點。今天就來逛逛吧！（圖表：沙發 85 折、桌子 8 折、床 75 折、燈具 7 折）",
+      "graphic": "Item | Discount\nSofas | 15% off\nTables | 20% off\nBeds | 25% off\nLamps | 30% off",
+      "questions": [
+        {
+          "id": "t42-l24-q1",
+          "stem": "What is the store celebrating?",
+          "options": [
+            "Its anniversary",
+            "A business award",
+            "A national holiday",
+            "The opening of a new branch"
+          ],
+          "answer": 0,
+          "explain": "廣告說 Maple Tree Furniture is turning twenty，表示這家店滿二十週年。B 的商業獎項、C 的國定假日和 D 的新分店開幕都沒有提到。"
+        },
+        {
+          "id": "t42-l24-q2",
+          "stem": "Look at the graphic. What is the discount on the items that arrived this week?",
+          "options": [
+            "15%",
+            "20%",
+            "25%",
+            "30%"
+          ],
+          "answer": 2,
+          "explain": "廣告說 the new beds that arrived just this week，這星期到貨的是床，對照圖表 Beds 是 25% off。A 是沙發的折扣；B 是桌子，廣告只說桌子由本地工人製作；D 是燈具的折扣。"
+        },
+        {
+          "id": "t42-l24-q3",
+          "stem": "How can customers get free delivery?",
+          "options": [
+            "By ordering on the website",
+            "By spending over $500",
+            "By joining a store club",
+            "By visiting after nine o'clock"
+          ],
+          "answer": 1,
+          "explain": "廣告說 Spend more than five hundred dollars, and we'll deliver your order for free，消費超過 500 美元就免運費。A 的網站只提到可以看商品照片；C 的加入會員沒有提到；D 的九點是每天打烊的時間。"
+        }
+      ]
+    },
+    {
+      "id": "t42-l25",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Good morning, and welcome to the City History Museum."
+        },
+        {
+          "speaker": "M1",
+          "text": "My name is Lucas Silva, and I'll be your guide today."
+        },
+        {
+          "speaker": "M1",
+          "text": "We'll start on the first floor, where you'll see old photographs of our city."
+        },
+        {
+          "speaker": "M1",
+          "text": "After that, we'll go up to the second floor to look at furniture and clothing from the last century."
+        },
+        {
+          "speaker": "M1",
+          "text": "The third floor is closed today because our staff members are setting up a new exhibition."
+        },
+        {
+          "speaker": "M1",
+          "text": "The tour will take about an hour, and it will end at the gift shop."
+        },
+        {
+          "speaker": "M1",
+          "text": "You may take photos, but please don't touch any of the items."
+        },
+        {
+          "speaker": "M1",
+          "text": "Now, before we begin, please put your large bags in the lockers behind you."
+        }
+      ],
+      "scriptZh": "早安，歡迎來到城市歷史博物館。我是 Lucas Silva，今天由我為各位導覽。我們會從一樓開始，各位會看到本市的老照片。接著，我們會上二樓，欣賞上個世紀的家具和服裝。三樓今天不開放，因為我們的工作人員正在布置新的展覽。導覽大約一小時，最後會在禮品店結束。各位可以拍照，但請不要觸摸任何展品。現在，在我們開始之前，請把大型包包放進各位身後的置物櫃。",
+      "questions": [
+        {
+          "id": "t42-l25-q1",
+          "stem": "What will the listeners see first on the tour?",
+          "options": [
+            "Furniture",
+            "Clothing",
+            "Maps",
+            "Photographs"
+          ],
+          "answer": 3,
+          "explain": "導覽員說 We'll start on the first floor, where you'll see old photographs，最先看到的是老照片。A 的家具和 B 的服裝在二樓，是之後才看的；C 的地圖沒有提到。"
+        },
+        {
+          "id": "t42-l25-q2",
+          "stem": "Why is the third floor closed today?",
+          "options": [
+            "The elevator is out of order.",
+            "The rooms are being painted.",
+            "A new exhibition is being prepared.",
+            "A private party is being held there."
+          ],
+          "answer": 2,
+          "explain": "導覽員說 our staff members are setting up a new exhibition，工作人員正在布置新展覽，所以三樓不開放。A 的電梯故障、B 的粉刷房間和 D 的私人派對都沒有提到。"
+        },
+        {
+          "id": "t42-l25-q3",
+          "stem": "What will the listeners most likely do next?",
+          "options": [
+            "Put away their large bags",
+            "Go to the gift shop",
+            "Take a group photo",
+            "Walk up to the second floor"
+          ],
+          "answer": 0,
+          "explain": "最後一句說 before we begin, please put your large bags in the lockers，所以接下來要先放好大型包包。B 的禮品店是導覽結束的地方；C 只提到可以拍照，沒有說要拍團體照；D 的二樓是看完一樓之後才去。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "t42-p1",
+      "stem": "Please read the instructions ___ before you turn on the machine.",
+      "options": [
+        "careful",
+        "care",
+        "carefully",
+        "caring"
+      ],
+      "answer": 2,
+      "explain": "空格要修飾動詞 read，說明「怎麼讀」，所以用副詞 carefully（仔細地）。careful 和 caring（體貼的）是形容詞，不能修飾動詞；care 是名詞或動詞，放在這裡文法不通。"
+    },
+    {
+      "id": "t42-p2",
+      "stem": "The assistant manager is responsible ___ training new employees.",
+      "options": [
+        "of",
+        "for",
+        "with",
+        "to"
+      ],
+      "answer": 1,
+      "explain": "be responsible for 是固定搭配，意思是「負責某件事」，後面接名詞或 V-ing。of 和 with 不和 responsible 搭配；responsible to 後面要接人，表示「對某人負責」，不能接 training 這件工作。"
+    },
+    {
+      "id": "t42-p3",
+      "stem": "Clearwater Design ___ its office to Park Avenue last month.",
+      "options": [
+        "moves",
+        "will move",
+        "has moved",
+        "moved"
+      ],
+      "answer": 3,
+      "explain": "last month 是明確的過去時間，用過去簡單式 moved。moves 是現在式，表示經常發生的事；will move 是未來式；has moved 是現在完成式，不能和 last month 這種明確的過去時間一起用。"
+    },
+    {
+      "id": "t42-p4",
+      "stem": "To receive a full ___, please return the item in its original box with your receipt.",
+      "options": [
+        "refund",
+        "expense",
+        "salary",
+        "loan"
+      ],
+      "answer": 0,
+      "explain": "把商品連同原包裝盒和收據一起退回，可以得到的是全額退款 full refund。expense 是支出、salary 是薪水、loan 是貸款，都不是退回商品會得到的東西。"
+    },
+    {
+      "id": "t42-p5",
+      "stem": "___ the restaurant was very crowded last night, we got a table right away.",
+      "options": [
+        "Because",
+        "Although",
+        "Despite",
+        "During"
+      ],
+      "answer": 1,
+      "explain": "「餐廳很擠」和「馬上就有位子」前後相反，空格後面又是完整句子，所以用 Although（雖然）。Because 表示原因，意思不合理；Despite 意思接近，但它是介系詞，後面不能直接接句子；During 也是介系詞，後面要接名詞。"
+    },
+    {
+      "id": "t42-p6",
+      "stem": "The ___ of the advertising campaign brought many new customers to the store.",
+      "options": [
+        "succeed",
+        "successful",
+        "successfully",
+        "success"
+      ],
+      "answer": 3,
+      "explain": "空格在 The 和 of 之間，要放名詞，所以用 success（成功）。succeed 是動詞，successful 是形容詞，successfully 是副詞，都不能單獨放在 The 和 of 中間當主詞。"
+    },
+    {
+      "id": "t42-p7",
+      "stem": "The broken elevator in the lobby ___ by a technician tomorrow morning.",
+      "options": [
+        "will repair",
+        "was repaired",
+        "will be repaired",
+        "has been repaired"
+      ],
+      "answer": 2,
+      "explain": "電梯是「被」技術人員修理，時間又是 tomorrow morning，所以用未來被動式 will be repaired。will repair 是主動，變成電梯去修理東西；was repaired 是過去式，has been repaired 是現在完成式，都和明天的時間不合。"
+    },
+    {
+      "id": "t42-p8",
+      "stem": "Customers ___ order more than ten boxes of paper will receive a 5 percent discount.",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "they"
+      ],
+      "answer": 0,
+      "explain": "空格要用關係代名詞說明是哪些 Customers，先行詞是人，後面又直接接動詞 order，所以用 who。which 用來指事物；whose 表示「某人的」，後面要先接名詞；they 不能連接句子，會讓句子多出一個主詞。"
+    },
+    {
+      "id": "t42-p9",
+      "stem": "Because of the heavy rain, the outdoor concert has been ___ until next Saturday.",
+      "options": [
+        "attended",
+        "postponed",
+        "invited",
+        "recommended"
+      ],
+      "answer": 1,
+      "explain": "因為大雨，後面又有 until next Saturday，所以是音樂會「延期」到下星期六，選 postponed。attended 是出席、invited 是邀請、recommended 是推薦，都不能和「因為大雨……到下星期六」搭配。"
+    },
+    {
+      "id": "t42-p10",
+      "stem": "After the renovation, the hotel lobby looks much more ___ than before.",
+      "options": [
+        "attract",
+        "attraction",
+        "attractive",
+        "attractively"
+      ],
+      "answer": 2,
+      "explain": "looks 在這裡是「看起來」，後面接形容詞來描述大廳，所以用 attractive（吸引人的）。attract 是動詞；attraction 是名詞，意思是吸引力或景點；attractively 是副詞，不能用來描述主詞 lobby 的樣子。"
+    },
+    {
+      "id": "t42-p11",
+      "stem": "All applications for the position must be submitted ___ 5:00 P.M. on Friday.",
+      "options": [
+        "by",
+        "until",
+        "within",
+        "during"
+      ],
+      "answer": 0,
+      "explain": "by 加時間點表示「最晚在……之前完成」，適合用在截止時間。until 表示動作一直持續到某時，但 submit 是一次就完成的動作；within 後面要接一段時間，例如 within two days；during 後面接一段期間，不接時間點。"
+    },
+    {
+      "id": "t42-p12",
+      "stem": "Highland Tools ___ more than thirty new workers since January.",
+      "options": [
+        "hires",
+        "will hire",
+        "is hiring",
+        "has hired"
+      ],
+      "answer": 3,
+      "explain": "since January 表示「從一月到現在」，要用現在完成式 has hired。hires 是現在簡單式，表示經常做的事；will hire 是未來式；is hiring 是現在進行式，這三個都不能說明從一月到現在累積的結果。"
+    },
+    {
+      "id": "t42-p13",
+      "stem": "The printer is still under warranty; ___, the repair will be free of charge.",
+      "options": [
+        "however",
+        "otherwise",
+        "therefore",
+        "instead"
+      ],
+      "answer": 2,
+      "explain": "還在保固期內，所以維修免費，前後是因果關係，用 therefore（因此）。however（然而）表示轉折；otherwise（否則）表示不這樣做的後果；instead（改為、反而）表示用另一件事取代，意思都不合理。"
+    },
+    {
+      "id": "t42-p14",
+      "stem": "Room 201 has a ___ of forty people, so we need a larger space for the seminar.",
+      "options": [
+        "capacity",
+        "variety",
+        "priority",
+        "duration"
+      ],
+      "answer": 0,
+      "explain": "後面說需要更大的空間，所以這裡是說 201 室最多能容納四十人，用 capacity（容納人數）。variety 是種類，priority 是優先事項，duration 是持續的時間，都不能表示房間可以容納多少人。"
+    },
+    {
+      "id": "t42-p15",
+      "stem": "The new machines are ___ faster than the ones we used last year.",
+      "options": [
+        "consider",
+        "considerably",
+        "considerable",
+        "consideration"
+      ],
+      "answer": 1,
+      "explain": "空格要修飾後面的比較級形容詞 faster，所以用副詞 considerably（相當、大幅地）。consider 是動詞，前面已經有 are；considerable 是形容詞，consideration 是名詞，都不能修飾 faster。"
+    }
+  ],
+  "reading": [
+    {
+      "id": "t42-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "memo",
+          "text": "To: All employees\nFrom: Henrik Larsen, Finance Department\nDate: March 3\nSubject: New rules for travel expenses\n\nStarting on April 1, Blue Harbor Shipping will have new rules for business trip expenses. Everyone who travels for work must submit an online expense report [1] ten days of the end of the trip.\n\nPlease attach a clear copy of every receipt. [2] For this reason, keep your receipts in a safe place while you are traveling.\n\nThe company will pay up to $150 per night for a hotel and up to $40 per day for meals. Any trip that costs more than $1,000 must [3] by your supervisor before you book it.\n\nTo help everyone understand the changes, we will hold a short [4] on March 20 in Conference Room B. A member of our team will show you how to use the online system and answer your questions. If you cannot attend, please call our office at extension 214."
+        }
+      ],
+      "documentZh": "收件人：全體員工。寄件人：財務部 Henrik Larsen。日期：3 月 3 日。主旨：差旅費的新規定。從 4 月 1 日開始，Blue Harbor Shipping 的出差費用將採用新規定。所有因公出差的人，都必須在出差結束後十天內提交線上費用報告。請附上每一張收據的清楚影本。沒有收據的報告會退還給您。因此，出差期間請把收據放在安全的地方。公司支付的飯店費用每晚最多 150 美元，餐費每天最多 40 美元。任何費用超過 1,000 美元的出差，都必須在預訂前由您的主管核准。為了幫助大家了解這些改變，我們將於 3 月 20 日在 B 會議室舉辦一場簡短的工作坊。我們團隊的一位成員會示範如何使用線上系統，並回答大家的問題。如果您無法參加，請撥分機 214 聯絡我們辦公室。",
+      "questions": [
+        {
+          "id": "t42-r1-q1",
+          "stem": "[1]",
+          "options": [
+            "during",
+            "within",
+            "by",
+            "since"
+          ],
+          "answer": 1,
+          "explain": "within ten days of ... 表示「在某件事之後的十天內」，說明交報告的期限，所以選 within。during 後面接活動或期間的名稱，例如 during the trip；by 後面接截止的時間點，例如 by Friday；since 表示「自從」，後面接過去開始的時間點。"
+        },
+        {
+          "id": "t42-r1-q2",
+          "stem": "[2]",
+          "options": [
+            "Reports without receipts will be returned to you.",
+            "The flight arrived much later than we expected.",
+            "The new office has a much larger parking area now.",
+            "Most hotels in the area offer a free breakfast."
+          ],
+          "answer": 0,
+          "explain": "前一句要求附上收據影本，後一句說因此要收好收據，中間應該說明沒有收據的後果，所以選「Reports without receipts will be returned to you.」。班機晚到、新辦公室的停車場更大、飯店提供免費早餐，都和收據無關，也不能作為收好收據的理由。"
+        },
+        {
+          "id": "t42-r1-q3",
+          "stem": "[3]",
+          "options": [
+            "approve",
+            "approving",
+            "have approved",
+            "be approved"
+          ],
+          "answer": 3,
+          "explain": "主詞是 Any trip，出差是「被」主管核准，後面又有 by your supervisor，所以用 must be approved。approve 和 have approved 都是主動，意思變成出差去核准別的事；approving 是 V-ing，不能直接放在助動詞 must 後面。"
+        },
+        {
+          "id": "t42-r1-q4",
+          "stem": "[4]",
+          "options": [
+            "inspection",
+            "ceremony",
+            "workshop",
+            "journey"
+          ],
+          "answer": 2,
+          "explain": "後面說會有人示範如何使用系統並回答問題，所以是教學性質的 workshop（工作坊、研習會）。inspection 是檢查，ceremony 是典禮，journey 是旅程，都不是在會議室教大家使用系統的活動。"
+        }
+      ]
+    },
+    {
+      "id": "t42-r2",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "letter",
+          "text": "Riverside Public Library\n\nMay 6\n\nDear Ms. Chou,\n\nWelcome to the Friends of the Library! Because of the [1] support of members like you, we can buy new books and offer free classes for children.\n\nYour membership card is enclosed with this letter. Please show it at the front desk [2] you visit us. With your card, you can borrow up to twenty books at a time and [3] a 10 percent discount at our café. You will also get our monthly newsletter by email.\n\nWe would like to invite you to our annual Friends Dinner on June 14 at 6:30 P.M. A local writer will talk about her new book, and then dinner will be served in the main hall. [4] To reserve your seat, please call 555-0178 or reply to this letter by June 7.\n\nThank you again for joining us. We look forward to meeting you in person.\n\nSincerely,\n\nKenji Mori\nLibrary Director"
+        }
+      ],
+      "documentZh": "Riverside 公共圖書館。5 月 6 日。親愛的 Chou 女士：歡迎加入圖書館之友！因為有您這樣的會員慷慨支持，我們才能購買新書，並為兒童提供免費課程。隨信附上您的會員卡。來圖書館時，請在櫃檯出示。憑這張卡，您一次最多可以借二十本書，並在我們的咖啡館享有九折優惠。您也會收到我們每月以電子郵件寄送的電子報。我們想邀請您參加 6 月 14 日晚上 6 點 30 分的年度圖書館之友晚宴。一位本地作家會談談她的新書，之後在大廳供應晚餐。這項活動不收費，但座位有限。如要保留座位，請在 6 月 7 日以前撥打 555-0178 或回覆這封信。再次感謝您的加入，我們期待與您親自見面。圖書館館長 Kenji Mori 敬上。",
+      "questions": [
+        {
+          "id": "t42-r2-q1",
+          "stem": "[1]",
+          "options": [
+            "generosity",
+            "generously",
+            "generous",
+            "more generously"
+          ],
+          "answer": 2,
+          "explain": "空格在 the 和名詞 support 之間，要用形容詞修飾 support，所以選 generous（慷慨的）。generosity 是名詞「慷慨」；generously 是副詞；more generously 是副詞的比較級。這三個都不能放在這裡修飾名詞 support。"
+        },
+        {
+          "id": "t42-r2-q2",
+          "stem": "[2]",
+          "options": [
+            "when",
+            "during",
+            "although",
+            "despite"
+          ],
+          "answer": 0,
+          "explain": "空格後面 you visit us 是完整句子，意思是「您來的時候」要出示會員卡，所以用連接詞 when。during 和 despite 是介系詞，後面不能直接接句子；although（雖然）可以接句子，但「雖然您來圖書館」意思不合理。"
+        },
+        {
+          "id": "t42-r2-q3",
+          "stem": "[3]",
+          "options": [
+            "receiving",
+            "receive",
+            "receives",
+            "to receive"
+          ],
+          "answer": 1,
+          "explain": "and 連接兩個同樣跟在 can 後面的動詞：can borrow ... and receive ...，所以用原形 receive。receiving 和 to receive 的形式都和 borrow 不一致；receives 加了 s，不能接在助動詞 can 後面。"
+        },
+        {
+          "id": "t42-r2-q4",
+          "stem": "[4]",
+          "options": [
+            "We hope that you enjoyed the talk and the meal.",
+            "Unfortunately, all of the seats have already been taken.",
+            "Your library books were due at the end of last month.",
+            "The event is free, but the number of seats is limited."
+          ],
+          "answer": 3,
+          "explain": "前面介紹晚宴，後面說如何保留座位，中間說明免費但座位有限最通順。「We hope that you enjoyed the talk and the meal.」是活動結束後才說的話；「Unfortunately, all of the seats have already been taken.」說座位全滿，和後面請人訂位矛盾；「Your library books were due at the end of last month.」談還書期限，和晚宴無關。"
+        }
+      ]
+    },
+    {
+      "id": "t42-r3",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "text message",
+          "text": "Emma Clark (10:02 A.M.): Hi, David. Are we still meeting for lunch at noon?\nDavid Cho (10:04 A.M.): I'm sorry, but my client meeting started late, and now it won't end until 12:30. Could we make it one o'clock instead?\nEmma Clark (10:05 A.M.): That's fine. Our table at Rosa's Diner is booked for noon, though. Should I call them and change the time?\nDavid Cho (10:07 A.M.): Please do. And ask for a quiet corner if you can. I want to go over Thursday's sales presentation with you.\nEmma Clark (10:08 A.M.): Good idea. I'll bring my laptop. The diner is on Oak Street, right?\nDavid Cho (10:10 A.M.): Yes, across from the bank. They're repairing the road this week, so there's nowhere to park.\nEmma Clark (10:11 A.M.): Then I'll leave my car at the office and take the subway. See you at one!"
+        }
+      ],
+      "documentZh": "Emma Clark（上午 10:02）：嗨，David。我們還是中午一起吃午餐嗎？David Cho（上午 10:04）：抱歉，我和客戶的會議比較晚開始，現在要到 12:30 才會結束。可以改成一點嗎？Emma Clark（上午 10:05）：沒問題。不過我們在 Rosa's Diner 訂的是中午的位子，要我打電話去改時間嗎？David Cho（上午 10:07）：麻煩你了。可以的話，請他們留一個安靜的角落。我想和你一起把星期四的業務簡報看過一遍。Emma Clark（上午 10:08）：好主意，我會帶筆電。餐館在 Oak 街，對吧？David Cho（上午 10:10）：對，在銀行對面。這星期那裡在修路，所以沒有地方可以停車。Emma Clark（上午 10:11）：那我把車留在公司，搭地鐵過去。一點見！",
+      "questions": [
+        {
+          "id": "t42-r3-q1",
+          "stem": "At 10:07 A.M., what does Mr. Cho most likely mean when he writes, \"Please do\"?",
+          "options": [
+            "He would like to order lunch now.",
+            "He wants the reservation changed.",
+            "He prefers a different restaurant.",
+            "He needs help with a client meeting."
+          ],
+          "answer": 1,
+          "explain": "前一句 Emma 問 Should I call them and change the time?，David 回答 Please do，就是請她打電話更改訂位時間。他沒有要現在點餐，也沒有說要換餐廳；和客戶的會議只是他想把午餐改到一點的原因，他沒有請 Emma 幫忙開會。"
+        },
+        {
+          "id": "t42-r3-q2",
+          "stem": "Why will Ms. Clark take the subway?",
+          "options": [
+            "Her car is being repaired.",
+            "She is running late for lunch.",
+            "She cannot park near the diner.",
+            "The diner is far from the bank."
+          ],
+          "answer": 2,
+          "explain": "David 說 there's nowhere to park（沒有地方停車），Emma 才決定把車留在公司、改搭地鐵。正在修的是道路，不是她的車；行程延誤的是 David，Emma 沒有遲到；餐館就在銀行對面，並不遠。"
+        }
+      ]
+    },
+    {
+      "id": "t42-r4",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "notice",
+          "text": "PINEWOOD CLINIC\nNotice: Parking Lot Closure\n\nOur parking lot on Hill Street will be closed from May 10 to May 14. During this time, workers will fix the cracks in the pavement and paint new lines. The lot will reopen on May 15.\n\nWhile the lot is closed, patients may use the public garage on Lake Avenue. Parking there is free for our patients, but you must show your appointment card to the garage attendant before you leave. Without a card, you will be charged the regular rate of $4 per hour.\n\nA shuttle will run between the garage and our main entrance every 15 minutes, from 8:00 A.M. to 6:00 P.M. If you have difficulty walking, please call 555-0142 at least one day before your visit, and a staff member will meet you at the garage.\n\nThe clinic will be open during its regular hours. We apologize for any inconvenience."
+        }
+      ],
+      "documentZh": "Pinewood 診所。公告：停車場關閉。本診所位於 Hill 街的停車場將於 5 月 10 日至 5 月 14 日關閉。這段期間，工人會修補地面的裂縫，並重新畫線。停車場將於 5 月 15 日重新開放。停車場關閉期間，病患可以使用 Lake 大道的公共停車場。本診所的病患可免費停車，但離開前必須向停車場人員出示預約卡。沒有預約卡的人，將按每小時 4 美元的一般費率收費。接駁車每 15 分鐘一班，往返公共停車場和診所大門，時間為上午 8:00 至下午 6:00。如果您行走不便，請至少在看診前一天撥打 555-0142，我們會有一位員工到停車場接您。診所將照常看診。造成不便，敬請見諒。",
+      "questions": [
+        {
+          "id": "t42-r4-q1",
+          "stem": "Why will the parking lot on Hill Street be closed?",
+          "options": [
+            "The clinic is moving to a new site.",
+            "A public garage will be built there.",
+            "A special event will be held there.",
+            "Repair work will be done on it."
+          ],
+          "answer": 3,
+          "explain": "公告說 workers will fix the cracks in the pavement and paint new lines，也就是要整修停車場。診所會照常看診，沒有要搬家；公共停車場在 Lake 大道，是已經有的設施，不是要新蓋的；文中也沒有提到任何活動。"
+        },
+        {
+          "id": "t42-r4-q2",
+          "stem": "What should patients do to park for free on Lake Avenue?",
+          "options": [
+            "Show an appointment card",
+            "Call the clinic a day before",
+            "Arrive before 8:00 A.M.",
+            "Take the shuttle to the clinic"
+          ],
+          "answer": 0,
+          "explain": "公告說離開前要出示 appointment card 才能免費停車。提前一天打電話是給行走不便、需要員工到停車場接送的人；上午 8:00 是接駁車開始行駛的時間；接駁車只是往返交通，和停車費無關。"
+        }
+      ]
+    },
+    {
+      "id": "t42-r5",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "advertisement",
+          "text": "SPEAK WITH CONFIDENCE!\nLakeside Language School\n\nDo you need to learn a new language for work or travel? Lakeside Language School offers courses in English, Spanish, and Japanese. There are never more than eight students in a class, so everyone has plenty of time to speak. All of our instructors have taught for at least five years.\n\nOur next courses start in the first week of September.\n\nCourse | Days | Time\nBeginner | Monday and Wednesday | 6:30 P.M.–8:00 P.M.\nAdvanced | Tuesday and Thursday | 6:30 P.M.–8:00 P.M.\nBusiness Conversation | Saturday | 10:00 A.M.–1:00 P.M.\n\nEach ten-week course costs $320. Register by August 20, and you will pay only $280. All class materials are included in the price.\n\nNot sure which course is right for you? Take the free 20-minute test on our website, and we will recommend a class that matches your level.\n\nIf you miss a lesson, don't worry. Every lesson is recorded, and students can watch it online later.\n\nVisit us at 25 Park Road or call 555-0167."
+        }
+      ],
+      "documentZh": "自信開口說！Lakeside 語言學校。您需要為了工作或旅行學習新的語言嗎？Lakeside 語言學校提供英語、西班牙語和日語課程。每班絕不超過八位學生，所以每個人都有充足的時間開口說。我們所有的老師都有至少五年的教學經驗。下一期課程將於九月的第一週開始。課程、上課日和時間如下：初級班，星期一和星期三，晚上 6:30 至 8:00；高級班，星期二和星期四，晚上 6:30 至 8:00；商務會話班，星期六，上午 10:00 至下午 1:00。每期課程為十週，費用 320 美元。8 月 20 日以前報名只要 280 美元，費用包含所有上課教材。不確定哪一門課適合您嗎？到我們的網站做 20 分鐘的免費測驗，我們會推薦符合您程度的班級。缺課也不用擔心，每堂課都會錄影，學生之後可以上網觀看。歡迎親臨 Park 路 25 號，或撥打 555-0167。",
+      "questions": [
+        {
+          "id": "t42-r5-q1",
+          "stem": "What is indicated about the classes?",
+          "options": [
+            "They meet only on weekdays.",
+            "They are small in size.",
+            "They are taught by new teachers.",
+            "They are held only in the evening."
+          ],
+          "answer": 1,
+          "explain": "廣告說 There are never more than eight students in a class，每班最多八人，所以是小班。商務會話班在星期六上午上課，所以「只在平日」和「只在晚上」都不對；老師都教了至少五年，不是新老師。"
+        },
+        {
+          "id": "t42-r5-q2",
+          "stem": "How much will a student who registers on August 25 pay for a course?",
+          "options": [
+            "$40",
+            "$280",
+            "$320",
+            "$360"
+          ],
+          "answer": 2,
+          "explain": "280 美元的優惠只到 8 月 20 日，8 月 25 日報名要付原價 320 美元。40 美元是兩種價格的差額；教材已經包含在費用裡，不需要再加錢，所以也不是 360 美元。"
+        },
+        {
+          "id": "t42-r5-q3",
+          "stem": "According to the advertisement, why should some people take a test?",
+          "options": [
+            "To receive a certificate",
+            "To pay a lower course fee",
+            "To get a job as an instructor",
+            "To find the right class"
+          ],
+          "answer": 3,
+          "explain": "廣告建議不確定該上哪門課的人做測驗，學校會推薦符合程度的班級。文中沒有提到證書；想付較低的費用，要在 8 月 20 日以前報名；廣告是在招收學生，不是徵求老師。"
+        }
+      ]
+    },
+    {
+      "id": "t42-r6",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "email",
+          "text": "To: Samuel Okafor\nFrom: Nina Petrova, Human Resources, Summit Electronics\nDate: June 8\nSubject: Service technician position\n\nDear Mr. Okafor,\n\nThank you for coming to our office last week. Mr. Ramos, who leads our repair team, was impressed with your knowledge of kitchen appliances.\n\nWe would like to invite you to a second interview. This time, you will be asked to inspect a broken machine, find the problem, and fix it. This will take about an hour, and all the tools you need will be provided. After that, you will have a short talk with our director about salary and working hours.\n\nWe can see you on June 15 at 10:00 A.M. or on June 16 at 2:00 P.M. Please reply by June 11 and let me know which time is better for you.\n\nWe also need a copy of your technician certificate, so please attach it to your reply. You do not have to send your references again. We have already contacted them.\n\nWe look forward to seeing you soon.\n\nSincerely,\nNina Petrova"
+        }
+      ],
+      "documentZh": "收件人：Samuel Okafor。寄件人：Summit Electronics 人力資源部 Nina Petrova。日期：6 月 8 日。主旨：維修技術員職位。Okafor 先生您好：謝謝您上星期來到我們公司。帶領維修團隊的 Ramos 先生對您的廚房家電知識印象深刻。我們想邀請您參加第二次面試。這一次，我們會請您檢查一台故障的機器，找出問題並修好它。這部分大約需要一小時，所需的工具全部由我們提供。之後，您會和我們的總監簡短談談薪水和工作時間。我們可以安排在 6 月 15 日上午 10:00，或 6 月 16 日下午 2:00。請在 6 月 11 日以前回信，告訴我哪個時間對您比較方便。我們還需要一份您的技術員證書影本，請附在回信中。您不必再寄一次推薦人資料，我們已經和他們聯絡過了。期待很快與您見面。Nina Petrova 敬上。",
+      "questions": [
+        {
+          "id": "t42-r6-q1",
+          "stem": "Why did Ms. Petrova write the email?",
+          "options": [
+            "To arrange another interview",
+            "To offer Mr. Okafor the position",
+            "To ask for a repair service",
+            "To introduce a new director"
+          ],
+          "answer": 0,
+          "explain": "信中說 We would like to invite you to a second interview，並提供兩個時間讓對方選，目的是安排第二次面試。公司還沒有決定錄取他；修機器是面試的內容，不是要請他來維修；總監只是面試時會談話的人，信的目的不是介紹新總監。"
+        },
+        {
+          "id": "t42-r6-q2",
+          "stem": "What will Mr. Okafor be asked to do on his next visit?",
+          "options": [
+            "Sign a work contract",
+            "Bring his own tools",
+            "Attend a training course",
+            "Show his repair skills"
+          ],
+          "answer": 3,
+          "explain": "信中說他要檢查一台故障的機器、找出問題並修好，也就是展示維修能力。信中只說會談薪水和工作時間，沒有說要簽合約；工具全部由公司提供，不用自己帶；也沒有提到訓練課程。"
+        },
+        {
+          "id": "t42-r6-q3",
+          "stem": "What should Mr. Okafor send with his reply?",
+          "options": [
+            "A list of references",
+            "A copy of a certificate",
+            "A photo of a machine",
+            "An updated resume"
+          ],
+          "answer": 1,
+          "explain": "信中說 We also need a copy of your technician certificate，並請他附在回信裡。推薦人公司已經聯絡過，所以不必再寄；機器照片和更新的履歷都沒有提到。"
+        }
+      ]
+    },
+    {
+      "id": "t42-r7",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "article",
+          "text": "Rossi's Bakery to Open Second Shop\n\nMILLBROOK, March 3 — For twelve years, people in Millbrook have lined up every morning for fresh bread at Rossi's Bakery. Next month, they will have another place to go. Owner Sofia Rossi will open a second shop on Station Street on April 5. —[1]—\n\nThe new shop is in an old bank building and is three times larger than the first one. It has a modern kitchen and forty seats, so customers can stay and enjoy their coffee and sandwiches. \"People often ask if they can eat here,\" said Ms. Rossi. \"Our first shop has no space for tables, so I always have to say no.\" —[2]—\n\nBusiness has grown quickly since the bakery started taking orders online two years ago. To meet the demand, Ms. Rossi will hire ten new employees this month. —[3]— Those who are interested can find an application form on the bakery's website.\n\nThe first shop on Mill Road will stay open and keep the same hours. —[4]— During the opening week on Station Street, customers will receive a free cookie with every purchase."
+        }
+      ],
+      "documentZh": "Rossi's 麵包店將開第二家店。Millbrook，3 月 3 日——十二年來，Millbrook 的居民每天早上都在 Rossi's 麵包店排隊買新鮮麵包。下個月，他們將多一個去處。老闆 Sofia Rossi 將於 4 月 5 日在 Station 街開設第二家店。新店位於一棟舊銀行大樓裡，面積是第一家店的三倍大，有現代化的廚房和四十個座位，顧客可以留下來享用咖啡和三明治。Rossi 女士說：「常常有人問能不能在這裡吃。我們第一家店沒有空間放桌子，所以我每次都只能說不行。」麵包店從兩年前開始接受網路訂購，生意從此快速成長。為了滿足需求，Rossi 女士這個月將僱用十名新員工。（插入句：他們所有人都會先在第一家店受訓兩週。）有興趣的人可以在麵包店的網站上找到應徵表格。Mill 路的第一家店會繼續營業，營業時間不變。Station 街新店開幕的那一週，顧客每次消費都能獲得一片免費餅乾。",
+      "questions": [
+        {
+          "id": "t42-r7-q1",
+          "stem": "What is the article mainly about?",
+          "options": [
+            "A change of owner at a bakery",
+            "The history of an old bank building",
+            "The growth of a local business",
+            "A popular recipe for fresh bread"
+          ],
+          "answer": 2,
+          "explain": "整篇報導在講地方麵包店生意成長，要開第二家店。老闆一直是 Sofia Rossi，沒有換人；舊銀行大樓只是新店的地點，文中沒有介紹它的歷史；文章提到新鮮麵包，但沒有談到食譜。"
+        },
+        {
+          "id": "t42-r7-q2",
+          "stem": "What can customers do at the new shop that they cannot do at the first one?",
+          "options": [
+            "Sit down and eat",
+            "Open a bank account",
+            "Order bread online",
+            "Take a baking class"
+          ],
+          "answer": 0,
+          "explain": "新店有四十個座位，第一家店則 has no space for tables，所以只有新店可以坐下來吃。新店開在舊銀行大樓裡，但不能開戶；網路訂購兩年前就有了，不是新店才有；烘焙課沒有提到。"
+        },
+        {
+          "id": "t42-r7-q3",
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"All of them will be trained at the first shop for two weeks.\"",
+          "options": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 2,
+          "explain": "All of them 要有前面提到的一群人，而且是需要受訓的人，所以放在 ten new employees 後面的 [3]。[1] 前面講的是老闆一個人和開幕日期；[2] 前面提到的是想在店裡吃東西的顧客，顧客不需要受訓；[4] 前面講的是第一家店的營業時間，沒有可以對應的人。"
+        }
+      ]
+    },
+    {
+      "id": "t42-r8",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "web page",
+          "text": "RIVERSIDE FITNESS CLUB\nHome | Membership | Classes | Contact Us\n\nFind the plan that fits your life!\n\nPlan | Monthly fee | Access hours | Extras\nBasic | $25 | Monday to Friday, 9:00 A.M.–4:00 P.M. | None\nStandard | $40 | Every day, 6:00 A.M.–11:00 P.M. | Two group classes a week\nPremium | $65 | Every day, 24 hours | All group classes and one personal training session a month\n\nAll members can use the exercise machines, the swimming pool, and the lockers.\n\nRegistration: New members pay a registration fee of $30. You do not have to pay this fee if you sign up for twelve months or longer.\n\nGuests: Standard and Premium members may bring one guest for free on Sundays. Guests must sign in at the front desk.\n\nChanges: You can move to a higher plan at any time through your online account. The new price will take effect the following month.\n\nCanceling: Please tell us in person or by email at least 30 days in advance. We do not accept cancellations by phone.\n\nDo you want to try the club before you join? Ask for a free one-day pass at the front desk."
+        }
+      ],
+      "documentZh": "Riverside 健身俱樂部。首頁、會員方案、課程、聯絡我們。找到適合您生活的方案！方案、月費、會員可使用的時間和額外服務如下：基本方案，25 美元，星期一至星期五上午 9:00 至下午 4:00，沒有額外服務；標準方案，40 美元，每天上午 6:00 至晚上 11:00，每週兩堂團體課；進階方案，65 美元，每天 24 小時，所有團體課，以及每月一次個人訓練。所有會員都可以使用健身器材、游泳池和置物櫃。報名：新會員需付 30 美元的註冊費。如果一次加入十二個月或更久，就不必付這筆費用。訪客：標準和進階方案的會員，星期日可以免費帶一位訪客。訪客必須在櫃檯登記。變更方案：您可以隨時透過線上帳戶升級方案，新價格將於下個月生效。取消會員：請至少提前 30 天親自或用電子郵件通知我們。我們不接受電話取消。想在加入前先體驗看看嗎？請向櫃檯索取免費的一日體驗券。",
+      "questions": [
+        {
+          "id": "t42-r8-q1",
+          "stem": "What is included in every membership plan?",
+          "options": [
+            "Entry on weekends",
+            "Group classes every week",
+            "A personal training session",
+            "Use of the swimming pool"
+          ],
+          "answer": 3,
+          "explain": "網頁說 All members can use the exercise machines, the swimming pool, and the lockers，所以每個方案都能使用游泳池。基本方案只限星期一到五，週末不能進場，也沒有團體課；個人訓練只有進階方案才有。"
+        },
+        {
+          "id": "t42-r8-q2",
+          "stem": "What is the lowest monthly fee for a person who can only exercise in the evening?",
+          "options": [
+            "$25",
+            "$30",
+            "$40",
+            "$65"
+          ],
+          "answer": 2,
+          "explain": "基本方案 25 美元只到下午 4:00，晚上不能用；標準方案每天開放到晚上 11:00，所以最低是 40 美元。進階方案 65 美元晚上也能用，但比較貴；30 美元是註冊費，不是月費。"
+        },
+        {
+          "id": "t42-r8-q3",
+          "stem": "How can new members avoid paying the registration fee?",
+          "options": [
+            "By choosing the Premium plan",
+            "By joining for at least a year",
+            "By bringing a friend on Sunday",
+            "By signing up at the front desk"
+          ],
+          "answer": 1,
+          "explain": "網頁說加入 twelve months or longer 就不必付註冊費，也就是至少一年。選進階方案不代表可以免註冊費；星期日帶訪客是會員的優惠，和註冊費無關；櫃檯是訪客登記和索取體驗券的地方。"
+        },
+        {
+          "id": "t42-r8-q4",
+          "stem": "What is true about canceling a membership?",
+          "options": [
+            "It requires advance notice.",
+            "It can be done by phone.",
+            "It takes effect the same day.",
+            "It costs an extra $30."
+          ],
+          "answer": 0,
+          "explain": "網頁要求 at least 30 days in advance，也就是要提前通知。俱樂部不接受電話取消；既然要提前 30 天，就不會當天生效；30 美元是新會員的註冊費，不是取消的費用。"
+        }
+      ]
+    },
+    {
+      "id": "t42-r9",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "flyer",
+          "text": "WILLOW STREET THEATER\nOpen House\nOctober 16, 10:00 A.M.–5:00 P.M.\n\nCome and see what happens behind the stage! Everyone is welcome, and you do not need a ticket to enter.\n\nTime | Activity | Place\n10:30 A.M. | Backstage Tour | Main entrance\n11:30 A.M. | Mask Making (ages 6 to 12) | Room 2\n1:30 P.M. | Acting for Beginners (ages 13 and over) | Room 5\n3:00 P.M. | Short play: The Lost Umbrella | Main hall\n\nYou must register for Mask Making and Acting for Beginners because space is limited. There is a $5 fee for Mask Making to cover the cost of materials. All other activities are free.\n\nTo register, visit our website by October 9. Groups of ten or more should email our group coordinator, Omar Farouk, at groups@willowstreet.example.com.\n\nThe café will be open all day. Free parking is available behind the theater."
+        },
+        {
+          "kind": "email",
+          "text": "To: Omar Farouk\nFrom: Ana Souza\nDate: October 4\nSubject: Visit on October 16\n\nDear Mr. Farouk,\n\nI am a teacher at Greenfield School, and I saw your flyer at the library. I would like to bring fourteen students to your open house. They are all nine or ten years old.\n\nThe students are excited about the workshop for their age group. Is there enough space for all of them? If not, we can send only half of the group.\n\nOur bus cannot get to the theater until 11:00, so we will miss the tour. Would it be possible to arrange another one for us after lunch?\n\nWe also hope to see the play, but we have to leave by 4:00. Could you tell me how long it is?\n\nThank you for your help.\n\nSincerely,\nAna Souza"
+        }
+      ],
+      "documentZh": "【傳單】Willow Street 劇院開放參觀日，10 月 16 日上午 10:00 至下午 5:00。來看看舞台後面的世界！歡迎所有人參加，入場不需要門票。時間、活動和地點如下：上午 10:30，後台導覽，大門口；上午 11:30，面具製作（6 至 12 歲），2 號室；下午 1:30，表演入門（13 歲以上），5 號室；下午 3:00，短劇《遺失的雨傘》，主廳。由於名額有限，面具製作和表演入門必須事先報名。面具製作收費 5 美元，用來支付材料費，其他活動全部免費。請在 10 月 9 日以前到我們的網站報名。十人以上的團體請寄電子郵件給團體活動負責人 Omar Farouk，信箱是 groups@willowstreet.example.com。咖啡廳整天營業，劇院後面有免費停車位。【電子郵件】收件人：Omar Farouk。寄件人：Ana Souza。日期：10 月 4 日。主旨：10 月 16 日參觀。Farouk 先生您好：我是 Greenfield 學校的老師，在圖書館看到貴劇院的傳單。我想帶十四位學生參加開放參觀日，他們都是九歲或十歲。學生們很期待適合他們年齡的工作坊。名額夠他們全部參加嗎？如果不夠，我們可以只讓一半的學生參加。我們的巴士要到 11:00 才能抵達劇院，所以會錯過導覽。可以在午餐後為我們另外安排一場嗎？我們也希望能看短劇，但必須在 4:00 以前離開。可以告訴我短劇有多長嗎？謝謝您的協助。Ana Souza 敬上。",
+      "questions": [
+        {
+          "id": "t42-r9-q1",
+          "stem": "What is indicated about the open house?",
+          "options": [
+            "Visitors can enter without a ticket.",
+            "Visitors must pay for parking.",
+            "It will be held at a public library.",
+            "It will take place over two days."
+          ],
+          "answer": 0,
+          "explain": "傳單說 you do not need a ticket to enter，所以沒有門票也能入場。劇院後面的停車位是免費的；圖書館只是 Souza 女士看到傳單的地方，活動在劇院舉行；日期只有 10 月 16 日一天。"
+        },
+        {
+          "id": "t42-r9-q2",
+          "stem": "Why did Ms. Souza most likely email Mr. Farouk instead of using the website?",
+          "options": [
+            "She missed the date for registration.",
+            "She wants to act in the play.",
+            "She needs to cancel her visit.",
+            "She is bringing a large group."
+          ],
+          "answer": 3,
+          "explain": "要對照兩篇：傳單說十人以上的團體要寫信給 Omar Farouk，信中說要帶十四位學生，所以她直接寫信。報名到 10 月 9 日，她 10 月 4 日就寫信了，沒有錯過；她是想看短劇，不是要演出；她是要安排參觀，不是取消。"
+        },
+        {
+          "id": "t42-r9-q3",
+          "stem": "Which activity will Ms. Souza's students probably register for?",
+          "options": [
+            "Backstage Tour",
+            "Mask Making",
+            "Acting for Beginners",
+            "The Lost Umbrella"
+          ],
+          "answer": 1,
+          "explain": "要對照兩篇：學生都是九歲或十歲，符合面具製作的 6 至 12 歲，而且這個活動需要報名。表演入門限 13 歲以上；10:30 的後台導覽他們趕不上；短劇《The Lost Umbrella》不需要報名。"
+        },
+        {
+          "id": "t42-r9-q4",
+          "stem": "Why will Ms. Souza's group miss the 10:30 tour?",
+          "options": [
+            "The tour is already full.",
+            "The students are too young.",
+            "Its bus will arrive too late.",
+            "The group has to leave early."
+          ],
+          "answer": 2,
+          "explain": "信中說 Our bus cannot get to the theater until 11:00，巴士 11:00 才到，所以趕不上 10:30 的導覽。文中沒有說導覽額滿，導覽也沒有年齡限制；必須在 4:00 以前離開，影響的是看短劇，不是早上的導覽。"
+        },
+        {
+          "id": "t42-r9-q5",
+          "stem": "What information does Ms. Souza ask for?",
+          "options": [
+            "The menu at the café",
+            "The price of the materials",
+            "The location of a room",
+            "The length of the play"
+          ],
+          "answer": 3,
+          "explain": "信中問 Could you tell me how long it is?，it 指的是短劇，所以她想知道短劇的長度。她沒有問咖啡廳的菜單；材料費 5 美元和活動的房間號碼，傳單上都已經寫了，她也沒有問。"
+        }
+      ]
+    },
+    {
+      "id": "t42-r10",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "invoice",
+          "text": "SUNRISE CLEANING\nInvoice No. 4471\nDate: May 2\nBill to: Crestview Books, 18 Center Street\nService period: April 1–30\n\nService | Visits | Price per visit | Total\nFloor cleaning | 4 | $60 | $240\nWindow cleaning | 2 | $45 | $90\nCarpet cleaning | 1 | $110 | $110\n\nTotal due: $440\nPayment due: May 20\nA late fee of $15 will be added after the due date."
+        },
+        {
+          "kind": "email",
+          "text": "To: Sunrise Cleaning\nFrom: Laura Schmidt, Crestview Books\nDate: May 4\nSubject: Invoice 4471\n\nHello,\n\nI received your invoice yesterday, and I think there is a mistake. Your team cleaned our windows only once in April. The second visit was canceled because of heavy rain, but you have charged us for both.\n\nThere is also another problem. After your team cleaned the carpet, I found a large crack in one of our display shelves. I have attached a photo.\n\nCould you please correct the invoice and tell me what you can do about the shelf? We have used your service for three years and have always been satisfied, so I hope we can settle this soon.\n\nLaura Schmidt\nStore Manager"
+        },
+        {
+          "kind": "email",
+          "text": "To: Laura Schmidt\nFrom: Anil Kumar, Sunrise Cleaning\nDate: May 5\nSubject: RE: Invoice 4471\n\nDear Ms. Schmidt,\n\nI am sorry for the trouble. You are right about the windows. I have taken the charge for the canceled visit off your bill, and you will receive a corrected invoice today. Because this was our mistake, you now have until May 31 to pay.\n\nThank you also for the photo. Our supervisor, Ethan Brooks, will visit your store on Thursday to look at the shelf. If our team caused the damage, we will cover the cost of a new one.\n\nSincerely,\nAnil Kumar\nCustomer Service Manager"
+        }
+      ],
+      "documentZh": "【請款單】Sunrise 清潔公司。請款單編號 4471。日期：5 月 2 日。付款人：Crestview 書店，Center 街 18 號。服務期間：4 月 1 日至 30 日。服務項目、次數、每次價格和小計如下：地板清潔，4 次，60 美元，共 240 美元；窗戶清潔，2 次，45 美元，共 90 美元；地毯清潔，1 次，110 美元，共 110 美元。應付總額：440 美元。付款期限：5 月 20 日。逾期將加收 15 美元滯納金。【第一封電子郵件】收件人：Sunrise 清潔公司。寄件人：Crestview 書店 Laura Schmidt。日期：5 月 4 日。主旨：4471 號請款單。您好：我昨天收到請款單，我想上面有一個錯誤。貴公司的團隊四月只清潔過一次窗戶。第二次因為大雨取消了，但貴公司收了兩次的費用。另外還有一個問題。貴公司的團隊清潔地毯之後，我發現店裡的一個展示架有一道很大的裂痕，我附上了照片。可以請您更正請款單，並告訴我展示架要怎麼處理嗎？我們使用貴公司的服務三年了，一直都很滿意，希望這件事能盡快解決。店經理 Laura Schmidt。【第二封電子郵件】收件人：Laura Schmidt。寄件人：Sunrise 清潔公司 Anil Kumar。日期：5 月 5 日。主旨：回覆：4471 號請款單。Schmidt 女士您好：很抱歉造成您的困擾。窗戶的部分您說得對。我已經從帳單中扣除取消的那一次費用，您今天會收到更正後的請款單。因為這是我們的錯誤，付款期限延到 5 月 31 日。也謝謝您提供照片。我們的主管 Ethan Brooks 星期四會到店裡查看展示架。如果是我們的團隊造成損壞，我們會支付新展示架的費用。客服經理 Anil Kumar 敬上。",
+      "questions": [
+        {
+          "id": "t42-r10-q1",
+          "stem": "Why did Ms. Schmidt write the first email?",
+          "options": [
+            "To end a cleaning contract",
+            "To complain about two problems",
+            "To ask for a new type of service",
+            "To praise the work of a supervisor"
+          ],
+          "answer": 1,
+          "explain": "她在信中反映兩件事：請款單多收了一次窗戶清潔費，以及展示架有裂痕。她說三年來一直很滿意，沒有要結束合約；她也沒有要求新的服務項目；主管 Ethan Brooks 是第二封信才提到的人，她沒有稱讚他。"
+        },
+        {
+          "id": "t42-r10-q2",
+          "stem": "Why was one window cleaning visit canceled?",
+          "options": [
+            "The weather was bad.",
+            "The store was closed.",
+            "A shelf was damaged.",
+            "A bill was not paid."
+          ],
+          "answer": 0,
+          "explain": "第一封信說 The second visit was canceled because of heavy rain，是因為下大雨，也就是天氣不好。文中沒有說書店休息；展示架的裂痕是清潔地毯之後才發現的，和取消無關；也沒有提到書店沒付帳單。"
+        },
+        {
+          "id": "t42-r10-q3",
+          "stem": "What will the total be on the corrected invoice?",
+          "options": [
+            "$330",
+            "$350",
+            "$395",
+            "$440"
+          ],
+          "answer": 2,
+          "explain": "要對照請款單和信件：取消的一次窗戶清潔是 45 美元，原本的總額 440 減 45，等於 395 美元。330 是扣掉地毯清潔 110 美元，350 是把兩次窗戶清潔 90 美元都扣掉，440 是更正前的金額。"
+        },
+        {
+          "id": "t42-r10-q4",
+          "stem": "In the second email, the word \"cover\" in paragraph 2 is closest in meaning to",
+          "options": [
+            "pay",
+            "hide",
+            "raise",
+            "report"
+          ],
+          "answer": 0,
+          "explain": "cover the cost of a new one 的意思是支付新展示架的費用，所以和 pay 最接近。cover 也有「遮住」的意思，但 hide（隱藏）不符合這裡的文意；raise 是提高，report 是報告，都不是 cover 在這裡的意思。"
+        },
+        {
+          "id": "t42-r10-q5",
+          "stem": "What is true about the payment Ms. Schmidt has to make?",
+          "options": [
+            "It must be made in cash.",
+            "It now includes a late fee.",
+            "It was received on May 4.",
+            "It can be made after May 20."
+          ],
+          "answer": 3,
+          "explain": "要對照請款單和第二封信：原本的期限是 5 月 20 日，Kumar 先生把期限延到 5 月 31 日，所以 5 月 20 日以後仍然可以付款。文中沒有規定要付現金；15 美元的滯納金要過期才會加收；5 月 4 日是 Schmidt 女士寫信的日期，她還沒有付款。"
+        }
+      ]
+    }
+  ]
+}

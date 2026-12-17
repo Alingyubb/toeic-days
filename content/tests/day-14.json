@@ -1,0 +1,429 @@
+{
+  "day": 14,
+  "title": "第二次階段測驗",
+  "goal": "檢查 Day 8～13 學過的單字、文法和題型，找出需要加強的地方。",
+  "listening": [
+    {
+      "id": "t14-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "What is Grace looking for in the storage room?"
+        }
+      ],
+      "scriptZh": "Grace 在儲藏室找什麼？（A）在最上面的架子上。（B）一個新的釘書機。（C）她今天看起來很累。",
+      "questions": [
+        {
+          "id": "t14-l1-q1",
+          "options": [
+            "On the top shelf.",
+            "A new stapler.",
+            "She looks tired today."
+          ],
+          "answer": 1,
+          "explain": "What is Grace looking for 問她正在找什麼東西，所以回答釘書機。A 回答的是地點；C 的 looks 是「看起來」，只是用相近的字混淆 looking for（尋找）。"
+        }
+      ]
+    },
+    {
+      "id": "t14-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "How many people attended the conference?"
+        }
+      ],
+      "scriptZh": "有多少人參加了那場大型會議？（A）大約兩百人。（B）三天。（C）在會議室裡。",
+      "questions": [
+        {
+          "id": "t14-l2-q1",
+          "options": [
+            "About two hundred.",
+            "For three days.",
+            "In the conference room."
+          ],
+          "answer": 0,
+          "explain": "How many people 問人數，A 的 two hundred 後面省略了 people，意思是大約兩百人。B 回答的是時間多長；C 回答的是地點，並重複 conference 來混淆。"
+        }
+      ]
+    },
+    {
+      "id": "t14-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Did you send the agenda to the committee?"
+        }
+      ],
+      "scriptZh": "你把議程寄給委員會了嗎？（A）總共六個人。（B）在購物中心附近。（C）有，我今天早上用電子郵件寄了。",
+      "questions": [
+        {
+          "id": "t14-l3-q1",
+          "options": [
+            "Six people in total.",
+            "Near the shopping center.",
+            "Yes, I emailed it this morning."
+          ],
+          "answer": 2,
+          "explain": "Did you 問事情做了沒有，C 回答已經寄了，it 就是議程。A 回答的是人數，只是讓人聯想到委員會的成員；B 回答的是地點，並用發音相近的 center 混淆 send。"
+        }
+      ]
+    },
+    {
+      "id": "t14-l4",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Why were you late for work this morning?"
+        }
+      ],
+      "scriptZh": "你今天早上上班為什麼遲到？（A）大約九點半。（B）橋上塞車。（C）時間是今天下午晚一點。",
+      "questions": [
+        {
+          "id": "t14-l4-q1",
+          "options": [
+            "At about nine thirty.",
+            "There was a traffic jam on the bridge.",
+            "It's later this afternoon."
+          ],
+          "answer": 1,
+          "explain": "Why 問原因，B 說橋上塞車，就是遲到的理由，句首不一定要有 because。A 回答的是幾點；C 說的是下午的時間，並用 later 混淆 late，兩者都沒有說原因。"
+        }
+      ]
+    },
+    {
+      "id": "t14-l5",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Is this your badge or Karen's?"
+        }
+      ],
+      "scriptZh": "這是你的識別證還是 Karen 的？（A）是的，她是。（B）我們的新分店在市中心。（C）是她的。",
+      "questions": [
+        {
+          "id": "t14-l5-q1",
+          "options": [
+            "Yes, she is.",
+            "Our new branch is downtown.",
+            "It's hers."
+          ],
+          "answer": 2,
+          "explain": "問句用 or 要對方二選一，C 的 hers 是「她的東西」，也就是 Karen 的識別證。二選一的問句通常不用 Yes 回答，而且 A 說的是她這個人，不是識別證；B 用發音相近的 branch 混淆 badge，內容無關。"
+        }
+      ]
+    },
+    {
+      "id": "t14-l6",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Can you explain the new parking rules to me?"
+        }
+      ],
+      "scriptZh": "你可以向我說明新的停車規定嗎？（A）你的桌上有一份講義。（B）孩子們正在公園裡玩。（C）我的飛機昨天準時降落。",
+      "questions": [
+        {
+          "id": "t14-l6-q1",
+          "options": [
+            "There's a handout on your desk.",
+            "The children are playing in the park.",
+            "My plane landed on time yesterday."
+          ],
+          "answer": 0,
+          "explain": "A 沒有直接說可以或不行，而是告訴對方桌上有講義，看了就能知道規定，這是間接回答。B 的 park 是「公園」，用來混淆 parking（停車）；C 用發音相近的 plane 混淆 explain，內容也和停車無關。"
+        }
+      ]
+    },
+    {
+      "id": "t14-l7",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "This grocery cart is too heavy for me."
+        }
+      ],
+      "scriptZh": "這台購物推車對我來說太重了。（A）我用信用卡付了錢。（B）她在雜貨店裡。（C）我來幫你推。",
+      "questions": [
+        {
+          "id": "t14-l7-q1",
+          "options": [
+            "I paid by card.",
+            "She's in the grocery store.",
+            "Let me push it for you."
+          ],
+          "answer": 2,
+          "explain": "對方說推車太重，C 主動說要幫忙推，是最自然的回應。A 用發音相近的 card 混淆 cart，說的是付款方式；B 只是重複 grocery，而且 She 沒有對應的人。"
+        }
+      ]
+    },
+    {
+      "id": "t14-l8",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "How much did you spend on office supplies?"
+        }
+      ],
+      "scriptZh": "你買辦公用品花了多少錢？（A）一些紙和信封。（B）只花了九十美元。（C）在市中心的商店。",
+      "questions": [
+        {
+          "id": "t14-l8-q1",
+          "options": [
+            "Some paper and envelopes.",
+            "Only ninety dollars.",
+            "At the store downtown."
+          ],
+          "answer": 1,
+          "explain": "How much did you spend 問花了多少錢，所以回答金額。A 回答的是買了哪些用品，C 回答的是在哪裡買，都沒有說到錢。"
+        }
+      ]
+    },
+    {
+      "id": "t14-l9",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Omar, I can't find the handouts for our sales meeting. It starts in twenty minutes."
+        },
+        {
+          "speaker": "M1",
+          "text": "Did you look in the cabinet? I put some papers there yesterday."
+        },
+        {
+          "speaker": "W1",
+          "text": "Yes, I did. The agenda and the minutes are there, but the handouts aren't."
+        },
+        {
+          "speaker": "M1",
+          "text": "Oh, now I remember. Nina took them to her desk to check the prices."
+        },
+        {
+          "speaker": "W1",
+          "text": "OK, I'll call her now. Can you bring the laptop to the meeting room?"
+        }
+      ],
+      "scriptZh": "女：Omar，我找不到我們業務會議的講義。會議再過二十分鐘就要開始了。男：你找過櫃子了嗎？我昨天放了一些文件在那裡。女：找過了。議程和會議紀錄都在，可是講義不在。男：喔，我想起來了。Nina 把講義拿到她的辦公桌去核對價格。女：好，我現在就打電話給她。你可以把筆電拿到會議室嗎？",
+      "questions": [
+        {
+          "id": "t14-l9-q1",
+          "stem": "What is the woman looking for?",
+          "options": [
+            "The agenda",
+            "The minutes",
+            "A cabinet key",
+            "Some handouts"
+          ],
+          "answer": 3,
+          "explain": "女子一開始就說 I can't find the handouts，所以她在找講義。A 的議程和 B 的會議紀錄都已經在櫃子裡找到了；C，對話提到櫃子，但沒有提到鑰匙。"
+        },
+        {
+          "id": "t14-l9-q2",
+          "stem": "Why did Nina take the papers to her desk?",
+          "options": [
+            "To make more copies",
+            "To check some prices",
+            "To show them to a client",
+            "To add a new topic"
+          ],
+          "answer": 1,
+          "explain": "男子說 Nina took them to her desk to check the prices，所以是為了核對價格。A 的多印幾份、C 的給客戶看和 D 的增加新主題，對話中都沒有提到。"
+        },
+        {
+          "id": "t14-l9-q3",
+          "stem": "What will the woman do next?",
+          "options": [
+            "Call a coworker",
+            "Bring a laptop",
+            "Print the agenda",
+            "Move a cabinet"
+          ],
+          "answer": 0,
+          "explain": "女子說 I'll call her now，her 指的是同事 Nina，所以選 A。B 的拿筆電是她請男子做的事；C，議程已經找到了，沒有說要列印；D，櫃子只是找東西的地方，沒有人要搬它。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "t14-p1",
+      "stem": "Ms. Rossi gave a ___ answer to every question.",
+      "options": [
+        "clearly",
+        "clear",
+        "clarify",
+        "clears"
+      ],
+      "answer": 1,
+      "explain": "空格前面有 a，後面有名詞 answer，中間要放形容詞 clear（清楚的）。clearly 是副詞，不能修飾名詞；clarify（說明清楚）和 clears 都是動詞，不能放在 a 和名詞中間。"
+    },
+    {
+      "id": "t14-p2",
+      "stem": "Visitors can ___ find our branch because it is near the station.",
+      "options": [
+        "easy",
+        "ease",
+        "easily",
+        "eases"
+      ],
+      "answer": 2,
+      "explain": "can 後面已經有原形動詞 find，句子不缺動詞，空格要放副詞來說明「怎麼找到」，所以用 easily（容易地）。easy 是形容詞，不能修飾動詞 find；ease 和 eases 在這裡會被當成動詞（減輕），後面不能再直接接動詞 find。"
+    },
+    {
+      "id": "t14-p3",
+      "stem": "Several workers ___ the old furniture to the truck right now.",
+      "options": [
+        "is carrying",
+        "carries",
+        "carrying",
+        "are carrying"
+      ],
+      "answer": 3,
+      "explain": "right now 表示現在正在做，用現在進行式；主詞 workers 是複數，所以用 are carrying。is carrying 和 carries 都要搭配單數主詞；carrying 前面少了 be 動詞，不能單獨當這句的動詞。"
+    },
+    {
+      "id": "t14-p4",
+      "stem": "How ___ furniture did the company buy for its new branch?",
+      "options": [
+        "much",
+        "many",
+        "long",
+        "often"
+      ],
+      "answer": 0,
+      "explain": "furniture（家具）是不可數名詞，問多少要用 how much。many 要接可數名詞的複數；how long 問時間或長度，how often 問次數，後面都不能直接接 furniture。"
+    },
+    {
+      "id": "t14-p5",
+      "stem": "The supervisors ___ three important topics at a meeting last Thursday.",
+      "options": [
+        "discuss",
+        "discussing",
+        "discussed",
+        "discusses"
+      ],
+      "answer": 2,
+      "explain": "last Thursday（上星期四）是過去的時間，所以用過去式 discussed。discuss 和 discusses 都是現在式，和 last Thursday 不合；discussing 前面少了 be 動詞，不能單獨當這句的動詞。"
+    },
+    {
+      "id": "t14-p6",
+      "stem": "Ms. Torres asked David and ___ to set up the projector.",
+      "options": [
+        "I",
+        "my",
+        "she",
+        "me"
+      ],
+      "answer": 3,
+      "explain": "空格在動詞 asked 後面，和 David 一起當受詞，所以用受格 me。可以先拿掉 David and 來判斷：asked me 才對。I 和 she 是主格，要放在動詞前面當主詞；my 後面要接名詞，這裡後面是 to set up。"
+    },
+    {
+      "id": "t14-p7",
+      "stem": "Passengers should ___ their tickets until the end of the trip.",
+      "options": [
+        "keep",
+        "keeps",
+        "kept",
+        "keeping"
+      ],
+      "answer": 0,
+      "explain": "should 後面的動詞要用原形，所以選 keep。keeps 多了 s，kept 是過去式，keeping 是動詞加 ing，這三個都不能直接放在 should 後面。"
+    },
+    {
+      "id": "t14-p8",
+      "stem": "Please put the stapler back in the ___ after you use it.",
+      "options": [
+        "crosswalk",
+        "drawer",
+        "receipt",
+        "opinion"
+      ],
+      "answer": 1,
+      "explain": "釘書機用完要放回可以收納東西的地方，所以選 drawer（抽屜）。crosswalk 是斑馬線，receipt 是收據，opinion 是意見，都不能用來收釘書機。"
+    },
+    {
+      "id": "t14-p9",
+      "stem": "The committee members had different ___, so the discussion took two hours.",
+      "options": [
+        "opinions",
+        "entrances",
+        "passengers",
+        "receipts"
+      ],
+      "answer": 0,
+      "explain": "後半句說討論花了兩個小時，原因是委員們的意見不同，所以選 opinions（意見）。entrances 是入口，passengers 是乘客，receipts 是收據，都不是討論很久的合理原因。"
+    },
+    {
+      "id": "t14-p10",
+      "stem": "The bakery sells bread at ___ prices, so many families shop there.",
+      "options": [
+        "occupied",
+        "affordable",
+        "difficult",
+        "outdoors"
+      ],
+      "answer": 1,
+      "explain": "很多家庭去那裡買，是因為價格不貴、負擔得起，所以選 affordable（價格合理的）。occupied 是「有人使用的」，用來說座位或房間；difficult 是「困難的」，不用來說價格；outdoors 是副詞「在戶外」，不能放在名詞 prices 前面。"
+    }
+  ],
+  "reading": [
+    {
+      "id": "t14-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "notice",
+          "text": "EASTGATE DEPARTMENT STORE\nWeekend Sale: This Saturday and Sunday Only!\n\nFloor | Items | Discount\n1 | Jewelry | 10%\n2 | Clothing | 30%\n3 | Furniture | 20%\n\n- Our usual hours are 10:00 A.M. to 8:00 P.M. On both sale days, we will open one hour early.\n- Get a free shopping bag when you spend $100 or more. Show your receipt at the service counter.\n- You can return clothing and furniture within seven days, but you cannot return jewelry.\n- Our parking lot is always crowded on weekends, so please take the subway. The station is across the street."
+        }
+      ],
+      "documentZh": "Eastgate 百貨公司。週末特賣：只有這個星期六和星期日！樓層、商品、折扣：1 樓，珠寶，9 折；2 樓，服飾，7 折；3 樓，家具，8 折。我們平常的營業時間是上午 10:00 到晚上 8:00。特賣的這兩天，我們會提早一小時開門。消費滿 100 美元，就可以得到一個免費購物袋，請到服務櫃檯出示收據。服飾和家具可以在七天內退貨，但是珠寶不能退貨。我們的停車場週末總是很擁擠，所以請搭地鐵。車站就在對街。",
+      "questions": [
+        {
+          "id": "t14-r1-q1",
+          "stem": "What is the purpose of the notice?",
+          "options": [
+            "To look for new employees",
+            "To describe a new subway station",
+            "To give details about a sale",
+            "To explain a change in parking prices"
+          ],
+          "answer": 2,
+          "explain": "標題寫 Weekend Sale，下面說明折扣、營業時間和退貨規定，所以目的是提供特賣的資訊。文中沒有提到要找新員工；地鐵站只是建議的交通方式，沒有說是新的；停車場只說很擁擠，沒有提到停車價格。"
+        },
+        {
+          "id": "t14-r1-q2",
+          "stem": "What time will the store open on Saturday?",
+          "options": [
+            "At 8:00 A.M.",
+            "At 9:00 A.M.",
+            "At 10:00 A.M.",
+            "At 11:00 A.M."
+          ],
+          "answer": 1,
+          "explain": "平常上午 10:00 開門，特賣的兩天會 open one hour early，提早一小時就是 9:00。8:00 是平常晚上關門的時間，不是上午開門的時間；10:00 是平常的開門時間；11:00 是晚一小時，和提早相反。"
+        },
+        {
+          "id": "t14-r1-q3",
+          "stem": "What is true about the jewelry?",
+          "options": [
+            "It is on the second floor.",
+            "It is 30 percent off.",
+            "It is only for members.",
+            "Customers cannot return it."
+          ],
+          "answer": 3,
+          "explain": "文中寫 you cannot return jewelry，所以珠寶不能退貨。珠寶在 1 樓，second floor 賣的是服飾；珠寶的折扣是 10%（9 折），30%（7 折）是服飾的折扣；文中沒有提到會員。"
+        }
+      ]
+    }
+  ]
+}

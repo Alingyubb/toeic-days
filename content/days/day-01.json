@@ -1,0 +1,1014 @@
+{
+  "day": 1,
+  "title": "認識公司裡的人",
+  "goal": "能說出自己的工作和身分，並正確使用 am、is、are。",
+  "words": [
+    {
+      "id": "w-name-n",
+      "word": "name",
+      "pos": "n.",
+      "ipa": "/neɪm/",
+      "zh": "名字",
+      "example": {
+        "en": "Please write your name here.",
+        "zh": "請在這裡寫下你的名字。"
+      },
+      "collocations": [
+        {
+          "en": "full name",
+          "zh": "全名"
+        },
+        {
+          "en": "company name",
+          "zh": "公司名稱"
+        }
+      ],
+      "usage": "填寫表格、報到登記",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-person-n",
+      "word": "person",
+      "pos": "n.",
+      "ipa": "/ˈpɝːsn/",
+      "zh": "人（單數）",
+      "example": {
+        "en": "Only one person can use this desk.",
+        "zh": "這張桌子只能一個人使用。"
+      },
+      "collocations": [
+        {
+          "en": "in person",
+          "zh": "親自、當面"
+        },
+        {
+          "en": "contact person",
+          "zh": "聯絡人"
+        }
+      ],
+      "usage": "說明人數、找聯絡窗口",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-people-n",
+      "word": "people",
+      "pos": "n.",
+      "ipa": "/ˈpiːpl/",
+      "zh": "人們（複數）",
+      "example": {
+        "en": "Ten people work on this floor.",
+        "zh": "有十個人在這層樓工作。"
+      },
+      "collocations": [
+        {
+          "en": "young people",
+          "zh": "年輕人"
+        },
+        {
+          "en": "a group of people",
+          "zh": "一群人"
+        }
+      ],
+      "usage": "Part 1 照片描述中的人群",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-work-v",
+      "word": "work",
+      "pos": "v.",
+      "ipa": "/wɝːk/",
+      "zh": "工作；運作",
+      "example": {
+        "en": "My sister works at a bank.",
+        "zh": "我姊姊在銀行工作。"
+      },
+      "collocations": [
+        {
+          "en": "work for a company",
+          "zh": "為一家公司工作"
+        },
+        {
+          "en": "work late",
+          "zh": "工作到很晚"
+        }
+      ],
+      "usage": "介紹職業、說明機器是否正常",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-worker-n",
+      "word": "worker",
+      "pos": "n.",
+      "ipa": "/ˈwɝːkɚ/",
+      "zh": "工作者、工人",
+      "example": {
+        "en": "The workers are wearing hard hats.",
+        "zh": "工人們戴著安全帽。"
+      },
+      "collocations": [
+        {
+          "en": "office worker",
+          "zh": "上班族"
+        },
+        {
+          "en": "factory worker",
+          "zh": "工廠工人"
+        }
+      ],
+      "usage": "Part 1 工地或工廠照片",
+      "category": "jobs",
+      "difficulty": 1
+    },
+    {
+      "id": "w-job-n",
+      "word": "job",
+      "pos": "n.",
+      "ipa": "/dʒɑːb/",
+      "zh": "工作、職位",
+      "example": {
+        "en": "He is looking for a new job.",
+        "zh": "他正在找新工作。"
+      },
+      "collocations": [
+        {
+          "en": "job interview",
+          "zh": "工作面試"
+        },
+        {
+          "en": "full-time job",
+          "zh": "全職工作"
+        }
+      ],
+      "usage": "徵才廣告、面試對話",
+      "category": "jobs",
+      "difficulty": 1
+    },
+    {
+      "id": "w-office-n",
+      "word": "office",
+      "pos": "n.",
+      "ipa": "/ˈɔːfɪs/",
+      "zh": "辦公室",
+      "example": {
+        "en": "Our office opens at nine.",
+        "zh": "我們辦公室九點開門。"
+      },
+      "collocations": [
+        {
+          "en": "office hours",
+          "zh": "上班時間"
+        },
+        {
+          "en": "head office",
+          "zh": "總公司"
+        }
+      ],
+      "usage": "詢問地點、公告開放時間",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-company-n",
+      "word": "company",
+      "pos": "n.",
+      "ipa": "/ˈkʌmpəni/",
+      "zh": "公司",
+      "example": {
+        "en": "The company sells computers online.",
+        "zh": "這家公司在網路上賣電腦。"
+      },
+      "collocations": [
+        {
+          "en": "run a company",
+          "zh": "經營公司"
+        },
+        {
+          "en": "company policy",
+          "zh": "公司規定"
+        }
+      ],
+      "usage": "公司介紹、新聞報導",
+      "category": "business",
+      "difficulty": 1
+    },
+    {
+      "id": "w-team-n",
+      "word": "team",
+      "pos": "n.",
+      "ipa": "/tiːm/",
+      "zh": "團隊、小組",
+      "example": {
+        "en": "There are five people on my team.",
+        "zh": "我的團隊有五個人。"
+      },
+      "collocations": [
+        {
+          "en": "sales team",
+          "zh": "業務團隊"
+        },
+        {
+          "en": "team leader",
+          "zh": "組長"
+        }
+      ],
+      "usage": "分配工作、介紹同事",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-boss-n",
+      "word": "boss",
+      "pos": "n.",
+      "ipa": "/bɔːs/",
+      "zh": "老闆、上司",
+      "example": {
+        "en": "I asked my boss for a day off.",
+        "zh": "我向老闆請了一天假。"
+      },
+      "collocations": [
+        {
+          "en": "my new boss",
+          "zh": "我的新上司"
+        },
+        {
+          "en": "report to one's boss",
+          "zh": "向上司報告"
+        }
+      ],
+      "usage": "同事之間的日常對話",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-manager-n",
+      "word": "manager",
+      "pos": "n.",
+      "ipa": "/ˈmænɪdʒɚ/",
+      "zh": "經理",
+      "example": {
+        "en": "The store manager helped us find the right size.",
+        "zh": "店經理幫我們找到合適的尺寸。"
+      },
+      "collocations": [
+        {
+          "en": "sales manager",
+          "zh": "業務經理"
+        },
+        {
+          "en": "project manager",
+          "zh": "專案經理"
+        }
+      ],
+      "usage": "信件署名、顧客反映問題",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-director-n",
+      "word": "director",
+      "pos": "n.",
+      "ipa": "/dəˈrektɚ/",
+      "zh": "主管、總監",
+      "example": {
+        "en": "The marketing director leads a team of twenty.",
+        "zh": "行銷總監帶領二十人的團隊。"
+      },
+      "collocations": [
+        {
+          "en": "managing director",
+          "zh": "總經理"
+        },
+        {
+          "en": "director of sales",
+          "zh": "業務總監"
+        }
+      ],
+      "usage": "職稱介紹、人事公告",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-employee-n",
+      "word": "employee",
+      "pos": "n.",
+      "ipa": "/ɪmˈplɔɪiː/",
+      "zh": "員工",
+      "example": {
+        "en": "Every employee needs an ID card to enter.",
+        "zh": "每位員工都需要識別證才能進入。"
+      },
+      "collocations": [
+        {
+          "en": "new employee",
+          "zh": "新進員工"
+        },
+        {
+          "en": "full-time employee",
+          "zh": "全職員工"
+        }
+      ],
+      "usage": "公司公告、員工手冊",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-staff-n",
+      "word": "staff",
+      "pos": "n.",
+      "ipa": "/stæf/",
+      "zh": "全體員工",
+      "example": {
+        "en": "The hotel staff were very kind to us.",
+        "zh": "飯店員工對我們非常親切。"
+      },
+      "collocations": [
+        {
+          "en": "staff meeting",
+          "zh": "員工會議"
+        },
+        {
+          "en": "staff member",
+          "zh": "一名員工"
+        }
+      ],
+      "usage": "稱呼整組人員，通常不加 s",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-coworker-n",
+      "word": "coworker",
+      "pos": "n.",
+      "ipa": "/ˈkoʊwɝːkɚ/",
+      "zh": "同事",
+      "example": {
+        "en": "I usually have lunch with my coworkers.",
+        "zh": "我通常和同事一起吃午餐。"
+      },
+      "collocations": [
+        {
+          "en": "former coworker",
+          "zh": "前同事"
+        },
+        {
+          "en": "help a coworker",
+          "zh": "幫助同事"
+        }
+      ],
+      "usage": "Part 3 辦公室對話",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-assistant-n",
+      "word": "assistant",
+      "pos": "n.",
+      "ipa": "/əˈsɪstənt/",
+      "zh": "助理",
+      "example": {
+        "en": "My assistant will send you the address.",
+        "zh": "我的助理會把地址寄給你。"
+      },
+      "collocations": [
+        {
+          "en": "sales assistant",
+          "zh": "店員"
+        },
+        {
+          "en": "assistant manager",
+          "zh": "副理"
+        },
+        {
+          "en": "an office assistant",
+          "zh": "辦公室助理"
+        }
+      ],
+      "usage": "轉接電話、安排行程",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-secretary-n",
+      "word": "secretary",
+      "pos": "n.",
+      "ipa": "/ˈsekrəteri/",
+      "zh": "祕書",
+      "example": {
+        "en": "Ms. Lin's secretary answered the phone.",
+        "zh": "林女士的祕書接了電話。"
+      },
+      "collocations": [
+        {
+          "en": "secretary to the president",
+          "zh": "總裁祕書"
+        },
+        {
+          "en": "ask the secretary",
+          "zh": "詢問祕書"
+        }
+      ],
+      "usage": "預約會面、電話留言",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-receptionist-n",
+      "word": "receptionist",
+      "pos": "n.",
+      "ipa": "/rɪˈsepʃənɪst/",
+      "zh": "櫃檯接待人員",
+      "example": {
+        "en": "The receptionist at the front desk gave me a map.",
+        "zh": "櫃檯的接待人員給了我一張地圖。"
+      },
+      "collocations": [
+        {
+          "en": "hotel receptionist",
+          "zh": "飯店櫃檯人員"
+        },
+        {
+          "en": "speak to the receptionist",
+          "zh": "和櫃檯人員說話"
+        }
+      ],
+      "usage": "飯店入住、診所或公司報到",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-engineer-n",
+      "word": "engineer",
+      "pos": "n.",
+      "ipa": "/ˌendʒɪˈnɪr/",
+      "zh": "工程師",
+      "example": {
+        "en": "An engineer is checking the machine.",
+        "zh": "一位工程師正在檢查機器。"
+      },
+      "collocations": [
+        {
+          "en": "software engineer",
+          "zh": "軟體工程師"
+        },
+        {
+          "en": "chief engineer",
+          "zh": "總工程師"
+        }
+      ],
+      "usage": "維修對話、職業介紹",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-intern-n",
+      "word": "intern",
+      "pos": "n.",
+      "ipa": "/ˈɪntɝːn/",
+      "zh": "實習生",
+      "example": {
+        "en": "Two interns will join us this summer.",
+        "zh": "今年夏天會有兩位實習生加入我們。"
+      },
+      "collocations": [
+        {
+          "en": "summer intern",
+          "zh": "暑期實習生"
+        },
+        {
+          "en": "train an intern",
+          "zh": "訓練實習生"
+        }
+      ],
+      "usage": "人事公告、新人訓練",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-department-n",
+      "word": "department",
+      "pos": "n.",
+      "ipa": "/dɪˈpɑːrtmənt/",
+      "zh": "部門",
+      "example": {
+        "en": "She is in the sales department.",
+        "zh": "她在業務部門。"
+      },
+      "collocations": [
+        {
+          "en": "sales department",
+          "zh": "業務部"
+        },
+        {
+          "en": "department store",
+          "zh": "百貨公司"
+        },
+        {
+          "en": "the marketing department",
+          "zh": "行銷部"
+        }
+      ],
+      "usage": "介紹單位、轉接電話",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-customer-n",
+      "word": "customer",
+      "pos": "n.",
+      "ipa": "/ˈkʌstəmɚ/",
+      "zh": "顧客",
+      "example": {
+        "en": "A customer is waiting at the counter.",
+        "zh": "有一位顧客在櫃檯等候。"
+      },
+      "collocations": [
+        {
+          "en": "customer service",
+          "zh": "顧客服務"
+        },
+        {
+          "en": "regular customer",
+          "zh": "常客"
+        }
+      ],
+      "usage": "商店對話、客服信件",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-client-n",
+      "word": "client",
+      "pos": "n.",
+      "ipa": "/ˈklaɪənt/",
+      "zh": "客戶",
+      "example": {
+        "en": "We had dinner with a client from Japan.",
+        "zh": "我們和一位日本來的客戶吃了晚餐。"
+      },
+      "collocations": [
+        {
+          "en": "meet a client",
+          "zh": "會見客戶"
+        },
+        {
+          "en": "important client",
+          "zh": "重要客戶"
+        }
+      ],
+      "usage": "專業服務的客戶，例如法律或設計公司",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-visitor-n",
+      "word": "visitor",
+      "pos": "n.",
+      "ipa": "/ˈvɪzɪtɚ/",
+      "zh": "訪客",
+      "example": {
+        "en": "All visitors must sign in first.",
+        "zh": "所有訪客都必須先登記。"
+      },
+      "collocations": [
+        {
+          "en": "visitor parking",
+          "zh": "訪客停車位"
+        },
+        {
+          "en": "visitor center",
+          "zh": "遊客中心"
+        }
+      ],
+      "usage": "大樓告示、參觀公告",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-meeting-n",
+      "word": "meeting",
+      "pos": "n.",
+      "ipa": "/ˈmiːtɪŋ/",
+      "zh": "會議",
+      "example": {
+        "en": "The meeting starts at ten.",
+        "zh": "會議十點開始。"
+      },
+      "collocations": [
+        {
+          "en": "have a meeting",
+          "zh": "開會"
+        },
+        {
+          "en": "meeting room",
+          "zh": "會議室"
+        },
+        {
+          "en": "a staff meeting",
+          "zh": "員工會議"
+        }
+      ],
+      "usage": "安排時間、更改行程",
+      "category": "meeting",
+      "difficulty": 1
+    },
+    {
+      "id": "w-email-n",
+      "word": "email",
+      "pos": "n.",
+      "ipa": "/ˈiːmeɪl/",
+      "zh": "電子郵件",
+      "example": {
+        "en": "I got an email from the bank this morning.",
+        "zh": "我今天早上收到銀行寄來的電子郵件。"
+      },
+      "collocations": [
+        {
+          "en": "send an email",
+          "zh": "寄電子郵件"
+        },
+        {
+          "en": "email address",
+          "zh": "電子郵件地址"
+        }
+      ],
+      "usage": "Part 7 最常見的文章類型之一",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-schedule-n",
+      "word": "schedule",
+      "pos": "n.",
+      "ipa": "/ˈskedʒuːl/",
+      "zh": "行程表、時間表",
+      "example": {
+        "en": "My schedule is full on Friday.",
+        "zh": "我星期五的行程滿了。"
+      },
+      "collocations": [
+        {
+          "en": "on schedule",
+          "zh": "按照進度"
+        },
+        {
+          "en": "train schedule",
+          "zh": "火車時刻表"
+        },
+        {
+          "en": "a busy schedule",
+          "zh": "忙碌的行程"
+        }
+      ],
+      "usage": "約時間、查詢班次",
+      "category": "meeting",
+      "difficulty": 2
+    }
+  ],
+  "grammar": {
+    "title": "be 動詞：am、is、are",
+    "points": [
+      {
+        "heading": "看主詞決定用哪一個",
+        "body": "I 用 am；he、she、it 和單數名詞用 is；you、we、they 和複數名詞用 are。",
+        "examples": [
+          {
+            "en": "I am an engineer.",
+            "zh": "我是工程師。"
+          },
+          {
+            "en": "The manager is in the office.",
+            "zh": "經理在辦公室。"
+          },
+          {
+            "en": "The clients are from Japan.",
+            "zh": "客戶們來自日本。"
+          }
+        ]
+      },
+      {
+        "heading": "否定句：在後面加 not",
+        "body": "is not 可以縮寫成 isn't，are not 可以縮寫成 aren't。am not 沒有自己的縮寫，要說 I'm not。",
+        "examples": [
+          {
+            "en": "She isn't at her desk.",
+            "zh": "她不在座位上。"
+          },
+          {
+            "en": "I'm not a manager.",
+            "zh": "我不是經理。"
+          }
+        ]
+      },
+      {
+        "heading": "疑問句：把 be 動詞移到最前面",
+        "body": "直述句 You are busy. 把 are 移到句首，就變成疑問句 Are you busy?",
+        "examples": [
+          {
+            "en": "Is the meeting at ten?",
+            "zh": "會議是十點嗎？"
+          },
+          {
+            "en": "Are they new employees?",
+            "zh": "他們是新員工嗎？"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d01-g1",
+        "stem": "I ___ a new employee here.",
+        "options": [
+          "is",
+          "am",
+          "are",
+          "be"
+        ],
+        "answer": 1,
+        "explain": "主詞是 I，要用 am。is 用於單數，are 用於 you 和複數，be 是原形，不能直接當這句的動詞。"
+      },
+      {
+        "id": "d01-g2",
+        "stem": "My coworkers ___ very friendly.",
+        "options": [
+          "am",
+          "is",
+          "be",
+          "are"
+        ],
+        "answer": 3,
+        "explain": "coworkers 有 s，是複數，所以用 are。am 只搭配 I，is 搭配單數，be 是原形。"
+      },
+      {
+        "id": "d01-g3",
+        "stem": "___ Mr. Chen in the office today?",
+        "options": [
+          "Is",
+          "Are",
+          "Am",
+          "Do"
+        ],
+        "answer": 0,
+        "explain": "Mr. Chen 是一個人，疑問句用 Is 開頭。Are 用於複數，Am 只搭配 I；句中沒有一般動詞，所以不用 Do。"
+      },
+      {
+        "id": "d01-g4",
+        "stem": "We ___ on the same team. She is in sales, and I am in design.",
+        "options": [
+          "am not",
+          "isn't",
+          "aren't",
+          "don't"
+        ],
+        "answer": 2,
+        "explain": "主詞 We 用 are，後句說兩人部門不同，所以用否定 aren't。am not 搭配 I，isn't 搭配單數，don't 後面要接一般動詞。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d01-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Where is the manager?"
+        }
+      ],
+      "scriptZh": "經理在哪裡？（A）她在會議室。（B）在九點。（C）是的，我是。",
+      "questions": [
+        {
+          "id": "d01-l1-q1",
+          "options": [
+            "She's in the meeting room.",
+            "At nine o'clock.",
+            "Yes, I am."
+          ],
+          "answer": 0,
+          "explain": "Where 問地點，所以回答在會議室。B 回答的是時間；Where 問句也不能用 C 的 Yes 回答。"
+        }
+      ]
+    },
+    {
+      "id": "d01-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Are you the new engineer?"
+        }
+      ],
+      "scriptZh": "你是新來的工程師嗎？（A）在辦公室。（B）是的，我今天開始上班。（C）機器是新的。",
+      "questions": [
+        {
+          "id": "d01-l2-q1",
+          "options": [
+            "In the office.",
+            "Yes, I start today.",
+            "The machine is new."
+          ],
+          "answer": 1,
+          "explain": "Are you 開頭的問句可以用 Yes 或 No 回答，B 還補充今天開始上班。A 回答地點，C 只是重複了 new 這個字。"
+        }
+      ]
+    },
+    {
+      "id": "d01-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "When is the staff meeting?"
+        }
+      ],
+      "scriptZh": "員工會議是什麼時候？（A）二樓。（B）全體員工。（C）明天早上。",
+      "questions": [
+        {
+          "id": "d01-l3-q1",
+          "options": [
+            "On the second floor.",
+            "All of the staff.",
+            "Tomorrow morning."
+          ],
+          "answer": 2,
+          "explain": "When 問時間，所以回答明天早上。A 回答的是地點，B 回答的是人，並重複 staff 來混淆。"
+        }
+      ]
+    },
+    {
+      "id": "d01-l4",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Who is that woman at the front desk?"
+        }
+      ],
+      "scriptZh": "櫃檯的那位女士是誰？（A）那張桌子很大。（B）她是接待人員。（C）在星期五。",
+      "questions": [
+        {
+          "id": "d01-l4-q1",
+          "options": [
+            "The desk is big.",
+            "She's the receptionist.",
+            "On Friday."
+          ],
+          "answer": 1,
+          "explain": "Who 問的是人，所以回答她的身分。A 只是重複 desk，C 回答的是時間。"
+        }
+      ]
+    },
+    {
+      "id": "d01-l5",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Is this your schedule?"
+        }
+      ],
+      "scriptZh": "這是你的行程表嗎？（A）不，是 Amy 的。（B）搭火車。（C）她很忙。",
+      "questions": [
+        {
+          "id": "d01-l5-q1",
+          "options": [
+            "No, it's Amy's.",
+            "By train.",
+            "She's busy."
+          ],
+          "answer": 0,
+          "explain": "對方問行程表是不是你的，A 說明那是 Amy 的。B 回答交通方式，C 的 She 在問句中沒有對應的人。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d01-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "email",
+          "text": "To: All staff\nFrom: Grace Wu, Office Manager\nSubject: New team member\n\nHello everyone,\n\nMark Brown is our new engineer. His first day is Monday, June 3. His desk is on the second floor, next to the meeting room.\n\nThere is a welcome lunch for Mark on Monday at noon. Please come and say hello.\n\nThank you,\nGrace"
+        }
+      ],
+      "documentZh": "收件人：全體員工。寄件人：辦公室經理 Grace Wu。主旨：新的團隊成員。大家好，Mark Brown 是我們的新工程師，他第一天上班是 6 月 3 日星期一。他的座位在二樓，會議室旁邊。星期一中午有一場歡迎 Mark 的午餐，請大家來打個招呼。謝謝，Grace。",
+      "questions": [
+        {
+          "id": "d01-r1-q1",
+          "stem": "Who is Mark Brown?",
+          "options": [
+            "An office manager",
+            "A client",
+            "A new engineer",
+            "A receptionist"
+          ],
+          "answer": 2,
+          "explain": "文中寫 Mark Brown is our new engineer，所以選新工程師。辦公室經理是寄件人 Grace，客戶和接待人員都沒有提到。"
+        },
+        {
+          "id": "d01-r1-q2",
+          "stem": "Where is Mark's desk?",
+          "options": [
+            "On the second floor",
+            "In the meeting room",
+            "At the front desk",
+            "On the first floor"
+          ],
+          "answer": 0,
+          "explain": "文中寫 on the second floor, next to the meeting room，是在二樓的會議室旁邊，不是在會議室裡面。櫃檯和一樓都沒有提到。"
+        },
+        {
+          "id": "d01-r1-q3",
+          "stem": "What is at noon on Monday?",
+          "options": [
+            "A staff meeting",
+            "A lunch",
+            "A job interview",
+            "A phone call"
+          ],
+          "answer": 1,
+          "explain": "文中寫 a welcome lunch for Mark on Monday at noon，是歡迎午餐。員工會議、面試和電話都沒有提到。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d01-p1",
+      "stem": "Ms. Lee ___ the director of our department.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 1,
+      "explain": "Ms. Lee 是一個人，用 is。are 用於 you 和複數，am 只搭配 I，be 是原形。"
+    },
+    {
+      "id": "d01-p2",
+      "stem": "The company has fifty ___.",
+      "options": [
+        "employee",
+        "employs",
+        "employees",
+        "employed"
+      ],
+      "answer": 2,
+      "explain": "fifty 表示五十位，後面要接複數名詞 employees。employee 是單數，employs 和 employed 都是動詞形式。"
+    },
+    {
+      "id": "d01-p3",
+      "stem": "Please send an ___ to the client at sales@example.com.",
+      "options": [
+        "email",
+        "office",
+        "engineer",
+        "name"
+      ],
+      "answer": 0,
+      "explain": "看到電子郵件地址 sales@example.com，就知道要寄一封 email。office 是辦公室，engineer 是工程師，都不能寄到電子信箱。name 的開頭是子音，前面要用 a。"
+    },
+    {
+      "id": "d01-p4",
+      "stem": "The two interns ___ not in the office today.",
+      "options": [
+        "is",
+        "am",
+        "be",
+        "are"
+      ],
+      "answer": 3,
+      "explain": "two interns 是複數，所以用 are。is 搭配單數，am 只搭配 I，be 是原形。"
+    },
+    {
+      "id": "d01-p5",
+      "stem": "The ___ is at ten in Room 3.",
+      "options": [
+        "visitor",
+        "meeting",
+        "worker",
+        "person"
+      ],
+      "answer": 1,
+      "explain": "句子說明時間和地點，所以主詞是會議 meeting。visitor、worker 和 person 都是人，不會用「在十點」來描述。"
+    },
+    {
+      "id": "d01-p6",
+      "stem": "My brother ___ for a computer company.",
+      "options": [
+        "work",
+        "worker",
+        "works",
+        "working"
+      ],
+      "answer": 2,
+      "explain": "主詞 My brother 是單數，現在式動詞要加 s，所以用 works。work 少了 s，worker 是名詞，working 前面需要 be 動詞。"
+    }
+  ]
+}

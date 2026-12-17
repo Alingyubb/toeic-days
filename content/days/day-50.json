@@ -1,0 +1,1014 @@
+{
+  "day": 50,
+  "title": "健康與公共服務",
+  "goal": "能聽懂和看懂看診預約與社區活動的資訊，並用 where、when 補充說明地點和時間。",
+  "words": [
+    {
+      "id": "w-clinic-n",
+      "word": "clinic",
+      "pos": "n.",
+      "ipa": "/ˈklɪnɪk/",
+      "zh": "診所",
+      "example": {
+        "en": "The clinic was full of sick people this morning.",
+        "zh": "今天早上診所裡擠滿了生病的人。"
+      },
+      "collocations": [
+        { "en": "a dental clinic", "zh": "牙醫診所" },
+        { "en": "an eye clinic", "zh": "眼科診所" },
+        { "en": "call the clinic", "zh": "打電話到診所" }
+      ],
+      "usage": "Part 3 打電話預約看診、Part 4 診所的電話語音",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-pharmacy-n",
+      "word": "pharmacy",
+      "pos": "n.",
+      "ipa": "/ˈfɑːrməsi/",
+      "zh": "藥局",
+      "example": {
+        "en": "Is there a pharmacy near here that sells cold medicine?",
+        "zh": "這附近有賣感冒藥的藥局嗎？"
+      },
+      "collocations": [
+        { "en": "a 24-hour pharmacy", "zh": "24 小時藥局" },
+        { "en": "a local pharmacy", "zh": "住家附近的藥局" }
+      ],
+      "usage": "Part 2 詢問哪裡可以領藥、商店營業時間告示",
+      "note": "開頭的 ph 發 f 的音。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-physician-n",
+      "word": "physician",
+      "pos": "n.",
+      "ipa": "/fɪˈzɪʃn/",
+      "zh": "醫師",
+      "example": {
+        "en": "Ask your physician before you take any new medicine.",
+        "zh": "服用任何新的藥之前，請先詢問你的醫師。"
+      },
+      "collocations": [
+        { "en": "a family physician", "zh": "家庭醫師" },
+        { "en": "see a physician", "zh": "看醫師" }
+      ],
+      "usage": "診所介紹、健康活動的小冊子",
+      "note": "比 doctor 正式。不要和 physicist（物理學家）弄混。",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-nurse-n",
+      "word": "nurse",
+      "pos": "n.",
+      "ipa": "/nɝːs/",
+      "zh": "護理師",
+      "example": {
+        "en": "A nurse took my temperature before the doctor came in.",
+        "zh": "醫生進來之前，護理師先幫我量了體溫。"
+      },
+      "collocations": [
+        { "en": "a school nurse", "zh": "學校護理師" },
+        { "en": "a head nurse", "zh": "護理長" }
+      ],
+      "usage": "Part 1 醫院照片、醫療機構的徵才廣告",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-prescription-n",
+      "word": "prescription",
+      "pos": "n.",
+      "ipa": "/prɪˈskrɪpʃn/",
+      "zh": "處方箋",
+      "example": {
+        "en": "The doctor wrote me a prescription for stronger medicine.",
+        "zh": "醫生開了一張藥效更強的處方箋給我。"
+      },
+      "collocations": [
+        { "en": "fill a prescription", "zh": "照處方領藥" },
+        { "en": "write a prescription", "zh": "開處方箋" },
+        { "en": "a prescription drug", "zh": "處方藥" }
+      ],
+      "usage": "Part 3 病人和藥局人員的對話",
+      "note": "fill a prescription 是「照處方配藥、領藥」，不是「填寫處方箋」。",
+      "category": "daily",
+      "difficulty": 4
+    },
+    {
+      "id": "w-medicine-n",
+      "word": "medicine",
+      "pos": "n.",
+      "ipa": "/ˈmedɪsn/",
+      "zh": "藥；醫學",
+      "example": {
+        "en": "This medicine will help you sleep better tonight.",
+        "zh": "這個藥會讓你今晚睡得比較好。"
+      },
+      "collocations": [
+        { "en": "take medicine", "zh": "吃藥" },
+        { "en": "cold medicine", "zh": "感冒藥" },
+        { "en": "study medicine", "zh": "學醫" }
+      ],
+      "usage": "藥品標籤說明、藥局裡的對話",
+      "note": "「吃藥」的動詞用 take，不用 eat。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-treatment-n",
+      "word": "treatment",
+      "pos": "n.",
+      "ipa": "/ˈtriːtmənt/",
+      "zh": "治療",
+      "example": {
+        "en": "After two months of treatment, his back stopped hurting.",
+        "zh": "治療兩個月後，他的背不再痛了。"
+      },
+      "collocations": [
+        { "en": "medical treatment", "zh": "醫療" },
+        { "en": "receive treatment", "zh": "接受治療" }
+      ],
+      "usage": "診所服務介紹、保險給付說明",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-symptom-n",
+      "word": "symptom",
+      "pos": "n.",
+      "ipa": "/ˈsɪmptəm/",
+      "zh": "症狀",
+      "example": {
+        "en": "A headache can be a symptom of too little sleep.",
+        "zh": "頭痛可能是睡眠不足的症狀。"
+      },
+      "collocations": [
+        { "en": "cold symptoms", "zh": "感冒症狀" },
+        { "en": "describe your symptoms", "zh": "描述你的症狀" }
+      ],
+      "usage": "預約看診時說明身體狀況、健康相關的文章",
+      "category": "daily",
+      "difficulty": 4
+    },
+    {
+      "id": "w-medical-record-n",
+      "word": "medical record",
+      "pos": "n.",
+      "ipa": "/ˌmedɪkl ˈrekɚd/",
+      "zh": "病歷",
+      "example": {
+        "en": "My medical record shows every illness I have had.",
+        "zh": "我的病歷記錄了我得過的每一種病。"
+      },
+      "collocations": [
+        { "en": "a copy of a medical record", "zh": "病歷影本" },
+        { "en": "update a medical record", "zh": "更新病歷" }
+      ],
+      "usage": "換診所時申請病歷影本、初診通知",
+      "note": "也常用複數 medical records。record 當名詞時，重音在第一音節。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-checkup-n",
+      "word": "checkup",
+      "pos": "n.",
+      "ipa": "/ˈtʃekʌp/",
+      "zh": "健康檢查",
+      "example": {
+        "en": "She feels fine, but she gets a checkup once a year.",
+        "zh": "她身體沒什麼不舒服，但每年會做一次健康檢查。"
+      },
+      "collocations": [
+        { "en": "a regular checkup", "zh": "定期健康檢查" },
+        { "en": "a dental checkup", "zh": "牙齒檢查" }
+      ],
+      "usage": "公司公告員工健檢、診所寄來的提醒",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-vaccination-n",
+      "word": "vaccination",
+      "pos": "n.",
+      "ipa": "/ˌvæksɪˈneɪʃn/",
+      "zh": "疫苗接種",
+      "example": {
+        "en": "Thanks to the vaccination, nobody in our office got sick this winter.",
+        "zh": "多虧打了疫苗，今年冬天我們辦公室沒有人生病。"
+      },
+      "collocations": [
+        { "en": "get a vaccination", "zh": "接種疫苗" },
+        { "en": "a vaccination record", "zh": "疫苗接種紀錄" }
+      ],
+      "usage": "社區健康活動公告、出國前的準備事項",
+      "category": "daily",
+      "difficulty": 4
+    },
+    {
+      "id": "w-insurance-coverage-n",
+      "word": "insurance coverage",
+      "pos": "n.",
+      "ipa": "/ɪnˈʃʊrəns ˌkʌvərɪdʒ/",
+      "zh": "保險保障範圍",
+      "example": {
+        "en": "Does your insurance coverage include a stay in the hospital?",
+        "zh": "你的保險保障範圍包含住院嗎？"
+      },
+      "collocations": [
+        { "en": "full insurance coverage", "zh": "完整的保險保障" },
+        { "en": "health insurance coverage", "zh": "健康保險保障" }
+      ],
+      "usage": "員工福利說明、看診前確認費用",
+      "note": "coverage 是不可數名詞，不加 s。",
+      "category": "finance",
+      "difficulty": 4
+    },
+    {
+      "id": "w-claim-form-n",
+      "word": "claim form",
+      "pos": "n.",
+      "ipa": "/ˈkleɪm fɔːrm/",
+      "zh": "理賠申請表",
+      "example": {
+        "en": "Use this claim form to ask your insurance company for payment.",
+        "zh": "請用這張理賠申請表向你的保險公司申請付款。"
+      },
+      "collocations": [
+        { "en": "fill out a claim form", "zh": "填寫理賠申請表" },
+        { "en": "submit a claim form", "zh": "提交理賠申請表" }
+      ],
+      "usage": "保險公司的信件、Part 7 表格類文章",
+      "category": "finance",
+      "difficulty": 4
+    },
+    {
+      "id": "w-community-n",
+      "word": "community",
+      "pos": "n.",
+      "ipa": "/kəˈmjuːnəti/",
+      "zh": "社區",
+      "example": {
+        "en": "Everyone in our community helped clean up the park.",
+        "zh": "我們社區的每個人都幫忙把公園打掃乾淨。"
+      },
+      "collocations": [
+        { "en": "a community center", "zh": "社區活動中心" },
+        { "en": "the local community", "zh": "當地社區" }
+      ],
+      "usage": "地方活動公告、公司公益活動的報導",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-volunteer-n",
+      "word": "volunteer",
+      "pos": "n. / v.",
+      "ipa": "/ˌvɑːlənˈtɪr/",
+      "zh": "志工；自願",
+      "example": {
+        "en": "We need volunteers to help at the school for free.",
+        "zh": "我們需要志工到學校免費幫忙。"
+      },
+      "collocations": [
+        { "en": "a hospital volunteer", "zh": "醫院志工" },
+        { "en": "volunteer to help", "zh": "自願幫忙" }
+      ],
+      "usage": "社區活動招募志工的公告和電子郵件",
+      "note": "重音在最後一個音節。名詞和動詞的拼法與發音都相同。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-charity-n",
+      "word": "charity",
+      "pos": "n.",
+      "ipa": "/ˈtʃerəti/",
+      "zh": "慈善機構",
+      "example": {
+        "en": "This charity gives free meals to people without homes.",
+        "zh": "這個慈善機構提供免費餐點給無家可歸的人。"
+      },
+      "collocations": [
+        { "en": "a charity event", "zh": "慈善活動" },
+        { "en": "give money to charity", "zh": "捐錢做慈善" }
+      ],
+      "usage": "募款活動邀請函、公司新聞稿",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-donation-n",
+      "word": "donation",
+      "pos": "n.",
+      "ipa": "/doʊˈneɪʃn/",
+      "zh": "捐款、捐贈",
+      "example": {
+        "en": "Her donation of $500 will buy books for the village school.",
+        "zh": "她捐的 500 美元會用來替村裡的學校買書。"
+      },
+      "collocations": [
+        { "en": "make a donation", "zh": "捐款" },
+        { "en": "collect donations", "zh": "收集捐款" },
+        { "en": "a blood donation", "zh": "捐血" }
+      ],
+      "usage": "慈善機構的感謝信、活動網頁",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-fundraising-n",
+      "word": "fundraising",
+      "pos": "n.",
+      "ipa": "/ˈfʌndreɪzɪŋ/",
+      "zh": "募款",
+      "example": {
+        "en": "Our school's fundraising brought in enough money for a new library.",
+        "zh": "我們學校的募款籌到了足夠的錢蓋新圖書館。"
+      },
+      "collocations": [
+        { "en": "a fundraising event", "zh": "募款活動" },
+        { "en": "a fundraising goal", "zh": "募款目標" }
+      ],
+      "usage": "慈善晚會或路跑活動的公告",
+      "note": "不可數名詞，常放在另一個名詞前面。",
+      "category": "finance",
+      "difficulty": 4
+    },
+    {
+      "id": "w-permit-n",
+      "word": "permit",
+      "pos": "n.",
+      "ipa": "/ˈpɝːmɪt/",
+      "zh": "許可證",
+      "example": {
+        "en": "You need a permit to park on this street.",
+        "zh": "你需要許可證才能在這條街上停車。"
+      },
+      "collocations": [
+        { "en": "a building permit", "zh": "建築許可證" },
+        { "en": "a parking permit", "zh": "停車許可證" },
+        { "en": "apply for a permit", "zh": "申請許可證" }
+      ],
+      "usage": "向市政府申請施工或辦活動的許可",
+      "note": "當名詞時重音在第一音節；當動詞「允許」時重音在第二音節，唸 /pɚˈmɪt/。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-license-n",
+      "word": "license",
+      "pos": "n.",
+      "ipa": "/ˈlaɪsns/",
+      "zh": "執照",
+      "example": {
+        "en": "After the car accident, he showed his license to the police.",
+        "zh": "車禍發生後，他把駕照拿給警察看。"
+      },
+      "collocations": [
+        { "en": "a driver's license", "zh": "駕照" },
+        { "en": "a business license", "zh": "營業執照" },
+        { "en": "renew a license", "zh": "更新執照" }
+      ],
+      "usage": "徵才條件、租車和報到時出示證件",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-application-fee-n",
+      "word": "application fee",
+      "pos": "n.",
+      "ipa": "/ˌæplɪˈkeɪʃn fiː/",
+      "zh": "申請費",
+      "example": {
+        "en": "The application fee is $50, and you cannot get it back.",
+        "zh": "申請費是 50 美元，而且不能退還。"
+      },
+      "collocations": [
+        { "en": "pay an application fee", "zh": "支付申請費" },
+        { "en": "an application fee of $30", "zh": "30 美元的申請費" }
+      ],
+      "usage": "申請執照、許可證或課程的說明",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-public-service-n",
+      "word": "public service",
+      "pos": "n.",
+      "ipa": "/ˌpʌblɪk ˈsɝːvɪs/",
+      "zh": "公共服務",
+      "example": {
+        "en": "The city library is a public service that everyone can use.",
+        "zh": "市立圖書館是每個人都能使用的公共服務。"
+      },
+      "collocations": [
+        { "en": "provide a public service", "zh": "提供公共服務" },
+        { "en": "improve public services", "zh": "改善公共服務" }
+      ],
+      "usage": "市政府公告、地方新聞報導",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-resident-n",
+      "word": "resident",
+      "pos": "n.",
+      "ipa": "/ˈrezɪdənt/",
+      "zh": "居民",
+      "example": {
+        "en": "Only residents of this building may use the pool.",
+        "zh": "只有這棟大樓的住戶可以使用游泳池。"
+      },
+      "collocations": [
+        { "en": "local residents", "zh": "當地居民" },
+        { "en": "a city resident", "zh": "市民" }
+      ],
+      "usage": "停水或施工公告、社區活動通知",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-medical-adj",
+      "word": "medical",
+      "pos": "adj.",
+      "ipa": "/ˈmedɪkl/",
+      "zh": "醫療的",
+      "example": {
+        "en": "Doctors need many years of medical training.",
+        "zh": "醫生需要接受很多年的醫學訓練。"
+      },
+      "collocations": [
+        { "en": "a medical center", "zh": "醫學中心" },
+        { "en": "medical care", "zh": "醫療照護" }
+      ],
+      "usage": "醫院名稱、保險文件和員工福利說明",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-healthy-adj",
+      "word": "healthy",
+      "pos": "adj.",
+      "ipa": "/ˈhelθi/",
+      "zh": "健康的",
+      "example": {
+        "en": "My grandfather is 90 and still very healthy.",
+        "zh": "我爺爺 90 歲了，身體還是很健康。"
+      },
+      "collocations": [
+        { "en": "a healthy diet", "zh": "健康的飲食" },
+        { "en": "stay healthy", "zh": "保持健康" }
+      ],
+      "usage": "健康講座公告、餐廳和食品廣告",
+      "note": "名詞是 health（健康）。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-exercise-v",
+      "word": "exercise",
+      "pos": "v. / n.",
+      "ipa": "/ˈeksɚsaɪz/",
+      "zh": "運動",
+      "example": {
+        "en": "They exercise at the gym for an hour after work.",
+        "zh": "他們下班後會在健身房運動一小時。"
+      },
+      "collocations": [
+        { "en": "exercise every day", "zh": "每天運動" },
+        { "en": "get some exercise", "zh": "做點運動" }
+      ],
+      "usage": "健身房廣告、Part 1 戶外活動照片",
+      "note": "名詞泛指「運動」時不可數；exercises 是指一個個的動作或練習題。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-pain-n",
+      "word": "pain",
+      "pos": "n.",
+      "ipa": "/peɪn/",
+      "zh": "疼痛",
+      "example": {
+        "en": "Lifting the heavy box gave me a pain in my back.",
+        "zh": "搬那個很重的箱子讓我的背痛了起來。"
+      },
+      "collocations": [
+        { "en": "back pain", "zh": "背痛" },
+        { "en": "be in pain", "zh": "感到疼痛" }
+      ],
+      "usage": "看診時說明哪裡不舒服、藥品廣告",
+      "note": "形容詞是 painful（疼痛的）。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-fever-n",
+      "word": "fever",
+      "pos": "n.",
+      "ipa": "/ˈfiːvɚ/",
+      "zh": "發燒",
+      "example": {
+        "en": "With a fever of 39 degrees, the boy stayed in bed.",
+        "zh": "那個男孩發燒到 39 度，所以躺在床上休息。"
+      },
+      "collocations": [
+        { "en": "have a fever", "zh": "發燒" },
+        { "en": "a high fever", "zh": "高燒" }
+      ],
+      "usage": "請病假的電話或訊息、看診對話",
+      "note": "「發燒」要說 have a fever，通常要有 a。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-dentist-n",
+      "word": "dentist",
+      "pos": "n.",
+      "ipa": "/ˈdentɪst/",
+      "zh": "牙醫",
+      "example": {
+        "en": "When my tooth started to hurt, I called the dentist.",
+        "zh": "我的牙齒開始痛的時候，就打電話給牙醫。"
+      },
+      "collocations": [
+        { "en": "see a dentist", "zh": "看牙醫" },
+        { "en": "a dentist appointment", "zh": "牙醫預約" }
+      ],
+      "usage": "Part 3 因為看牙醫而更改開會時間",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-recover-v",
+      "word": "recover",
+      "pos": "v.",
+      "ipa": "/rɪˈkʌvɚ/",
+      "zh": "康復、恢復",
+      "example": {
+        "en": "It took Anil three weeks to recover from his illness.",
+        "zh": "Anil 花了三週才從病中康復。"
+      },
+      "collocations": [
+        { "en": "recover from an illness", "zh": "從疾病中康復" },
+        { "en": "recover quickly", "zh": "很快康復" },
+        { "en": "recover lost data", "zh": "救回遺失的資料" }
+      ],
+      "usage": "說明同事請病假的情況、公司業績回升的新聞",
+      "note": "說明從什麼狀況恢復時，用 recover from。",
+      "category": "daily",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "關係副詞 where／when 與省略",
+    "points": [
+      {
+        "heading": "先看前面的名詞是地點還是時間",
+        "body": "想補充說明「哪一個地方」或「哪一個時間」時，可以在名詞後面接一段話。前面是地點，例如 clinic、city、website，通常用 where；前面是時間，例如 day、week、year，通常用 when。這裡的 where 和 when 不是在問問題，所以後面用直述句的順序，不用加 do 或 does。這兩個字叫做關係副詞。",
+        "examples": [
+          { "en": "This is the pharmacy where I buy my medicine.", "zh": "這是我買藥的藥局。" },
+          { "en": "Friday is the day when the nurse visits our office.", "zh": "星期五是護理師來我們辦公室的日子。" },
+          { "en": "The clinic has a website where you can book a checkup.", "zh": "這家診所有一個可以預約健康檢查的網站。" }
+        ]
+      },
+      {
+        "heading": "再看後面的句子有沒有缺主詞或受詞",
+        "body": "where 和 when 後面的句子很完整，不缺主詞，也不缺受詞。如果後面缺了主詞或受詞，就算前面是地點或時間，也要用 which 或 that。例如 a clinic that opens on Sundays，opens 前面沒有主詞；the clinic that we visited，visited 後面沒有受詞，所以都用 that（也可以用 which）。",
+        "examples": [
+          { "en": "I know a clinic where the doctors speak Chinese.", "zh": "我知道一家醫生會說中文的診所。（後面的句子完整）" },
+          { "en": "I know a clinic that opens on Sundays.", "zh": "我知道一家星期日有開的診所。（缺主詞）" },
+          { "en": "The clinic that we visited was very clean.", "zh": "我們去的那家診所很乾淨。（缺受詞）" }
+        ]
+      },
+      {
+        "heading": "省略：有時省掉 when，有時省掉前面的名詞",
+        "body": "前面是 the day、the time、the year 這類時間名詞時，when 常常可以省略，也可以換成 that。where 通常要寫出來，不要隨便省略。另外，the place、the time 這種意思很籠統的名詞也可以省掉，只留下 where 或 when，意思是「…的地方」或「…的時候」。如果名詞後面有逗號，where 和 when 就不能省略。",
+        "examples": [
+          { "en": "I remember the day I got my driver's license.", "zh": "我記得我拿到駕照的那一天。（省略 when）" },
+          { "en": "This is where patients pay their bills.", "zh": "這裡是病人付帳單的地方。（省略 the place）" },
+          { "en": "Winter is when many people get sick.", "zh": "冬天是很多人生病的時候。（省略 the time）" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d50-g1",
+        "stem": "This is the clinic ___ my sister works.",
+        "options": ["when", "where", "which", "who"],
+        "answer": 1,
+        "explain": "前面的 the clinic 是地點，後面的 my sister works 是完整的句子，所以用 where。when 要接在時間後面；which 後面的句子要缺主詞或受詞，但這裡沒有缺；who 要接在人後面。"
+      },
+      {
+        "id": "d50-g2",
+        "stem": "August is the month ___ the clinic is least busy.",
+        "options": ["where", "which", "whose", "when"],
+        "answer": 3,
+        "explain": "前面的 the month 是時間，後面的 the clinic is least busy 是完整的句子，所以用 when。where 要接在地點後面；which 後面的句子要缺主詞或受詞；whose 表示「誰的」，後面直接接名詞，中間不能再有 the。"
+      },
+      {
+        "id": "d50-g3",
+        "stem": "The pharmacy ___ is next to the bank stays open all night.",
+        "options": ["which", "where", "when", "who"],
+        "answer": 0,
+        "explain": "空格後面直接接 is，缺了主詞，而 the pharmacy 不是人，所以用 which。where 雖然能接在地點後面，但它後面的句子必須有主詞；when 要接在時間後面，後面也必須有主詞；who 要接在人後面。"
+      },
+      {
+        "id": "d50-g4",
+        "stem": "I still remember the day ___ this volunteer group.",
+        "options": ["who we started", "which we started", "we started", "when did we start"],
+        "answer": 2,
+        "explain": "the day 是時間，後面的 when 可以省略，所以 the day we started 就是「我們創立的那一天」。who 要接在人後面；which 後面的句子要缺主詞或受詞，但 we started this volunteer group 很完整；when did we start 是問句的順序，接在 the day 後面時要寫成 when we started。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d50-l1",
+      "part": 2,
+      "script": [
+        { "speaker": "W1", "text": "Where can I fill this prescription?" }
+      ],
+      "scriptZh": "我可以在哪裡照這張處方箋領藥？（A）對街有一家藥局。（B）是的，杯子是滿的。（C）一天兩次，飯後吃。",
+      "questions": [
+        {
+          "id": "d50-l1-q1",
+          "options": [
+            "There's a pharmacy across the street.",
+            "Yes, the glass is full.",
+            "Twice a day, after meals."
+          ],
+          "answer": 0,
+          "explain": "Where 問地點，A 說對街有藥局，正好回答去哪裡領藥。B 用 Yes 回答 Where 問句，而且 full 和 fill 的發音相近，是陷阱；C 說的是吃藥的次數和時間，不是地點。"
+        }
+      ]
+    },
+    {
+      "id": "d50-l2",
+      "part": 2,
+      "script": [
+        { "speaker": "M1", "text": "When is your next dental checkup?" }
+      ],
+      "scriptZh": "你下一次牙齒檢查是什麼時候？（A）用支票或信用卡。（B）在二樓的診所。（C）要到明年春天。",
+      "questions": [
+        {
+          "id": "d50-l2-q1",
+          "options": [
+            "By check or credit card.",
+            "At the clinic on the second floor.",
+            "Not until next spring."
+          ],
+          "answer": 2,
+          "explain": "When 問時間，C 的 Not until next spring 意思是「要到明年春天才有」。A 說的是付款方式，check 在這裡是「支票」，只是和 checkup 發音相近；B 回答的是地點。"
+        }
+      ]
+    },
+    {
+      "id": "d50-l3",
+      "part": 2,
+      "script": [
+        { "speaker": "W2", "text": "You don't look well. Do you have a fever?" }
+      ],
+      "scriptZh": "你看起來不太舒服。你發燒了嗎？（A）那也是我的最愛。（B）沒有，不過我頭很痛。（C）你穿藍色很好看。",
+      "questions": [
+        {
+          "id": "d50-l3-q1",
+          "options": [
+            "It's my favorite, too.",
+            "No, but my head hurts.",
+            "You look great in blue."
+          ],
+          "answer": 1,
+          "explain": "對方關心是不是發燒，B 先回答沒有，再說明自己頭痛。A 的 favorite 和 fever 發音相近，但說的是喜歡的東西；C 重複了 look 這個字，說的卻是對方穿的衣服顏色。"
+        }
+      ]
+    },
+    {
+      "id": "d50-l4",
+      "part": 3,
+      "script": [
+        { "speaker": "W1", "text": "Good morning, Pinewood Clinic. This is Hannah. How can I help you?" },
+        { "speaker": "M1", "text": "Hi, this is Lucas Silva. I had a checkup there in March. Now I have a pain in my back, and I'd like to see a doctor." },
+        { "speaker": "W1", "text": "I'm sorry to hear that. Dr. Patel can see you tomorrow at ten or on Thursday at two thirty." },
+        { "speaker": "M1", "text": "I work in the mornings, so Thursday is better for me." },
+        { "speaker": "W1", "text": "All right, Thursday at two thirty. And please don't go to Hill Road, where you had your last checkup. We moved to the medical center on Oak Street last month." },
+        { "speaker": "M1", "text": "Oh, I didn't know that. Could you send me the new address?" },
+        { "speaker": "W1", "text": "Sure. I'll text it to you right now. And please arrive ten minutes early to fill out a form." }
+      ],
+      "scriptZh": "女：早安，這裡是 Pinewood Clinic，我是 Hannah。有什麼可以為您服務的嗎？男：你好，我是 Lucas Silva。我三月在你們那裡做過健康檢查。現在我的背在痛，想要看醫生。女：很遺憾聽到您不舒服。Patel 醫師明天十點或星期四兩點半可以幫您看診。男：我早上要工作，所以星期四對我比較方便。女：好的，星期四兩點半。還有，請不要去 Hill Road，也就是您上次做健康檢查的地方。我們上個月搬到 Oak Street 的醫學中心了。男：喔，我不知道這件事。可以把新地址傳給我嗎？女：沒問題，我現在就傳簡訊給您。另外，請提早十分鐘到，填寫一份表格。",
+      "questions": [
+        {
+          "id": "d50-l4-q1",
+          "stem": "Why is the man calling?",
+          "options": [
+            "To get his test results",
+            "To make an appointment",
+            "To ask about his insurance",
+            "To apply for a job"
+          ],
+          "answer": 1,
+          "explain": "男子說他背痛，I'd like to see a doctor，所以是打電話預約看診，選 B。他三月做過健康檢查，但沒有要問檢查結果，所以 A 不對；C 的保險和 D 的應徵工作都沒有提到。"
+        },
+        {
+          "id": "d50-l4-q2",
+          "stem": "When will the man see Dr. Patel?",
+          "options": [
+            "Tomorrow morning",
+            "Tomorrow afternoon",
+            "Thursday morning",
+            "Thursday afternoon"
+          ],
+          "answer": 3,
+          "explain": "男子選了星期四，時間是 two thirty。他說早上要工作，所以兩點半是下午，選 D。A 是另一個可以選的時間，但他早上沒空；B 沒有提到，明天的時段是早上十點；C 不對，因為星期四的時段不在早上。"
+        },
+        {
+          "id": "d50-l4-q3",
+          "stem": "What does the woman say about the clinic?",
+          "options": [
+            "It has moved.",
+            "It has a new doctor.",
+            "It is closed on Thursdays.",
+            "It opens at two thirty."
+          ],
+          "answer": 0,
+          "explain": "女子說 We moved to the medical center on Oak Street last month，所以選 A。B 不對，她沒有說 Patel 醫師是新來的；C 不對，男子就是約在星期四；D 的兩點半是看診時間，不是診所開門的時間。"
+        }
+      ]
+    },
+    {
+      "id": "d50-l5",
+      "part": 4,
+      "script": [
+        { "speaker": "M2", "text": "Thank you for calling Hilltop Dental Clinic." },
+        { "speaker": "M2", "text": "We are closed today because of the national holiday." },
+        { "speaker": "M2", "text": "We will open again tomorrow morning at nine." },
+        { "speaker": "M2", "text": "To book a checkup, please visit our website, where you can see all the available times." },
+        { "speaker": "M2", "text": "If you need a copy of your medical record, press two and leave your name and phone number." },
+        { "speaker": "M2", "text": "If you are in serious pain and need to see a dentist today, please call the City Medical Center at 555-0162." },
+        { "speaker": "M2", "text": "A dentist is on duty there twenty-four hours a day." },
+        { "speaker": "M2", "text": "We look forward to seeing you soon." }
+      ],
+      "scriptZh": "感謝您致電 Hilltop 牙醫診所。因為今天是國定假日，我們休診。我們明天早上九點會再開始看診。如果要預約檢查，請到我們的網站，您可以在上面看到所有可以預約的時間。如果您需要病歷影本，請按 2，並留下您的姓名和電話號碼。如果您非常疼痛，今天就需要看牙醫，請撥打 555-0162 聯絡市立醫學中心。那裡 24 小時都有牙醫值班。期待很快見到您。",
+      "questions": [
+        {
+          "id": "d50-l5-q1",
+          "stem": "Why is the clinic closed today?",
+          "options": [
+            "The employees are in training.",
+            "The office is being painted.",
+            "It is a holiday.",
+            "The dentist is sick."
+          ],
+          "answer": 2,
+          "explain": "錄音說 We are closed today because of the national holiday，所以選 C。A 的員工訓練、B 的粉刷辦公室和 D 的牙醫生病都沒有提到。"
+        },
+        {
+          "id": "d50-l5-q2",
+          "stem": "What can callers do on the website?",
+          "options": [
+            "Book a checkup",
+            "Pay a bill",
+            "Get a medical record",
+            "Leave a phone number"
+          ],
+          "answer": 0,
+          "explain": "錄音說 To book a checkup, please visit our website，所以選 A。B 的付帳單沒有提到；C 的病歷和 D 的留下電話號碼都是在電話中按 2 之後的步驟，不是在網站上做的。"
+        },
+        {
+          "id": "d50-l5-q3",
+          "stem": "What should people in serious pain do today?",
+          "options": [
+            "Press two",
+            "Call a medical center",
+            "Send an email",
+            "Go to a pharmacy"
+          ],
+          "answer": 1,
+          "explain": "錄音請非常疼痛、今天就要看牙醫的人 call the City Medical Center，所以選 B。A 的按 2 是給需要病歷影本的人；C 的寄電子郵件和 D 的去藥局都沒有提到。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d50-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "brochure",
+          "text": "Free Community Health Day\nMay 18, 9:00 A.M. to 3:00 P.M.\nLakeside Community Center, 40 Park Road\n\nWhen was the last time you had a checkup? Health Day is a day when all local residents can see a nurse or a physician at no cost. You do not need insurance or an appointment.\n\nWhat we offer\n- Basic checkups: Nurses will check your weight, eyes, and heart.\n- Vaccinations: These are only for residents who are 60 or older. Please bring your ID card.\n- Dental care: Dentist Henrik Larsen will show children how to brush their teeth.\n- Exercise class: At 11:00 A.M., come to the yard, where Karen Olsen will teach easy exercises for office workers.\n\nPlease note: Our physicians cannot write prescriptions at this event. If you need treatment, they will give you a list of clinics near your home.\n\nWe need volunteers!\nCan you help us welcome visitors or set up tables? Please call Grace Adeyemi at 555-0127 by May 10. All volunteers will receive a free lunch from Greenfield Market."
+        }
+      ],
+      "documentZh": "免費社區健康日。5 月 18 日上午 9:00 到下午 3:00。Lakeside 社區活動中心，Park Road 40 號。您上一次做健康檢查是什麼時候？健康日這一天，所有當地居民都可以免費找護理師或醫師看診。您不需要有保險，也不需要預約。我們提供的服務：基本檢查：護理師會檢查您的體重、眼睛和心臟。疫苗接種：只提供給 60 歲以上的居民，請攜帶身分證。牙齒保健：牙醫 Henrik Larsen 會教小朋友怎麼刷牙。運動課程：上午 11:00 請到院子，Karen Olsen 會在那裡教上班族做簡單的運動。請注意：我們的醫師在這場活動中不能開處方箋。如果您需要治療，他們會給您一份您家附近的診所名單。我們需要志工！您可以幫我們接待訪客或布置桌子嗎？請在 5 月 10 日以前撥打 555-0127 聯絡 Grace Adeyemi。所有志工都會得到 Greenfield Market 提供的免費午餐。",
+      "questions": [
+        {
+          "id": "d50-r1-q1",
+          "stem": "What is the purpose of the brochure?",
+          "options": [
+            "To advertise a new medical clinic",
+            "To explain an insurance plan",
+            "To collect money for a charity",
+            "To introduce a free health event"
+          ],
+          "answer": 3,
+          "explain": "標題是 Free Community Health Day，內容介紹當天的各種免費服務，所以選 To introduce a free health event。活動在社區活動中心舉行，不是在宣傳新診所；文中只說不需要保險，沒有介紹保險方案；文中徵求的是志工，沒有請人捐款。"
+        },
+        {
+          "id": "d50-r1-q2",
+          "stem": "Who can get a vaccination at the event?",
+          "options": [
+            "A 10-year-old student",
+            "A 35-year-old office worker",
+            "A 65-year-old resident",
+            "A 50-year-old volunteer"
+          ],
+          "answer": 2,
+          "explain": "文中寫疫苗接種 only for residents who are 60 or older，四個選項中只有 65 歲的居民符合。10 歲的學生、35 歲的上班族和 50 歲的志工都不到 60 歲，所以不能接種。"
+        },
+        {
+          "id": "d50-r1-q3",
+          "stem": "What will physicians do for people who need treatment?",
+          "options": [
+            "Give them a list of clinics",
+            "Write them a prescription",
+            "Visit them at home",
+            "Teach them some exercises"
+          ],
+          "answer": 0,
+          "explain": "文中寫 they will give you a list of clinics near your home，所以選診所名單。文中明確說醫師在活動中不能開處方箋；near your home 說的是診所的位置，不是醫師到家裡看診；教運動的人是 Karen Olsen，對象是上班族。"
+        },
+        {
+          "id": "d50-r1-q4",
+          "stem": "What is indicated about the volunteers?",
+          "options": [
+            "They must have medical training.",
+            "They will be given lunch.",
+            "They should sign up on May 18.",
+            "They will work for Greenfield Market."
+          ],
+          "answer": 1,
+          "explain": "最後一句寫 All volunteers will receive a free lunch，所以選會得到午餐。志工的工作是接待訪客和布置桌子，沒有說要受過醫療訓練；5 月 18 日是活動日期，報名要在 5 月 10 日以前；Greenfield Market 只是提供午餐，志工不是替它工作。"
+        }
+      ]
+    },
+    {
+      "id": "d50-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "schedule",
+          "text": "Walk for Health: Fundraising Day\nSeptember 14, Riverside Park\nAll donations will go to the Children's Medical Center.\n\nVolunteer Schedule\nTime | Job | Place | Volunteer\n7:00 A.M. - 8:30 A.M. | Set up tables | Main entrance | Anil Kumar\n8:30 A.M. - 10:00 A.M. | Register walkers | Main entrance | Priya Patel\n10:00 A.M. - 12:00 P.M. | Give out water | Bridge | Lucas Silva\n12:00 P.M. - 1:30 P.M. | Serve lunch | Garden | Hannah Kim\n1:30 P.M. - 3:00 P.M. | Collect donation boxes | Parking lot | Kenji Mori\n\nPlease arrive ten minutes before your job starts. If you feel sick or have any pain during the event, go to the main entrance, where a nurse will be on duty all day."
+        },
+        {
+          "kind": "email",
+          "text": "To: Walk for Health volunteers\nFrom: Grace Adeyemi\nDate: September 8\nSubject: Changes to the schedule\n\nDear volunteers,\n\nThank you for giving your time to this charity event. So far, 300 residents have signed up to walk. That is 100 more than last year!\n\nPlease note two changes to the schedule. First, Lucas Silva has a high fever and needs time to recover. Kenji Mori has kindly agreed to do Lucas's job as well as his own. Second, the city is repairing the garden this month, so we cannot serve lunch there. We will use the area behind the visitor center, where there are plenty of benches. The time will stay the same.\n\nWe have already received our park permit from the city, but we still need one more person to help. Someone has to pick up the drinking water from Greenfield Market at 8:00 A.M. on the day we hold the event. If you have a driver's license and are free at that time, please reply to this email by September 11.\n\nThank you,\nGrace Adeyemi\nVolunteer Coordinator"
+        }
+      ],
+      "documentZh": "【時間表】為健康而走：募款日。9 月 14 日，Riverside Park。所有捐款都會捐給兒童醫學中心。志工時間表。時間｜工作｜地點｜志工。上午 7:00–8:30｜布置桌子｜大門口｜Anil Kumar。上午 8:30–10:00｜替參加者辦理報到｜大門口｜Priya Patel。上午 10:00–中午 12:00｜發水｜橋邊｜Lucas Silva。中午 12:00–下午 1:30｜供應午餐｜花園｜Hannah Kim。下午 1:30–3:00｜收捐款箱｜停車場｜Kenji Mori。請在工作開始前十分鐘到達。如果您在活動中覺得不舒服或有任何疼痛，請到大門口，那裡整天都有護理師值班。【電子郵件】收件人：「為健康而走」志工。寄件人：Grace Adeyemi。日期：9 月 8 日。主旨：時間表異動。各位志工好：感謝您為這場慈善活動付出時間。到目前為止，已經有 300 位居民報名參加健走，比去年多了 100 位！請注意時間表有兩項異動。第一，Lucas Silva 發高燒，需要時間康復。Kenji Mori 很好心地答應除了自己的工作之外，也負責 Lucas 的工作。第二，市政府這個月正在整修花園，所以我們不能在那裡供應午餐。我們會改用遊客中心後面的區域，那裡有很多長椅。時間維持不變。我們已經拿到市政府核發的公園使用許可證，但還需要一個人幫忙。活動當天上午 8:00，必須有人到 Greenfield Market 載飲用水。如果您有駕照，而且那個時間有空，請在 9 月 11 日以前回覆這封電子郵件。謝謝您。志工協調員 Grace Adeyemi。",
+      "questions": [
+        {
+          "id": "d50-r2-q1",
+          "stem": "Why is the walk being held?",
+          "options": [
+            "To raise money for a medical center",
+            "To celebrate the opening of a park",
+            "To find new nurses for a hospital",
+            "To teach residents about healthy food"
+          ],
+          "answer": 0,
+          "explain": "時間表標題寫 Fundraising Day，並說所有捐款會捐給 Children's Medical Center，所以目的是替醫學中心募款。公園只是活動地點，沒有說是新開幕；護理師是當天值班的人，不是要招募的對象；活動會供應午餐，但沒有要教健康飲食。"
+        },
+        {
+          "id": "d50-r2-q2",
+          "stem": "When will Kenji Mori's first job start on September 14?",
+          "options": [
+            "At 8:30 A.M.",
+            "At 10:00 A.M.",
+            "At 12:00 P.M.",
+            "At 1:30 P.M."
+          ],
+          "answer": 1,
+          "explain": "要對照兩篇文章。電子郵件說 Kenji 也要做 Lucas 的工作，時間表上 Lucas 的工作是 10:00 A.M. 開始，所以這是他的第一份工作。8:30 A.M. 是 Priya Patel 的時間；12:00 P.M. 是 Hannah Kim 的時間；1:30 P.M. 是 Kenji 原本的工作，現在變成他的第二份工作。"
+        },
+        {
+          "id": "d50-r2-q3",
+          "stem": "Who will work behind the visitor center?",
+          "options": [
+            "Anil Kumar",
+            "Priya Patel",
+            "Hannah Kim",
+            "Kenji Mori"
+          ],
+          "answer": 2,
+          "explain": "要對照兩篇文章。電子郵件說午餐改到遊客中心後面供應，時間表上負責供應午餐的是 Hannah Kim。Anil Kumar 和 Priya Patel 都在大門口工作；Kenji Mori 會在橋邊和停車場工作。"
+        },
+        {
+          "id": "d50-r2-q4",
+          "stem": "What is suggested about last year's event?",
+          "options": [
+            "It was held in a garden.",
+            "It was canceled by the city.",
+            "It raised more money than expected.",
+            "It had about 200 walkers."
+          ],
+          "answer": 3,
+          "explain": "電子郵件說今年有 300 人報名，比去年多 100 人，所以去年大約有 200 人。花園是今年原本要供應午餐的地方，文中沒有說去年在哪裡舉行；市政府是在整修花園，沒有說取消過去年的活動；去年募到多少錢也沒有提到。"
+        },
+        {
+          "id": "d50-r2-q5",
+          "stem": "What does Ms. Adeyemi still need someone to do?",
+          "options": [
+            "Apply for a park permit",
+            "Pick up some water",
+            "Repair the garden",
+            "Print a new schedule"
+          ],
+          "answer": 1,
+          "explain": "電子郵件說 Someone has to pick up the drinking water，所以選 Pick up some water。公園許可證已經拿到了，不用再申請；花園是由市政府整修，不是志工的工作；時間表雖然有異動，但沒有請人重新列印。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d50-p1",
+      "stem": "Room 204 is ___ patients wait for their test results.",
+      "options": ["who", "where", "when", "which"],
+      "answer": 1,
+      "explain": "Room 204 是地點，這裡省略了 the place，where 的意思是「…的地方」。who 指人，Room 204 不是人；when 指時間，Room 204 不是時間；which 後面的句子要缺主詞或受詞，但 patients wait for their test results 很完整。"
+    },
+    {
+      "id": "d50-p2",
+      "stem": "Please take this ___ to the pharmacy, and they will prepare your medicine.",
+      "options": ["donation", "symptom", "charity", "prescription"],
+      "answer": 3,
+      "explain": "拿到藥局就能配藥的東西是處方箋 prescription。donation 是捐款，藥局不會因為捐款就幫你配藥；symptom 是症狀，不是可以拿著走的東西；charity 是慈善機構，也不能拿到藥局去。"
+    },
+    {
+      "id": "d50-p3",
+      "stem": "The physician believes that Mr. Kumar will ___ fully within two weeks.",
+      "options": ["recover", "recovery", "recovered", "recovering"],
+      "answer": 0,
+      "explain": "will 後面要接原形動詞，所以用 recover。recovery 是名詞，不能直接接在 will 後面當動詞；recovered 是過去式或過去分詞；recovering 前面要有 be 動詞，寫成 will be recovering 才可以。"
+    },
+    {
+      "id": "d50-p4",
+      "stem": "The week ___ the free vaccinations begin is always busy at our clinic.",
+      "options": ["where", "which", "when", "what"],
+      "answer": 2,
+      "explain": "前面的 The week 是時間，後面的 the free vaccinations begin 是完整的句子，所以用 when。where 要接在地點後面；which 後面的句子要缺主詞或受詞；what 的意思是「…的東西」，前面不能再接 The week 這種名詞。"
+    },
+    {
+      "id": "d50-p5",
+      "stem": "The community center ___ offers free exercise classes is on Oak Street.",
+      "options": ["where", "when", "who", "that"],
+      "answer": 3,
+      "explain": "空格後面直接接動詞 offers，缺了主詞，所以用 that。where 後面的句子必須有主詞，例如 where you can exercise；when 要接在時間後面；who 要接在人後面，但 center 是地點。"
+    },
+    {
+      "id": "d50-p6",
+      "stem": "Local ___ can use the new swimming pool for free if they show their ID card.",
+      "options": ["symptoms", "residents", "permits", "treatments"],
+      "answer": 1,
+      "explain": "會使用游泳池、能出示身分證的是人，所以選 residents（居民）。symptoms 是症狀，permits 是許可證，treatments 是治療，都不是人，不會使用游泳池，也不會有身分證。"
+    },
+    {
+      "id": "d50-p7",
+      "stem": "All the money from Sunday's concert will go to a ___ that helps sick children.",
+      "options": ["fever", "license", "charity", "symptom"],
+      "answer": 2,
+      "explain": "收到捐款並幫助生病兒童的是慈善機構 charity。fever 是發燒，license 是執照，symptom 是症狀，都不能接受捐款，也不會幫助別人。"
+    },
+    {
+      "id": "d50-p8",
+      "stem": "Ms. Olsen eats a ___ breakfast every morning before she goes to work.",
+      "options": ["health", "healthily", "healthiest", "healthy"],
+      "answer": 3,
+      "explain": "空格在 a 和名詞 breakfast 之間，要用形容詞 healthy 來修飾早餐。health 是名詞，英文不說 a health breakfast；healthily 是副詞，不能修飾名詞；healthiest 是最高級，前面要用 the，不能用 a。"
+    },
+    {
+      "id": "d50-p9",
+      "stem": "You need a ___ from the city before you can hold an event in the park.",
+      "options": ["permit", "pain", "symptom", "treatment"],
+      "answer": 0,
+      "explain": "在公園辦活動前，要先向市政府申請許可證 permit。pain 是疼痛，symptom 是症狀，都不是市政府會發給你的東西；treatment 是治療，和能不能辦活動沒有關係。"
+    },
+    {
+      "id": "d50-p10",
+      "stem": "Do you know the time ___ on weekends?",
+      "options": [
+        "where the pharmacy closes",
+        "the pharmacy closes",
+        "which the pharmacy closes",
+        "does the pharmacy close"
+      ],
+      "answer": 1,
+      "explain": "the time 後面省略了 when，直接接 the pharmacy closes，意思是「藥局關門的時間」。where 要接在地點後面，不能接在 the time 後面；which 後面的句子要缺主詞或受詞，但 the pharmacy closes 很完整；does the pharmacy close 是問句的順序，不能接在名詞後面補充說明。"
+    }
+  ]
+}

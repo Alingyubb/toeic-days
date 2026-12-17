@@ -1,0 +1,775 @@
+{
+  "day": 3,
+  "title": "桌上和房間裡的東西",
+  "goal": "能說出桌上和房間裡的東西，並正確使用名詞單複數與 a、an、the。",
+  "words": [
+    {
+      "id": "w-computer-n",
+      "word": "computer",
+      "pos": "n.",
+      "ipa": "/kəmˈpjuːtɚ/",
+      "zh": "電腦",
+      "example": {
+        "en": "My computer is slow, so I can't open any emails.",
+        "zh": "我的電腦很慢，所以我打不開任何電子郵件。"
+      },
+      "collocations": [
+        { "en": "turn on the computer", "zh": "打開電腦（電源）" },
+        { "en": "a computer screen", "zh": "電腦螢幕" }
+      ],
+      "usage": "Part 3 電腦故障、請人修理的對話",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-phone-n",
+      "word": "phone",
+      "pos": "n.",
+      "ipa": "/foʊn/",
+      "zh": "電話、手機",
+      "example": {
+        "en": "Please answer the phone when it rings.",
+        "zh": "電話響的時候請接一下。"
+      },
+      "collocations": [
+        { "en": "a phone number", "zh": "電話號碼" },
+        { "en": "on the phone", "zh": "正在講電話" }
+      ],
+      "usage": "Part 1 講電話的照片、Part 7 的聯絡方式",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-desk-n",
+      "word": "desk",
+      "pos": "n.",
+      "ipa": "/desk/",
+      "zh": "書桌、辦公桌",
+      "example": {
+        "en": "She sits at her desk and writes emails.",
+        "zh": "她坐在辦公桌前寫電子郵件。"
+      },
+      "collocations": [
+        { "en": "the front desk", "zh": "櫃檯" },
+        { "en": "at one's desk", "zh": "在自己的座位上" }
+      ],
+      "usage": "Part 1 辦公室照片、詢問東西放在哪裡",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-chair-n",
+      "word": "chair",
+      "pos": "n.",
+      "ipa": "/tʃer/",
+      "zh": "椅子",
+      "example": {
+        "en": "This chair is too hard to sit on all day.",
+        "zh": "這張椅子太硬了，沒辦法坐一整天。"
+      },
+      "collocations": [
+        { "en": "an office chair", "zh": "辦公椅" },
+        { "en": "tables and chairs", "zh": "桌椅" }
+      ],
+      "usage": "Part 1 描述會議室或餐廳的座位",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-file-n",
+      "word": "file",
+      "pos": "n. / v.",
+      "ipa": "/faɪl/",
+      "zh": "檔案；歸檔",
+      "example": {
+        "en": "I can't open the file in your email.",
+        "zh": "我打不開你電子郵件裡的檔案。"
+      },
+      "collocations": [
+        { "en": "open a file", "zh": "打開檔案" },
+        { "en": "save a file", "zh": "儲存檔案" },
+        { "en": "file the papers", "zh": "把文件歸檔" }
+      ],
+      "usage": "Part 3 同事之間傳送或尋找檔案",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-document-n",
+      "word": "document",
+      "pos": "n.",
+      "ipa": "/ˈdɑːkjəmənt/",
+      "zh": "文件",
+      "example": {
+        "en": "Read the document carefully before you sign it.",
+        "zh": "簽名之前，請仔細閱讀這份文件。"
+      },
+      "collocations": [
+        { "en": "read a document", "zh": "閱讀文件" },
+        { "en": "sign a document", "zh": "簽署文件" },
+        { "en": "an important document", "zh": "重要文件" }
+      ],
+      "usage": "Part 1 看文件的照片、Part 7 要求附上文件的信件",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-paper-n",
+      "word": "paper",
+      "pos": "n.",
+      "ipa": "/ˈpeɪpɚ/",
+      "zh": "紙張",
+      "example": {
+        "en": "Can I have some paper to write on?",
+        "zh": "可以給我一些紙寫字嗎？"
+      },
+      "collocations": [
+        { "en": "a piece of paper", "zh": "一張紙" },
+        { "en": "a paper bag", "zh": "紙袋" }
+      ],
+      "usage": "影印機缺紙、訂購辦公用品的對話",
+      "note": "指「紙」時是不可數名詞，不加 s；papers 通常指文件。",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-printer-n",
+      "word": "printer",
+      "pos": "n.",
+      "ipa": "/ˈprɪntɚ/",
+      "zh": "印表機",
+      "example": {
+        "en": "Our printer prints ten pages in one minute.",
+        "zh": "我們的印表機一分鐘可以印十頁。"
+      },
+      "collocations": [
+        { "en": "a color printer", "zh": "彩色印表機" },
+        { "en": "printer paper", "zh": "列印用紙" }
+      ],
+      "usage": "Part 3 機器故障、Part 7 辦公設備廣告",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-room-n",
+      "word": "room",
+      "pos": "n.",
+      "ipa": "/ruːm/",
+      "zh": "房間、室",
+      "example": {
+        "en": "There are two beds in this room.",
+        "zh": "這個房間裡有兩張床。"
+      },
+      "collocations": [
+        { "en": "a hotel room", "zh": "飯店房間" },
+        { "en": "a waiting room", "zh": "等候室" }
+      ],
+      "usage": "飯店訂房、公司會議室的安排",
+      "note": "也可以指「空間」，這時是不可數名詞，例如 There is no room for a desk.",
+      "category": "travel",
+      "difficulty": 1
+    },
+    {
+      "id": "w-key-n",
+      "word": "key",
+      "pos": "n.",
+      "ipa": "/kiː/",
+      "zh": "鑰匙",
+      "example": {
+        "en": "Which key opens the back door?",
+        "zh": "哪一把鑰匙可以開後門？"
+      },
+      "collocations": [
+        { "en": "a room key", "zh": "房間鑰匙" },
+        { "en": "the key to the office", "zh": "辦公室的鑰匙" }
+      ],
+      "usage": "飯店入住、借用會議室的對話",
+      "note": "說「某個地方的鑰匙」常用 to，例如 the key to the office。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-keyboard-n",
+      "word": "keyboard",
+      "pos": "n.",
+      "ipa": "/ˈkiːbɔːrd/",
+      "zh": "鍵盤",
+      "example": {
+        "en": "He types very fast on his new keyboard.",
+        "zh": "他用新鍵盤打字打得很快。"
+      },
+      "collocations": [
+        { "en": "type on a keyboard", "zh": "用鍵盤打字" },
+        { "en": "a computer keyboard", "zh": "電腦鍵盤" }
+      ],
+      "usage": "Part 1 打字的照片、電腦用品廣告",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-folder-n",
+      "word": "folder",
+      "pos": "n.",
+      "ipa": "/ˈfoʊldɚ/",
+      "zh": "資料夾",
+      "example": {
+        "en": "Where is the blue folder for these papers?",
+        "zh": "放這些文件的藍色資料夾在哪裡？"
+      },
+      "collocations": [
+        { "en": "a folder on the desk", "zh": "桌上的資料夾" },
+        { "en": "an empty folder", "zh": "空的資料夾" }
+      ],
+      "usage": "Part 2 詢問文件放在哪裡",
+      "note": "folder 是用來裝檔案的，裡面的檔案才是 file。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-envelope-n",
+      "word": "envelope",
+      "pos": "n.",
+      "ipa": "/ˈenvəloʊp/",
+      "zh": "信封",
+      "example": {
+        "en": "The letter is in a small white envelope.",
+        "zh": "那封信在一個白色小信封裡。"
+      },
+      "collocations": [
+        { "en": "open the envelope", "zh": "打開信封" },
+        { "en": "a large envelope", "zh": "大信封" }
+      ],
+      "usage": "郵局寄信、訂購辦公用品",
+      "note": "開頭是母音，「一個信封」要說 an envelope。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-notebook-n",
+      "word": "notebook",
+      "pos": "n.",
+      "ipa": "/ˈnoʊtbʊk/",
+      "zh": "筆記本",
+      "example": {
+        "en": "In class, Hannah writes new words in her notebook.",
+        "zh": "上課時，Hannah 會把新單字寫在筆記本裡。"
+      },
+      "collocations": [
+        { "en": "write in a notebook", "zh": "寫在筆記本裡" },
+        { "en": "a notebook computer", "zh": "筆記型電腦" }
+      ],
+      "usage": "Part 1 做筆記的照片、文具店的對話",
+      "note": "筆記型電腦在英文裡更常說 laptop。",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-scanner-n",
+      "word": "scanner",
+      "pos": "n.",
+      "ipa": "/ˈskænɚ/",
+      "zh": "掃描器",
+      "example": {
+        "en": "With a scanner, you can turn paper into computer files.",
+        "zh": "有了掃描器，你就能把紙本變成電腦檔案。"
+      },
+      "collocations": [
+        { "en": "use a scanner", "zh": "使用掃描器" },
+        { "en": "a document scanner", "zh": "文件掃描器" }
+      ],
+      "usage": "辦公設備的使用說明、維修通知",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-curtain-n",
+      "word": "curtain",
+      "pos": "n.",
+      "ipa": "/ˈkɝːtn/",
+      "zh": "窗簾",
+      "example": {
+        "en": "Close the curtains, please. The sun is too bright.",
+        "zh": "請拉上窗簾，陽光太刺眼了。"
+      },
+      "collocations": [
+        { "en": "close the curtains", "zh": "拉上窗簾" },
+        { "en": "open the curtains", "zh": "拉開窗簾" },
+        { "en": "a shower curtain", "zh": "浴簾" }
+      ],
+      "usage": "Part 1 房間或飯店的照片",
+      "note": "一扇窗常有左右兩片，所以常用複數 curtains。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-tray-n",
+      "word": "tray",
+      "pos": "n.",
+      "ipa": "/treɪ/",
+      "zh": "托盤",
+      "example": {
+        "en": "The waiter is bringing six drinks on a tray.",
+        "zh": "服務生正用托盤端來六杯飲料。"
+      },
+      "collocations": [
+        { "en": "carry a tray", "zh": "端著托盤" },
+        { "en": "a tray of drinks", "zh": "一托盤的飲料" }
+      ],
+      "usage": "Part 1 餐廳服務生端餐點的照片",
+      "category": "dining",
+      "difficulty": 3
+    },
+    {
+      "id": "w-plate-n",
+      "word": "plate",
+      "pos": "n.",
+      "ipa": "/pleɪt/",
+      "zh": "盤子",
+      "example": {
+        "en": "Guests put food on their plates and sit down.",
+        "zh": "客人把食物放到盤子上，然後坐下。"
+      },
+      "collocations": [
+        { "en": "a clean plate", "zh": "乾淨的盤子" },
+        { "en": "wash the plates", "zh": "洗盤子" }
+      ],
+      "usage": "Part 1 餐桌照片、餐廳裡的對話",
+      "category": "dining",
+      "difficulty": 2
+    },
+    {
+      "id": "w-bowl-n",
+      "word": "bowl",
+      "pos": "n.",
+      "ipa": "/boʊl/",
+      "zh": "碗",
+      "example": {
+        "en": "I eat a bowl of rice with dinner every day.",
+        "zh": "我每天晚餐都會吃一碗飯。"
+      },
+      "collocations": [
+        { "en": "a bowl of soup", "zh": "一碗湯" },
+        { "en": "a salad bowl", "zh": "沙拉碗" }
+      ],
+      "usage": "餐廳點餐、Part 1 廚房照片",
+      "category": "dining",
+      "difficulty": 2
+    },
+    {
+      "id": "w-napkin-n",
+      "word": "napkin",
+      "pos": "n.",
+      "ipa": "/ˈnæpkɪn/",
+      "zh": "餐巾",
+      "example": {
+        "en": "You have soup on your face. Here's a napkin.",
+        "zh": "你臉上沾到湯了，這裡有餐巾。"
+      },
+      "collocations": [
+        { "en": "a paper napkin", "zh": "紙餐巾" },
+        { "en": "fold a napkin", "zh": "摺餐巾" }
+      ],
+      "usage": "在餐廳向服務生要餐巾、Part 1 餐桌照片",
+      "category": "dining",
+      "difficulty": 3
+    },
+    {
+      "id": "w-basket-n",
+      "word": "basket",
+      "pos": "n.",
+      "ipa": "/ˈbæskɪt/",
+      "zh": "籃子",
+      "example": {
+        "en": "Shoppers put milk and eggs in their baskets.",
+        "zh": "購物的人把牛奶和蛋放進籃子裡。"
+      },
+      "collocations": [
+        { "en": "a basket of fruit", "zh": "一籃水果" },
+        { "en": "a shopping basket", "zh": "購物籃" }
+      ],
+      "usage": "Part 1 超市或市場的照片",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-bucket-n",
+      "word": "bucket",
+      "pos": "n.",
+      "ipa": "/ˈbʌkɪt/",
+      "zh": "水桶",
+      "example": {
+        "en": "Let's fill this bucket with water and wash the car.",
+        "zh": "我們把這個水桶裝滿水，來洗車吧。"
+      },
+      "collocations": [
+        { "en": "fill a bucket", "zh": "裝滿水桶" },
+        { "en": "a bucket of water", "zh": "一桶水" }
+      ],
+      "usage": "Part 1 打掃或洗車的照片",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-broom-n",
+      "word": "broom",
+      "pos": "n.",
+      "ipa": "/bruːm/",
+      "zh": "掃把",
+      "example": {
+        "en": "If the floor is dirty, clean it with a broom.",
+        "zh": "如果地板髒了，就用掃把掃乾淨。"
+      },
+      "collocations": [
+        { "en": "hold a broom", "zh": "拿著掃把" },
+        { "en": "sweep with a broom", "zh": "用掃把掃地" }
+      ],
+      "usage": "Part 1 打掃街道或房間的照片",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-hose-n",
+      "word": "hose",
+      "pos": "n.",
+      "ipa": "/hoʊz/",
+      "zh": "水管、軟管",
+      "example": {
+        "en": "My father waters the grass with a long green hose.",
+        "zh": "我爸爸用一條長長的綠色水管幫草地澆水。"
+      },
+      "collocations": [
+        { "en": "a garden hose", "zh": "澆花水管" },
+        { "en": "a fire hose", "zh": "消防水管" }
+      ],
+      "usage": "Part 1 澆花、洗車的照片",
+      "note": "指可以彎曲的軟管，固定在牆裡的硬水管是 pipe。",
+      "category": "daily",
+      "difficulty": 4
+    },
+    {
+      "id": "w-apron-n",
+      "word": "apron",
+      "pos": "n.",
+      "ipa": "/ˈeɪprən/",
+      "zh": "圍裙",
+      "example": {
+        "en": "Wear an apron to keep your shirt clean.",
+        "zh": "穿上圍裙，襯衫才不會弄髒。"
+      },
+      "collocations": [
+        { "en": "a cook in an apron", "zh": "穿圍裙的廚師" },
+        { "en": "put on an apron", "zh": "穿上圍裙" }
+      ],
+      "usage": "Part 1 廚房照片中人物的穿著",
+      "note": "開頭是母音，「一件圍裙」要說 an apron。",
+      "category": "dining",
+      "difficulty": 3
+    },
+    {
+      "id": "w-microphone-n",
+      "word": "microphone",
+      "pos": "n.",
+      "ipa": "/ˈmaɪkrəfoʊn/",
+      "zh": "麥克風",
+      "example": {
+        "en": "The singer is holding a microphone in one hand.",
+        "zh": "那位歌手一隻手拿著麥克風。"
+      },
+      "collocations": [
+        { "en": "speak into a microphone", "zh": "對著麥克風說話" },
+        { "en": "turn on the microphone", "zh": "打開麥克風" }
+      ],
+      "usage": "Part 1 演講照片、活動前測試設備",
+      "note": "口語常簡稱 mic，念 /maɪk/。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-vase-n",
+      "word": "vase",
+      "pos": "n.",
+      "ipa": "/veɪs/",
+      "zh": "花瓶",
+      "example": {
+        "en": "Those red flowers look beautiful in the tall vase.",
+        "zh": "那些紅花插在高高的花瓶裡很漂亮。"
+      },
+      "collocations": [
+        { "en": "flowers in a vase", "zh": "花瓶裡的花" },
+        { "en": "a glass vase", "zh": "玻璃花瓶" }
+      ],
+      "usage": "Part 1 桌面擺設的照片",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-pile-n",
+      "word": "pile",
+      "pos": "n. / v.",
+      "ipa": "/paɪl/",
+      "zh": "一堆；堆放",
+      "example": {
+        "en": "A big pile of dirty clothes is on the floor.",
+        "zh": "地板上有一大堆髒衣服。"
+      },
+      "collocations": [
+        { "en": "a pile of papers", "zh": "一堆文件" },
+        { "en": "a pile of books", "zh": "一堆書" },
+        { "en": "pile up", "zh": "堆積起來" }
+      ],
+      "usage": "Part 1 描述堆在一起的書、箱子或紙張",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-row-n",
+      "word": "row",
+      "pos": "n.",
+      "ipa": "/roʊ/",
+      "zh": "一排、一列",
+      "example": {
+        "en": "Six cars are parked in a row on the street.",
+        "zh": "六輛車在街上停成一排。"
+      },
+      "collocations": [
+        { "en": "in a row", "zh": "排成一排" },
+        { "en": "the front row", "zh": "第一排（座位）" },
+        { "en": "a row of trees", "zh": "一排樹" }
+      ],
+      "usage": "Part 1 描述椅子、車子的排列，也用在座位安排",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-mirror-n",
+      "word": "mirror",
+      "pos": "n.",
+      "ipa": "/ˈmɪrɚ/",
+      "zh": "鏡子",
+      "example": {
+        "en": "Ryan checks his hair in the mirror every morning.",
+        "zh": "Ryan 每天早上都照鏡子檢查頭髮。"
+      },
+      "collocations": [
+        { "en": "look in the mirror", "zh": "照鏡子" },
+        { "en": "a bathroom mirror", "zh": "浴室的鏡子" }
+      ],
+      "usage": "Part 1 理髮店或服飾店的照片",
+      "category": "daily",
+      "difficulty": 2
+    }
+  ],
+  "grammar": {
+    "title": "名詞單複數與冠詞 a／an／the",
+    "points": [
+      {
+        "heading": "兩個以上，名詞通常加 s",
+        "body": "可以一個一個數的東西，一個用單數，兩個以上用複數，通常在字尾加 s。字尾是 s、x、ch、sh 時多半加 es，例如 box 變 boxes。字尾是子音加 y 時，把 y 改成 ies，例如 company 變 companies。有些字的變化不同，例如 person 的複數常用 people。paper（紙）這類不可數名詞不加 s。",
+        "examples": [
+          { "en": "The keys are on the desk.", "zh": "那些鑰匙在桌上。" },
+          { "en": "We need three boxes.", "zh": "我們需要三個箱子。" },
+          { "en": "This room has ten chairs.", "zh": "這個房間有十張椅子。" }
+        ]
+      },
+      {
+        "heading": "說「一個」用 a 或 an",
+        "body": "第一次提到，或沒有指定是哪一個時，單數名詞前面用 a 或 an。要看緊接在後面那個字的開頭發音：子音用 a，母音用 an，所以說 an apron，但加上 blue 就變成 a blue apron。看的是發音，不是字母，例如 an hour 的 h 不發音。複數和不可數名詞前面不加 a 或 an。",
+        "examples": [
+          { "en": "I need an envelope.", "zh": "我需要一個信封。" },
+          { "en": "She has a new computer.", "zh": "她有一台新電腦。" },
+          { "en": "He has an old printer.", "zh": "他有一台舊印表機。" }
+        ]
+      },
+      {
+        "heading": "知道是哪一個，就用 the",
+        "body": "前面已經提過，或雙方都知道指的是哪一個時，用 the。單數、複數和不可數名詞前面都可以用 the。另外，單數的可數名詞通常不單獨出現，前面要有 a、an、the，或 my、this 這類的字，而且一次只用一個。",
+        "examples": [
+          { "en": "There is a box on the desk. The box is for you.", "zh": "桌上有一個箱子，那個箱子是給你的。" },
+          { "en": "Please open the curtains.", "zh": "請拉開窗簾。" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d03-g1",
+        "stem": "We have two ___ in this office.",
+        "options": ["printer", "the printer", "printers", "a printer"],
+        "answer": 2,
+        "explain": "two 表示兩台，後面要接複數名詞 printers。printer 是單數，少了 s；the printer 和 a printer 也都是單數，而且 the 和 a 不能放在 two 的後面。"
+      },
+      {
+        "id": "d03-g2",
+        "stem": "I need ___ envelope for this letter.",
+        "options": ["an", "a", "two", "many"],
+        "answer": 0,
+        "explain": "envelope 是單數，開頭又是母音，所以用 an。a 要接子音開頭的字；two 是兩個，many 是很多，後面都要接複數 envelopes。"
+      },
+      {
+        "id": "d03-g3",
+        "stem": "I have a printer and a scanner. ___ printer is new, but the scanner is old.",
+        "options": ["A", "An", "Many", "The"],
+        "answer": 3,
+        "explain": "前一句已經提過這台印表機，所以再次提到時用 The，和後面的 the scanner 一樣。A 表示不指定的某一台，但這裡說的就是前面那台；An 要接母音開頭的字，printer 的開頭是子音；Many 後面要接複數。"
+      },
+      {
+        "id": "d03-g4",
+        "stem": "Karen always wears ___ in the kitchen.",
+        "options": ["apron", "an apron", "a apron", "an aprons"],
+        "answer": 1,
+        "explain": "apron 是單數，開頭是母音，所以要說 an apron。只寫 apron，前面少了 an；a apron 用錯冠詞，母音開頭不用 a；an 表示一件，後面不能接複數 aprons。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d03-l1",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "Where are the envelopes?" }],
+      "scriptZh": "信封在哪裡？（A）是的，它們是。（B）十點鐘。（C）在我的桌上。",
+      "questions": [
+        {
+          "id": "d03-l1-q1",
+          "options": ["Yes, they are.", "At ten o'clock.", "On my desk."],
+          "answer": 2,
+          "explain": "Where 問地點，C 回答在我的桌上，所以選 C。Where 問句不能用 A 的 Yes 回答；B 回答的是時間。"
+        }
+      ]
+    },
+    {
+      "id": "d03-l2",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "Is there a printer in this room?" }],
+      "scriptZh": "這個房間裡有印表機嗎？（A）有，在窗戶旁邊。（B）這個房間很乾淨。（C）兩頁，謝謝。",
+      "questions": [
+        {
+          "id": "d03-l2-q1",
+          "options": ["Yes, it's by the window.", "The room is very clean.", "Two pages, please."],
+          "answer": 0,
+          "explain": "Is there 問有沒有印表機，A 用 Yes 回答，並說出位置。B 只是重複 room，沒有說有沒有印表機；C 說的是頁數，用和列印有關的 pages 來混淆。"
+        }
+      ]
+    },
+    {
+      "id": "d03-l3",
+      "part": 2,
+      "script": [{ "speaker": "W2", "text": "Who has the key to the meeting room?" }],
+      "scriptZh": "誰有會議室的鑰匙？（A）三點鐘。（B）Kenji 有。（C）那是新的鍵盤。",
+      "questions": [
+        {
+          "id": "d03-l3-q1",
+          "options": ["At three o'clock.", "Kenji has it.", "It's a new keyboard."],
+          "answer": 1,
+          "explain": "Who 問的是人，B 說鑰匙在 Kenji 那裡。A 回答的是時間；C 的 keyboard 是鍵盤，只是開頭和 key 的發音相同。"
+        }
+      ]
+    },
+    {
+      "id": "d03-l4",
+      "part": 2,
+      "script": [{ "speaker": "M2", "text": "How many chairs do we need?" }],
+      "scriptZh": "我們需要幾張椅子？（A）是的，我們需要。（B）它們在門旁邊。（C）大約二十張。",
+      "questions": [
+        {
+          "id": "d03-l4-q1",
+          "options": ["Yes, we do.", "They're by the door.", "About twenty."],
+          "answer": 2,
+          "explain": "How many 問數量，C 回答大約二十張，所以選 C。How many 問句不能用 A 的 Yes 回答；B 說的是椅子的位置，不是數量。"
+        }
+      ]
+    },
+    {
+      "id": "d03-l5",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "Excuse me, this bowl isn't clean." }],
+      "scriptZh": "不好意思，這個碗不乾淨。（A）抱歉，這個新的給您。（B）請給我一碗湯。（C）不，他不是。",
+      "questions": [
+        {
+          "id": "d03-l5-q1",
+          "options": ["Sorry, here's a new one.", "A bowl of soup, please.", "No, he isn't."],
+          "answer": 0,
+          "explain": "對方說碗不乾淨，A 道歉並換一個新的，one 指的就是碗。B 是在點餐，只是重複 bowl；C 的 he 在原句中沒有對應的人，只是重複 isn't。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d03-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "advertisement",
+          "text": "OLD DESKS AND CHAIRS FOR SALE\n\nClearwater Design has a new office. We don't need our old desks and chairs.\n\nItem | Price | Color\nDesk | $40 | White\nChair | $15 | Black\n\nBuy one desk and two chairs together for only $60!\n\nCome and see them on Saturday!\nPlace: 25 Hill Road\nTime: 10 A.M. to 3 P.M.\n\nPlease bring a large car. We cannot bring the desks and chairs to your home.\n\nQuestions? Call Priya Patel at 555-0142."
+        }
+      ],
+      "documentZh": "舊桌椅出售。Clearwater Design 有了新辦公室，我們不需要舊的桌椅了。品項、價格、顏色：桌子 40 美元，白色；椅子 15 美元，黑色。一張桌子和兩張椅子一起買，只要 60 美元！歡迎星期六來看！地點：Hill 路 25 號。時間：上午 10 點到下午 3 點。請開大一點的車來，我們無法把桌椅送到您家。有問題嗎？請撥 555-0142 找 Priya Patel。",
+      "questions": [
+        {
+          "id": "d03-r1-q1",
+          "stem": "What is the advertisement for?",
+          "options": ["A new office", "Used desks and chairs", "A design job at a company", "Large cars"],
+          "answer": 1,
+          "explain": "標題是 OLD DESKS AND CHAIRS FOR SALE，賣的是用過的桌椅，used 在這裡是「用過的、二手的」。new office 是公司賣桌椅的原因，不是要賣的東西；Clearwater Design 是公司名稱，文中沒有徵人；large car 是請買家開來載桌椅的車。"
+        },
+        {
+          "id": "d03-r1-q2",
+          "stem": "How much are one desk and two chairs together?",
+          "options": ["$40", "$55", "$60", "$70"],
+          "answer": 2,
+          "explain": "文中寫 one desk and two chairs together for only $60，所以是 60 美元。$40 只是一張桌子的價格；$55 是一張桌子加一張椅子；$70 是分開買的總價，一起買比較便宜。"
+        },
+        {
+          "id": "d03-r1-q3",
+          "stem": "What does the advertisement ask people to bring?",
+          "options": ["A car", "A chair", "A phone", "A document"],
+          "answer": 0,
+          "explain": "文中寫 Please bring a large car，因為公司無法把桌椅送到買家家裡。chair 是要賣的東西；文中只說有問題可以打電話，沒有要人帶手機；文件則沒有提到。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d03-p1",
+      "stem": "Please put these three ___ in the blue folder.",
+      "options": ["document", "documents", "a document", "the document"],
+      "answer": 1,
+      "explain": "these three 表示這三份，後面要接複數 documents。document 是單數，少了 s；a document 和 the document 也都是單數，而且 a 和 the 不能放在 three 的後面。"
+    },
+    {
+      "id": "d03-p2",
+      "stem": "Highland Tools is ___ old company.",
+      "options": ["a", "two", "many", "an"],
+      "answer": 3,
+      "explain": "空格後面緊接 old，開頭是母音，所以用 an。a 要接子音開頭的字；two 和 many 後面都要接複數 companies，但這裡是單數 company。"
+    },
+    {
+      "id": "d03-p3",
+      "stem": "The fresh flowers are in a glass ___.",
+      "options": ["vase", "hose", "broom", "napkin"],
+      "answer": 0,
+      "explain": "鮮花插在玻璃花瓶裡，所以選 vase。hose 是水管，broom 是掃把，napkin 是餐巾，都不是用來插花的容器，也不會用玻璃做。"
+    },
+    {
+      "id": "d03-p4",
+      "stem": "It is dark in this room. Please open the ___.",
+      "options": ["plates", "brooms", "curtains", "bowls"],
+      "answer": 2,
+      "explain": "房間很暗，所以要拉開窗簾讓光線進來，選 curtains。plates 是盤子，brooms 是掃把，bowls 是碗，都不是可以打開的東西，也不能讓房間變亮。"
+    },
+    {
+      "id": "d03-p5",
+      "stem": "There is a ___ of papers on Mr. Mori's desk.",
+      "options": ["mirror", "pile", "keyboard", "chair"],
+      "answer": 1,
+      "explain": "a pile of papers 是一堆文件，所以選 pile。mirror 是鏡子，keyboard 是鍵盤，chair 是椅子，都不能放在 a ... of 裡表示文件的數量。"
+    },
+    {
+      "id": "d03-p6",
+      "stem": "This ___ is for the front door.",
+      "options": ["key", "keys", "a key", "the key"],
+      "answer": 0,
+      "explain": "This 後面接單數名詞，動詞又是 is，所以用 key。keys 是複數，要搭配 These 和 are；This 已經放在名詞前面，就不能再加 a 或 the，所以 a key 和 the key 都不對。"
+    }
+  ]
+}

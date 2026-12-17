@@ -1,0 +1,1069 @@
+{
+  "day": 53,
+  "title": "法規與商務差旅",
+  "goal": "能看懂出差行程與報帳規定，並依照句子結構和意思選出正確的介系詞或連接詞。",
+  "words": [
+    {
+      "id": "w-copyright-n",
+      "word": "copyright",
+      "pos": "n.",
+      "ipa": "/ˈkɑːpiraɪt/",
+      "zh": "著作權、版權",
+      "example": {
+        "en": "The writer still owns the copyright to this book.",
+        "zh": "作者仍然擁有這本書的著作權。"
+      },
+      "collocations": [
+        { "en": "copyright law", "zh": "著作權法" },
+        { "en": "be protected by copyright", "zh": "受著作權保護" }
+      ],
+      "usage": "書籍、網站和軟體的使用條款",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-trademark-n",
+      "word": "trademark",
+      "pos": "n.",
+      "ipa": "/ˈtreɪdmɑːrk/",
+      "zh": "商標",
+      "example": {
+        "en": "No other company may put our trademark on its products.",
+        "zh": "其他公司都不可以把我們的商標放在自己的產品上。"
+      },
+      "collocations": [
+        { "en": "a registered trademark", "zh": "註冊商標" },
+        { "en": "trademark protection", "zh": "商標保護" }
+      ],
+      "usage": "品牌使用規定、公司法務信件",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-patent-n",
+      "word": "patent",
+      "pos": "n.",
+      "ipa": "/ˈpætnt/",
+      "zh": "專利",
+      "example": {
+        "en": "He applied for a patent so nobody could copy his invention.",
+        "zh": "他申請了專利，這樣就沒有人能抄襲他的發明。"
+      },
+      "collocations": [
+        { "en": "apply for a patent", "zh": "申請專利" },
+        { "en": "hold a patent", "zh": "持有專利" }
+      ],
+      "usage": "新產品報導、研發部門的文章",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-intellectual-property-n",
+      "word": "intellectual property",
+      "pos": "n.",
+      "ipa": "/ˌɪntəˌlektʃuəl ˈprɑːpɚti/",
+      "zh": "智慧財產權",
+      "example": {
+        "en": "Songs, designs, and software are all types of intellectual property.",
+        "zh": "歌曲、設計和軟體都屬於智慧財產權的範圍。"
+      },
+      "collocations": [
+        { "en": "protect intellectual property", "zh": "保護智慧財產權" },
+        { "en": "intellectual property law", "zh": "智慧財產權法" }
+      ],
+      "usage": "合約條款、法律事務所的服務介紹",
+      "note": "不可數名詞，常縮寫成 IP。",
+      "category": "business",
+      "difficulty": 5
+    },
+    {
+      "id": "w-consent-n",
+      "word": "consent",
+      "pos": "n.",
+      "ipa": "/kənˈsent/",
+      "zh": "同意",
+      "example": {
+        "en": "The clinic needs your written consent before it can share your records.",
+        "zh": "診所需要你的書面同意，才能提供你的病歷給別人。"
+      },
+      "collocations": [
+        { "en": "written consent", "zh": "書面同意" },
+        { "en": "without one's consent", "zh": "未經某人同意" }
+      ],
+      "usage": "個人資料表格、拍照或使用圖片的規定",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-verify-v",
+      "word": "verify",
+      "pos": "v.",
+      "ipa": "/ˈverɪfaɪ/",
+      "zh": "查證、核實",
+      "example": {
+        "en": "To verify your identity, please show us a photo ID.",
+        "zh": "為了核實您的身分，請出示有照片的證件。"
+      },
+      "collocations": [
+        { "en": "verify the information", "zh": "查證資料" },
+        { "en": "verify one's identity", "zh": "核實身分" }
+      ],
+      "usage": "銀行開戶、網路帳號登入說明",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-certify-v",
+      "word": "certify",
+      "pos": "v.",
+      "ipa": "/ˈsɝːtɪfaɪ/",
+      "zh": "證明、認證",
+      "example": {
+        "en": "An inspector will certify that the elevator is safe.",
+        "zh": "檢查員會證明這部電梯是安全的。"
+      },
+      "collocations": [
+        { "en": "certify a product", "zh": "認證產品" },
+        { "en": "be certified by the government", "zh": "經政府認證" }
+      ],
+      "usage": "產品安全說明、專業資格要求",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-comply-v",
+      "word": "comply",
+      "pos": "v.",
+      "ipa": "/kəmˈplaɪ/",
+      "zh": "遵守",
+      "example": {
+        "en": "Restaurants must comply with food safety rules or pay a fine.",
+        "zh": "餐廳必須遵守食品安全規定，否則要繳罰款。"
+      },
+      "collocations": [
+        { "en": "comply with the rules", "zh": "遵守規定" },
+        { "en": "fail to comply", "zh": "未能遵守" }
+      ],
+      "usage": "公司規定、安全檢查通知",
+      "note": "後面接規定時要加 with：comply with the law。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-excursion-n",
+      "word": "excursion",
+      "pos": "n.",
+      "ipa": "/ɪkˈskɝːʒn/",
+      "zh": "短途旅行",
+      "example": {
+        "en": "We took a one-day excursion to a nearby island.",
+        "zh": "我們去附近的小島玩了一天。"
+      },
+      "collocations": [
+        { "en": "go on an excursion", "zh": "去短途旅行" },
+        { "en": "a day excursion", "zh": "一日遊" }
+      ],
+      "usage": "旅行社廣告、員工旅遊公告",
+      "category": "travel",
+      "difficulty": 4
+    },
+    {
+      "id": "w-sightseeing-n",
+      "word": "sightseeing",
+      "pos": "n.",
+      "ipa": "/ˈsaɪtsiːɪŋ/",
+      "zh": "觀光",
+      "example": {
+        "en": "After the conference, they went sightseeing in the old town.",
+        "zh": "會議結束後，他們去老城區觀光。"
+      },
+      "collocations": [
+        { "en": "go sightseeing", "zh": "去觀光" },
+        { "en": "a sightseeing bus", "zh": "觀光巴士" }
+      ],
+      "usage": "旅遊行程表、飯店的活動介紹",
+      "note": "不可數名詞，不加 s。",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-landmark-n",
+      "word": "landmark",
+      "pos": "n.",
+      "ipa": "/ˈlændmɑːrk/",
+      "zh": "地標",
+      "example": {
+        "en": "This tall clock tower is the city's best-known landmark.",
+        "zh": "這座高高的鐘樓是這個城市最知名的地標。"
+      },
+      "collocations": [
+        { "en": "a famous landmark", "zh": "著名地標" },
+        { "en": "a historic landmark", "zh": "歷史地標" }
+      ],
+      "usage": "Part 4 導覽說明、城市介紹",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-attraction-n",
+      "word": "attraction",
+      "pos": "n.",
+      "ipa": "/əˈtrækʃn/",
+      "zh": "景點",
+      "example": {
+        "en": "The zoo is a popular attraction for families with children.",
+        "zh": "動物園是有小孩的家庭很喜歡去的景點。"
+      },
+      "collocations": [
+        { "en": "a popular attraction", "zh": "熱門景點" },
+        { "en": "the main attraction", "zh": "主要景點" }
+      ],
+      "usage": "旅遊網站、飯店附近的環境介紹",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-travel-agency-n",
+      "word": "travel agency",
+      "pos": "n.",
+      "ipa": "/ˈtrævl ˌeɪdʒənsi/",
+      "zh": "旅行社",
+      "example": {
+        "en": "A travel agency booked our flights and hotel for us.",
+        "zh": "一家旅行社幫我們訂了機票和飯店。"
+      },
+      "collocations": [
+        { "en": "contact a travel agency", "zh": "聯絡旅行社" },
+        { "en": "a local travel agency", "zh": "當地的旅行社" }
+      ],
+      "usage": "安排出差、詢問行程的對話和信件",
+      "note": "agency 指公司；旅行社的人員是 travel agent。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-tour-guide-n",
+      "word": "tour guide",
+      "pos": "n.",
+      "ipa": "/ˈtʊr ɡaɪd/",
+      "zh": "導遊",
+      "example": {
+        "en": "Our tour guide told us interesting stories about the castle.",
+        "zh": "我們的導遊跟我們說了這座城堡的有趣故事。"
+      },
+      "collocations": [
+        { "en": "work as a tour guide", "zh": "當導遊" },
+        { "en": "a local tour guide", "zh": "當地導遊" }
+      ],
+      "usage": "Part 4 觀光或博物館導覽的說話者",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-package-tour-n",
+      "word": "package tour",
+      "pos": "n.",
+      "ipa": "/ˈpækɪdʒ tʊr/",
+      "zh": "套裝旅遊",
+      "example": {
+        "en": "Meals and hotels are included in the price of the package tour.",
+        "zh": "這個套裝旅遊的價格包含餐點和飯店。"
+      },
+      "collocations": [
+        { "en": "book a package tour", "zh": "預訂套裝旅遊" },
+        { "en": "a five-day package tour", "zh": "五天的套裝旅遊" }
+      ],
+      "usage": "旅行社廣告、比較旅遊方案",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-flight-connection-n",
+      "word": "flight connection",
+      "pos": "n.",
+      "ipa": "/ˈflaɪt kəˌnekʃn/",
+      "zh": "轉機航班",
+      "example": {
+        "en": "My first plane was late, so I missed my flight connection.",
+        "zh": "我搭的第一班飛機誤點，所以沒趕上轉機航班。"
+      },
+      "collocations": [
+        { "en": "miss a flight connection", "zh": "錯過轉機航班" },
+        { "en": "have a flight connection in Tokyo", "zh": "在東京轉機" }
+      ],
+      "usage": "機場廣播、航班誤點的對話",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-jet-lag-n",
+      "word": "jet lag",
+      "pos": "n.",
+      "ipa": "/ˈdʒet læɡ/",
+      "zh": "時差反應",
+      "example": {
+        "en": "Because of jet lag, he was wide awake at 3 A.M.",
+        "zh": "因為時差反應，他凌晨三點還非常清醒。"
+      },
+      "collocations": [
+        { "en": "have jet lag", "zh": "有時差反應" },
+        { "en": "recover from jet lag", "zh": "調整好時差" }
+      ],
+      "usage": "同事聊出差回來後的狀況",
+      "note": "不可數名詞，前面不加 a。",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-exchange-rate-n",
+      "word": "exchange rate",
+      "pos": "n.",
+      "ipa": "/ɪksˈtʃeɪndʒ reɪt/",
+      "zh": "匯率",
+      "example": {
+        "en": "Today's exchange rate is thirty-two Taiwan dollars to one US dollar.",
+        "zh": "今天的匯率是三十二元新臺幣兌換一美元。"
+      },
+      "collocations": [
+        { "en": "check the exchange rate", "zh": "查詢匯率" },
+        { "en": "a good exchange rate", "zh": "划算的匯率" }
+      ],
+      "usage": "銀行換錢、計算國外的花費",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-foreign-currency-n",
+      "word": "foreign currency",
+      "pos": "n.",
+      "ipa": "/ˌfɔːrən ˈkɝːənsi/",
+      "zh": "外幣",
+      "example": {
+        "en": "You can buy foreign currency, such as euros, at the airport bank.",
+        "zh": "你可以在機場的銀行購買外幣，例如歐元。"
+      },
+      "collocations": [
+        { "en": "pay in foreign currency", "zh": "用外幣付款" },
+        { "en": "exchange foreign currency", "zh": "兌換外幣" }
+      ],
+      "usage": "銀行服務說明、國外消費的報帳規定",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-business-trip-n",
+      "word": "business trip",
+      "pos": "n.",
+      "ipa": "/ˈbɪznəs trɪp/",
+      "zh": "出差",
+      "example": {
+        "en": "Mr. Weber is on a business trip to meet clients in Berlin.",
+        "zh": "Weber 先生正在柏林出差拜訪客戶。"
+      },
+      "collocations": [
+        { "en": "go on a business trip", "zh": "去出差" },
+        { "en": "a three-day business trip", "zh": "三天的出差" }
+      ],
+      "usage": "說明某人不在辦公室的原因、安排行程",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-expense-report-n",
+      "word": "expense report",
+      "pos": "n.",
+      "ipa": "/ɪkˈspens rɪˌpɔːrt/",
+      "zh": "費用報告、報帳單",
+      "example": {
+        "en": "Attach all your receipts to the expense report after the trip.",
+        "zh": "出差回來後，請把所有收據附在報帳單上。"
+      },
+      "collocations": [
+        { "en": "submit an expense report", "zh": "繳交報帳單" },
+        { "en": "fill out an expense report", "zh": "填寫報帳單" }
+      ],
+      "usage": "會計部門的通知、出差後的對話",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-tour-n",
+      "word": "tour",
+      "pos": "n. / v.",
+      "ipa": "/tʊr/",
+      "zh": "導覽、參觀行程；參觀",
+      "example": {
+        "en": "Students took a factory tour to see how cookies are made.",
+        "zh": "學生們參觀了工廠，看看餅乾是怎麼做的。"
+      },
+      "collocations": [
+        { "en": "a factory tour", "zh": "工廠參觀" },
+        { "en": "a guided tour", "zh": "有專人帶領的導覽" },
+        { "en": "tour the new building", "zh": "參觀新大樓" }
+      ],
+      "usage": "客戶來訪的行程、博物館導覽",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-tourist-n",
+      "word": "tourist",
+      "pos": "n.",
+      "ipa": "/ˈtʊrɪst/",
+      "zh": "觀光客",
+      "example": {
+        "en": "Many tourists stopped to take pictures of the temple.",
+        "zh": "許多觀光客停下來拍這座廟的照片。"
+      },
+      "collocations": [
+        { "en": "a tourist attraction", "zh": "觀光景點" },
+        { "en": "a tourist information center", "zh": "旅客服務中心" }
+      ],
+      "usage": "城市觀光報導、Part 1 戶外照片",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-guide-n",
+      "word": "guide",
+      "pos": "n. / v.",
+      "ipa": "/ɡaɪd/",
+      "zh": "嚮導、指南；引導",
+      "example": {
+        "en": "This guide explains how to use the new printer.",
+        "zh": "這本指南說明如何使用新的印表機。"
+      },
+      "collocations": [
+        { "en": "a tour guide", "zh": "導遊" },
+        { "en": "a travel guide", "zh": "旅遊指南" },
+        { "en": "guide visitors through the museum", "zh": "帶領訪客參觀博物館" }
+      ],
+      "usage": "產品使用說明、導覽活動",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-souvenir-n",
+      "word": "souvenir",
+      "pos": "n.",
+      "ipa": "/ˌsuːvəˈnɪr/",
+      "zh": "紀念品",
+      "example": {
+        "en": "I bought a small wooden bear as a souvenir of Hokkaido.",
+        "zh": "我買了一隻小木熊，當作北海道的紀念品。"
+      },
+      "collocations": [
+        { "en": "a souvenir shop", "zh": "紀念品店" },
+        { "en": "buy souvenirs", "zh": "買紀念品" }
+      ],
+      "usage": "導遊說明購物時間、景點介紹",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-abroad-adv",
+      "word": "abroad",
+      "pos": "adv.",
+      "ipa": "/əˈbrɔːd/",
+      "zh": "在國外、到國外",
+      "example": {
+        "en": "Remember to take your passport when you travel abroad.",
+        "zh": "出國旅行時，記得帶護照。"
+      },
+      "collocations": [
+        { "en": "study abroad", "zh": "出國讀書" },
+        { "en": "go abroad", "zh": "出國" },
+        { "en": "work abroad", "zh": "在國外工作" }
+      ],
+      "usage": "求職條件、外派工作的介紹",
+      "note": "是副詞，前面不加 to 或 in：go abroad。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-crew-n",
+      "word": "crew",
+      "pos": "n.",
+      "ipa": "/kruː/",
+      "zh": "全體機組員、一組工作人員",
+      "example": {
+        "en": "The crew served drinks soon after the plane took off.",
+        "zh": "飛機起飛後不久，機組人員就送上了飲料。"
+      },
+      "collocations": [
+        { "en": "the flight crew", "zh": "機組人員" },
+        { "en": "a construction crew", "zh": "施工團隊" },
+        { "en": "a crew member", "zh": "一名組員" }
+      ],
+      "usage": "機上廣播、Part 1 施工照片",
+      "note": "指整組人；只說一個人時用 a crew member。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-fountain-n",
+      "word": "fountain",
+      "pos": "n.",
+      "ipa": "/ˈfaʊntn/",
+      "zh": "噴泉、飲水機",
+      "example": {
+        "en": "Water from the fountain shoots high into the air.",
+        "zh": "噴泉的水高高地噴向空中。"
+      },
+      "collocations": [
+        { "en": "near the fountain", "zh": "噴泉附近" },
+        { "en": "a drinking fountain", "zh": "飲水機" }
+      ],
+      "usage": "Part 1 公園照片、約定集合地點",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-statue-n",
+      "word": "statue",
+      "pos": "n.",
+      "ipa": "/ˈstætʃuː/",
+      "zh": "雕像",
+      "example": {
+        "en": "A large statue of the first mayor stands in the park.",
+        "zh": "公園裡立著第一任市長的大型雕像。"
+      },
+      "collocations": [
+        { "en": "a stone statue", "zh": "石雕像" },
+        { "en": "a statue of a horse", "zh": "馬的雕像" }
+      ],
+      "usage": "Part 1 廣場照片、導遊介紹景點",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-law-n",
+      "word": "law",
+      "pos": "n.",
+      "ipa": "/lɔː/",
+      "zh": "法律",
+      "example": {
+        "en": "By law, everyone in a car must wear a seat belt.",
+        "zh": "依照法律，車上的每個人都必須繫安全帶。"
+      },
+      "collocations": [
+        { "en": "against the law", "zh": "違法" },
+        { "en": "a law firm", "zh": "法律事務所" },
+        { "en": "a new law", "zh": "一項新法律" }
+      ],
+      "usage": "新規定的報導、法律事務所的廣告",
+      "category": "business",
+      "difficulty": 2
+    }
+  ],
+  "grammar": {
+    "title": "介系詞與連接詞綜合",
+    "points": [
+      {
+        "heading": "第一步：看空格後面接什麼",
+        "body": "空格後面有「主詞＋動詞」，選連接詞，例如 because、although、while、unless、once（一旦）。只有名詞或 V-ing，通常選介系詞，例如 due to、despite、during、instead of。其中 during 通常只接名詞，不接 V-ing。before、after、until、since 兩種都可以接，所以看到它們時要再看意思。",
+        "examples": [
+          {
+            "en": "We changed our plans because the museum was closed.",
+            "zh": "因為博物館沒開，我們改變了計畫。"
+          },
+          {
+            "en": "We changed our plans due to the bad weather.",
+            "zh": "由於天氣不好，我們改變了計畫。"
+          },
+          {
+            "en": "Please wait here until the tour guide comes.",
+            "zh": "請在這裡等，直到導遊來。"
+          }
+        ]
+      },
+      {
+        "heading": "第二步：看前後兩部分的關係",
+        "body": "結構都對的時候，就要看意思。原因用 because、due to；前後相反用 although、despite；條件用 if（如果）、unless（除非）；目的用 so that（後面接句子）、in order to（後面接原形動詞）。把選項的中文放進句子裡讀一次，不合理的就刪掉。",
+        "examples": [
+          {
+            "en": "Although the hotel is old, its rooms are clean.",
+            "zh": "雖然這家飯店很舊，但是房間很乾淨。"
+          },
+          {
+            "en": "You cannot board the plane unless you show your passport.",
+            "zh": "除非出示護照，否則你不能登機。"
+          },
+          {
+            "en": "Arrive early so that you can get a good seat.",
+            "zh": "請早點到，這樣才能坐到好位子。"
+          }
+        ]
+      },
+      {
+        "heading": "第三步：找成對的字和時間線索",
+        "body": "看到 both 就找 and，either 找 or，neither 找 nor。時間也常考：by 是「最晚在某個時間以前完成」，until 是「一直持續到某個時間」，within 後面接一段時間，表示「在這段時間之內」。",
+        "examples": [
+          {
+            "en": "Send me the report by Friday.",
+            "zh": "最晚星期五把報告寄給我。"
+          },
+          {
+            "en": "Both the museum and the shop are open until nine.",
+            "zh": "博物館和商店都開到九點。"
+          },
+          {
+            "en": "We will reply within two days.",
+            "zh": "我們會在兩天之內回覆。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d53-g1",
+        "stem": "___ our first flight was late, we missed our flight connection.",
+        "options": ["Due to", "Despite", "Because", "During"],
+        "answer": 2,
+        "explain": "空格後面的 our first flight was late 有主詞和動詞，是句子，而且說明錯過轉機的原因，所以用連接詞 Because。Due to（由於）、Despite（儘管）、During（在…期間）都是介系詞，後面不能接句子。"
+      },
+      {
+        "id": "d53-g2",
+        "stem": "Mr. Fischer will not answer calls ___ his business trip.",
+        "options": ["during", "while", "although", "because"],
+        "answer": 0,
+        "explain": "his business trip 只是名詞，要用介系詞 during，意思是「在出差期間」。while 的意思相近，但不能直接接 his business trip 這樣的名詞，要說 while he is on his business trip；although（雖然）和 because（因為）也都要接句子。"
+      },
+      {
+        "id": "d53-g3",
+        "stem": "You can pay with either a company card ___ your own credit card.",
+        "options": ["and", "nor", "but", "or"],
+        "answer": 3,
+        "explain": "看到 either 就找 or，either A or B 是「A 或 B 其中一個」。and 和 both 一起用，nor 和 neither 一起用；but 是「但是」，不能和 either 搭配。"
+      },
+      {
+        "id": "d53-g4",
+        "stem": "Please submit your expense report ___ Friday at the latest.",
+        "options": ["until", "by", "within", "while"],
+        "answer": 1,
+        "explain": "at the latest 是「最晚」，表示星期五以前要交出去，所以用 by。until 表示動作一直持續到某個時間，但交報帳單是一次就完成的動作；within 後面要接一段時間，例如 within two days；while 是連接詞，後面不能只接 Friday。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d53-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Why don't we book a package tour instead of planning everything ourselves?"
+        }
+      ],
+      "scriptZh": "我們何不訂套裝旅遊，不要什麼都自己規劃？（A）那位導遊非常親切。（B）好主意，那樣可以省時間。（C）我昨天把它打包好了。",
+      "questions": [
+        {
+          "id": "d53-l1-q1",
+          "options": [
+            "The guide was very friendly.",
+            "Good idea. That would save time.",
+            "I packed it yesterday."
+          ],
+          "answer": 1,
+          "explain": "Why don't we…? 是提出建議，B 表示贊成，並說明好處是省時間。A 用和旅遊有關的 guide 混淆，但是在評論一位過去遇到的導遊，沒有回應建議；C 的 packed 和 package 發音相近，說的是已經打包好東西，答非所問。"
+        }
+      ]
+    },
+    {
+      "id": "d53-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Who should I give my expense report to?"
+        }
+      ],
+      "scriptZh": "我應該把報帳單交給誰？（A）月底以前。（B）它非常貴。（C）會計部的 Walsh 女士。",
+      "questions": [
+        {
+          "id": "d53-l2-q1",
+          "options": [
+            "By the end of the month.",
+            "It was very expensive.",
+            "Ms. Walsh in accounting."
+          ],
+          "answer": 2,
+          "explain": "Who 問的是要交給哪個人，C 說出人名和部門。A 回答的是期限，適合回答 When；B 的 expensive 和 expense 發音相近，但說的是價格很貴，沒有回答要交給誰。"
+        }
+      ]
+    },
+    {
+      "id": "d53-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Have you bought any foreign currency for your trip yet?"
+        }
+      ],
+      "scriptZh": "你已經為這趟旅行買外幣了嗎？（A）還沒，我會在機場買。（B）現任經理在國外。（C）我通常搭火車旅行。",
+      "questions": [
+        {
+          "id": "d53-l3-q1",
+          "options": [
+            "No, I'll do that at the airport.",
+            "The current manager is abroad.",
+            "I usually travel by train."
+          ],
+          "answer": 0,
+          "explain": "對方問買外幣了沒，A 說還沒買，會在機場處理。B 的 current 和 currency 發音相近，但說的是經理在國外；C 用和 trip 有關的 travel 混淆，回答的是交通方式。"
+        }
+      ]
+    },
+    {
+      "id": "d53-l4",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Welcome back, Marco. How was your business trip to Singapore?"
+        },
+        {
+          "speaker": "M1",
+          "text": "It went well, although I still have jet lag. Linda, do you know how to report my travel expenses? This was my first trip for the company."
+        },
+        {
+          "speaker": "W1",
+          "text": "Sure. Fill out an expense report on the staff website, and upload a photo of each receipt."
+        },
+        {
+          "speaker": "M1",
+          "text": "I paid for my meals in foreign currency. Do I need to change the amounts into dollars?"
+        },
+        {
+          "speaker": "W1",
+          "text": "No, the system does that for you. It uses the exchange rate from the day you paid."
+        },
+        {
+          "speaker": "M1",
+          "text": "That's good to hear. The only problem is that I lost the receipt for my taxi to the airport."
+        },
+        {
+          "speaker": "W1",
+          "text": "Then you should call the taxi company and ask for a new one. Accounting won't pay you back without a receipt."
+        },
+        {
+          "speaker": "M1",
+          "text": "OK, I'll do that right now."
+        }
+      ],
+      "scriptZh": "女：歡迎回來，Marco。你去新加坡出差還順利嗎？男：很順利，不過我還有時差。Linda，你知道出差費用要怎麼報帳嗎？這是我第一次為公司出差。女：當然。在員工網站上填寫報帳單，並上傳每張收據的照片。男：我的餐費是用外幣付的。我需要把金額換算成美元嗎？女：不用，系統會幫你換算。它會用你付款當天的匯率。男：那太好了。唯一的問題是，我弄丟了搭計程車去機場的收據。女：那你應該打電話給計程車公司，請他們再開一張。沒有收據，會計部不會把錢還給你。男：好，我現在就打。",
+      "questions": [
+        {
+          "id": "d53-l4-q1",
+          "stem": "What does the man ask the woman about?",
+          "options": [
+            "How to book a business trip",
+            "How to report travel costs",
+            "Where to exchange money",
+            "When to meet a client"
+          ],
+          "answer": 1,
+          "explain": "男子問 do you know how to report my travel expenses，也就是出差費用怎麼報帳，所以選 B。A 的出差已經結束了，不需要再訂；C 的匯率是系統會自動換算，他沒有問哪裡可以換錢；D 的客戶會面沒有提到。"
+        },
+        {
+          "id": "d53-l4-q2",
+          "stem": "According to the woman, what does the system do?",
+          "options": [
+            "It finds flights at lower prices.",
+            "It sends receipts to the bank.",
+            "It calls a taxi for employees.",
+            "It changes amounts into dollars."
+          ],
+          "answer": 3,
+          "explain": "男子問需不需要把金額換算成美元，女子說 the system does that for you，所以選 D。A 的便宜機票沒有提到；B 的收據是員工自己上傳的，沒有說要寄給銀行；C 的計程車是男子弄丟收據的那一趟，不是系統叫的車。"
+        },
+        {
+          "id": "d53-l4-q3",
+          "stem": "What will the man probably do next?",
+          "options": [
+            "Contact a taxi company",
+            "Go to the airport",
+            "Pay for a meal",
+            "Take some photos"
+          ],
+          "answer": 0,
+          "explain": "女子建議他打電話給計程車公司要新的收據，他回答 I'll do that right now，所以選 A。B 的機場是他之前搭計程車去的地方；C 的餐費在出差時已經付了；D 的收據照片要在填報帳單時上傳，但他現在要先打電話。"
+        }
+      ]
+    },
+    {
+      "id": "d53-l5",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Good morning, and welcome to our walking tour of the old town. I'm Aisha, your tour guide."
+        },
+        {
+          "speaker": "W2",
+          "text": "Our first stop is the stone statue right behind you."
+        },
+        {
+          "speaker": "W2",
+          "text": "After that, we'll spend about an hour in the City Museum."
+        },
+        {
+          "speaker": "W2",
+          "text": "You may not take photos there because many of the pictures are protected by copyright."
+        },
+        {
+          "speaker": "W2",
+          "text": "At noon, we'll stop at the market so that you can buy lunch and souvenirs."
+        },
+        {
+          "speaker": "W2",
+          "text": "Our afternoon boat ride has been canceled due to strong winds."
+        },
+        {
+          "speaker": "W2",
+          "text": "Instead, we'll go up the clock tower, the most famous landmark in the city."
+        },
+        {
+          "speaker": "W2",
+          "text": "Now, before we start walking, please take one of these maps from me."
+        }
+      ],
+      "scriptZh": "早安，歡迎參加我們的老城區步行導覽。我是各位的導遊 Aisha。我們的第一站是各位正後方的石雕像。之後，我們會在市立博物館待大約一個小時。在那裡不可以拍照，因為許多畫作受到著作權保護。中午我們會在市場停留，讓各位可以買午餐和紀念品。下午的搭船行程因為強風已經取消。我們會改成登上鐘樓，它是這座城市最有名的地標。現在，在我們出發之前，請向我拿一張地圖。",
+      "questions": [
+        {
+          "id": "d53-l5-q1",
+          "stem": "What are the listeners not allowed to do in the museum?",
+          "options": [
+            "Eat or drink",
+            "Speak loudly",
+            "Take pictures",
+            "Carry large bags"
+          ],
+          "answer": 2,
+          "explain": "導遊說 You may not take photos there，there 指的是博物館，所以選 C。A 的飲食只在介紹市場時提到可以買午餐，沒有說博物館禁止飲食；B 的大聲說話和 D 的大型包包都沒有提到。"
+        },
+        {
+          "id": "d53-l5-q2",
+          "stem": "Why was the boat ride canceled?",
+          "options": [
+            "The boat needs repairs.",
+            "The weather is bad.",
+            "The tickets are sold out.",
+            "The tour started late."
+          ],
+          "answer": 1,
+          "explain": "導遊說 canceled due to strong winds，因為強風而取消，也就是天氣不好，所以選 B。A 的船隻維修、C 的票賣完和 D 的導覽晚開始都沒有提到。"
+        },
+        {
+          "id": "d53-l5-q3",
+          "stem": "What does the speaker ask the listeners to do before they start walking?",
+          "options": [
+            "Show their tickets",
+            "Buy some souvenirs",
+            "Go up a tower",
+            "Take a map"
+          ],
+          "answer": 3,
+          "explain": "最後一句說 before we start walking, please take one of these maps，所以選 D。A 的出示門票沒有提到；B 的買紀念品是中午到市場時的活動；C 的登上鐘樓是用來代替下午搭船的行程。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d53-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "memo",
+          "text": "To: All employees\nFrom: Thomas Weber, Finance Director\nDate: March 3\nSubject: New rules for business trips\n\nStarting on April 1, Brightway Foods will have new rules for business trips. We are making these changes [1] several employees told us that the old rules were hard to understand.\n\nFirst, please book all flights and hotels through our travel agency, Blue Harbor Travel. Do not use other websites, even if their prices are lower. [2] It is also open 24 hours a day, so you can call at any time.\n\nSecond, you may now spend up to $60 a day on meals. Keep every receipt and attach it to your expense report. The report must [3] by your manager before we can pay you back. If you paid in foreign currency, please write down the exchange rate as well.\n\nThe complete rules are on the staff website. Please read them carefully [4] you plan your next trip. If you have any questions, contact Chloe Dubois in the finance department.\n\nThank you for your help."
+        }
+      ],
+      "documentZh": "收件人：全體員工。寄件人：財務總監 Thomas Weber。日期：3 月 3 日。主旨：出差新規定。從 4 月 1 日開始，Brightway Foods 將實施新的出差規定。我們做這些改變，是因為有幾位員工告訴我們舊規定很難懂。首先，所有機票和飯店請透過我們的旅行社 Blue Harbor Travel 預訂。請不要使用其他網站，即使它們的價格比較低。如果出了問題，旅行社可以更改你的航班。它也是 24 小時營業，所以你隨時都能打電話。第二，你現在每天最多可以花 60 美元在餐費上。請保留每張收據，並附在報帳單上。報帳單必須先由你的主管核准，我們才能把錢還給你。如果你是用外幣付款，也請寫下匯率。完整的規定在員工網站上。在規劃下一次出差之前，請仔細閱讀。如果有任何問題，請聯絡財務部的 Chloe Dubois。謝謝各位的配合。",
+      "questions": [
+        {
+          "id": "d53-r1-q1",
+          "stem": "[1]",
+          "options": ["because of", "despite", "because", "therefore"],
+          "answer": 2,
+          "explain": "空格後面的 several employees told us… 有主詞和動詞，是句子，而且說明改變的原因，所以用 because。because of（因為）和 despite（儘管）是介系詞，後面不能接句子；therefore（因此）是副詞，不能把兩個句子連成一句，意思也相反，因為員工的意見是原因，不是結果。"
+        },
+        {
+          "id": "d53-r1-q2",
+          "stem": "[2]",
+          "options": [
+            "The agency can change your flight if there is a problem.",
+            "The restaurant serves breakfast from six to ten in the morning.",
+            "The staff website is closed for repairs until the end of April.",
+            "The old rules will stay the same for all employees this year."
+          ],
+          "answer": 0,
+          "explain": "前一句要大家不要用其他網站，後一句的 It is also open 24 hours a day 需要有對應的主詞，所以中間要說旅行社的好處。餐廳供應早餐的時間和訂機票無關；員工網站關閉和最後一段請大家上網站看規定互相矛盾；舊規定維持不變則和整篇 memo 的主旨相反。"
+        },
+        {
+          "id": "d53-r1-q3",
+          "stem": "[3]",
+          "options": ["approve", "be approved", "approving", "have approved"],
+          "answer": 1,
+          "explain": "報帳單是「被」主管核准，後面也有 by your manager，所以用被動式 must be approved。approve 和 have approved 都是主動，會變成報帳單去核准別人；approving 是 V-ing，must 後面要接原形動詞，不能直接接 V-ing。"
+        },
+        {
+          "id": "d53-r1-q4",
+          "stem": "[4]",
+          "options": ["during", "despite", "although", "before"],
+          "answer": 3,
+          "explain": "空格後面的 you plan your next trip 是句子，意思是規劃出差「之前」先讀規定，所以用 before。during（在…期間）和 despite（儘管）是介系詞，不能接句子；although（雖然）可以接句子，但「雖然你規劃下一次出差，請仔細閱讀」意思不通。"
+        }
+      ]
+    },
+    {
+      "id": "d53-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "itinerary",
+          "text": "Travel Itinerary\nTraveler: Yuki Tanaka, Highland Tools\nPrepared by: Lakeside Travel Agency\n\nDate | Time | Plan\nMay 12 | 8:20 A.M. | Flight from Chicago to Denver\nMay 12 | 11:45 A.M. | Flight connection from Denver to Vancouver\nMay 13 | 9:00 A.M. | Factory tour, Summit Electronics\nMay 13 | 7:00 P.M. | Dinner with clients, Garden Grill\nMay 14 | 10:00 A.M. | City sightseeing tour (3 hours)\nMay 14 | 6:30 P.M. | Flight from Vancouver to Chicago\n\nHotel: Harbor View Hotel, two nights (May 12 and 13)"
+        },
+        {
+          "kind": "email",
+          "text": "To: Yuki Tanaka\nFrom: Tony Nguyen, Summit Electronics\nDate: May 8\nSubject: Your visit to Vancouver\n\nDear Ms. Tanaka,\n\nWe look forward to meeting you soon. I am writing about two parts of your itinerary.\n\nDue to a safety inspection, our factory will be closed on the morning of May 13. Therefore, I have moved your factory tour to 2:00 P.M. that day. The time of the dinner has not changed.\n\nAlso, heavy rain is expected on May 14. Instead of joining the city tour, why don't you visit the Westshore Art Museum? It is a popular tourist attraction, and it is close to your hotel. Our company is a partner of the museum, so you can get $5 off your ticket if you show this email at the ticket desk.\n\nPlease let me know if you have any questions.\n\nBest regards,\nTony Nguyen"
+        },
+        {
+          "kind": "receipt",
+          "text": "Westshore Art Museum\nDate: May 14\nTime: 10:25 A.M.\nCustomer: Yuki Tanaka\n\nItem | Quantity | Price\nAdult ticket | 1 | $25.00\nPartner discount | 1 | -$5.00\nMuseum guide (book) | 1 | $12.00\nSouvenir cup | 1 | $15.00\nTotal | | $47.00\n\nPaid by credit card\n\nPlease do not take photos of the artwork without written consent from the museum."
+        }
+      ],
+      "documentZh": "【行程表】旅客：Highland Tools 的 Yuki Tanaka。製作：Lakeside 旅行社。日期｜時間｜行程。5 月 12 日｜上午 8:20｜芝加哥飛往丹佛。5 月 12 日｜上午 11:45｜轉機，丹佛飛往溫哥華。5 月 13 日｜上午 9:00｜參觀 Summit Electronics 工廠。5 月 13 日｜晚上 7:00｜與客戶在 Garden Grill 吃晚餐。5 月 14 日｜上午 10:00｜市區觀光導覽（3 小時）。5 月 14 日｜晚上 6:30｜溫哥華飛往芝加哥。飯店：Harbor View Hotel，兩晚（5 月 12 日和 13 日）。\n\n【電子郵件】收件人：Yuki Tanaka。寄件人：Summit Electronics 的 Tony Nguyen。日期：5 月 8 日。主旨：您的溫哥華之行。Tanaka 女士您好，我們期待很快與您見面。我寫這封信是要談您行程中的兩個部分。由於安全檢查，我們的工廠 5 月 13 日上午將關閉。因此，我把您的工廠參觀改到當天下午 2:00。晚餐時間維持不變。另外，5 月 14 日預計會下大雨。您要不要改去 Westshore 美術館，不參加市區導覽？那是很受歡迎的觀光景點，而且離您的飯店很近。我們公司是美術館的合作夥伴，所以您只要在售票處出示這封電子郵件，門票就可以折 5 美元。如果有任何問題，請告訴我。祝好，Tony Nguyen。\n\n【收據】Westshore 美術館。日期：5 月 14 日。時間：上午 10:25。顧客：Yuki Tanaka。項目｜數量｜價格。成人票｜1｜25.00 美元。合作夥伴折扣｜1｜-5.00 美元。美術館導覽手冊（書）｜1｜12.00 美元。紀念杯｜1｜15.00 美元。總計 47.00 美元。以信用卡付款。未經美術館書面同意，請勿拍攝藝術品。",
+      "questions": [
+        {
+          "id": "d53-r2-q1",
+          "stem": "How will Ms. Tanaka travel to Vancouver?",
+          "options": [
+            "On a direct flight from Chicago",
+            "By train with some clients",
+            "By plane with a stop in Denver",
+            "By car with a coworker"
+          ],
+          "answer": 2,
+          "explain": "行程表寫 5 月 12 日先從芝加哥飛到丹佛，再轉機到溫哥華，所以是搭飛機並在丹佛停留。因為要轉機，所以不是直飛（direct flight）；搭火車和開車都沒有出現在行程表上；行程表只寫和客戶吃晚餐，沒有寫和客戶或同事一起搭車。"
+        },
+        {
+          "id": "d53-r2-q2",
+          "stem": "Why did Mr. Nguyen write the email?",
+          "options": [
+            "To discuss some schedule changes",
+            "To ask for a copy of a receipt",
+            "To cancel a dinner with clients",
+            "To advertise a new travel agency"
+          ],
+          "answer": 0,
+          "explain": "他說要談行程的兩個部分：工廠參觀改到下午，以及建議用美術館代替市區導覽，所以目的是討論行程的變動。信中沒有跟對方要收據；晚餐時間不變，並沒有取消；旅行社只出現在行程表上，信中沒有介紹旅行社。"
+        },
+        {
+          "id": "d53-r2-q3",
+          "stem": "What was the original time of the event that Mr. Nguyen moved?",
+          "options": ["7:00 P.M.", "9:00 A.M.", "2:00 P.M.", "10:00 A.M."],
+          "answer": 1,
+          "explain": "信中說他把工廠參觀改了時間，對照行程表，工廠參觀原本是 5 月 13 日上午 9:00。7:00 P.M. 是晚餐，時間沒有改變；2:00 P.M. 是改過之後的新時間；10:00 A.M. 是 5 月 14 日的市區導覽。"
+        },
+        {
+          "id": "d53-r2-q4",
+          "stem": "What did Ms. Tanaka most likely do at the museum?",
+          "options": [
+            "She bought two adult tickets.",
+            "She paid for her items in cash.",
+            "She asked for a private guide.",
+            "She showed Mr. Nguyen's email."
+          ],
+          "answer": 3,
+          "explain": "信中說在售票處出示這封電子郵件可以折 5 美元，而收據上有 Partner discount -$5.00，所以她很可能出示了 Mr. Nguyen 的信。收據上的成人票只有一張；付款方式是信用卡，不是現金；Museum guide 後面註明是書，不是請人導覽。"
+        },
+        {
+          "id": "d53-r2-q5",
+          "stem": "Which activity on the itinerary did Ms. Tanaka most likely skip?",
+          "options": [
+            "The city sightseeing tour",
+            "The tour of the factory",
+            "The dinner at Garden Grill",
+            "The flight back to Chicago"
+          ],
+          "answer": 0,
+          "explain": "市區導覽原本是 5 月 14 日上午 10:00 開始，信中建議改去美術館，而收據顯示她當天上午 10:25 在美術館買票，所以她很可能沒有參加市區導覽。工廠參觀只是改到下午；晚餐維持原定時間；回芝加哥的班機是晚上 6:30，和美術館的時間不衝突。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d53-p1",
+      "stem": "All drivers must ___ with the traffic laws of the country they are visiting.",
+      "options": ["obey", "comply", "verify", "certify"],
+      "answer": 1,
+      "explain": "空格後面有 with，comply with 是「遵守」，所以選 comply。obey 也是遵守，但後面直接接法律，不加 with；verify 是查證，certify 是證明，兩者也是直接接受詞，而且意思不通。"
+    },
+    {
+      "id": "d53-p2",
+      "stem": "___ the heavy rain, the city tour started on time.",
+      "options": ["Although", "Unless", "Because", "Despite"],
+      "answer": 3,
+      "explain": "the heavy rain 只是名詞，要用介系詞；下大雨卻準時開始，前後相反，所以用 Despite（儘管）。Although（雖然）的意思相近，但後面要接句子；Unless（除非）和 Because（因為）也都要接句子。"
+    },
+    {
+      "id": "d53-p3",
+      "stem": "You may not use our photos on your website ___ you have our written consent.",
+      "options": ["unless", "because", "without", "despite"],
+      "answer": 0,
+      "explain": "空格後面的 you have our written consent 是句子，意思是「除非有我們的書面同意，否則不能使用」，所以用 unless。because 可以接句子，但「因為有同意，所以不能使用」不合理；without（沒有）和 despite（儘管）是介系詞，不能接句子。"
+    },
+    {
+      "id": "d53-p4",
+      "stem": "Ms. Tanaka will stay in Rome ___ the project is finished.",
+      "options": ["by", "during", "until", "within"],
+      "answer": 2,
+      "explain": "stay 是持續的動作，意思是一直待到專案完成，而且後面 the project is finished 是句子，所以用 until。by（在…以前）、during（在…期間）、within（在…之內）都是介系詞，後面不能接句子。"
+    },
+    {
+      "id": "d53-p5",
+      "stem": "The engineer applied for a ___ to stop others from copying her new battery.",
+      "options": ["landmark", "souvenir", "patent", "statue"],
+      "answer": 2,
+      "explain": "要防止別人抄襲新發明，應該申請專利，apply for a patent 是常用搭配。landmark 是地標，souvenir 是紀念品，statue 是雕像，都不能用來保護發明。"
+    },
+    {
+      "id": "d53-p6",
+      "stem": "Please keep ___ your boarding pass and your hotel receipt for the expense report.",
+      "options": ["both", "either", "neither", "unless"],
+      "answer": 0,
+      "explain": "後面有 and 連接兩樣東西，所以用 both A and B，意思是「兩者都」。either 要和 or 搭配，neither 要和 nor 搭配；unless（除非）是連接詞，後面要接句子，這裡只有名詞。"
+    },
+    {
+      "id": "d53-p7",
+      "stem": "Our guide will meet you near the fountain ___ you have checked in at the hotel.",
+      "options": ["due to", "once", "during", "then"],
+      "answer": 1,
+      "explain": "空格後面的 you have checked in 是句子，意思是「辦完入住後，導遊就會和你見面」，所以用連接詞 once（一旦…就）。due to（由於）和 during（在…期間）是介系詞，不能接句子；then（然後）是副詞，不能把兩個句子連在一起。"
+    },
+    {
+      "id": "d53-p8",
+      "stem": "The ___ changed this week, so one US dollar now buys fewer Japanese yen.",
+      "options": ["expense report", "flight connection", "package tour", "exchange rate"],
+      "answer": 3,
+      "explain": "一美元能換到的日圓變少，是因為匯率改變，所以選 exchange rate。expense report 是報帳單，flight connection 是轉機航班，package tour 是套裝旅遊，它們改變都不會影響一美元能換多少日圓。"
+    },
+    {
+      "id": "d53-p9",
+      "stem": "Travelers must submit their receipts ___ five days of returning to the office.",
+      "options": ["within", "until", "by", "while"],
+      "answer": 0,
+      "explain": "five days 是一段時間，within five days of 是「在…之後的五天之內」，所以選 within。until（直到）和 by（在…以前）後面要接時間點，例如 Friday；while 是連接詞，不能接 five days 這樣的名詞。"
+    },
+    {
+      "id": "d53-p10",
+      "stem": "___ taking a taxi, Mr. Bianchi used the free airport bus to save money.",
+      "options": ["So that", "In order to", "Instead of", "Therefore"],
+      "answer": 2,
+      "explain": "他為了省錢搭免費巴士，沒有搭計程車，所以用 Instead of（而不是），後面可以接 V-ing。So that（以便）要接句子；In order to（為了）要接原形動詞，不能接 taking；Therefore（因此）是副詞，後面不能直接接 V-ing。"
+    }
+  ]
+}

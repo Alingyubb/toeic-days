@@ -1,0 +1,21 @@
+node_modules/
+dist/
+*.log
+
+# 環境設定與金鑰
+.env
+.env.*
+!.env.example
+!.env.mock
+
+# 個人文件與資料庫備份，不得公開
+*.docx
+backups/
+
+# 語音模型
+models/
+
+# 教材撰寫過程的暫存檔
+.build/
+.claude/
+*.mp3.part

@@ -1,0 +1,880 @@
+{
+  "day": 24,
+  "title": "搭車與路線",
+  "goal": "能詢問班次、路線和車資，並用最高級與 as…as 比較不同的交通方式。",
+  "words": [
+    {
+      "id": "w-transportation-n",
+      "word": "transportation",
+      "pos": "n.",
+      "ipa": "/ˌtrænspɚˈteɪʃn/",
+      "zh": "交通運輸",
+      "example": {
+        "en": "Public transportation, such as buses and trains, is cheap here.",
+        "zh": "這裡的大眾運輸很便宜，例如公車和火車。"
+      },
+      "collocations": [
+        { "en": "public transportation", "zh": "大眾運輸" },
+        { "en": "transportation costs", "zh": "交通費用" }
+      ],
+      "usage": "飯店或活動網頁說明怎麼前往",
+      "note": "不可數名詞，不加 s。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-depart-v",
+      "word": "depart",
+      "pos": "v.",
+      "ipa": "/dɪˈpɑːrt/",
+      "zh": "出發、離開",
+      "example": {
+        "en": "The ferry will depart at noon, so don't be late.",
+        "zh": "渡輪會在中午出發，所以不要遲到。"
+      },
+      "collocations": [
+        { "en": "depart at noon", "zh": "中午出發" },
+        { "en": "depart from Platform 2", "zh": "從第二月台出發" }
+      ],
+      "usage": "車站和機場廣播班次幾點開",
+      "note": "比 leave 正式。說「從某地出發」用 depart from。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-departure-n",
+      "word": "departure",
+      "pos": "n.",
+      "ipa": "/dɪˈpɑːrtʃɚ/",
+      "zh": "出發（名詞）",
+      "example": {
+        "en": "Heavy snow delayed our departure from Chicago by two hours.",
+        "zh": "大雪讓我們從芝加哥出發的時間延後了兩小時。"
+      },
+      "collocations": [
+        { "en": "departure time", "zh": "出發時間" },
+        { "en": "departure gate", "zh": "登機門" }
+      ],
+      "usage": "機票、車票和班次表上的出發欄位",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-arrival-n",
+      "word": "arrival",
+      "pos": "n.",
+      "ipa": "/əˈraɪvl/",
+      "zh": "抵達",
+      "example": {
+        "en": "On arrival, guests get their room keys at the front desk.",
+        "zh": "客人一抵達，就在櫃檯領取房間鑰匙。"
+      },
+      "collocations": [
+        { "en": "arrival time", "zh": "抵達時間" },
+        { "en": "on arrival", "zh": "抵達時" }
+      ],
+      "usage": "班次表的抵達欄位、飯店入住說明",
+      "note": "動詞是 arrive。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-platform-n",
+      "word": "platform",
+      "pos": "n.",
+      "ipa": "/ˈplætfɔːrm/",
+      "zh": "月台",
+      "example": {
+        "en": "Passengers must wait on the platform until the train stops.",
+        "zh": "乘客必須在月台等到火車停下來。"
+      },
+      "collocations": [
+        { "en": "wait on the platform", "zh": "在月台等" },
+        { "en": "Platform 3", "zh": "第三月台" }
+      ],
+      "usage": "車站廣播、Part 1 乘客等車的照片",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-route-n",
+      "word": "route",
+      "pos": "n.",
+      "ipa": "/ruːt/",
+      "zh": "路線",
+      "example": {
+        "en": "Which bus route goes past the hospital?",
+        "zh": "哪一條公車路線會經過醫院？"
+      },
+      "collocations": [
+        { "en": "a bus route", "zh": "公車路線" },
+        { "en": "the shortest route", "zh": "最短的路線" }
+      ],
+      "usage": "公車改道公告、送貨路線的討論",
+      "note": "也有美國人唸成 /raʊt/，兩種唸法都聽得到。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-direction-n",
+      "word": "direction",
+      "pos": "n.",
+      "ipa": "/dəˈrekʃn/",
+      "zh": "方向；指路說明",
+      "example": {
+        "en": "I got lost, so I asked a police officer for directions.",
+        "zh": "我迷路了，所以向一位警察問路。"
+      },
+      "collocations": [
+        { "en": "ask for directions", "zh": "問路" },
+        { "en": "in the opposite direction", "zh": "往相反方向" }
+      ],
+      "usage": "Part 3 問路的對話、邀請函附的路線說明",
+      "note": "表示「怎麼走」時通常用複數 directions。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-transfer-v",
+      "word": "transfer",
+      "pos": "v. / n.",
+      "ipa": "/trænsˈfɝː/",
+      "zh": "轉乘；調職；轉帳",
+      "example": {
+        "en": "At Central Station, transfer to another train for the airport.",
+        "zh": "請在中央車站轉乘另一班火車前往機場。"
+      },
+      "collocations": [
+        { "en": "transfer to another train", "zh": "轉乘另一班火車" },
+        { "en": "transfer to the Tokyo office", "zh": "調到東京辦公室" },
+        { "en": "a bank transfer", "zh": "銀行轉帳" }
+      ],
+      "usage": "列車廣播的轉乘說明、人事調動公告",
+      "note": "動詞重音通常在後面；當名詞時重音在前面，唸 /ˈtrænsfɝː/。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-commute-v",
+      "word": "commute",
+      "pos": "v. / n.",
+      "ipa": "/kəˈmjuːt/",
+      "zh": "通勤",
+      "example": {
+        "en": "Many workers commute by bus because parking is expensive downtown.",
+        "zh": "很多上班族搭公車通勤，因為市中心停車很貴。"
+      },
+      "collocations": [
+        { "en": "commute by bus", "zh": "搭公車通勤" },
+        { "en": "a long commute", "zh": "很長的通勤路程" }
+      ],
+      "usage": "同事聊上班路程、交通新聞",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-fare-n",
+      "word": "fare",
+      "pos": "n.",
+      "ipa": "/fer/",
+      "zh": "車資、票價",
+      "example": {
+        "en": "Children pay half the adult fare on city buses.",
+        "zh": "兒童搭市區公車付成人票價的一半。"
+      },
+      "collocations": [
+        { "en": "bus fare", "zh": "公車票價" },
+        { "en": "a one-way fare", "zh": "單程票價" }
+      ],
+      "usage": "車站售票對話、票價調整公告",
+      "note": "fare 專指搭乘交通工具的費用，一般商品的價格用 price。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-vehicle-n",
+      "word": "vehicle",
+      "pos": "n.",
+      "ipa": "/ˈviːəkl/",
+      "zh": "車輛",
+      "example": {
+        "en": "Cars, trucks, and other vehicles cannot use this road today.",
+        "zh": "汽車、卡車和其他車輛今天都不能走這條路。"
+      },
+      "collocations": [
+        { "en": "park a vehicle", "zh": "停車" },
+        { "en": "a company vehicle", "zh": "公司車" }
+      ],
+      "usage": "Part 1 街道照片、停車場告示",
+      "note": "h 通常不發音。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-parking-n",
+      "word": "parking",
+      "pos": "n.",
+      "ipa": "/ˈpɑːrkɪŋ/",
+      "zh": "停車、停車位",
+      "example": {
+        "en": "Does the hotel have free parking for guests with cars?",
+        "zh": "這家飯店有提供開車的客人免費停車嗎？"
+      },
+      "collocations": [
+        { "en": "free parking", "zh": "免費停車" },
+        { "en": "a parking space", "zh": "一個停車位" },
+        { "en": "a parking fee", "zh": "停車費" }
+      ],
+      "usage": "飯店和商店說明停車服務",
+      "note": "不可數名詞，要說「一個停車位」用 a parking space。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-intersection-n",
+      "word": "intersection",
+      "pos": "n.",
+      "ipa": "/ˌɪntɚˈsekʃn/",
+      "zh": "十字路口",
+      "example": {
+        "en": "Turn left at the intersection where the two main roads meet.",
+        "zh": "在兩條大馬路交會的十字路口左轉。"
+      },
+      "collocations": [
+        { "en": "a busy intersection", "zh": "繁忙的路口" },
+        { "en": "at the intersection", "zh": "在路口" }
+      ],
+      "usage": "報路的對話、Part 1 街道照片",
+      "category": "transport",
+      "difficulty": 4
+    },
+    {
+      "id": "w-destination-n",
+      "word": "destination",
+      "pos": "n.",
+      "ipa": "/ˌdestɪˈneɪʃn/",
+      "zh": "目的地",
+      "example": {
+        "en": "After a ten-hour drive, we finally reached our destination.",
+        "zh": "開了十小時的車，我們終於到達目的地。"
+      },
+      "collocations": [
+        { "en": "a popular destination", "zh": "熱門目的地" },
+        { "en": "reach one's destination", "zh": "到達目的地" }
+      ],
+      "usage": "旅遊廣告、列車和班機廣播",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-transport-v",
+      "word": "transport",
+      "pos": "v.",
+      "ipa": "/trænˈspɔːrt/",
+      "zh": "運送、載送",
+      "example": {
+        "en": "A big truck will transport the new furniture to our office.",
+        "zh": "一輛大卡車會把新家具運到我們辦公室。"
+      },
+      "collocations": [
+        { "en": "transport goods", "zh": "運送貨物" },
+        { "en": "transport passengers", "zh": "載送乘客" }
+      ],
+      "usage": "貨運公司的服務介紹、搬遷安排",
+      "note": "後面直接接被運送的人或物。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-detour-n",
+      "word": "detour",
+      "pos": "n.",
+      "ipa": "/ˈdiːtʊr/",
+      "zh": "繞道",
+      "example": {
+        "en": "The detour around the closed bridge added an hour to our trip.",
+        "zh": "因為橋封閉而繞道，讓我們的行程多了一小時。"
+      },
+      "collocations": [
+        { "en": "take a detour", "zh": "繞道" },
+        { "en": "a detour sign", "zh": "繞道標誌" }
+      ],
+      "usage": "道路施工公告、廣播的路況報導",
+      "category": "transport",
+      "difficulty": 4
+    },
+    {
+      "id": "w-timetable-n",
+      "word": "timetable",
+      "pos": "n.",
+      "ipa": "/ˈtaɪmteɪbl/",
+      "zh": "時刻表",
+      "example": {
+        "en": "According to the timetable, the next bus comes at 8:15.",
+        "zh": "根據時刻表，下一班公車 8:15 會來。"
+      },
+      "collocations": [
+        { "en": "a train timetable", "zh": "火車時刻表" },
+        { "en": "check the timetable", "zh": "查看時刻表" }
+      ],
+      "usage": "Part 7 的公車或火車班次表",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-congestion-n",
+      "word": "congestion",
+      "pos": "n.",
+      "ipa": "/kənˈdʒestʃən/",
+      "zh": "壅塞",
+      "example": {
+        "en": "Because of traffic congestion, cars were hardly moving this morning.",
+        "zh": "因為交通壅塞，今天早上車子幾乎動不了。"
+      },
+      "collocations": [
+        { "en": "traffic congestion", "zh": "交通壅塞" },
+        { "en": "reduce congestion", "zh": "減少壅塞" }
+      ],
+      "usage": "廣播的路況報導、城市交通的文章",
+      "note": "不可數名詞，比 traffic jam 正式。",
+      "category": "transport",
+      "difficulty": 4
+    },
+    {
+      "id": "w-sidewalk-n",
+      "word": "sidewalk",
+      "pos": "n.",
+      "ipa": "/ˈsaɪdwɔːk/",
+      "zh": "人行道",
+      "example": {
+        "en": "Walk on the sidewalk, not in the street.",
+        "zh": "請走在人行道上，不要走在馬路上。"
+      },
+      "collocations": [
+        { "en": "walk on the sidewalk", "zh": "走在人行道上" },
+        { "en": "a wide sidewalk", "zh": "寬敞的人行道" }
+      ],
+      "usage": "Part 1 行人和街景的照片",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-railway-n",
+      "word": "railway",
+      "pos": "n.",
+      "ipa": "/ˈreɪlweɪ/",
+      "zh": "鐵路",
+      "example": {
+        "en": "Trains still run on this old railway through the mountains.",
+        "zh": "這條穿越山區的老鐵路現在仍有火車行駛。"
+      },
+      "collocations": [
+        { "en": "a railway station", "zh": "火車站" },
+        { "en": "a railway line", "zh": "鐵路線" }
+      ],
+      "usage": "旅遊文章、鐵路公司的公告",
+      "note": "美國較常說 railroad，意思相同。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-toll-n",
+      "word": "toll",
+      "pos": "n.",
+      "ipa": "/toʊl/",
+      "zh": "通行費、過路費",
+      "example": {
+        "en": "Drivers pay a two-dollar toll to cross this bridge.",
+        "zh": "駕駛人要付兩美元通行費才能過這座橋。"
+      },
+      "collocations": [
+        { "en": "pay a toll", "zh": "付通行費" },
+        { "en": "a toll road", "zh": "收費道路" }
+      ],
+      "usage": "討論開車路線、出差費用報銷",
+      "category": "transport",
+      "difficulty": 4
+    },
+    {
+      "id": "w-ride-n",
+      "word": "ride",
+      "pos": "n.",
+      "ipa": "/raɪd/",
+      "zh": "車程、搭乘",
+      "example": {
+        "en": "It's only a ten-minute taxi ride to the museum.",
+        "zh": "搭計程車到博物館只要十分鐘。"
+      },
+      "collocations": [
+        { "en": "a bus ride", "zh": "搭公車的車程" },
+        { "en": "give someone a ride", "zh": "載某人一程" }
+      ],
+      "usage": "Part 3 同事問能不能搭便車、詢問車程多久",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-shuttle-n",
+      "word": "shuttle",
+      "pos": "n.",
+      "ipa": "/ˈʃʌtl/",
+      "zh": "接駁車",
+      "example": {
+        "en": "Our hotel runs a free shuttle bus to the airport.",
+        "zh": "我們飯店有開往機場的免費接駁車。"
+      },
+      "collocations": [
+        { "en": "a free shuttle bus", "zh": "免費接駁車" },
+        { "en": "an airport shuttle", "zh": "機場接駁車" }
+      ],
+      "usage": "飯店網頁、大型會議的交通說明",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-pick-up-phr",
+      "word": "pick up",
+      "pos": "phr.",
+      "ipa": "/ˌpɪk ˈʌp/",
+      "zh": "接（人）；拿取",
+      "example": {
+        "en": "Could you pick up a client at the airport at five?",
+        "zh": "你五點可以去機場接一位客戶嗎？"
+      },
+      "collocations": [
+        { "en": "pick up a client", "zh": "接客戶" },
+        { "en": "pick up an order", "zh": "領取訂購的東西" }
+      ],
+      "usage": "安排接送、電話留言通知取貨",
+      "note": "受詞是 him、it 這類代名詞時要放中間：pick him up。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-drop-off-phr",
+      "word": "drop off",
+      "pos": "phr.",
+      "ipa": "/ˌdrɑːp ˈɔːf/",
+      "zh": "讓（人）下車；送交",
+      "example": {
+        "en": "My wife drops off the kids at school before work.",
+        "zh": "我太太上班前會先送孩子到學校。"
+      },
+      "collocations": [
+        { "en": "drop off a package", "zh": "送交包裹" },
+        { "en": "drop off a passenger", "zh": "讓乘客下車" }
+      ],
+      "usage": "送交文件或包裹、計程車和接駁車對話",
+      "note": "受詞是 her、it 這類代名詞時要放中間：drop it off。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-highway-n",
+      "word": "highway",
+      "pos": "n.",
+      "ipa": "/ˈhaɪweɪ/",
+      "zh": "公路、快速道路",
+      "example": {
+        "en": "Cars can go faster on the highway than in the city.",
+        "zh": "車子在公路上可以開得比在市區快。"
+      },
+      "collocations": [
+        { "en": "on the highway", "zh": "在公路上" },
+        { "en": "highway construction", "zh": "公路施工" }
+      ],
+      "usage": "廣播的路況報導、開車路線說明",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-distance-n",
+      "word": "distance",
+      "pos": "n.",
+      "ipa": "/ˈdɪstəns/",
+      "zh": "距離",
+      "example": {
+        "en": "The station is a short distance from here, so let's walk.",
+        "zh": "車站離這裡很近，我們走路去吧。"
+      },
+      "collocations": [
+        { "en": "a short distance", "zh": "短距離" },
+        { "en": "within walking distance", "zh": "在走路能到的範圍內" },
+        { "en": "in the distance", "zh": "在遠處" }
+      ],
+      "usage": "飯店和租屋廣告介紹位置",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-express-adj",
+      "word": "express",
+      "pos": "adj. / v.",
+      "ipa": "/ɪkˈspres/",
+      "zh": "快速的；表達",
+      "example": {
+        "en": "Take the express train; it stops at only three stations.",
+        "zh": "搭快車吧，它只停三站。"
+      },
+      "collocations": [
+        { "en": "express mail", "zh": "快遞郵件" },
+        { "en": "an express train", "zh": "快車" },
+        { "en": "express an opinion", "zh": "表達意見" }
+      ],
+      "usage": "車站問班次、寄送包裹選擇快遞",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-rush-hour-n",
+      "word": "rush hour",
+      "pos": "n.",
+      "ipa": "/ˈrʌʃ aʊɚ/",
+      "zh": "交通尖峰時間",
+      "example": {
+        "en": "During rush hour, the subway is full of workers going home.",
+        "zh": "尖峰時間，地鐵裡擠滿了下班回家的人。"
+      },
+      "collocations": [
+        { "en": "during rush hour", "zh": "在尖峰時間" },
+        { "en": "avoid rush hour", "zh": "避開尖峰時間" }
+      ],
+      "usage": "討論幾點出門、路況廣播",
+      "note": "hour 的 h 不發音。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-miss-v",
+      "word": "miss",
+      "pos": "v.",
+      "ipa": "/mɪs/",
+      "zh": "錯過；想念",
+      "example": {
+        "en": "If we don't leave now, we'll miss the last train.",
+        "zh": "如果我們現在不走，就會錯過最後一班火車。"
+      },
+      "collocations": [
+        { "en": "miss the train", "zh": "沒趕上火車" },
+        { "en": "miss a meeting", "zh": "沒參加到會議" },
+        { "en": "miss my family", "zh": "想念我的家人" }
+      ],
+      "usage": "說明遲到的原因、沒趕上班次要改時間",
+      "category": "daily",
+      "difficulty": 2
+    }
+  ],
+  "grammar": {
+    "title": "最高級與 as…as",
+    "points": [
+      {
+        "heading": "最高級：the＋字尾 est，或 the most＋形容詞",
+        "body": "要說「最……」時用最高級。短的形容詞字尾加 est，例如 old → the oldest；字尾是子音加 y 時，把 y 改成 i 再加 est，例如 busy → the busiest。較長的形容詞不改字尾，前面加 the most，例如 convenient → the most convenient。兩種方法不能同時用。",
+        "examples": [
+          { "en": "This is the oldest railway in the country.", "zh": "這是全國最老的鐵路。" },
+          { "en": "Rush hour is the busiest time of the day.", "zh": "尖峰時間是一天中最忙碌的時候。" },
+          { "en": "The subway is the most convenient way to commute.", "zh": "搭地鐵是最方便的通勤方式。" }
+        ]
+      },
+      {
+        "heading": "從三個以上選出第一名，就用最高級",
+        "body": "先找比較的範圍：in 加地點或團體（in town）、of 加數量或全體（of the four、of all）常常搭配最高級。只比兩個時，通常用比較級加 than。另外要記住 good → the best、bad → the worst。前面已經有 my、our 這類所有格時，不再加 the。",
+        "examples": [
+          { "en": "Route 3 is the longest of the four routes.", "zh": "3 號路線是四條路線中最長的。" },
+          { "en": "This is the best restaurant in town.", "zh": "這是鎮上最好的餐廳。" },
+          { "en": "Ms. Dubois is our youngest driver.", "zh": "Dubois 女士是我們最年輕的駕駛。" }
+        ]
+      },
+      {
+        "heading": "as…as：兩者一樣，中間用原級",
+        "body": "「A 和 B 一樣……」用 as＋原級＋as，中間不加 er 或 est，也不加 more 或 most。否定的 not as…as 表示「不如……那麼……」。前面是 be 動詞時，中間通常用形容詞；要說明一般動詞的動作怎麼做時，中間用副詞。",
+        "examples": [
+          { "en": "The bus is as cheap as the subway.", "zh": "公車和地鐵一樣便宜。" },
+          { "en": "The local train is not as fast as the express train.", "zh": "普通車不如快車那麼快。" },
+          { "en": "Kenji walks as quickly as Priya.", "zh": "Kenji 走路和 Priya 一樣快。" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d24-g1",
+        "stem": "The Blue Line is ___ train in the country.",
+        "options": ["fast", "faster", "the fastest", "fastest"],
+        "answer": 2,
+        "explain": "in the country 是比較的範圍，表示全國最快，所以用 the fastest。fast 是原級，不能表示「最」，單數名詞 train 前面也少了冠詞；faster 是比較級，用來比兩個，也少了冠詞；fastest 前面少了 the。"
+      },
+      {
+        "id": "d24-g2",
+        "stem": "During rush hour, the bus is as ___ as the train.",
+        "options": ["slow", "slower", "slowest", "slowly"],
+        "answer": 0,
+        "explain": "as…as 中間用原級，前面是 is，要用形容詞 slow。slower 是比較級，要搭配 than；slowest 是最高級，前面要有 the；slowly 是副詞，不能放在 is 後面形容公車。"
+      },
+      {
+        "id": "d24-g3",
+        "stem": "Route 5 is ___ convenient route of the three.",
+        "options": ["more", "the most", "much", "as"],
+        "answer": 1,
+        "explain": "of the three 表示在三條路線中比較，convenient 是較長的形容詞，所以用 the most。more 是比較級，用來比兩個，單數名詞 route 前面也少了冠詞；much 不能直接修飾原級 convenient；as 後面要有第二個 as 才完整。"
+      },
+      {
+        "id": "d24-g4",
+        "stem": "The night bus doesn't run as ___ as the day bus.",
+        "options": ["frequent", "more often", "most often", "often"],
+        "answer": 3,
+        "explain": "as…as 中間用原級，而且要說明 run（行駛）多常發生，所以用副詞 often。frequent 是形容詞，不能修飾動詞 run；more often 是比較級，most often 是最高級，都不能放在 as…as 中間。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d24-l1",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "How long is the ride to the airport?" }],
+      "scriptZh": "到機場的車程要多久？（A）搭接駁車。（B）大約四十分鐘。（C）她不會騎腳踏車。",
+      "questions": [
+        {
+          "id": "d24-l1-q1",
+          "options": ["By shuttle bus.", "About forty minutes.", "She can't ride a bicycle."],
+          "answer": 1,
+          "explain": "How long 問時間長短，所以回答大約四十分鐘。A 回答的是交通方式，問句要是 How can I get to the airport? 才對；C 重複 ride 這個字，但這裡是動詞「騎」，問句裡也沒有 She 指的人。"
+        }
+      ]
+    },
+    {
+      "id": "d24-l2",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "Which platform does the express train leave from?" }],
+      "scriptZh": "快車從哪一個月台開出？（A）每二十分鐘一班。（B）我把它忘在火車上了。（C）四號，就在那邊。",
+      "questions": [
+        {
+          "id": "d24-l2-q1",
+          "options": ["Every twenty minutes.", "I left it on the train.", "Number four, over there."],
+          "answer": 2,
+          "explain": "Which platform 問哪一個月台，所以回答四號。A 說的是多久一班，問句要用 How often 才對；B 的 left 是 leave 的過去式，但意思是把東西忘在火車上，並重複 train 來混淆。"
+        }
+      ]
+    },
+    {
+      "id": "d24-l3",
+      "part": 2,
+      "script": [{ "speaker": "W2", "text": "Could you pick up our client at the station?" }],
+      "scriptZh": "你可以去車站接我們的客戶嗎？（A）當然可以。她幾點到？（B）我挑了藍色的那個。（C）那是熱門的目的地。",
+      "questions": [
+        {
+          "id": "d24-l3-q1",
+          "options": ["Sure. What time does she arrive?", "I picked the blue one.", "It's a popular destination."],
+          "answer": 0,
+          "explain": "對方請你去接客戶，A 答應之後再問客戶抵達的時間，很自然。B 的 picked 是「挑選」，和 pick up（接人）意思不同；C 的 destination 只是和 station 發音相近，沒有回應請求。"
+        }
+      ]
+    },
+    {
+      "id": "d24-l4",
+      "part": 3,
+      "script": [
+        { "speaker": "W1", "text": "Excuse me. Which train to Lakeside is the fastest?" },
+        { "speaker": "M1", "text": "The express train. It takes only fifty minutes, but there are no more seats on the 10:30." },
+        { "speaker": "W1", "text": "Oh, no. I have a meeting in Lakeside at one o'clock." },
+        { "speaker": "M1", "text": "Don't worry. There's another express at 11:15. The local train at 10:45 is cheaper, but it isn't as fast." },
+        { "speaker": "W1", "text": "I don't want to be late, so I'll take the 11:15. How much is the fare?" },
+        { "speaker": "M1", "text": "It's 24 dollars. The train departs from Platform 3." }
+      ],
+      "scriptZh": "女：不好意思，到 Lakeside 的火車哪一班最快？男：快車，只要五十分鐘，但是 10:30 那班已經沒有座位了。女：糟了，我一點在 Lakeside 有會議。男：別擔心，11:15 還有一班快車。10:45 的普通車比較便宜，但沒有那麼快。女：我不想遲到，所以我搭 11:15 那班。車資是多少？男：24 美元。火車從第三月台開出。",
+      "questions": [
+        {
+          "id": "d24-l4-q1",
+          "stem": "What does the woman want to do?",
+          "options": ["Pick up a client", "Get a refund", "Change her seat", "Get to Lakeside quickly"],
+          "answer": 3,
+          "explain": "女子一開始就問到 Lakeside 哪班火車最快，所以選 D。A，她是要去開會，沒有說要接客戶；B，她正要買票，沒有要退款；C，她還沒有車票，不是要換座位。"
+        },
+        {
+          "id": "d24-l4-q2",
+          "stem": "What is the problem with the 10:30 train?",
+          "options": ["It is late.", "It is full.", "It is too slow.", "It costs too much."],
+          "answer": 1,
+          "explain": "男子說 there are no more seats on the 10:30，也就是客滿了，所以選 B。A，沒有提到誤點；C，這班是快車，比較慢的是 10:45 的普通車；D，男子只說普通車比較便宜，沒有人說 10:30 這班太貴。"
+        },
+        {
+          "id": "d24-l4-q3",
+          "stem": "What time will the woman's train leave?",
+          "options": ["At 10:30", "At 10:45", "At 11:15", "At 1:00"],
+          "answer": 2,
+          "explain": "女子說 I'll take the 11:15，所以選 C。A 那班已經沒有座位；B 是比較慢的普通車，她沒有選；D 是她開會的時間。"
+        }
+      ]
+    },
+    {
+      "id": "d24-l5",
+      "part": 4,
+      "script": [
+        { "speaker": "M2", "text": "Good morning, and welcome to the nine o'clock express train to Greenport." },
+        { "speaker": "M2", "text": "We will make one stop, at Milton, and our arrival time in Greenport is 10:20." },
+        { "speaker": "M2", "text": "If you are going to the airport, please get off at Milton and transfer to the free shuttle bus." },
+        { "speaker": "M2", "text": "Hot drinks and sandwiches are available in Car 4." },
+        { "speaker": "M2", "text": "Car 1 is the quietest car on the train, so please do not make phone calls there." },
+        { "speaker": "M2", "text": "Thank you, and enjoy your ride." }
+      ],
+      "scriptZh": "早安，歡迎搭乘九點開往 Greenport 的快車。我們中途會停靠 Milton 一站，抵達 Greenport 的時間是 10:20。要前往機場的旅客，請在 Milton 下車，轉乘免費接駁車。四號車廂供應熱飲和三明治。一號車廂是全車最安靜的車廂，請不要在那裡講電話。謝謝，祝您旅途愉快。",
+      "questions": [
+        {
+          "id": "d24-l5-q1",
+          "stem": "Who is the announcement for?",
+          "options": ["Train passengers", "Airport workers", "Bus drivers", "Restaurant staff"],
+          "answer": 0,
+          "explain": "說話者歡迎大家搭乘開往 Greenport 的快車，所以是對火車乘客說的，選 A。B，機場只是部分乘客要去的地方；C，接駁車是乘客要轉乘的車，廣播不是對司機說的；D，只提到車上供應餐點，沒有對餐廳員工說話。"
+        },
+        {
+          "id": "d24-l5-q2",
+          "stem": "What should people going to the airport do at Milton?",
+          "options": ["Buy another ticket", "Wait for a taxi", "Stay on the train", "Take a shuttle bus"],
+          "answer": 3,
+          "explain": "廣播說 get off at Milton and transfer to the free shuttle bus，所以選 D。A，接駁車免費，也沒有說要再買票；B，沒有提到計程車；C，要去機場的人應該下車，不是留在車上。"
+        },
+        {
+          "id": "d24-l5-q3",
+          "stem": "What does the speaker say about Car 1?",
+          "options": ["It sells hot drinks.", "It is very quiet.", "It has the most seats.", "It is closed today."],
+          "answer": 1,
+          "explain": "廣播說 Car 1 is the quietest car on the train，所以選 B。A 說的是四號車廂；C，沒有提到座位數量；D，只說不要在那裡講電話，並沒有關閉。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d24-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "notice",
+          "text": "NOTICE: Detour on Bus Route 12\n\nFrom May 6 to May 17, workers will repair Hill Street. During this time, Route 12 buses will take a detour along River Road.\n\n- Buses will not stop at Hill Street or the City Library. To visit the library, please get off at Park Avenue and walk for five minutes.\n- The detour is not as short as the usual route. Each ride will take about ten minutes longer.\n- Fares will not change.\n\nRiver Road has the worst congestion during the morning rush hour. If you commute by bus in the morning, please leave home earlier than usual.\n\nNew timetables are available at every bus stop. We are sorry for the inconvenience.\n\nCity Bus Service"
+        }
+      ],
+      "documentZh": "公告：12 號公車路線繞道。5 月 6 日到 5 月 17 日，工人將整修 Hill Street。這段期間，12 號公車會繞道行駛 River Road。公車不會停靠 Hill Street 站和市立圖書館站；要去圖書館的乘客，請在 Park Avenue 下車，再走五分鐘。繞道路線不如平常的路線那麼短，每趟車程會多大約十分鐘。票價不變。River Road 在早上尖峰時間壅塞最嚴重，如果您早上搭公車通勤，請比平常早一點出門。每個公車站都有新的時刻表。造成不便，敬請見諒。市公車服務處。",
+      "questions": [
+        {
+          "id": "d24-r1-q1",
+          "stem": "What is the purpose of the notice?",
+          "options": ["To announce higher bus fares", "To explain a route change", "To open a new library", "To look for bus drivers"],
+          "answer": 1,
+          "explain": "標題寫 Detour on Bus Route 12，內容說明公車因為道路整修而改道，所以選 To explain a route change。文中說 Fares will not change，票價沒有上漲；圖書館只是公車暫時不停的一站，不是新開幕；文中也沒有徵求司機。"
+        },
+        {
+          "id": "d24-r1-q2",
+          "stem": "Where should passengers get off to visit the City Library?",
+          "options": ["At Hill Street", "At River Road", "At Park Avenue", "At the City Library stop"],
+          "answer": 2,
+          "explain": "文中寫 To visit the library, please get off at Park Avenue，下車後再走五分鐘。Hill Street 和 City Library 這兩站在施工期間都不停；River Road 是繞道行駛的道路，文中沒有請乘客在那裡下車。"
+        },
+        {
+          "id": "d24-r1-q3",
+          "stem": "What will stay the same from May 6 to May 17?",
+          "options": ["The bus fare", "The ride time", "The timetable", "The bus route"],
+          "answer": 0,
+          "explain": "文中寫 Fares will not change，所以票價不變。車程會多大約十分鐘，各站有新的時刻表，路線也改走 River Road，這三項都會改變。"
+        },
+        {
+          "id": "d24-r1-q4",
+          "stem": "What are morning commuters asked to do?",
+          "options": ["Take the subway", "Call the bus company", "Walk along River Road", "Leave home earlier"],
+          "answer": 3,
+          "explain": "文中請早上搭公車通勤的人 leave home earlier than usual，也就是早一點出門。文中沒有提到地鐵，也沒有請乘客打電話；River Road 是公車要走的路，不是請人步行的路。"
+        }
+      ]
+    },
+    {
+      "id": "d24-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "web page",
+          "text": "Seaview Hotel\nGetting Here from the Airport\n\nThe easiest way to reach our hotel is the Seaview shuttle bus. It is free for all hotel guests, and you do not need a reservation.\n\nFrom | Times | How often\nAirport | 6:00 A.M. – 10:00 P.M. | Every 30 minutes\nHotel | 5:00 A.M. – 9:00 P.M. | Every hour\n\nThe driver will pick you up outside Gate 2 and drop you off at the hotel's front door. The ride takes about 25 minutes.\n\nWill you arrive after the last shuttle? Please take a taxi from Gate 5. It is as fast as the shuttle, and the fare is about $30.\n\nDo you have very large bags? Please call us one day in advance."
+        }
+      ],
+      "documentZh": "Seaview 飯店。從機場到飯店的交通方式。到本飯店最簡單的方式是搭乘 Seaview 接駁車。所有飯店客人都免費，不需要預約。從機場出發：上午 6:00 到晚上 10:00，每 30 分鐘一班。從飯店出發：上午 5:00 到晚上 9:00，每小時一班。司機會在二號門外接您，並送您到飯店大門口。車程大約 25 分鐘。您會在最後一班接駁車之後才抵達嗎？請從五號門搭計程車，速度和接駁車一樣快，車資大約 30 美元。您有很大的行李嗎？請提前一天打電話給我們。",
+      "questions": [
+        {
+          "id": "d24-r2-q1",
+          "stem": "What is true about the shuttle bus?",
+          "options": ["It runs all night.", "It leaves from Gate 5.", "Guests ride for free.", "Guests must book a seat."],
+          "answer": 2,
+          "explain": "網頁寫 It is free for all hotel guests，所以客人可以免費搭乘。接駁車晚上就停駛，不是整晚都有；接駁車在二號門外接人，五號門是搭計程車的地方；網頁也寫 you do not need a reservation，不必先訂位。"
+        },
+        {
+          "id": "d24-r2-q2",
+          "stem": "How often does the shuttle leave from the hotel?",
+          "options": ["Every 25 minutes", "Once an hour", "Every 30 minutes", "Once a day"],
+          "answer": 1,
+          "explain": "表格中 Hotel 那一列寫 Every hour，也就是一小時一班。25 分鐘是車程的時間；每 30 分鐘一班是從機場出發的班次；一天一班和表格不符。"
+        },
+        {
+          "id": "d24-r2-q3",
+          "stem": "What should guests do if they arrive at the airport at 11:00 P.M.?",
+          "options": ["Take a taxi", "Wait at Gate 2", "Call the shuttle driver", "Stay at another hotel"],
+          "answer": 0,
+          "explain": "從機場出發的接駁車只到晚上 10:00，網頁請晚到的客人 take a taxi from Gate 5。二號門是等接駁車的地方，11 點已經沒有車；網頁沒有說可以打電話給司機，也沒有建議改住別家飯店。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d24-p1",
+      "stem": "Route 8 is the ___ of the five bus routes.",
+      "options": ["short", "shorter", "shortest", "shortly"],
+      "answer": 2,
+      "explain": "of the five bus routes 表示在五條路線中比較，前面又有 the，所以用最高級 shortest。short 是原級，不能表示「最」；shorter 是比較級，用來比兩個，不能比五個；shortly 是副詞，意思是「不久」，不能表示路線最短。"
+    },
+    {
+      "id": "d24-p2",
+      "stem": "City buses are not as ___ as taxis.",
+      "options": ["comfortable", "more comfortable", "most comfortable", "comfortably"],
+      "answer": 0,
+      "explain": "not as…as 中間用原級，前面是 are，要用形容詞 comfortable。more comfortable 是比較級，要搭配 than；most comfortable 是最高級，不能放在 as…as 中間；comfortably 是副詞，不能放在 are 後面形容公車。"
+    },
+    {
+      "id": "d24-p3",
+      "stem": "Please check the ___ to see when the next train leaves.",
+      "options": ["sidewalk", "timetable", "toll", "vehicle"],
+      "answer": 1,
+      "explain": "要知道下一班火車幾點開，應該查看時刻表 timetable。sidewalk 是人行道，toll 是通行費，vehicle 是車輛，從這三者都查不到火車開出的時間。"
+    },
+    {
+      "id": "d24-p4",
+      "stem": "The main road was closed, so the driver had to take a ___.",
+      "options": ["sidewalk", "distance", "destination", "detour"],
+      "answer": 3,
+      "explain": "主要道路封閉，所以要繞道，take a detour 是固定說法。sidewalk 是人行道，車子不能開上去，也不和 take 搭配；distance 是距離，destination 是目的地，都不能和 take a 搭配來表示改走別條路。"
+    },
+    {
+      "id": "d24-p5",
+      "stem": "Passengers must be at the gate thirty minutes before ___.",
+      "options": ["depart", "departs", "departure", "departed"],
+      "answer": 2,
+      "explain": "before 在這裡是介系詞，後面要接名詞，所以用 departure（出發）。depart 和 departs 是動詞現在式，departed 是過去式；如果用動詞，before 後面還要有主詞，例如 before the train departs。"
+    },
+    {
+      "id": "d24-p6",
+      "stem": "To get to the museum, you need to ___ to the Red Line at Central Station.",
+      "options": ["miss", "transport", "express", "transfer"],
+      "answer": 3,
+      "explain": "transfer to 加路線名稱，表示轉乘那條路線。miss 是錯過，後面直接接受詞，不接 to；transport 是運送，後面要接被運送的人或物；express 當動詞是表達，後面要接想法或意見，不能表示換車。"
+    },
+    {
+      "id": "d24-p7",
+      "stem": "The old market is the ___ popular of all the places on our tour.",
+      "options": ["most", "more", "much", "very"],
+      "answer": 0,
+      "explain": "of all the places 表示在所有地點中比較，popular 是較長的形容詞，最高級用 the most popular。more 是比較級，不能用在「所有地點」的範圍；much 不能直接修飾原級 popular；very 只表示「很」，不能和 the 以及 of all 一起表示「最」。"
+    },
+    {
+      "id": "d24-p8",
+      "stem": "Mr. Mori drives as ___ as Ms. Patel does.",
+      "options": ["careful", "carefully", "more careful", "care"],
+      "answer": 1,
+      "explain": "空格說明 drives（開車）這個動作怎麼做，而且 as…as 中間用原級，所以用副詞 carefully。careful 是形容詞，不能修飾動詞 drives；more careful 是比較級，不能放在 as…as 中間；care 是名詞或動詞，不能修飾 drives。"
+    }
+  ]
+}

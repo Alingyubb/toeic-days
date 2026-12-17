@@ -1,0 +1,1081 @@
+{
+  "day": 40,
+  "title": "建築與設施",
+  "goal": "能看懂租屋和大樓公告，並正確使用 replace A with B、be located in、access to 等介系詞搭配。",
+  "words": [
+    {
+      "id": "w-building-n",
+      "word": "building",
+      "pos": "n.",
+      "ipa": "/ˈbɪldɪŋ/",
+      "zh": "建築物、大樓",
+      "example": {
+        "en": "This building has twenty floors and three elevators.",
+        "zh": "這棟大樓有二十層樓和三部電梯。"
+      },
+      "collocations": [
+        { "en": "an office building", "zh": "辦公大樓" },
+        { "en": "building manager", "zh": "大樓經理" }
+      ],
+      "usage": "Part 1 街景照片、大樓管理處的公告",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-construction-n",
+      "word": "construction",
+      "pos": "n.",
+      "ipa": "/kənˈstrʌkʃn/",
+      "zh": "施工、建造",
+      "example": {
+        "en": "Construction of the new bridge will take two years.",
+        "zh": "新橋的施工需要兩年時間。"
+      },
+      "collocations": [
+        { "en": "under construction", "zh": "施工中" },
+        { "en": "construction site", "zh": "建築工地" },
+        { "en": "construction worker", "zh": "建築工人" }
+      ],
+      "usage": "Part 1 工地照片、道路封閉的廣播",
+      "note": "表示「施工、建造」時是不可數名詞，不加 s。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-renovation-n",
+      "word": "renovation",
+      "pos": "n.",
+      "ipa": "/ˌrenəˈveɪʃn/",
+      "zh": "整修工程",
+      "example": {
+        "en": "After the renovation, the old kitchen looked brand new.",
+        "zh": "整修之後，舊廚房看起來煥然一新。"
+      },
+      "collocations": [
+        { "en": "closed for renovation", "zh": "整修停業中" },
+        { "en": "renovation work", "zh": "整修作業" },
+        { "en": "renovation costs", "zh": "整修費用" }
+      ],
+      "usage": "飯店、商店或辦公室暫停開放的公告",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-property-n",
+      "word": "property",
+      "pos": "n.",
+      "ipa": "/ˈprɑːpɚti/",
+      "zh": "房地產；財產",
+      "example": {
+        "en": "He owns property near the beach and rents it to tourists.",
+        "zh": "他在海邊擁有房產，並租給遊客。"
+      },
+      "collocations": [
+        { "en": "private property", "zh": "私人財產" },
+        { "en": "property manager", "zh": "物業經理" }
+      ],
+      "usage": "房屋買賣與出租廣告、「私人土地」告示",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-rent-n",
+      "word": "rent",
+      "pos": "n. / v.",
+      "ipa": "/rent/",
+      "zh": "租金；租用",
+      "example": {
+        "en": "Her rent is $900 a month, and it includes water.",
+        "zh": "她的房租每個月 900 美元，包含水費。"
+      },
+      "collocations": [
+        { "en": "pay the rent", "zh": "付房租" },
+        { "en": "office space for rent", "zh": "辦公空間出租" },
+        { "en": "rent a car", "zh": "租車" }
+      ],
+      "usage": "出租廣告的每月費用、租屋對話",
+      "note": "當動詞時，「租來用」和「租給別人」都可以用 rent。",
+      "category": "finance",
+      "difficulty": 2
+    },
+    {
+      "id": "w-lease-n",
+      "word": "lease",
+      "pos": "n.",
+      "ipa": "/liːs/",
+      "zh": "租約",
+      "example": {
+        "en": "Our lease ends in June, so we must move soon.",
+        "zh": "我們的租約六月到期，所以很快就得搬家。"
+      },
+      "collocations": [
+        { "en": "sign a lease", "zh": "簽租約" },
+        { "en": "renew a lease", "zh": "續租、更新租約" },
+        { "en": "a two-year lease", "zh": "兩年的租約" }
+      ],
+      "usage": "辦公室或公寓的簽約、續約信件",
+      "note": "lease 是租約，rent 是租金，不要混淆。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-location-n",
+      "word": "location",
+      "pos": "n.",
+      "ipa": "/loʊˈkeɪʃn/",
+      "zh": "地點、位置",
+      "example": {
+        "en": "Is this street a good location for a coffee shop?",
+        "zh": "這條街是開咖啡店的好地點嗎？"
+      },
+      "collocations": [
+        { "en": "a new store location", "zh": "新店地點" },
+        { "en": "a convenient location", "zh": "便利的地點" }
+      ],
+      "usage": "展店新聞、介紹分店或出租空間的優點",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-space-n",
+      "word": "space",
+      "pos": "n.",
+      "ipa": "/speɪs/",
+      "zh": "空間",
+      "example": {
+        "en": "There isn't enough space here for another desk.",
+        "zh": "這裡沒有足夠的空間再放一張桌子。"
+      },
+      "collocations": [
+        { "en": "office space", "zh": "辦公空間" },
+        { "en": "parking space", "zh": "停車位" },
+        { "en": "save space", "zh": "節省空間" }
+      ],
+      "usage": "出租廣告、討論辦公室不夠大的對話",
+      "note": "指「空間」時通常不可數；指「停車位」這類一格一格的位子時可數。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-area-n",
+      "word": "area",
+      "pos": "n.",
+      "ipa": "/ˈeriə/",
+      "zh": "地區、區域",
+      "example": {
+        "en": "Children can play safely in this area of the park.",
+        "zh": "孩子們可以在公園的這個區域安全地玩耍。"
+      },
+      "collocations": [
+        { "en": "a waiting area", "zh": "等候區" },
+        { "en": "dining area", "zh": "用餐區" },
+        { "en": "local area", "zh": "當地" }
+      ],
+      "usage": "指示訪客到哪一區、說明哪一區暫停使用",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-site-n",
+      "word": "site",
+      "pos": "n.",
+      "ipa": "/saɪt/",
+      "zh": "工地、場址",
+      "example": {
+        "en": "Everyone on the building site must wear a helmet.",
+        "zh": "建築工地上的每個人都必須戴安全帽。"
+      },
+      "collocations": [
+        { "en": "construction site", "zh": "建築工地" },
+        { "en": "visit the site", "zh": "到現場查看" },
+        { "en": "on site", "zh": "在現場" }
+      ],
+      "usage": "工地安全規定、新廠選址的討論",
+      "note": "site 也常是 website（網站）的簡稱，要看前後文判斷。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-capacity-n",
+      "word": "capacity",
+      "pos": "n.",
+      "ipa": "/kəˈpæsəti/",
+      "zh": "容量、可容納人數",
+      "example": {
+        "en": "With a capacity of 300 people, the hall is never full.",
+        "zh": "這個大廳可以容納 300 人，從來沒有坐滿過。"
+      },
+      "collocations": [
+        { "en": "seating capacity", "zh": "座位數" },
+        { "en": "storage capacity", "zh": "儲存容量" },
+        { "en": "at full capacity", "zh": "全力運作、滿載" }
+      ],
+      "usage": "比較活動場地大小、說明倉庫或工廠的規模",
+      "note": "說明數量時常用 a capacity of＋數字。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-security-n",
+      "word": "security",
+      "pos": "n.",
+      "ipa": "/səˈkjʊrəti/",
+      "zh": "保全、安檢",
+      "example": {
+        "en": "Security stopped a man without a badge at the entrance.",
+        "zh": "保全在門口攔下了一名沒有識別證的男子。"
+      },
+      "collocations": [
+        { "en": "a security guard", "zh": "保全人員" },
+        { "en": "security camera", "zh": "監視器" },
+        { "en": "go through security", "zh": "通過安檢" }
+      ],
+      "usage": "訪客進入大樓的規定、機場安檢廣播",
+      "note": "表示「保全、安檢」時是不可數名詞，不加 s。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-utility-n",
+      "word": "utility",
+      "pos": "n.",
+      "ipa": "/juːˈtɪləti/",
+      "zh": "水電瓦斯等公共服務",
+      "example": {
+        "en": "Our utility bill covers water, gas, and electricity.",
+        "zh": "我們的水電瓦斯帳單包含水費、瓦斯費和電費。"
+      },
+      "collocations": [
+        { "en": "utility bill", "zh": "水電瓦斯帳單" },
+        { "en": "utility company", "zh": "水電瓦斯公司" },
+        { "en": "utilities included", "zh": "含水電瓦斯" }
+      ],
+      "usage": "出租廣告說明水電瓦斯是否含在租金內",
+      "note": "單獨使用時通常用複數 utilities。",
+      "category": "finance",
+      "difficulty": 4
+    },
+    {
+      "id": "w-landlord-n",
+      "word": "landlord",
+      "pos": "n.",
+      "ipa": "/ˈlændlɔːrd/",
+      "zh": "房東",
+      "example": {
+        "en": "My landlord lives upstairs and rents the first floor to me.",
+        "zh": "我的房東住在樓上，把一樓租給我。"
+      },
+      "collocations": [
+        { "en": "call the landlord", "zh": "打給房東" },
+        { "en": "the landlord's permission", "zh": "房東的許可" }
+      ],
+      "usage": "租屋處需要維修、討論租金和續約",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-corridor-n",
+      "word": "corridor",
+      "pos": "n.",
+      "ipa": "/ˈkɔːrɪdɔːr/",
+      "zh": "走廊、通道",
+      "example": {
+        "en": "Walk down the corridor to the last door on the left.",
+        "zh": "沿著走廊走到左邊最後一扇門。"
+      },
+      "collocations": [
+        { "en": "at the end of the corridor", "zh": "在走廊盡頭" },
+        { "en": "a long corridor", "zh": "長長的走廊" }
+      ],
+      "usage": "辦公大樓或飯店內的指路對話",
+      "note": "意思和 hallway 相近。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-ceiling-n",
+      "word": "ceiling",
+      "pos": "n.",
+      "ipa": "/ˈsiːlɪŋ/",
+      "zh": "天花板",
+      "example": {
+        "en": "A tall man can almost touch the low ceiling.",
+        "zh": "高個子的男人幾乎可以碰到低矮的天花板。"
+      },
+      "collocations": [
+        { "en": "a high ceiling", "zh": "挑高天花板" },
+        { "en": "ceiling light", "zh": "天花板燈" },
+        { "en": "hang from the ceiling", "zh": "從天花板垂掛下來" }
+      ],
+      "usage": "Part 1 描述室內吊燈、出租廣告介紹空間",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-architect-n",
+      "word": "architect",
+      "pos": "n.",
+      "ipa": "/ˈɑːrkɪtekt/",
+      "zh": "建築師",
+      "example": {
+        "en": "An architect drew the plans for our new house.",
+        "zh": "一位建築師畫了我們新家的設計圖。"
+      },
+      "collocations": [
+        { "en": "hire an architect", "zh": "聘請建築師" },
+        { "en": "a famous architect", "zh": "知名建築師" }
+      ],
+      "usage": "新大樓的新聞報導、整修計畫的會議",
+      "note": "ch 發 /k/ 的音。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-tenant-n",
+      "word": "tenant",
+      "pos": "n.",
+      "ipa": "/ˈtenənt/",
+      "zh": "房客、租戶",
+      "example": {
+        "en": "When a tenant moves out, the owner cleans the rooms.",
+        "zh": "房客搬走時，屋主會清理房間。"
+      },
+      "collocations": [
+        { "en": "a new tenant", "zh": "新房客" },
+        { "en": "a notice to all tenants", "zh": "給全體租戶的公告" }
+      ],
+      "usage": "大樓管理處寄給租戶的通知",
+      "note": "租辦公室或店面的公司也叫 tenant。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-lease-agreement-n",
+      "word": "lease agreement",
+      "pos": "n.",
+      "ipa": "/ˈliːs əˌɡriːmənt/",
+      "zh": "租賃契約",
+      "example": {
+        "en": "Please read the lease agreement before you rent the office.",
+        "zh": "租下這間辦公室之前，請先閱讀租賃契約。"
+      },
+      "collocations": [
+        { "en": "sign a lease agreement", "zh": "簽署租賃契約" },
+        { "en": "the terms of the lease agreement", "zh": "租賃契約的條款" }
+      ],
+      "usage": "簽約前確認條款的電子郵件",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-floor-plan-n",
+      "word": "floor plan",
+      "pos": "n.",
+      "ipa": "/ˈflɔːr plæn/",
+      "zh": "平面圖",
+      "example": {
+        "en": "According to the floor plan, the kitchen is near the lobby.",
+        "zh": "根據平面圖，廚房在大廳附近。"
+      },
+      "collocations": [
+        { "en": "look at the floor plan", "zh": "查看平面圖" },
+        { "en": "an open floor plan", "zh": "開放式格局" }
+      ],
+      "usage": "Part 3 圖表題、出租廣告的附件",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-staircase-n",
+      "word": "staircase",
+      "pos": "n.",
+      "ipa": "/ˈsterkeɪs/",
+      "zh": "整座樓梯",
+      "example": {
+        "en": "If the elevator is broken, use the main staircase.",
+        "zh": "如果電梯故障，請走主樓梯。"
+      },
+      "collocations": [
+        { "en": "walk up the staircase", "zh": "走上樓梯" },
+        { "en": "a wooden staircase", "zh": "木製樓梯" }
+      ],
+      "usage": "Part 1 描述樓梯和扶手、電梯停用公告",
+      "note": "staircase 指包含扶手的整座樓梯，stairs 強調一階一階的樓梯。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-apartment-n",
+      "word": "apartment",
+      "pos": "n.",
+      "ipa": "/əˈpɑːrtmənt/",
+      "zh": "公寓",
+      "example": {
+        "en": "Two bedrooms are enough for us, so this apartment is perfect.",
+        "zh": "兩間臥室對我們來說就夠了，所以這間公寓很理想。"
+      },
+      "collocations": [
+        { "en": "rent an apartment", "zh": "租公寓" },
+        { "en": "apartment building", "zh": "公寓大樓" }
+      ],
+      "usage": "租屋廣告、搬家的日常對話",
+      "note": "指公寓裡的一戶；整棟大樓要說 apartment building。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-garage-n",
+      "word": "garage",
+      "pos": "n.",
+      "ipa": "/ɡəˈrɑːʒ/",
+      "zh": "車庫；修車廠",
+      "example": {
+        "en": "It's raining, so please put the car in the garage.",
+        "zh": "外面在下雨，所以請把車停進車庫。"
+      },
+      "collocations": [
+        { "en": "a parking garage", "zh": "室內停車場" },
+        { "en": "take the car to the garage", "zh": "把車送到修車廠" }
+      ],
+      "usage": "停車場關閉公告、車子送修的對話",
+      "note": "美式發音的重音在第二音節。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-roof-n",
+      "word": "roof",
+      "pos": "n.",
+      "ipa": "/ruːf/",
+      "zh": "屋頂",
+      "example": {
+        "en": "Water is coming through a hole in the roof.",
+        "zh": "水正從屋頂的破洞流進來。"
+      },
+      "collocations": [
+        { "en": "fix the roof", "zh": "修屋頂" },
+        { "en": "a flat roof", "zh": "平屋頂" }
+      ],
+      "usage": "Part 1 工人在屋頂工作的照片、漏水維修",
+      "note": "複數是 roofs。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-balcony-n",
+      "word": "balcony",
+      "pos": "n.",
+      "ipa": "/ˈbælkəni/",
+      "zh": "陽台",
+      "example": {
+        "en": "From our third-floor balcony, we can see the river.",
+        "zh": "從我們三樓的陽台可以看到河。"
+      },
+      "collocations": [
+        { "en": "stand on the balcony", "zh": "站在陽台上" },
+        { "en": "a room with a balcony", "zh": "有陽台的房間" }
+      ],
+      "usage": "Part 1 房屋外觀照片、飯店訂房",
+      "note": "「在陽台上」用介系詞 on。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-yard-n",
+      "word": "yard",
+      "pos": "n.",
+      "ipa": "/jɑːrd/",
+      "zh": "院子",
+      "example": {
+        "en": "My neighbor grows flowers and tomatoes in her yard.",
+        "zh": "我的鄰居在她的院子裡種花和番茄。"
+      },
+      "collocations": [
+        { "en": "the front yard", "zh": "前院" },
+        { "en": "clean up the yard", "zh": "整理院子" }
+      ],
+      "usage": "Part 1 戶外照片、房屋出售廣告",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-fence-n",
+      "word": "fence",
+      "pos": "n.",
+      "ipa": "/fens/",
+      "zh": "圍籬、柵欄",
+      "example": {
+        "en": "The farmer built a fence to keep his cows inside.",
+        "zh": "農夫蓋了圍籬，不讓牛跑出去。"
+      },
+      "collocations": [
+        { "en": "a wooden fence", "zh": "木圍籬" },
+        { "en": "paint the fence", "zh": "粉刷圍籬" }
+      ],
+      "usage": "Part 1 描述腳踏車靠著圍籬等戶外照片",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-renovate-v",
+      "word": "renovate",
+      "pos": "v.",
+      "ipa": "/ˈrenəveɪt/",
+      "zh": "整修、翻新",
+      "example": {
+        "en": "They plan to renovate the old library and add new lights.",
+        "zh": "他們打算整修舊圖書館，並加裝新的燈。"
+      },
+      "collocations": [
+        { "en": "renovate the office", "zh": "整修辦公室" },
+        { "en": "newly renovated rooms", "zh": "剛整修好的房間" }
+      ],
+      "usage": "飯店重新開幕的廣告、公司整修計畫",
+      "note": "通常用來說整修建築物或房間；修理機器用 repair 或 fix。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-spacious-adj",
+      "word": "spacious",
+      "pos": "adj.",
+      "ipa": "/ˈspeɪʃəs/",
+      "zh": "寬敞的",
+      "example": {
+        "en": "Twelve people can sit comfortably in this spacious living room.",
+        "zh": "這間寬敞的客廳可以舒服地坐下十二個人。"
+      },
+      "collocations": [
+        { "en": "a spacious room", "zh": "寬敞的房間" },
+        { "en": "a spacious lobby", "zh": "寬敞的大廳" }
+      ],
+      "usage": "飯店、公寓和辦公室廣告",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-locate-v",
+      "word": "locate",
+      "pos": "v.",
+      "ipa": "/ˈloʊkeɪt/",
+      "zh": "使座落於；找出位置",
+      "example": {
+        "en": "Our main office is located next to the train station.",
+        "zh": "我們的總公司位於火車站旁邊。"
+      },
+      "collocations": [
+        { "en": "be located downtown", "zh": "位於市中心" },
+        { "en": "be located in the lobby", "zh": "位於大廳" },
+        { "en": "locate a file", "zh": "找到檔案" }
+      ],
+      "usage": "廣告中介紹公司、飯店或出租空間的位置",
+      "note": "說「位於」時用 be located，不能只說 locate；downtown 前面不加介系詞。",
+      "category": "business",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "介系詞搭配（二）",
+    "points": [
+      {
+        "heading": "動詞＋人或物＋介系詞：受詞後面還要看",
+        "body": "Day 26 學的 wait for 是動詞直接接介系詞。今天這一組中間多了一個受詞，所以空格離動詞比較遠，要往前找動詞。常見的有 provide A with B（提供 B 給 A）、replace A with B（用 B 換掉 A）、turn A into B（把 A 變成 B）、prevent A from＋-ing（阻止 A 做某事）。",
+        "examples": [
+          {
+            "en": "We replaced the old carpet with a new one.",
+            "zh": "我們把舊地毯換成新的。"
+          },
+          {
+            "en": "The company turned the garage into a meeting room.",
+            "zh": "公司把車庫改成會議室。"
+          },
+          {
+            "en": "The fence prevents children from entering the site.",
+            "zh": "圍籬防止孩子進入工地。"
+          }
+        ]
+      },
+      {
+        "heading": "be 動詞後面的固定搭配",
+        "body": "空格前是 be 動詞加形容詞或過去分詞時，把它和介系詞當成一組來背。常見的有 be equipped with（配備有）、be included in（包含在……內）、be aware of（知道）、be suitable for（適合）。be located 比較特別，後面的介系詞要看地點決定，例如 in the lobby、on the second floor、next to the bank。",
+        "examples": [
+          {
+            "en": "Every room is equipped with a projector.",
+            "zh": "每個房間都配備投影機。"
+          },
+          {
+            "en": "Water is included in the rent.",
+            "zh": "水費包含在租金裡。"
+          },
+          {
+            "en": "The gym is located on the second floor.",
+            "zh": "健身房位於二樓。"
+          }
+        ]
+      },
+      {
+        "heading": "名詞後面的固定搭配",
+        "body": "有些名詞也有固定的介系詞：access to（使用或進入……的權利）、damage to（對……的損壞）、a solution to（……的解決方法）、an increase in（……的增加）。要注意 access to 的 to 是介系詞，後面接名詞，不接動詞原形。介系詞有時會隨意思改變，例如 an increase in rent 是「租金上漲」，an increase of 10 percent 說的是「上漲 10%」的幅度。",
+        "examples": [
+          {
+            "en": "All tenants have access to the roof garden.",
+            "zh": "所有租戶都可以使用屋頂花園。"
+          },
+          {
+            "en": "Did the rain cause any damage to the ceiling?",
+            "zh": "那場雨有對天花板造成損壞嗎？"
+          },
+          {
+            "en": "There was a small increase in utility costs.",
+            "zh": "水電瓦斯費用小幅增加。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d40-g1",
+        "stem": "This room is suitable ___ small meetings.",
+        "options": ["of", "from", "for", "with"],
+        "answer": 2,
+        "explain": "「適合某種用途」的固定搭配是 be suitable for，所以選 for。of 會用在 be aware of，from 會用在 prevent A from，with 會用在 be equipped with，這三個都不能接在 suitable 後面表示用途。"
+      },
+      {
+        "id": "d40-g2",
+        "stem": "The landlord provides every tenant ___ a parking space.",
+        "options": ["with", "to", "of", "from"],
+        "answer": 0,
+        "explain": "動詞是 provide，後面先接得到東西的人 every tenant，再用 with 接提供的東西，也就是 provide A with B。to 後面要接得到東西的人，但停車位不是人；of 和 from 都不能和 provide 組成「提供某人某物」的句型。"
+      },
+      {
+        "id": "d40-g3",
+        "stem": "The storm caused serious damage ___ the roof.",
+        "options": ["into", "for", "with", "to"],
+        "answer": 3,
+        "explain": "「對某物造成損壞」是 damage to，所以選 to。into 表示「進入、變成」，例如 turn A into B；for 表示「為了」，with 表示「用、附帶」，這三個接在名詞 damage 後面，都不能帶出被損壞的東西。"
+      },
+      {
+        "id": "d40-g4",
+        "stem": "The new windows prevent cold air ___ into the apartment.",
+        "options": ["to come", "from coming", "from come", "of coming"],
+        "answer": 1,
+        "explain": "「阻止 A 做某事」是 prevent A from＋-ing，所以選 from coming。to come 受到 allow A to do 這類句型影響，但 prevent 不接不定詞；from come 的 from 是介系詞，後面的動詞要加 -ing；of coming 用錯了介系詞。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d40-l1",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Welcome, Ms. Khan. This is the office I told you about. It was renovated last year, and it has a spacious meeting room."
+        },
+        {
+          "speaker": "W1",
+          "text": "It's nice and bright, and I love the high ceiling. But is there enough space for twenty desks?"
+        },
+        {
+          "speaker": "M1",
+          "text": "Yes. The last tenant had twenty-five people here. There's also a small kitchen at the end of the corridor."
+        },
+        {
+          "speaker": "W1",
+          "text": "That sounds good. How much is the rent?"
+        },
+        {
+          "speaker": "M1",
+          "text": "It's three thousand dollars a month, and utilities are included in the price."
+        },
+        {
+          "speaker": "W1",
+          "text": "That's within our budget. My only concern is parking, because most of my employees drive to work."
+        },
+        {
+          "speaker": "M1",
+          "text": "There's a parking garage, but you would share it with the other tenants. I'll call the landlord this afternoon and ask how many spaces you can have."
+        },
+        {
+          "speaker": "W1",
+          "text": "Thank you. I'd like to make a decision by Friday."
+        }
+      ],
+      "scriptZh": "男：歡迎您，Khan 女士。這就是我跟您提過的辦公室。這裡去年整修過，還有一間寬敞的會議室。女：這裡不錯，又很明亮，我很喜歡挑高的天花板。不過空間夠放二十張桌子嗎？男：夠的。上一個租戶在這裡有二十五個人。走廊盡頭還有一間小廚房。女：聽起來不錯。租金是多少？男：每個月三千美元，水電瓦斯都包含在內。女：這在我們的預算內。我唯一擔心的是停車，因為我大部分的員工都開車上班。男：這裡有室內停車場，但您要和其他租戶共用。我今天下午會打電話給房東，問您可以有幾個車位。女：謝謝。我希望在星期五之前做出決定。",
+      "questions": [
+        {
+          "id": "d40-l1-q1",
+          "stem": "Who most likely is the man?",
+          "options": [
+            "A security guard",
+            "A real estate agent",
+            "An interior designer",
+            "A garage worker"
+          ],
+          "answer": 1,
+          "explain": "男子帶女子看辦公室、介紹租金，還會幫她聯絡房東，所以最可能是房屋仲介（real estate agent），選 B。A，他沒有提到任何保全工作；C，他只說辦公室去年整修過，沒有說是他設計的；D，他提到停車場，是為了回答女子的問題，不是在管理停車場。"
+        },
+        {
+          "id": "d40-l1-q2",
+          "stem": "What is the woman concerned about?",
+          "options": [
+            "Parking for her employees",
+            "The monthly rent",
+            "The size of the kitchen",
+            "The age of the building"
+          ],
+          "answer": 0,
+          "explain": "女子說 My only concern is parking，因為大部分員工開車上班，所以選 A。B，她說租金在預算內；C，廚房是男子介紹的，她沒有嫌小；D，男子說辦公室去年整修過，但沒有人談到大樓的屋齡。"
+        },
+        {
+          "id": "d40-l1-q3",
+          "stem": "What will the man do this afternoon?",
+          "options": [
+            "Prepare a lease agreement",
+            "Measure a meeting room",
+            "Order some new desks",
+            "Contact the landlord"
+          ],
+          "answer": 3,
+          "explain": "男子說 I'll call the landlord this afternoon，contact 就是「聯絡」，所以選 D。A，女子還沒決定要不要租，沒有提到準備租賃契約；B，他只介紹會議室很寬敞，沒有要測量；C，女子問放不放得下二十張桌子，不是請他訂桌子。"
+        }
+      ]
+    },
+    {
+      "id": "d40-l2",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Olivia, can you hear that noise? They started renovating the lobby this morning, and I can't concentrate on my report."
+        },
+        {
+          "speaker": "W1",
+          "text": "I know. I had to end a call with a client from Eastgate Motors because of it. Yuki, do you know how long the work will last?"
+        },
+        {
+          "speaker": "W2",
+          "text": "The building manager said about two weeks. They're replacing the floor and the ceiling lights."
+        },
+        {
+          "speaker": "M2",
+          "text": "That's a long time. Could they do the noisiest work after six, when everyone has left?"
+        },
+        {
+          "speaker": "W2",
+          "text": "I asked the manager about that. He'll talk to the contractor and give us an answer tomorrow."
+        },
+        {
+          "speaker": "W1",
+          "text": "Until then, why don't we work in the conference room at the back? It's much quieter there."
+        },
+        {
+          "speaker": "M2",
+          "text": "Good idea. I'll go online and book it for us right now."
+        }
+      ],
+      "scriptZh": "男：Olivia，你聽得到那個噪音嗎？他們今天早上開始整修大廳，我沒辦法專心寫報告。女一：我知道。就是因為這個，我不得不結束和 Eastgate Motors 客戶的通話。Yuki，你知道工程會持續多久嗎？女二：大樓經理說大約兩週。他們要更換地板和天花板的燈。男：那很久耶。他們可以把最吵的工作留到六點以後，等大家都離開了再做嗎？女二：我問過管理員了。他會跟承包商談，明天給我們答覆。女一：在那之前，我們何不到後面的會議室工作？那裡安靜多了。男：好主意。我現在就上網幫我們預訂。",
+      "questions": [
+        {
+          "id": "d40-l2-q1",
+          "stem": "What problem are the speakers discussing?",
+          "options": [
+            "A late report",
+            "A lost client",
+            "A noisy project",
+            "A broken light"
+          ],
+          "answer": 2,
+          "explain": "三個人都在談大廳整修的噪音，noisy project 指的就是這個工程，所以選 C。A，男子說噪音讓他無法專心寫報告，沒有說報告遲交；B，Olivia 只是提早結束和客戶的通話，並沒有失去客戶；D，天花板的燈是工程中要更換的東西，沒有說壞了。"
+        },
+        {
+          "id": "d40-l2-q2",
+          "stem": "How long will the work probably take?",
+          "options": [
+            "One day",
+            "Six days",
+            "One week",
+            "Two weeks"
+          ],
+          "answer": 3,
+          "explain": "Yuki 轉述大樓經理的話，說大約 two weeks，所以選 D。A，tomorrow 是管理員答覆的時間，不是工程的長度；B，六是男子提到的 after six（六點以後），不是六天；C 的一週沒有提到。"
+        },
+        {
+          "id": "d40-l2-q3",
+          "stem": "What will the man most likely do next?",
+          "options": [
+            "Call a contractor",
+            "Reserve a room",
+            "Go home early",
+            "Meet with a client"
+          ],
+          "answer": 1,
+          "explain": "男子說 I'll go online and book it，it 指的是會議室，reserve 和 book 都是「預訂」，所以選 B。A 是大樓經理要做的事；C，他提到大家六點後離開，沒有說自己要提早回家；D，和客戶通話的是 Olivia，而且沒有人說要見客戶。"
+        }
+      ]
+    },
+    {
+      "id": "d40-l3",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Hello, residents. This is Linda Walsh from the building management office."
+        },
+        {
+          "speaker": "W2",
+          "text": "This Thursday, workers will repair the roof of our apartment building."
+        },
+        {
+          "speaker": "W2",
+          "text": "The work will start at nine in the morning and finish by four in the afternoon."
+        },
+        {
+          "speaker": "W2",
+          "text": "For your safety, please keep your windows closed and stay off your balconies during these hours."
+        },
+        {
+          "speaker": "W2",
+          "text": "The workers will be using the elevator to carry materials, so residents will need to use the staircase next to the lobby."
+        },
+        {
+          "speaker": "W2",
+          "text": "If you have heavy bags, our security guards will be happy to carry them for you."
+        },
+        {
+          "speaker": "W2",
+          "text": "The parking garage will be open as usual."
+        },
+        {
+          "speaker": "W2",
+          "text": "We are sorry for the inconvenience, and thank you for your patience."
+        }
+      ],
+      "scriptZh": "各位住戶好，我是大樓管理處的 Linda Walsh。這個星期四，工人會來修理我們公寓大樓的屋頂。工程會在早上九點開始，下午四點前結束。為了您的安全，這段時間請關好窗戶，也不要到陽台上。工人會使用電梯搬運材料，所以住戶需要走大廳旁邊的樓梯。如果您有很重的袋子，我們的保全人員很樂意幫您提。停車場會照常開放。造成不便，我們深感抱歉，也謝謝您的耐心配合。",
+      "questions": [
+        {
+          "id": "d40-l3-q1",
+          "stem": "What is the main purpose of the announcement?",
+          "options": [
+            "To welcome new residents",
+            "To announce a rent increase",
+            "To explain a safety test",
+            "To give details of repair work"
+          ],
+          "answer": 3,
+          "explain": "說話者通知住戶星期四要修屋頂，並說明時間和注意事項，所以選 D。A，她只是向住戶問好，沒有說有新住戶；B，完全沒有提到租金；C，safety 只用在提醒大家注意安全，沒有要做安全測試。"
+        },
+        {
+          "id": "d40-l3-q2",
+          "stem": "What are residents asked to do on Thursday?",
+          "options": [
+            "Keep their windows closed",
+            "Clean their balconies",
+            "Move their cars outside",
+            "Wait in the lobby"
+          ],
+          "answer": 0,
+          "explain": "說話者說 please keep your windows closed，所以選 A。B，她請大家不要到陽台上，不是去打掃；C，停車場照常開放，不需要移車；D，lobby 只是用來說明樓梯的位置。"
+        },
+        {
+          "id": "d40-l3-q3",
+          "stem": "Who can help residents with heavy bags?",
+          "options": [
+            "Repair workers",
+            "Delivery drivers",
+            "Security guards",
+            "Garage employees"
+          ],
+          "answer": 2,
+          "explain": "說話者說 our security guards will be happy to carry them for you，所以選 C。A，工人會用電梯搬自己的材料，不是幫住戶提東西；B 的送貨司機沒有提到；D，她只說停車場照常開放，沒有提到停車場的員工。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d40-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "notice",
+          "text": "NOTICE TO ALL TENANTS\n\nThe parking garage at 60 Harbor Street will be closed for [1] from May 6 to May 19. During this time, workers will repair the floor, replace the old lights with brighter ones, and install four more security cameras. [2]\n\nWhile the garage is closed, tenants may park for free in the lot behind Maplewood Bank. The lot is located only two blocks from our building. Please note that you will need a temporary parking pass, because only cars with a pass have access [3] this lot.\n\nTemporary passes [4] at the management office on May 2 and 3. Please bring your ID card and your car's license plate number with you.\n\nWe apologize for any inconvenience and thank you for your patience. If you have any questions, please call our office at 555-0118.\n\nThomas Weber\nBuilding Manager"
+        }
+      ],
+      "documentZh": "全體租戶公告：Harbor 街 60 號的室內停車場將於 5 月 6 日至 5 月 19 日關閉整修。這段期間，工人會修理地面、把舊燈換成更亮的燈，並加裝四台監視器。這些改變會讓停車場對每個人都更安全。停車場關閉期間，租戶可以免費停在 Maplewood 銀行後面的停車場，那裡離我們大樓只有兩個街區。請注意，您會需要臨時停車證，因為只有持停車證的車輛才能進入這個停車場。臨時停車證會在 5 月 2 日和 3 日於管理處發放，請攜帶您的證件並提供車牌號碼。造成不便，我們深感抱歉，也謝謝您的耐心配合。如有任何問題，請撥打 555-0118 聯絡管理處。大樓經理 Thomas Weber。",
+      "questions": [
+        {
+          "id": "d40-r1-q1",
+          "stem": "[1]",
+          "options": ["renovate", "renovated", "renovation", "renovates"],
+          "answer": 2,
+          "explain": "for 是介系詞，後面要接名詞，closed for renovation 就是「關閉整修」，所以選 renovation。renovate 是動詞原形，renovated 是過去式或過去分詞，renovates 是單數主詞用的現在式動詞，都不能直接接在這裡的 for 後面。"
+        },
+        {
+          "id": "d40-r1-q2",
+          "stem": "[2]",
+          "options": [
+            "These changes will make the garage safer for everyone.",
+            "However, the cameras were too expensive for us to buy.",
+            "The bank will open a new branch downtown next year.",
+            "All tenants must therefore move out of their offices."
+          ],
+          "answer": 0,
+          "explain": "前一句列出修地面、換更亮的燈、加裝監視器，These changes 正好指這些工作，結果是停車場更安全。「However, the cameras were too expensive for us to buy.」和前面說要加裝監視器互相矛盾；「The bank will open a new branch downtown next year.」談的是銀行，但銀行到下一段才出現；「All tenants must therefore move out of their offices.」不合理，因為整修的是停車場，不是辦公室。"
+        },
+        {
+          "id": "d40-r1-q3",
+          "stem": "[3]",
+          "options": ["of", "to", "for", "with"],
+          "answer": 1,
+          "explain": "have access to 是固定搭配，表示「可以使用或進入某處」，所以選 to。of 會用在 be aware of，for 會用在 be suitable for，with 會用在 be equipped with，這三個都不能接在 have access 後面帶出可以使用的地方。"
+        },
+        {
+          "id": "d40-r1-q4",
+          "stem": "[4]",
+          "options": [
+            "distribute",
+            "distributing",
+            "are distributing",
+            "will be distributed"
+          ],
+          "answer": 3,
+          "explain": "停車證是「被發放」的東西，而且是公告之後才會做的事，所以用未來被動式 will be distributed。distribute 和 are distributing 都是主動，會變成停車證自己去發東西，後面也缺少受詞；distributing 前面沒有 be 動詞，不能單獨當句子的動詞。"
+        }
+      ]
+    },
+    {
+      "id": "d40-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "advertisement",
+          "text": "OFFICE SPACE FOR RENT\nHarbor Tower, 88 Mill Road\n\nDoes your company need more space? A bright office on the sixth floor is now available.\n\nThe office includes:\n- A spacious work area with high ceilings\n- A waiting area and two meeting rooms\n- A balcony with a view of the river\n\nRent is $4,200 a month. Water and electricity are included, and each tenant receives five free spaces in the parking garage. Tenants pay for their own Internet service.\n\nHarbor Tower is located downtown, only a three-minute walk from Central Station. The whole building was renovated last year, and security guards are on duty 24 hours a day. Riverside Fitness, on the first floor, gives all tenants a 20 percent discount.\n\nSign a two-year lease before June 30, and you will not pay any rent for the first month!\n\nTo see the floor plan, go to www.harbortower.example. To arrange a tour, call Tony Nguyen at 555-0142."
+        }
+      ],
+      "documentZh": "辦公空間出租：Mill 路 88 號 Harbor Tower。貴公司需要更多空間嗎？六樓有一間明亮的辦公室現正招租。辦公室包含：挑高天花板的寬敞工作區、一個等候區和兩間會議室、可以看到河景的陽台。租金每月 4,200 美元，包含水電費，每位租戶還可以在室內停車場獲得五個免費車位。網路服務由租戶自行付費。Harbor Tower 位於市中心，從中央車站步行只要三分鐘。整棟大樓去年整修過，並有保全人員 24 小時值班。一樓的 Riverside Fitness 健身房提供所有租戶八折優惠。在 6 月 30 日前簽訂兩年租約，第一個月就不用付租金！想看平面圖，請上 www.harbortower.example。想安排參觀，請撥打 555-0142 聯絡 Tony Nguyen。",
+      "questions": [
+        {
+          "id": "d40-r2-q1",
+          "stem": "What must tenants pay extra for?",
+          "options": [
+            "Water",
+            "Electricity",
+            "Internet service",
+            "Parking spaces"
+          ],
+          "answer": 2,
+          "explain": "文中寫 Tenants pay for their own Internet service，所以網路要另外付費。Water 和 Electricity 都包含在租金裡；Parking spaces 方面，每位租戶有五個免費車位。"
+        },
+        {
+          "id": "d40-r2-q2",
+          "stem": "What is true about Harbor Tower?",
+          "options": [
+            "It is far from public transportation.",
+            "It has no guards during the night.",
+            "It was built only a year ago.",
+            "It has been renovated recently."
+          ],
+          "answer": 3,
+          "explain": "文中寫 The whole building was renovated last year，所以最近整修過。「It is far from public transportation.」錯在走到中央車站只要三分鐘；「It has no guards during the night.」錯在保全 24 小時值班；「It was built only a year ago.」把整修誤認成建造，去年只是整修，沒有說是去年蓋的。"
+        },
+        {
+          "id": "d40-r2-q3",
+          "stem": "How can a tenant get a month of free rent?",
+          "options": [
+            "By joining Riverside Fitness",
+            "By signing a lease before the deadline",
+            "By paying for two years in advance",
+            "By bringing in another new tenant"
+          ],
+          "answer": 1,
+          "explain": "文中寫 6 月 30 日前簽兩年租約，第一個月就不用付租金，before the deadline 指的就是這個日期。「By joining Riverside Fitness」只和健身房的八折優惠有關；「By paying for two years in advance」錯在只要簽兩年租約，不用預付兩年的錢；「By bringing in another new tenant」沒有提到。"
+        },
+        {
+          "id": "d40-r2-q4",
+          "stem": "According to the advertisement, why should people call Mr. Nguyen?",
+          "options": [
+            "To arrange a visit",
+            "To get the floor plan",
+            "To reserve a parking space",
+            "To ask about gym discounts"
+          ],
+          "answer": 0,
+          "explain": "文中寫 To arrange a tour, call Tony Nguyen，tour 就是參觀，和 visit 意思相近。「To get the floor plan」要到網站上看，不是打電話；「To reserve a parking space」和「To ask about gym discounts」用到文中的停車位和健身房，但都沒有說要為此打給他。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d40-p1",
+      "stem": "Maplewood Bank has found a good ___ for its new branch, right next to the subway station.",
+      "options": ["ceiling", "location", "capacity", "fence"],
+      "answer": 1,
+      "explain": "後面說在地鐵站旁邊，所以找到的是好的「地點」location。ceiling 是天花板，capacity 是容量，fence 是圍籬，放進句子都說不通，因為銀行開分行要找的不是這些東西。"
+    },
+    {
+      "id": "d40-p2",
+      "stem": "The sudden increase ___ rent surprised many tenants in the building.",
+      "options": ["in", "with", "at", "from"],
+      "answer": 0,
+      "explain": "「某方面的增加」是 an increase in，所以 increase in rent 就是租金上漲。with 表示「附帶、用」，at 常接地點或時間點，都不和 increase 搭配說明是什麼增加了；from 要接增加前的起點，例如 from $900 to $1,000，不能直接接 rent。"
+    },
+    {
+      "id": "d40-p3",
+      "stem": "Each apartment is equipped ___ a smoke alarm and an air conditioner.",
+      "options": ["of", "from", "on", "with"],
+      "answer": 3,
+      "explain": "「配備有某物」的固定搭配是 be equipped with，所以選 with。of 會用在 be aware of，from 表示「從」，on 表示「在……上」，這三個都不能接在 equipped 後面說明有哪些設備。"
+    },
+    {
+      "id": "d40-p4",
+      "stem": "The architect used the ___ to show us where each room would be.",
+      "options": ["lease agreement", "utility bill", "floor plan", "front yard"],
+      "answer": 2,
+      "explain": "要說明每個房間的位置，用的是平面圖 floor plan。lease agreement 是租賃契約，內容是租屋的條件；utility bill 是水電瓦斯帳單；front yard 是前院。這三個都不能用來說明房間的位置。"
+    },
+    {
+      "id": "d40-p5",
+      "stem": "The lobby will be closed while workers ___ the first floor of the building.",
+      "options": ["renovate", "renovates", "renovating", "renovation"],
+      "answer": 0,
+      "explain": "while 後面是完整的句子，主詞 workers 是複數，所以動詞用 renovate。renovates 搭配單數主詞；renovating 前面少了 be 動詞 are；renovation 是名詞，這個子句就會沒有動詞。"
+    },
+    {
+      "id": "d40-p6",
+      "stem": "The landlord agreed to replace the broken fence ___ a stronger one.",
+      "options": ["of", "into", "with", "from"],
+      "answer": 2,
+      "explain": "動詞是 replace，「用 B 換掉 A」是 replace A with B，所以選 with。into 要和 turn 搭配，turn A into B 才是「把 A 變成 B」；of 和 from 都不能接在 replace A 後面帶出新的東西。"
+    },
+    {
+      "id": "d40-p7",
+      "stem": "The warehouse at Northlake Supplies has a ___ of 5,000 boxes, but it is only half full now.",
+      "options": ["property", "security", "location", "capacity"],
+      "answer": 3,
+      "explain": "a capacity of＋數字表示可以容納多少，所以選 capacity。property 是房地產或財產，location 是地點，都不能用 5,000 boxes 來計算；security 是保全或安檢，而且是不可數名詞，前面不加 a。"
+    },
+    {
+      "id": "d40-p8",
+      "stem": "The ___ living room can easily hold two sofas and a large table.",
+      "options": ["spaces", "spacious", "spaciously", "spaciousness"],
+      "answer": 1,
+      "explain": "空格在 The 和名詞 living room 中間，要用形容詞 spacious（寬敞的）來修飾名詞。spaces 是複數名詞「空間、位子」，spaciousness 是名詞「寬敞」，都不能這樣修飾 living room；spaciously 是副詞，不能修飾名詞。"
+    },
+    {
+      "id": "d40-p9",
+      "stem": "Mr. Novak was not aware ___ the new parking fees until he received the bill.",
+      "options": ["with", "to", "for", "of"],
+      "answer": 3,
+      "explain": "「知道某事」的固定搭配是 be aware of，所以選 of。with 會用在 be equipped with，to 會用在 have access to，for 會用在 be suitable for，這三個都不能接在 aware 後面。"
+    },
+    {
+      "id": "d40-p10",
+      "stem": "Eastgate Motors plans to turn the old factory ___ a modern office.",
+      "options": ["among", "into", "with", "of"],
+      "answer": 1,
+      "explain": "「把 A 變成 B」是 turn A into B，所以選 into。among 表示「在一群之中」，後面要接複數名詞或一群人；with 會用在 replace A with B，要把動詞換成 replace 才通；of 不能和 turn 組成「變成」的意思。"
+    }
+  ]
+}

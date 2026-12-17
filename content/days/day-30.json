@@ -1,0 +1,1280 @@
+{
+  "day": 30,
+  "title": "商品與訂購",
+  "goal": "能詢問商品的數量、價格和庫存，並用 when、while、before、after 說明兩件事的時間關係。",
+  "words": [
+    {
+      "id": "w-product-n",
+      "word": "product",
+      "pos": "n.",
+      "ipa": "/ˈprɑːdʌkt/",
+      "zh": "產品",
+      "example": {
+        "en": "Our best-selling product is this small desk lamp.",
+        "zh": "我們最暢銷的產品是這款小檯燈。"
+      },
+      "collocations": [
+        {
+          "en": "a new product",
+          "zh": "新產品"
+        },
+        {
+          "en": "product line",
+          "zh": "產品系列"
+        },
+        {
+          "en": "launch a product",
+          "zh": "推出產品"
+        }
+      ],
+      "usage": "廣告介紹新產品、公司會議討論銷售",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-item-n",
+      "word": "item",
+      "pos": "n.",
+      "ipa": "/ˈaɪtəm/",
+      "zh": "品項、物品",
+      "example": {
+        "en": "There are only three items in my cart.",
+        "zh": "我的購物車裡只有三樣東西。"
+      },
+      "collocations": [
+        {
+          "en": "a sale item",
+          "zh": "特價品"
+        },
+        {
+          "en": "item number",
+          "zh": "商品編號"
+        }
+      ],
+      "usage": "訂購單和收據上的商品欄位",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-purchase-v",
+      "word": "purchase",
+      "pos": "v. / n.",
+      "ipa": "/ˈpɝːtʃəs/",
+      "zh": "購買；購買的物品",
+      "example": {
+        "en": "You can purchase a ticket online or at the station.",
+        "zh": "你可以在網路上或車站買票。"
+      },
+      "collocations": [
+        {
+          "en": "purchase a ticket",
+          "zh": "買票"
+        },
+        {
+          "en": "make a purchase",
+          "zh": "購買東西"
+        },
+        {
+          "en": "purchase order",
+          "zh": "採購單"
+        }
+      ],
+      "usage": "退換貨規定、售票公告，常用來代替 buy",
+      "note": "動詞和名詞的發音相同，重音都在第一音節。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-quantity-n",
+      "word": "quantity",
+      "pos": "n.",
+      "ipa": "/ˈkwɑːntəti/",
+      "zh": "數量",
+      "example": {
+        "en": "What quantity do you need, ten chairs or twenty?",
+        "zh": "你需要的數量是多少，十張椅子還是二十張？"
+      },
+      "collocations": [
+        {
+          "en": "a large quantity",
+          "zh": "大量"
+        },
+        {
+          "en": "a small quantity",
+          "zh": "少量"
+        }
+      ],
+      "usage": "訂購單的數量欄、電話訂貨",
+      "note": "不要和 quality（品質）搞混。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-stock-n",
+      "word": "stock",
+      "pos": "n. / v.",
+      "ipa": "/stɑːk/",
+      "zh": "庫存；進貨",
+      "example": {
+        "en": "We have ten more of these shirts in stock.",
+        "zh": "這款襯衫我們還有十件庫存。"
+      },
+      "collocations": [
+        {
+          "en": "in stock",
+          "zh": "有庫存"
+        },
+        {
+          "en": "stock the shelves",
+          "zh": "把商品補上貨架"
+        }
+      ],
+      "usage": "顧客詢問店員還有沒有貨",
+      "note": "stock 也有「股票」的意思，要看上下文判斷。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-inventory-n",
+      "word": "inventory",
+      "pos": "n.",
+      "ipa": "/ˈɪnvəntɔːri/",
+      "zh": "全部存貨、存貨清單",
+      "example": {
+        "en": "The staff counted the inventory and found only six lamps left.",
+        "zh": "員工清點存貨，發現只剩下六盞燈。"
+      },
+      "collocations": [
+        {
+          "en": "check the inventory",
+          "zh": "查看庫存、清點庫存"
+        },
+        {
+          "en": "take inventory",
+          "zh": "盤點存貨"
+        },
+        {
+          "en": "inventory list",
+          "zh": "存貨清單"
+        }
+      ],
+      "usage": "倉庫或商店盤點的公告和對話",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-catalog-n",
+      "word": "catalog",
+      "pos": "n.",
+      "ipa": "/ˈkætəlɔːɡ/",
+      "zh": "產品目錄",
+      "example": {
+        "en": "This catalog shows pictures and prices of all our sofas.",
+        "zh": "這本目錄有我們所有沙發的圖片和價格。"
+      },
+      "collocations": [
+        {
+          "en": "product catalog",
+          "zh": "產品目錄"
+        },
+        {
+          "en": "online catalog",
+          "zh": "線上目錄"
+        }
+      ],
+      "usage": "顧客看目錄下單、索取最新目錄",
+      "note": "英式拼法是 catalogue，意思相同。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-brand-n",
+      "word": "brand",
+      "pos": "n.",
+      "ipa": "/brænd/",
+      "zh": "品牌",
+      "example": {
+        "en": "Which brand of coffee do you usually buy?",
+        "zh": "你通常買哪個牌子的咖啡？"
+      },
+      "collocations": [
+        {
+          "en": "a famous brand",
+          "zh": "知名品牌"
+        },
+        {
+          "en": "brand name",
+          "zh": "品牌名稱"
+        }
+      ],
+      "usage": "商品廣告、顧客比較商品的對話",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-model-n",
+      "word": "model",
+      "pos": "n.",
+      "ipa": "/ˈmɑːdl/",
+      "zh": "型號、款式；模型",
+      "example": {
+        "en": "My phone is an old model from 2015.",
+        "zh": "我的手機是 2015 年的舊款。"
+      },
+      "collocations": [
+        {
+          "en": "the latest model",
+          "zh": "最新款"
+        },
+        {
+          "en": "model number",
+          "zh": "產品型號"
+        }
+      ],
+      "usage": "訂購電器或家具、打電話報修時說明機型",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-size-n",
+      "word": "size",
+      "pos": "n.",
+      "ipa": "/saɪz/",
+      "zh": "尺寸",
+      "example": {
+        "en": "Do you have this shirt in a larger size?",
+        "zh": "這件襯衫有大一點的尺寸嗎？"
+      },
+      "collocations": [
+        {
+          "en": "the wrong size",
+          "zh": "錯誤的尺寸"
+        },
+        {
+          "en": "in all sizes",
+          "zh": "各種尺寸都有"
+        }
+      ],
+      "usage": "服飾店對話、換貨原因",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-color-n",
+      "word": "color",
+      "pos": "n.",
+      "ipa": "/ˈkʌlɚ/",
+      "zh": "顏色",
+      "example": {
+        "en": "Blue is my favorite color, so I bought this bag.",
+        "zh": "藍色是我最喜歡的顏色，所以我買了這個包包。"
+      },
+      "collocations": [
+        {
+          "en": "a dark color",
+          "zh": "深色"
+        },
+        {
+          "en": "come in five colors",
+          "zh": "有五種顏色可選"
+        }
+      ],
+      "usage": "商品說明、訂購單的顏色欄",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-selection-n",
+      "word": "selection",
+      "pos": "n.",
+      "ipa": "/səˈlekʃən/",
+      "zh": "可挑選的商品種類、選擇",
+      "example": {
+        "en": "That shop has a great selection, with over fifty kinds of tea.",
+        "zh": "那家店的種類很齊全，有五十多種茶。"
+      },
+      "collocations": [
+        {
+          "en": "a wide selection of shoes",
+          "zh": "種類豐富的鞋子"
+        },
+        {
+          "en": "make a selection",
+          "zh": "做出選擇"
+        }
+      ],
+      "usage": "商店廣告，強調商品種類多",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-wholesale-adj",
+      "word": "wholesale",
+      "pos": "adj.",
+      "ipa": "/ˈhoʊlseɪl/",
+      "zh": "批發的",
+      "example": {
+        "en": "Store owners buy boxes of fruit here at wholesale prices.",
+        "zh": "商店老闆在這裡以批發價買進一箱箱的水果。"
+      },
+      "collocations": [
+        {
+          "en": "wholesale price",
+          "zh": "批發價"
+        },
+        {
+          "en": "wholesale market",
+          "zh": "批發市場"
+        }
+      ],
+      "usage": "供應商報價、商店進貨的信件",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-retail-n",
+      "word": "retail",
+      "pos": "n.",
+      "ipa": "/ˈriːteɪl/",
+      "zh": "零售、零售業",
+      "example": {
+        "en": "After ten years in retail, he knows what shoppers want.",
+        "zh": "在零售業做了十年，他很清楚顧客想要什麼。"
+      },
+      "collocations": [
+        {
+          "en": "work in retail",
+          "zh": "從事零售業"
+        },
+        {
+          "en": "retail price",
+          "zh": "零售價"
+        },
+        {
+          "en": "retail store",
+          "zh": "零售店"
+        }
+      ],
+      "usage": "徵才廣告要求零售經驗、商業新聞",
+      "note": "不可數名詞，不加 s；常直接放在另一個名詞前面。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-supplier-n",
+      "word": "supplier",
+      "pos": "n.",
+      "ipa": "/səˈplaɪɚ/",
+      "zh": "供應商",
+      "example": {
+        "en": "Our flour supplier sends the bakery fifty bags each week.",
+        "zh": "我們的麵粉供應商每週送五十袋到麵包店。"
+      },
+      "collocations": [
+        {
+          "en": "find a new supplier",
+          "zh": "找新的供應商"
+        },
+        {
+          "en": "a local supplier",
+          "zh": "當地的供應商"
+        }
+      ],
+      "usage": "公司訂貨、進貨延誤的信件",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-productivity-n",
+      "word": "productivity",
+      "pos": "n.",
+      "ipa": "/ˌproʊdʌkˈtɪvəti/",
+      "zh": "生產力",
+      "example": {
+        "en": "Productivity went up after the factory bought faster machines.",
+        "zh": "工廠買了速度更快的機器後，生產力提高了。"
+      },
+      "collocations": [
+        {
+          "en": "increase productivity",
+          "zh": "提高生產力"
+        },
+        {
+          "en": "worker productivity",
+          "zh": "員工的生產力"
+        }
+      ],
+      "usage": "公司報告、員工訓練課程的介紹",
+      "note": "不可數名詞，不加 s。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-variety-n",
+      "word": "variety",
+      "pos": "n.",
+      "ipa": "/vəˈraɪəti/",
+      "zh": "多樣性、各式各樣",
+      "example": {
+        "en": "The menu offers a variety of soups, salads, and sandwiches.",
+        "zh": "菜單上有各式各樣的湯、沙拉和三明治。"
+      },
+      "collocations": [
+        {
+          "en": "a variety of products",
+          "zh": "各式各樣的產品"
+        },
+        {
+          "en": "a wide variety",
+          "zh": "種類繁多"
+        }
+      ],
+      "usage": "餐廳、商店或活動的廣告",
+      "note": "a variety of 後面通常接複數名詞。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-reorder-v",
+      "word": "reorder",
+      "pos": "v.",
+      "ipa": "/ˌriːˈɔːrdɚ/",
+      "zh": "再次訂購",
+      "example": {
+        "en": "We are almost out of paper, so please reorder some today.",
+        "zh": "我們的紙快用完了，請今天再訂一些。"
+      },
+      "collocations": [
+        {
+          "en": "reorder office supplies",
+          "zh": "再次訂購辦公用品"
+        },
+        {
+          "en": "reorder the same item",
+          "zh": "再次訂購同一項商品"
+        }
+      ],
+      "usage": "用品快用完時，同事提醒再訂",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-restock-v",
+      "word": "restock",
+      "pos": "v.",
+      "ipa": "/ˌriːˈstɑːk/",
+      "zh": "補貨",
+      "example": {
+        "en": "Every night, workers restock the empty shelves with bread and milk.",
+        "zh": "每天晚上，員工會在空貨架上補滿麵包和牛奶。"
+      },
+      "collocations": [
+        {
+          "en": "restock the shelves",
+          "zh": "為貨架補貨"
+        },
+        {
+          "en": "restock an item",
+          "zh": "補進某項商品"
+        }
+      ],
+      "usage": "Part 1 店員整理貨架的照片、超市員工對話",
+      "category": "shopping",
+      "difficulty": 4
+    },
+    {
+      "id": "w-barcode-n",
+      "word": "barcode",
+      "pos": "n.",
+      "ipa": "/ˈbɑːrkoʊd/",
+      "zh": "條碼",
+      "example": {
+        "en": "Scan the barcode on the box to see the price.",
+        "zh": "掃描盒子上的條碼就能看到價格。"
+      },
+      "collocations": [
+        {
+          "en": "scan a barcode",
+          "zh": "掃描條碼"
+        },
+        {
+          "en": "barcode reader",
+          "zh": "條碼掃描器"
+        }
+      ],
+      "usage": "結帳說明、倉庫管理商品",
+      "note": "也常分開寫成 bar code。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-bulk-order-n",
+      "word": "bulk order",
+      "pos": "n.",
+      "ipa": "/ˌbʌlk ˈɔːrdɚ/",
+      "zh": "大宗訂單",
+      "example": {
+        "en": "Schools often get a discount on a bulk order of 500 notebooks.",
+        "zh": "學校一次訂購 500 本筆記本這樣的大宗訂單，常常能拿到折扣。"
+      },
+      "collocations": [
+        {
+          "en": "place a bulk order",
+          "zh": "下大宗訂單"
+        },
+        {
+          "en": "bulk order discount",
+          "zh": "大宗訂購折扣"
+        }
+      ],
+      "usage": "供應商說明大量訂購的優惠",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-unit-price-n",
+      "word": "unit price",
+      "pos": "n.",
+      "ipa": "/ˈjuːnɪt ˌpraɪs/",
+      "zh": "單價",
+      "example": {
+        "en": "If ten pens cost $20, the unit price is $2.",
+        "zh": "如果十枝筆要 20 美元，單價就是 2 美元。"
+      },
+      "collocations": [
+        {
+          "en": "a low unit price",
+          "zh": "低單價"
+        },
+        {
+          "en": "check the unit price",
+          "zh": "確認單價"
+        }
+      ],
+      "usage": "訂購單和請款單的單價欄",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-sold-out-phr",
+      "word": "sold out",
+      "pos": "phr.",
+      "ipa": "/ˌsoʊld ˈaʊt/",
+      "zh": "賣完的",
+      "example": {
+        "en": "The tickets are sold out, so we can't go tonight.",
+        "zh": "票賣完了，所以我們今晚去不成了。"
+      },
+      "collocations": [
+        {
+          "en": "completely sold out",
+          "zh": "全部賣完"
+        },
+        {
+          "en": "a sold-out show",
+          "zh": "門票售完的表演"
+        }
+      ],
+      "usage": "售票公告、店員說明商品賣完",
+      "note": "放在名詞前面時，中間要加連字號，寫成 sold-out。",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-compare-v",
+      "word": "compare",
+      "pos": "v.",
+      "ipa": "/kəmˈper/",
+      "zh": "比較",
+      "example": {
+        "en": "Before buying a laptop, compare prices at different stores.",
+        "zh": "買筆電之前，先比較不同商店的價格。"
+      },
+      "collocations": [
+        {
+          "en": "compare prices",
+          "zh": "比價"
+        },
+        {
+          "en": "compare this model with that one",
+          "zh": "比較這款和那款"
+        }
+      ],
+      "usage": "購物建議、比較不同供應商的報價",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-worth-adj",
+      "word": "worth",
+      "pos": "adj.",
+      "ipa": "/wɝːθ/",
+      "zh": "值得的、有…價值的",
+      "example": {
+        "en": "This bag cost a lot, but it was worth the money.",
+        "zh": "這個包包很貴，但是值這個錢。"
+      },
+      "collocations": [
+        {
+          "en": "worth the money",
+          "zh": "值這個錢"
+        },
+        {
+          "en": "worth a visit",
+          "zh": "值得去一趟"
+        },
+        {
+          "en": "worth $50",
+          "zh": "價值 50 美元"
+        }
+      ],
+      "usage": "顧客評論、同事推薦商品或餐廳",
+      "note": "後面直接接名詞、金額或動詞 -ing，例如 worth reading（值得一讀）。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-popular-adj",
+      "word": "popular",
+      "pos": "adj.",
+      "ipa": "/ˈpɑːpjəlɚ/",
+      "zh": "受歡迎的",
+      "example": {
+        "en": "People always stand in line outside that popular restaurant.",
+        "zh": "那家熱門餐廳外面總是有人在排隊。"
+      },
+      "collocations": [
+        {
+          "en": "a popular restaurant",
+          "zh": "熱門餐廳"
+        },
+        {
+          "en": "popular with tourists",
+          "zh": "受遊客歡迎"
+        }
+      ],
+      "usage": "商品或餐廳的廣告、旅遊文章",
+      "category": "dining",
+      "difficulty": 2
+    },
+    {
+      "id": "w-browse-v",
+      "word": "browse",
+      "pos": "v.",
+      "ipa": "/braʊz/",
+      "zh": "瀏覽、隨意看看",
+      "example": {
+        "en": "On rainy days, I browse in bookstores without buying anything.",
+        "zh": "下雨天我會去書店隨意看看，什麼也不買。"
+      },
+      "collocations": [
+        {
+          "en": "browse in a store",
+          "zh": "在店裡逛"
+        },
+        {
+          "en": "browse a website",
+          "zh": "瀏覽網站"
+        }
+      ],
+      "usage": "Part 1 顧客在店裡看商品、網站說明",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-out-of-stock-phr",
+      "word": "out of stock",
+      "pos": "phr.",
+      "ipa": "/ˌaʊt əv ˈstɑːk/",
+      "zh": "缺貨的",
+      "example": {
+        "en": "This item is out of stock, but more will arrive on Friday.",
+        "zh": "這項商品目前缺貨，但是星期五會再進貨。"
+      },
+      "collocations": [
+        {
+          "en": "currently out of stock",
+          "zh": "目前缺貨"
+        },
+        {
+          "en": "temporarily out of stock",
+          "zh": "暫時缺貨"
+        }
+      ],
+      "usage": "客服信件通知商品缺貨",
+      "note": "相反的說法是 in stock（有庫存）。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-while-conj",
+      "word": "while",
+      "pos": "conj.",
+      "ipa": "/waɪl/",
+      "zh": "當…的時候；然而",
+      "example": {
+        "en": "While I was cooking, my brother set the table.",
+        "zh": "我在做飯的時候，我弟弟擺好了餐具。"
+      },
+      "collocations": [
+        {
+          "en": "while you were out",
+          "zh": "你外出的時候"
+        },
+        {
+          "en": "while you wait",
+          "zh": "在你等候的時候"
+        }
+      ],
+      "usage": "電話留言、Part 5 連接詞考題",
+      "note": "while 後面通常接主詞和動詞；只接名詞時要用 during。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-as-soon-as-phr",
+      "word": "as soon as",
+      "pos": "phr.",
+      "ipa": "/əz ˈsuːn əz/",
+      "zh": "一…就…",
+      "example": {
+        "en": "Call me as soon as the package arrives.",
+        "zh": "包裹一到就打電話給我。"
+      },
+      "collocations": [
+        {
+          "en": "as soon as he arrives",
+          "zh": "他一到就…"
+        },
+        {
+          "en": "as soon as possible",
+          "zh": "盡快"
+        }
+      ],
+      "usage": "信件中請對方盡快回覆、通知到貨",
+      "note": "說未來的事時，後面用現在式，不加 will。",
+      "category": "daily",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "時間連接詞 when／while／before／after",
+    "points": [
+      {
+        "heading": "先看兩件事誰先誰後：before 和 after",
+        "body": "before 是「在…之前」，after 是「在…之後」，後面都可以接主詞和動詞。帶 after 的那件事先發生，帶 before 的那件事後發生。時間句放在句首時，兩個部分的中間要加逗號。",
+        "examples": [
+          {
+            "en": "Check the unit price before you order.",
+            "zh": "訂購之前先確認單價。（先確認，再訂購）"
+          },
+          {
+            "en": "After she read the catalog, she ordered two chairs.",
+            "zh": "她看完目錄之後訂了兩張椅子。（先看，再訂購）"
+          }
+        ]
+      },
+      {
+        "heading": "同一個時間發生：when 和 while",
+        "body": "when 是「當…的時候」，常用在某個時間點發生的事。while 強調「正在進行的期間」，後面常接進行式。during 也是「在…期間」，但它是介系詞，後面只接名詞，不接主詞和動詞。",
+        "examples": [
+          {
+            "en": "When the new model arrived, we called our customers.",
+            "zh": "新款到貨時，我們打電話通知了顧客。"
+          },
+          {
+            "en": "The phone rang while I was checking the inventory.",
+            "zh": "我在清點庫存的時候，電話響了。"
+          },
+          {
+            "en": "The store was full during the sale.",
+            "zh": "特賣期間，店裡擠滿了人。（during 後面接名詞 the sale）"
+          }
+        ]
+      },
+      {
+        "heading": "說未來的事，時間句用現在式",
+        "body": "主要句子用 will 說未來的事時，when、before、after 和 as soon as 帶出的時間句通常用現在式，不加 will。注意：when 的意思如果是「什麼時候」，就可以接 will，例如 I don't know when he will come.",
+        "examples": [
+          {
+            "en": "I will call you when the chairs arrive.",
+            "zh": "椅子到貨時，我會打電話給你。"
+          },
+          {
+            "en": "We will restock the shelves after the store closes.",
+            "zh": "商店打烊後，我們會補貨上架。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d30-g1",
+        "stem": "The store closes at nine, so please pay ___ it closes.",
+        "options": [
+          "after",
+          "during",
+          "before",
+          "both"
+        ],
+        "answer": 2,
+        "explain": "九點打烊，所以要在打烊「之前」付錢，選 before。after 變成打烊之後才付錢，那時商店已經關了；during 是介系詞，後面只接名詞，不能接 it closes；both 是「兩者都」，不是連接詞，不能連接這兩個句子。"
+      },
+      {
+        "id": "d30-g2",
+        "stem": "The phone rang ___ Omar was counting the boxes.",
+        "options": [
+          "during",
+          "while",
+          "from",
+          "so"
+        ],
+        "answer": 1,
+        "explain": "空格後面是主詞 Omar 和進行式 was counting，表示「正在數箱子的時候」，用 while。during 意思相近，但後面只接名詞；from 也是介系詞，後面不能接這個句子；so 是「所以」，電話響並不是他正在數箱子的原因。"
+      },
+      {
+        "id": "d30-g3",
+        "stem": "We will call you when your order ___.",
+        "options": [
+          "arrives",
+          "will arrive",
+          "arrived",
+          "arriving"
+        ],
+        "answer": 0,
+        "explain": "主要句子用 will 說未來的事，when 後面的時間句用現在式，主詞 your order 是單數，所以用 arrives。will arrive 多了 will；arrived 是過去式，和 will call 的時間不合；arriving 前面沒有 be 動詞，不能單獨當動詞。"
+      },
+      {
+        "id": "d30-g4",
+        "stem": "First, Emma compared the prices. Then she ordered a desk. She ordered the desk ___ she compared the prices.",
+        "options": [
+          "before",
+          "during",
+          "while",
+          "after"
+        ],
+        "answer": 3,
+        "explain": "前兩句用 First 和 Then 說明她先比價、再訂書桌，所以是比價「之後」訂購，選 after。before 的順序剛好相反；while 表示兩件事同時進行，和 First、Then 矛盾；during 後面只接名詞，不能接 she compared。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d30-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Who called while I was out?"
+        }
+      ],
+      "scriptZh": "我外出的時候誰打電話來？（A）我明天打給你。（B）一位東京的供應商。（C）它缺貨了。",
+      "questions": [
+        {
+          "id": "d30-l1-q1",
+          "options": [
+            "I'll call you tomorrow.",
+            "A supplier from Tokyo.",
+            "It's out of stock."
+          ],
+          "answer": 1,
+          "explain": "Who 問的是誰打電話來，B 回答是一位供應商。A 重複 call，但說的是明天要打給對方，沒有回答是誰；C 重複 out，說的是商品缺貨，和來電的人無關。"
+        }
+      ]
+    },
+    {
+      "id": "d30-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Could you check the inventory for me?"
+        }
+      ],
+      "scriptZh": "你可以幫我查一下庫存嗎？（A）好，你需要哪一項商品？（B）我已經用支票付款了。（C）她去年發明了它。",
+      "questions": [
+        {
+          "id": "d30-l2-q1",
+          "options": [
+            "Sure. Which item do you need?",
+            "I already paid by check.",
+            "She invented it last year."
+          ],
+          "answer": 0,
+          "explain": "Could you 是請對方幫忙，A 用 Sure 答應，再問要查哪一項商品。B 的 check 是「支票」，和題目的「查看」意思不同；C 的 invented 和 inventory 發音相近，但說的是發明東西，而且 She 在題目中沒有對應的人。"
+        }
+      ]
+    },
+    {
+      "id": "d30-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "These headphones are really expensive."
+        }
+      ],
+      "scriptZh": "這副耳機真的很貴。（A）電話在桌上。（B）對，我想他很快就會到。（C）不過它值這個錢。",
+      "questions": [
+        {
+          "id": "d30-l3-q1",
+          "options": [
+            "The phone is on the desk.",
+            "Yes, I expect him soon.",
+            "But they're worth the money."
+          ],
+          "answer": 2,
+          "explain": "對方說耳機很貴，C 回應它值這個錢，they 指的就是 headphones。A 的 phone 只是和 headphones 發音相近，回答的是電話的位置；B 的 expect 和 expensive 發音相近，而且 him 在題目中沒有對應的人。"
+        }
+      ]
+    },
+    {
+      "id": "d30-l4",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Oakridge Furniture, this is Emma. How can I help you?"
+        },
+        {
+          "speaker": "M1",
+          "text": "Hi, this is Daniel Ortiz. I'd like to order ten office chairs from your catalog, model C40."
+        },
+        {
+          "speaker": "W1",
+          "text": "Let me check. We have black ones in stock, but the gray ones are sold out."
+        },
+        {
+          "speaker": "M1",
+          "text": "Black is fine. Can you deliver them before Friday? Our new office opens that day."
+        },
+        {
+          "speaker": "W1",
+          "text": "Yes, we can deliver them on Wednesday. What's your address?"
+        },
+        {
+          "speaker": "M1",
+          "text": "It's 52 River Road. Please call me when the truck arrives."
+        }
+      ],
+      "scriptZh": "女：Oakridge Furniture，我是 Emma。有什麼能為您服務的嗎？男：妳好，我是 Daniel Ortiz。我想訂十張目錄上的辦公椅，型號是 C40。女：我查一下。黑色的有庫存，但是灰色的賣完了。男：黑色可以。你們能在星期五之前送到嗎？我們的新辦公室那天啟用。女：可以，我們星期三能送到。您的地址是？男：River Road 52 號。卡車到的時候請打電話給我。",
+      "questions": [
+        {
+          "id": "d30-l4-q1",
+          "stem": "Why is the man calling?",
+          "options": [
+            "To return a broken chair",
+            "To ask about a job",
+            "To order some furniture",
+            "To visit a new office"
+          ],
+          "answer": 2,
+          "explain": "男子說 I'd like to order ten office chairs，是要訂辦公椅，所以選 C（訂購家具）。A 的退回壞掉的椅子和 B 的詢問工作，對話中都沒有提到；D，新辦公室是他自己公司的，他不是打來約參觀。"
+        },
+        {
+          "id": "d30-l4-q2",
+          "stem": "What does the woman say about the gray chairs?",
+          "options": [
+            "They are sold out.",
+            "They are on sale.",
+            "They are very popular.",
+            "They cost more than the black ones."
+          ],
+          "answer": 0,
+          "explain": "女子說 the gray ones are sold out，灰色的賣完了，所以選 A。B 的特價和 D 的價格比較都沒有提到；C，女子只說賣完了，沒有說灰色的很受歡迎。"
+        },
+        {
+          "id": "d30-l4-q3",
+          "stem": "When will the chairs be delivered?",
+          "options": [
+            "On Monday",
+            "On Wednesday",
+            "On Thursday",
+            "On Friday"
+          ],
+          "answer": 1,
+          "explain": "女子說 we can deliver them on Wednesday，所以選 B。D 的星期五是新辦公室啟用的日子，男子要求在那天之前送到；A 的星期一和 C 的星期四都沒有提到。"
+        }
+      ]
+    },
+    {
+      "id": "d30-l5",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Attention, shoppers. Our big summer sale starts today."
+        },
+        {
+          "speaker": "M2",
+          "text": "All kitchen products on the second floor are thirty percent off."
+        },
+        {
+          "speaker": "M2",
+          "text": "We have a wide selection of popular brands at low prices."
+        },
+        {
+          "speaker": "M2",
+          "text": "Sale items cannot be returned, so please check the size before you pay."
+        },
+        {
+          "speaker": "M2",
+          "text": "While you are here, visit the Lakeside Café on the first floor for a free cup of tea."
+        },
+        {
+          "speaker": "M2",
+          "text": "Our store closes at nine tonight. Thank you for shopping with us."
+        }
+      ],
+      "scriptZh": "各位顧客請注意，我們的夏季大特賣今天開始。二樓所有廚房用品都打七折。我們有許多受歡迎的品牌，種類豐富，價格優惠。特價品不能退貨，所以付款前請確認尺寸。購物的同時，歡迎到一樓的 Lakeside Café 享用一杯免費的茶。本店今晚九點打烊，謝謝您的光臨。",
+      "questions": [
+        {
+          "id": "d30-l5-q1",
+          "stem": "What is the announcement mainly about?",
+          "options": [
+            "A new café",
+            "A cooking class",
+            "A change in store hours",
+            "A sale at a store"
+          ],
+          "answer": 3,
+          "explain": "開頭就說 Our big summer sale starts today，接著介紹折扣和規定，所以選 D。A，有提到 Lakeside Café，但只是順便介紹，也沒有說它是新開的；B，二樓賣的是廚房用品，沒有烹飪課；C，只說今晚九點打烊，沒有說營業時間改變。"
+        },
+        {
+          "id": "d30-l5-q2",
+          "stem": "What should listeners do before they pay?",
+          "options": [
+            "Check the size",
+            "Show a coupon",
+            "Compare prices",
+            "Fill out a form"
+          ],
+          "answer": 0,
+          "explain": "廣播說 please check the size before you pay，付款前要確認尺寸，所以選 A。B 的出示優惠券、C 的比價和 D 的填寫表格都沒有提到；廣播只提到價格很低，沒有請大家比價。"
+        },
+        {
+          "id": "d30-l5-q3",
+          "stem": "What can shoppers do on the first floor?",
+          "options": [
+            "Buy kitchen products",
+            "Return sale items",
+            "Get a free drink",
+            "Talk to the manager"
+          ],
+          "answer": 2,
+          "explain": "廣播說一樓的 Lakeside Café 有 a free cup of tea，免費的茶就是免費飲料，所以選 C。A，廚房用品在二樓；B，特價品不能退貨；D，沒有提到經理。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d30-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "order form",
+          "text": "Office Supplies Order Form\n\nOrder number: 4182\nCustomer: Willow Street Theater\nContact person: Isabel Torres\nOrder date: May 6\nDelivery date: May 10\n\nItem | Color | Quantity | Unit Price | Total\nNotebook | Blue | 20 | $3 | $60\nBox of pens | Black | 5 | $6 | $30\nPaper folder | Red | 40 | $1 | $40\nDesk calendar | White | 4 | $5 | $20\n\nItems total: $150\nBulk order discount (10%): -$15\nDelivery fee: $0 (free for orders over $100)\nAmount to pay: $135\n\nNotes:\n- The desk calendars are out of stock now. We will send them on May 17. All other items will arrive on May 10.\n- Please check every item before you sign the delivery form.\n- To change your order, call 555-0142 before May 8."
+        }
+      ],
+      "documentZh": "辦公用品訂購單。訂單編號：4182。顧客：Willow Street Theater。聯絡人：Isabel Torres。訂購日期：5 月 6 日。送貨日期：5 月 10 日。品項｜顏色｜數量｜單價｜小計：筆記本｜藍色｜20｜3 美元｜60 美元；盒裝筆｜黑色｜5｜6 美元｜30 美元；紙資料夾｜紅色｜40｜1 美元｜40 美元；桌曆｜白色｜4｜5 美元｜20 美元。商品總額：150 美元。大宗訂購折扣（10%）：減 15 美元。運費：0 美元（訂單超過 100 美元免運費）。應付金額：135 美元。備註：桌曆目前缺貨，我們會在 5 月 17 日寄出，其他商品都會在 5 月 10 日送達。簽送貨單之前，請先檢查每一項商品。如果要更改訂單，請在 5 月 8 日之前撥打 555-0142。",
+      "questions": [
+        {
+          "id": "d30-r1-q1",
+          "stem": "How many paper folders did the theater order?",
+          "options": [
+            "4",
+            "5",
+            "20",
+            "40"
+          ],
+          "answer": 3,
+          "explain": "看 Paper folder 那一列的 Quantity（數量）欄，是 40。4 是桌曆的數量，5 是盒裝筆的數量，20 是筆記本的數量。"
+        },
+        {
+          "id": "d30-r1-q2",
+          "stem": "Why is the delivery free?",
+          "options": [
+            "The order is over $100.",
+            "The customer is new.",
+            "The delivery is late.",
+            "The theater is near the store."
+          ],
+          "answer": 0,
+          "explain": "運費那一行寫 free for orders over $100，這張訂單的商品總額是 $150，所以免運費。文中沒有說顧客是新客戶，也沒有說劇院離店家很近；桌曆雖然較晚寄出，但那不是免運費的原因。"
+        },
+        {
+          "id": "d30-r1-q3",
+          "stem": "What will be sent on May 17?",
+          "options": [
+            "The notebooks",
+            "The desk calendars",
+            "The pens",
+            "The paper folders"
+          ],
+          "answer": 1,
+          "explain": "備註寫桌曆目前缺貨（out of stock），We will send them on May 17，them 指的就是桌曆。筆記本、筆和紙資料夾都屬於 All other items，會在 5 月 10 日送達。"
+        }
+      ]
+    },
+    {
+      "id": "d30-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "email",
+          "text": "To: Customer Service, Oakridge Furniture\nFrom: Omar Farouk, Harborview Hotel\nSubject: Question about order 2075\n\nHello,\n\nOn March 3, our hotel ordered thirty chairs and six tables from your online catalog.\n\nWhen the order arrived this morning, I checked every box. All of the tables were there, but we received only twenty-four chairs. The receipt says that we paid for thirty. Are the other six chairs out of stock?\n\nWe need them before March 20 because a company is holding a large event at our hotel that day. If you cannot send them in time, please give us a refund for the six chairs.\n\nPlease call me at 555-0167 as soon as you read this email.\n\nThank you,\nOmar Farouk\nManager, Harborview Hotel"
+        }
+      ],
+      "documentZh": "收件人：Oakridge Furniture 客服部。寄件人：Harborview Hotel，Omar Farouk。主旨：關於訂單 2075 的問題。您好，我們飯店在 3 月 3 日從你們的線上目錄訂了三十張椅子和六張桌子。今天早上貨送到時，我檢查了每一個箱子。桌子全都到了，但是我們只收到二十四張椅子，收據上寫我們付了三十張的錢。另外六張椅子缺貨了嗎？我們在 3 月 20 日之前需要這些椅子，因為那天有一家公司要在我們飯店舉辦大型活動。如果你們無法及時寄來，請退還那六張椅子的錢。看到這封信後請盡快打 555-0167 給我。謝謝，Harborview Hotel 經理 Omar Farouk。",
+      "questions": [
+        {
+          "id": "d30-r2-q1",
+          "stem": "Why did Mr. Farouk write the email?",
+          "options": [
+            "To order more tables",
+            "To invite a company to an event",
+            "To ask about missing chairs",
+            "To thank a supplier"
+          ],
+          "answer": 2,
+          "explain": "他訂了三十張椅子，卻只收到二十四張，所以寫信詢問少了的椅子。桌子全都到了，他沒有要再訂；活動是另一家公司在飯店舉辦的，這封信不是邀請函；信末的 Thank you 只是禮貌用語，不是寫信的目的。"
+        },
+        {
+          "id": "d30-r2-q2",
+          "stem": "How many chairs did the hotel receive?",
+          "options": [
+            "Six",
+            "Twenty",
+            "Twenty-four",
+            "Thirty"
+          ],
+          "answer": 2,
+          "explain": "文中寫 we received only twenty-four chairs，所以是二十四張。Six 是少了的椅子數量，也是桌子的數量；Thirty 是訂購並付款的椅子數量；Twenty 沒有提到，文中的 20 是日期 March 20。"
+        },
+        {
+          "id": "d30-r2-q3",
+          "stem": "What will happen on March 20?",
+          "options": [
+            "The tables will arrive.",
+            "An event will be held.",
+            "The catalog will be printed.",
+            "A new hotel will open."
+          ],
+          "answer": 1,
+          "explain": "文中說 3 月 20 日之前需要椅子，因為那天有公司要在飯店舉辦大型活動。桌子今天早上已經送到了；目錄是線上目錄，沒有提到要印刷；文中也沒有說有新飯店要開幕。"
+        },
+        {
+          "id": "d30-r2-q4",
+          "stem": "What does Mr. Farouk want if the chairs cannot arrive in time?",
+          "options": [
+            "A refund",
+            "A discount",
+            "A new catalog",
+            "A different model"
+          ],
+          "answer": 0,
+          "explain": "文中寫 If you cannot send them in time, please give us a refund，所以他要的是退款。他沒有要求折扣，也沒有要求換成其他款式；目錄只是他當初訂購時用的，他沒有要索取新的。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d30-p1",
+      "stem": "This chair is out of ___, but we will have more next week.",
+      "options": [
+        "brand",
+        "model",
+        "price",
+        "stock"
+      ],
+      "answer": 3,
+      "explain": "後半句說下週會有更多，所以現在是缺貨，固定說法是 out of stock。brand（品牌）、model（型號）和 price（價格）都不能放進 out of 後面表示「缺貨」，放進這一句意思不通。"
+    },
+    {
+      "id": "d30-p2",
+      "stem": "___ the truck arrives tomorrow, we will restock the shelves.",
+      "options": [
+        "During",
+        "Either",
+        "When",
+        "But"
+      ],
+      "answer": 2,
+      "explain": "空格後面是句子 the truck arrives，逗號後面是另一個句子，需要時間連接詞 When（當…的時候）。During 是介系詞，後面只接名詞；Either 表示兩者選一，常搭配 or，不能表示時間；But 表示「但是」，不能放在句首把這兩個句子連起來。"
+    },
+    {
+      "id": "d30-p3",
+      "stem": "How many pens do you need? Please write the ___ here.",
+      "options": [
+        "quantity",
+        "brand",
+        "color",
+        "supplier"
+      ],
+      "answer": 0,
+      "explain": "前一句用 How many 問需要幾枝，所以要寫下數量 quantity。brand 是品牌、color 是顏色、supplier 是供應商，都沒有回答「幾枝」這個問題。"
+    },
+    {
+      "id": "d30-p4",
+      "stem": "The store offers a wide ___ of office chairs.",
+      "options": [
+        "select",
+        "selection",
+        "selected",
+        "selective"
+      ],
+      "answer": 1,
+      "explain": "a wide 後面、of 前面要放名詞，字尾 -tion 的 selection 是名詞，a wide selection of 表示「種類豐富的」。select 是動詞「挑選」；selected 是動詞的過去式或形容詞；selective 是形容詞「會挑選的」，都不能放在這個名詞的位置。"
+    },
+    {
+      "id": "d30-p5",
+      "stem": "The sofa is expensive, but it is ___ the money.",
+      "options": [
+        "popular",
+        "worth",
+        "helpful",
+        "free"
+      ],
+      "answer": 1,
+      "explain": "worth the money 表示「值這個錢」，worth 後面可以直接接名詞。popular（受歡迎的）和 helpful（有幫助的）後面不能直接接 the money；free（免費的）也不能這樣接，而且和前面說的「很貴」矛盾。"
+    },
+    {
+      "id": "d30-p6",
+      "stem": "Mr. Cho always ___ prices before he buys a new computer.",
+      "options": [
+        "compare",
+        "comparing",
+        "compares",
+        "to compare"
+      ],
+      "answer": 2,
+      "explain": "主詞 Mr. Cho 是單數，always 表示習慣，用現在式並加 s，所以選 compares。compare 少了 s；comparing 前面需要 be 動詞；to compare 是不定詞，不能當這句的主要動詞。"
+    },
+    {
+      "id": "d30-p7",
+      "stem": "The store was very busy ___ the summer sale.",
+      "options": [
+        "during",
+        "while",
+        "when",
+        "so"
+      ],
+      "answer": 0,
+      "explain": "空格後面只有名詞 the summer sale，沒有動詞，所以用介系詞 during（在…期間）。while 和 when 也跟時間有關，但在這裡後面需要有主詞和動詞的句子；so 是「所以」，後面也要接句子。"
+    },
+    {
+      "id": "d30-p8",
+      "stem": "We will send the products as soon as the customer ___.",
+      "options": [
+        "will pay",
+        "paying",
+        "pay",
+        "pays"
+      ],
+      "answer": 3,
+      "explain": "說未來的事時，as soon as 後面用現在式，主詞 the customer 是單數，所以用 pays。will pay 多了 will；pay 少了 s；paying 前面沒有 be 動詞，不能單獨當動詞。"
+    }
+  ]
+}

@@ -1,0 +1,1142 @@
+{
+  "day": 33,
+  "title": "維修與問題",
+  "goal": "能說明東西哪裡壞了並請人來修，並用 who、which、that 補充說明人和東西。",
+  "words": [
+    {
+      "id": "w-repair-v",
+      "word": "repair",
+      "pos": "v. / n.",
+      "ipa": "/rɪˈper/",
+      "zh": "修理；維修",
+      "example": {
+        "en": "It took two hours to repair the old printer.",
+        "zh": "修理那台舊印表機花了兩個小時。"
+      },
+      "collocations": [
+        { "en": "repair the computer", "zh": "修理電腦" },
+        { "en": "repair costs", "zh": "維修費用" },
+        { "en": "under repair", "zh": "維修中" }
+      ],
+      "usage": "客服電話、維修申請單、設施關閉公告",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-maintenance-n",
+      "word": "maintenance",
+      "pos": "n.",
+      "ipa": "/ˈmeɪntənəns/",
+      "zh": "維護、保養",
+      "example": {
+        "en": "Regular maintenance keeps the elevators safe and quiet.",
+        "zh": "定期保養讓電梯保持安全又安靜。"
+      },
+      "collocations": [
+        { "en": "maintenance work", "zh": "維護工程" },
+        { "en": "regular maintenance", "zh": "定期保養" },
+        { "en": "maintenance department", "zh": "維修部門" }
+      ],
+      "usage": "大樓公告中說明電梯、網站或停車場暫停使用的原因",
+      "note": "不可數名詞，不加 s。動詞是 maintain，中間的拼法不同。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-inspect-v",
+      "word": "inspect",
+      "pos": "v.",
+      "ipa": "/ɪnˈspekt/",
+      "zh": "檢查、檢驗",
+      "example": {
+        "en": "Workers inspect every car before it leaves the factory.",
+        "zh": "每輛車離開工廠前，工人都會檢查。"
+      },
+      "collocations": [
+        { "en": "inspect the machine", "zh": "檢查機器" },
+        { "en": "inspect the goods", "zh": "檢驗商品" }
+      ],
+      "usage": "Part 1 照片中工人檢查機器，或工廠品管的說明",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-inspection-n",
+      "word": "inspection",
+      "pos": "n.",
+      "ipa": "/ɪnˈspekʃən/",
+      "zh": "檢查工作、視察",
+      "example": {
+        "en": "Did the building pass its fire inspection last week?",
+        "zh": "這棟大樓上週有通過消防檢查嗎？"
+      },
+      "collocations": [
+        { "en": "a safety inspection", "zh": "安全檢查" },
+        { "en": "pass an inspection", "zh": "通過檢查" }
+      ],
+      "usage": "公司備忘錄通知員工什麼時候要做安全檢查",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-damage-v",
+      "word": "damage",
+      "pos": "v. / n.",
+      "ipa": "/ˈdæmɪdʒ/",
+      "zh": "損壞；損害",
+      "example": {
+        "en": "Heavy rain damaged the roof of our store.",
+        "zh": "大雨損壞了我們店的屋頂。"
+      },
+      "collocations": [
+        { "en": "water damage", "zh": "泡水損壞" },
+        { "en": "damage the goods", "zh": "損壞商品" },
+        { "en": "cause damage", "zh": "造成損害" }
+      ],
+      "usage": "客訴信說明商品在運送途中受損",
+      "note": "當名詞表示「損壞」時不可數，不加 s。",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-broken-adj",
+      "word": "broken",
+      "pos": "adj.",
+      "ipa": "/ˈbroʊkən/",
+      "zh": "壞掉的、故障的",
+      "example": {
+        "en": "Please don't sit on that broken chair.",
+        "zh": "請不要坐那張壞掉的椅子。"
+      },
+      "collocations": [
+        { "en": "a broken window", "zh": "破掉的窗戶" },
+        { "en": "a broken machine", "zh": "壞掉的機器" }
+      ],
+      "usage": "Part 2、Part 3 中同事說明辦公室設備不能用",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-fault-n",
+      "word": "fault",
+      "pos": "n.",
+      "ipa": "/fɔːlt/",
+      "zh": "故障、缺陷；過錯",
+      "example": {
+        "en": "The lights went out because of an electrical fault.",
+        "zh": "因為電路故障，燈都熄了。"
+      },
+      "collocations": [
+        { "en": "an electrical fault", "zh": "電路故障" },
+        { "en": "find a fault", "zh": "找出毛病" },
+        { "en": "It's not your fault.", "zh": "這不是你的錯。" }
+      ],
+      "usage": "維修報告說明機器出問題的原因，也用在道歉的對話中",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-fix-v",
+      "word": "fix",
+      "pos": "v.",
+      "ipa": "/fɪks/",
+      "zh": "修理、解決",
+      "example": {
+        "en": "Can you fix my bike before Saturday?",
+        "zh": "你可以在星期六之前修好我的腳踏車嗎？"
+      },
+      "collocations": [
+        { "en": "fix a problem", "zh": "解決問題" },
+        { "en": "fix the printer", "zh": "修好印表機" }
+      ],
+      "usage": "Part 3 對話中請同事或技術人員幫忙，比 repair 口語",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-technician-n",
+      "word": "technician",
+      "pos": "n.",
+      "ipa": "/tekˈnɪʃən/",
+      "zh": "技術人員",
+      "example": {
+        "en": "When the Wi-Fi stops working, we call a technician.",
+        "zh": "Wi-Fi 不能用的時候，我們會請技術人員來。"
+      },
+      "collocations": [
+        { "en": "call a technician", "zh": "請技術人員來" },
+        { "en": "a computer technician", "zh": "電腦技術人員" }
+      ],
+      "usage": "設備故障時的報修電話，Part 3 可能會問說話者的職業",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-tool-n",
+      "word": "tool",
+      "pos": "n.",
+      "ipa": "/tuːl/",
+      "zh": "工具",
+      "example": {
+        "en": "He keeps a hammer and other tools in his truck.",
+        "zh": "他把鐵鎚和其他工具放在卡車裡。"
+      },
+      "collocations": [
+        { "en": "a box of tools", "zh": "一箱工具" },
+        { "en": "garden tools", "zh": "園藝工具" }
+      ],
+      "usage": "Part 1 照片中工人手上拿著或地上放著的東西",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-spare-adj",
+      "word": "spare",
+      "pos": "adj.",
+      "ipa": "/sper/",
+      "zh": "備用的、多餘的",
+      "example": {
+        "en": "Keep a spare key in case you lose yours.",
+        "zh": "留一把備用鑰匙，以防你把自己的弄丟。"
+      },
+      "collocations": [
+        { "en": "a spare tire", "zh": "備胎" },
+        { "en": "spare time", "zh": "空閒時間" },
+        { "en": "a spare room", "zh": "多出來的房間、客房" }
+      ],
+      "usage": "詢問有沒有備用的鑰匙、電池或座位",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-component-n",
+      "word": "component",
+      "pos": "n.",
+      "ipa": "/kəmˈpoʊnənt/",
+      "zh": "零件、組件",
+      "example": {
+        "en": "This phone is made of hundreds of tiny components.",
+        "zh": "這支手機是由數百個微小的零件組成的。"
+      },
+      "collocations": [
+        { "en": "electronic components", "zh": "電子零件" },
+        { "en": "a key component", "zh": "關鍵組件" }
+      ],
+      "usage": "工廠生產說明、產品規格、缺料通知",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-test-v",
+      "word": "test",
+      "pos": "v. / n.",
+      "ipa": "/test/",
+      "zh": "測試；測驗",
+      "example": {
+        "en": "Always test the microphone before the guests arrive.",
+        "zh": "客人到達之前，一定要先測試麥克風。"
+      },
+      "collocations": [
+        { "en": "test the product", "zh": "測試產品" },
+        { "en": "take a test", "zh": "參加考試" },
+        { "en": "a test drive", "zh": "試駕" }
+      ],
+      "usage": "新產品上市前的說明，或維修後確認設備正常",
+      "category": "business",
+      "difficulty": 1
+    },
+    {
+      "id": "w-troubleshoot-v",
+      "word": "troubleshoot",
+      "pos": "v.",
+      "ipa": "/ˈtrʌblʃuːt/",
+      "zh": "排除故障、找出問題並解決",
+      "example": {
+        "en": "A guide on our website helps users troubleshoot printer problems.",
+        "zh": "我們網站上的指南幫助使用者排除印表機故障。"
+      },
+      "collocations": [
+        { "en": "troubleshoot a problem", "zh": "排除問題" },
+        { "en": "troubleshoot network issues", "zh": "排除網路故障" }
+      ],
+      "usage": "使用手冊中教你自己排除故障，標題常寫 Troubleshooting",
+      "note": "過去式和過去分詞都是 troubleshot。",
+      "category": "office",
+      "difficulty": 5
+    },
+    {
+      "id": "w-malfunction-n",
+      "word": "malfunction",
+      "pos": "n.",
+      "ipa": "/ˌmælˈfʌŋkʃən/",
+      "zh": "故障、失靈",
+      "example": {
+        "en": "An engine malfunction forced the plane to return to the airport.",
+        "zh": "引擎失靈，迫使飛機返回機場。"
+      },
+      "collocations": [
+        { "en": "an equipment malfunction", "zh": "設備失靈" },
+        { "en": "a computer malfunction", "zh": "電腦運作失常" }
+      ],
+      "usage": "機場廣播或新聞說明班機、生產線停擺的原因",
+      "note": "字首 mal- 表示「不良」，function 是「運作」。",
+      "category": "business",
+      "difficulty": 5
+    },
+    {
+      "id": "w-defect-n",
+      "word": "defect",
+      "pos": "n.",
+      "ipa": "/ˈdiːfekt/",
+      "zh": "瑕疵、缺陷",
+      "example": {
+        "en": "Because of a small defect in the screen, I returned the TV.",
+        "zh": "因為螢幕上有個小瑕疵，我把電視退了。"
+      },
+      "collocations": [
+        { "en": "a product defect", "zh": "產品瑕疵" },
+        { "en": "check for defects", "zh": "檢查有沒有瑕疵" }
+      ],
+      "usage": "保固條款、退換貨規定、工廠品管報告",
+      "category": "shopping",
+      "difficulty": 4
+    },
+    {
+      "id": "w-breakdown-n",
+      "word": "breakdown",
+      "pos": "n.",
+      "ipa": "/ˈbreɪkdaʊn/",
+      "zh": "（車輛）拋錨、（機器）故障",
+      "example": {
+        "en": "We were three hours late after a breakdown on the highway.",
+        "zh": "車子在公路上拋錨後，我們遲到了三個小時。"
+      },
+      "collocations": [
+        { "en": "a car breakdown", "zh": "汽車拋錨" },
+        { "en": "a machine breakdown", "zh": "機器故障" }
+      ],
+      "usage": "交通廣播說明塞車原因，或說明工廠為什麼停工",
+      "note": "名詞寫成一個字；動詞要分開寫成 break down。",
+      "category": "transport",
+      "difficulty": 4
+    },
+    {
+      "id": "w-mechanic-n",
+      "word": "mechanic",
+      "pos": "n.",
+      "ipa": "/məˈkænɪk/",
+      "zh": "技工、修車師傅",
+      "example": {
+        "en": "The mechanic changed the oil and checked my brakes.",
+        "zh": "修車師傅換了機油，也檢查了我的煞車。"
+      },
+      "collocations": [
+        { "en": "call a mechanic", "zh": "打給修車師傅" },
+        { "en": "a car mechanic", "zh": "汽車技工" }
+      ],
+      "usage": "修車廠的對話和通知取車的電話留言",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-spare-part-n",
+      "word": "spare part",
+      "pos": "n.",
+      "ipa": "/ˌsper ˈpɑːrt/",
+      "zh": "備用零件",
+      "example": {
+        "en": "Old cars are hard to fix without spare parts.",
+        "zh": "沒有備用零件，舊車很難修。"
+      },
+      "collocations": [
+        { "en": "order spare parts", "zh": "訂購備用零件" },
+        { "en": "spare parts for the machine", "zh": "機器的備用零件" }
+      ],
+      "usage": "維修對話中說明要等零件到貨才能修",
+      "note": "常用複數 spare parts。",
+      "category": "transport",
+      "difficulty": 3
+    },
+    {
+      "id": "w-faulty-adj",
+      "word": "faulty",
+      "pos": "adj.",
+      "ipa": "/ˈfɔːlti/",
+      "zh": "有故障的、有缺陷的",
+      "example": {
+        "en": "Customers can return faulty products and get their money back.",
+        "zh": "顧客可以退回有缺陷的產品，並拿回退款。"
+      },
+      "collocations": [
+        { "en": "faulty equipment", "zh": "有故障的設備" },
+        { "en": "a faulty switch", "zh": "有故障的開關" }
+      ],
+      "usage": "退貨說明、產品回收通知",
+      "category": "shopping",
+      "difficulty": 4
+    },
+    {
+      "id": "w-service-center-n",
+      "word": "service center",
+      "pos": "n.",
+      "ipa": "/ˈsɝːvɪs ˌsentɚ/",
+      "zh": "維修中心",
+      "example": {
+        "en": "I took my laptop to the service center for repairs.",
+        "zh": "我把筆電送到維修中心修理。"
+      },
+      "collocations": [
+        { "en": "an authorized service center", "zh": "授權維修中心" },
+        { "en": "visit a service center", "zh": "前往維修中心" }
+      ],
+      "usage": "Part 4 電話留言通知顧客來取回修好的東西",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-paint-v",
+      "word": "paint",
+      "pos": "v. / n.",
+      "ipa": "/peɪnt/",
+      "zh": "粉刷、畫；油漆",
+      "example": {
+        "en": "Let's paint the bedroom light blue.",
+        "zh": "我們把臥室漆成淺藍色吧。"
+      },
+      "collocations": [
+        { "en": "paint the wall", "zh": "粉刷牆壁" },
+        { "en": "a can of paint", "zh": "一罐油漆" },
+        { "en": "wet paint", "zh": "油漆未乾" }
+      ],
+      "usage": "Part 1 照片中有人在刷牆，或辦公室整修公告",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-examine-v",
+      "word": "examine",
+      "pos": "v.",
+      "ipa": "/ɪɡˈzæmɪn/",
+      "zh": "仔細檢查、查看",
+      "example": {
+        "en": "She examined every page carefully before signing the contract.",
+        "zh": "她在簽約之前，仔細查看了每一頁。"
+      },
+      "collocations": [
+        { "en": "examine a document", "zh": "仔細看文件" },
+        { "en": "examine a patient", "zh": "為病人做檢查" }
+      ],
+      "usage": "Part 1 照片中有人低頭細看文件或商品",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-out-of-order-phr",
+      "word": "out of order",
+      "pos": "phr.",
+      "ipa": "/ˌaʊt əv ˈɔːrdɚ/",
+      "zh": "（設備）故障、不能使用",
+      "example": {
+        "en": "The elevator is out of order, so use the stairs.",
+        "zh": "電梯故障了，所以請走樓梯。"
+      },
+      "collocations": [
+        { "en": "an out-of-order sign", "zh": "故障告示牌" },
+        { "en": "be temporarily out of order", "zh": "暫時故障" }
+      ],
+      "usage": "貼在電梯、販賣機或廁所門上的告示",
+      "note": "通常放在 be 動詞後面；放在名詞前面時要加連字號，例如 an out-of-order sign。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-leak-n",
+      "word": "leak",
+      "pos": "n.",
+      "ipa": "/liːk/",
+      "zh": "漏水、滲漏",
+      "example": {
+        "en": "There was a leak in the roof, so the carpet got wet.",
+        "zh": "屋頂漏水，所以地毯溼了。"
+      },
+      "collocations": [
+        { "en": "a water leak", "zh": "漏水" },
+        { "en": "a gas leak", "zh": "瓦斯外洩" },
+        { "en": "fix a leak", "zh": "修好漏水的地方" }
+      ],
+      "usage": "房客向房東或飯店櫃檯反映浴室、廚房的問題",
+      "note": "也可以當動詞，例如 The pipe is leaking.（水管在漏水。）",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-crack-n",
+      "word": "crack",
+      "pos": "n.",
+      "ipa": "/kræk/",
+      "zh": "裂縫、裂痕",
+      "example": {
+        "en": "My phone fell, and now the screen has a crack.",
+        "zh": "我的手機掉到地上，現在螢幕有一道裂痕。"
+      },
+      "collocations": [
+        { "en": "a crack in the wall", "zh": "牆上的裂縫" },
+        { "en": "a small crack", "zh": "小裂痕" }
+      ],
+      "usage": "檢查報告描述牆壁、玻璃或螢幕的狀況",
+      "note": "說明裂縫在哪裡時，介系詞常用 in。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-replacement-n",
+      "word": "replacement",
+      "pos": "n.",
+      "ipa": "/rɪˈpleɪsmənt/",
+      "zh": "替換品；接替的人",
+      "example": {
+        "en": "After my new watch stopped working, the shop sent a replacement.",
+        "zh": "我的新手錶不會動之後，店家寄來了一支替換品。"
+      },
+      "collocations": [
+        { "en": "a replacement part", "zh": "替換零件" },
+        { "en": "send a replacement", "zh": "寄送替換品" },
+        { "en": "find a replacement for Mr. Mori", "zh": "找人接替 Mori 先生" }
+      ],
+      "usage": "客服信件承諾換新品，人事公告說明由誰接任",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-electrician-n",
+      "word": "electrician",
+      "pos": "n.",
+      "ipa": "/ɪˌlekˈtrɪʃən/",
+      "zh": "電工",
+      "example": {
+        "en": "Only an electrician should touch these wires.",
+        "zh": "只有電工才可以碰這些電線。"
+      },
+      "collocations": [
+        { "en": "hire an electrician", "zh": "僱用電工" },
+        { "en": "a licensed electrician", "zh": "有執照的電工" }
+      ],
+      "usage": "說明燈光或插座問題的對話，Part 3 常問說話者的職業",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-plumber-n",
+      "word": "plumber",
+      "pos": "n.",
+      "ipa": "/ˈplʌmɚ/",
+      "zh": "水管工",
+      "example": {
+        "en": "Water is coming through the ceiling, so call a plumber.",
+        "zh": "水正從天花板滲下來，快打電話找水管工。"
+      },
+      "collocations": [
+        { "en": "call a plumber", "zh": "打電話找水管工" },
+        { "en": "wait for the plumber", "zh": "等水管工來" }
+      ],
+      "usage": "廚房、浴室漏水或堵塞時的報修對話",
+      "note": "字中的 b 不發音。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-look-into-phr",
+      "word": "look into",
+      "pos": "phr.",
+      "ipa": "/ˌlʊk ˈɪntuː/",
+      "zh": "調查、了解（問題）",
+      "example": {
+        "en": "The bank promised to look into the missing money.",
+        "zh": "銀行承諾會調查那筆不見的錢。"
+      },
+      "collocations": [
+        { "en": "look into the problem", "zh": "調查問題" },
+        { "en": "look into the cause", "zh": "調查原因" }
+      ],
+      "usage": "客服人員答應處理客訴時常說 I'll look into it.",
+      "category": "business",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "關係代名詞 who／which／that",
+    "points": [
+      {
+        "heading": "先看前面的名詞是人還是東西",
+        "body": "想補充說明「哪一個人」或「哪一個東西」時，可以在名詞後面接一段話，用 who、which 或 that 開頭。前面是人，用 who；前面是東西，用 which；that 兩種都可以用。這三個字叫做關係代名詞。",
+        "examples": [
+          {
+            "en": "The technician who came yesterday was very helpful.",
+            "zh": "昨天來的那位技術人員很樂於幫忙。"
+          },
+          {
+            "en": "The printer which is near the door is broken.",
+            "zh": "門邊的那台印表機壞了。"
+          },
+          {
+            "en": "We need a tool that can cut metal.",
+            "zh": "我們需要一個能切金屬的工具。"
+          }
+        ]
+      },
+      {
+        "heading": "後面直接接動詞時，動詞跟著前面的名詞變化",
+        "body": "who、which、that 後面如果直接接動詞，動詞要看前面的名詞是單數還是複數。the man who fixes 的 man 是單數，所以動詞加 es；the men who fix 的 men 是複數，動詞就不加。who、which、that 已經當這一段的主詞，所以不要再加 he、it、they。",
+        "examples": [
+          {
+            "en": "The man who fixes our computers is on vacation.",
+            "zh": "幫我們修電腦的那個人正在休假。"
+          },
+          {
+            "en": "The machines that are in Room 5 need repairs.",
+            "zh": "5 號室裡的那些機器需要維修。"
+          }
+        ]
+      },
+      {
+        "heading": "什麼時候可以省略，什麼時候不能用 that",
+        "body": "如果後面已經有另一個主詞，例如 the part that we ordered 的 we，that 可以省略，寫成 the part we ordered；但後面直接接動詞時，who、which、that 不能省略。另外，如果名詞後面有逗號，表示只是補充說明，這時人用 who，東西用 which，不用 that。",
+        "examples": [
+          {
+            "en": "The part we ordered has arrived.",
+            "zh": "我們訂的零件已經到了。"
+          },
+          {
+            "en": "Our old copier, which was repaired last week, is working again.",
+            "zh": "我們的舊影印機上週修過，現在又能用了。"
+          },
+          {
+            "en": "Ms. Kim, who runs the service center, will call you.",
+            "zh": "Kim 女士負責管理維修中心，她會打電話給你。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d33-g1",
+        "stem": "The woman ___ works at the front desk is very kind.",
+        "options": [
+          "which",
+          "who",
+          "she",
+          "it"
+        ],
+        "answer": 1,
+        "explain": "前面的 The woman 是人，用 who 來說明是哪一位女士。which 用在東西，不能指人；she 和 it 是一般代名詞，不能把 works at the front desk 接到名詞後面，句子會變成有兩個主詞和兩個動詞。"
+      },
+      {
+        "id": "d33-g2",
+        "stem": "We need a machine ___ can print large posters.",
+        "options": [
+          "who",
+          "it",
+          "that",
+          "they"
+        ],
+        "answer": 2,
+        "explain": "前面的 a machine 是東西，用 that 帶出「能印大張海報」這段說明。who 只用在人；it 和 they 是一般代名詞，不能把兩句話連成一句，而且 they 是複數，和 a machine 也不合。"
+      },
+      {
+        "id": "d33-g3",
+        "stem": "The technicians who ___ our elevators come every month.",
+        "options": [
+          "inspects",
+          "inspecting",
+          "inspection",
+          "inspect"
+        ],
+        "answer": 3,
+        "explain": "who 後面要接動詞，而且跟著前面的複數名詞 The technicians，所以用 inspect。inspects 搭配單數名詞；inspecting 前面少了 be 動詞；inspection 是名詞，who 後面會沒有動詞。"
+      },
+      {
+        "id": "d33-g4",
+        "stem": "The air conditioner, ___ was installed last week, is already out of order.",
+        "options": [
+          "which",
+          "that",
+          "who",
+          "it"
+        ],
+        "answer": 0,
+        "explain": "air conditioner 是東西，而且前面有逗號，是補充說明，所以用 which。that 不能放在這種逗號後面；who 用在人；it 不能把補充說明接進句子裡。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d33-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Who's going to fix the leak in the kitchen?"
+        }
+      ],
+      "scriptZh": "誰要來修廚房漏水的地方？（A）水管工已經在路上了。（B）廚房在左邊。（C）是的，我很喜歡。",
+      "questions": [
+        {
+          "id": "d33-l1-q1",
+          "options": [
+            "A plumber is on the way.",
+            "The kitchen is on the left.",
+            "Yes, I like it very much."
+          ],
+          "answer": 0,
+          "explain": "Who 問誰來修，A 回答是水管工，而且已經在路上了。B 重複 kitchen，但回答的是地點；Who 問句不能用 Yes 回答，C 是用和 leak 發音相近的 like 來混淆。"
+        }
+      ]
+    },
+    {
+      "id": "d33-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Why is the elevator out of order?"
+        }
+      ],
+      "scriptZh": "電梯為什麼故障了？（A）我想點午餐。（B）在五樓。（C）有一個零件需要更換。",
+      "questions": [
+        {
+          "id": "d33-l2-q1",
+          "options": [
+            "I'd like to order lunch.",
+            "On the fifth floor.",
+            "One of the parts needs to be replaced."
+          ],
+          "answer": 2,
+          "explain": "Why 問故障的原因，C 說明有一個零件需要更換。A 重複 order，但這裡的 order 是「點餐」的意思；B 回答的是樓層，是 Where 問句的答案。"
+        }
+      ]
+    },
+    {
+      "id": "d33-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Haven't you taken your laptop to the service center yet?"
+        }
+      ],
+      "scriptZh": "你還沒把筆電送去維修中心嗎？（A）那間餐廳的服務很慢。（B）我今天下午會去。（C）市中心總是很熱鬧。",
+      "questions": [
+        {
+          "id": "d33-l3-q1",
+          "options": [
+            "The service at that restaurant is slow.",
+            "I'm going there this afternoon.",
+            "The town center is always busy."
+          ],
+          "answer": 1,
+          "explain": "對方問筆電是不是還沒送修，B 說今天下午會去，表示還沒送。A 重複 service，但說的是餐廳的服務；C 重複 center，但說的是市中心（town center），和筆電送修無關。"
+        }
+      ]
+    },
+    {
+      "id": "d33-l4",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Hello, this is Hannah Kim from Maplewood Bank. I'm calling about the air conditioner that you installed in our lobby last month."
+        },
+        {
+          "speaker": "M1",
+          "text": "Hello, Ms. Kim. What seems to be the problem?"
+        },
+        {
+          "speaker": "W1",
+          "text": "It's making a loud noise, and the air isn't cold. There's also some water on the floor under it."
+        },
+        {
+          "speaker": "M1",
+          "text": "It sounds like there's a leak. Please turn it off until we can look at it."
+        },
+        {
+          "speaker": "W1",
+          "text": "We already did. Can you send a technician today? Our customers are complaining about the heat."
+        },
+        {
+          "speaker": "M1",
+          "text": "I'm sorry, but all of our technicians are out on other jobs today. Someone can be there at eight tomorrow morning."
+        },
+        {
+          "speaker": "W1",
+          "text": "That's fine, but the bank doesn't open until nine. Please tell the technician to use the back door."
+        },
+        {
+          "speaker": "M1",
+          "text": "No problem. I'll text you the name and phone number of the person who will visit you."
+        }
+      ],
+      "scriptZh": "女：你好，我是 Maplewood Bank 的 Hannah Kim。我打來是想反映你們上個月在我們大廳安裝的冷氣的問題。男：Kim 女士你好，請問是什麼問題呢？女：它發出很大的噪音，而且吹出來的風不冷。下面的地板上也有一些水。男：聽起來是漏水了。在我們過去查看之前，請先把它關掉。女：我們已經關了。你們今天可以派技術人員來嗎？我們的顧客一直在抱怨太熱。男：很抱歉，我們所有的技術人員今天都在外面忙別的工作。明天早上八點可以有人過去。女：可以，但是銀行九點才開門。請告訴技術人員走後門。男：沒問題。我會用簡訊把到場人員的姓名和電話傳給你。",
+      "questions": [
+        {
+          "id": "d33-l4-q1",
+          "stem": "Why is the woman calling?",
+          "options": [
+            "To buy a new air conditioner",
+            "To change a delivery date",
+            "To ask for a repair",
+            "To open a bank account"
+          ],
+          "answer": 2,
+          "explain": "女子說冷氣有噪音、不冷又漏水，並請對方派技術人員來，所以是要求維修，選 C。A 的冷氣上個月已經裝好了，她沒有要買新的；B 的送貨日期沒有提到；D 的銀行是她工作的地方，她沒有要開戶。"
+        },
+        {
+          "id": "d33-l4-q2",
+          "stem": "Why can't a technician come today?",
+          "options": [
+            "The office is about to close.",
+            "A part has not arrived.",
+            "The weather is too hot.",
+            "They are all working elsewhere."
+          ],
+          "answer": 3,
+          "explain": "男子說 all of our technicians are out on other jobs today，表示技術人員都在別的地方工作，所以選 D。A 的公司快下班和 B 的零件還沒到都沒有提到；C 的熱是顧客抱怨的事，不是技術人員不能來的原因。"
+        },
+        {
+          "id": "d33-l4-q3",
+          "stem": "What will the man send the woman?",
+          "options": [
+            "Contact information",
+            "A repair bill",
+            "A user manual",
+            "Photos of a product"
+          ],
+          "answer": 0,
+          "explain": "男子說會用簡訊傳來技術人員的姓名和電話，也就是聯絡資訊，所以選 A。B 的維修帳單、C 的使用手冊和 D 的產品照片，對話中都沒有提到。"
+        }
+      ]
+    },
+    {
+      "id": "d33-l5",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Hello, this message is for Karen Olsen."
+        },
+        {
+          "speaker": "M2",
+          "text": "This is Lucas Silva from the Eastgate Motors service center."
+        },
+        {
+          "speaker": "M2",
+          "text": "Your car is ready, and you can pick it up any time after two o'clock today."
+        },
+        {
+          "speaker": "M2",
+          "text": "The noise that you heard was coming from a faulty part in the engine, and our mechanic has replaced it."
+        },
+        {
+          "speaker": "M2",
+          "text": "While he was inspecting the car, he also found a small crack in the back window."
+        },
+        {
+          "speaker": "M2",
+          "text": "The car is safe to drive, but you should replace the glass soon."
+        },
+        {
+          "speaker": "M2",
+          "text": "When you come in, please bring the yellow form that we gave you on Monday."
+        },
+        {
+          "speaker": "M2",
+          "text": "We're open until seven tonight. Thank you, and see you soon."
+        }
+      ],
+      "scriptZh": "你好，這是給 Karen Olsen 的留言。我是 Eastgate Motors 維修中心的 Lucas Silva。您的車已經修好了，今天兩點以後隨時可以來取車。您聽到的噪音，是引擎裡一個有故障的零件發出來的，我們的技師已經把它換掉了。他在檢查車子的時候，也發現後車窗有一道小裂痕。車子可以安全行駛，但您應該盡快更換玻璃。您過來的時候，請帶著我們星期一給您的黃色表單。我們今晚營業到七點。謝謝您，期待很快見到您。",
+      "questions": [
+        {
+          "id": "d33-l5-q1",
+          "stem": "Why is the speaker calling?",
+          "options": [
+            "To offer a discount on car parts",
+            "To say that a car is ready",
+            "To explain why a repair is late",
+            "To schedule a test drive"
+          ],
+          "answer": 1,
+          "explain": "說話者說 Your car is ready，並告訴對方什麼時候可以來取車，所以選 B。A 的零件折扣和 D 的試駕都沒有提到；車子已經修好了，所以 C 的維修延遲也不對。"
+        },
+        {
+          "id": "d33-l5-q2",
+          "stem": "What did the mechanic find during the inspection?",
+          "options": [
+            "A water leak",
+            "A broken light",
+            "A damaged window",
+            "A missing key"
+          ],
+          "answer": 2,
+          "explain": "說話者說技師檢查時發現 a small crack in the back window，也就是車窗受損，所以選 C。A 的漏水、B 的車燈壞掉和 D 的鑰匙不見，留言中都沒有提到。"
+        },
+        {
+          "id": "d33-l5-q3",
+          "stem": "What is the listener asked to bring?",
+          "options": [
+            "A credit card",
+            "A driver's license",
+            "A spare key",
+            "A form"
+          ],
+          "answer": 3,
+          "explain": "說話者請對方帶星期一拿到的黃色表單（the yellow form），所以選 D。A 的信用卡、B 的駕照和 C 的備用鑰匙，留言中都沒有要求帶。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d33-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "memo",
+          "text": "To: All employees\nFrom: Henrik Larsen, Building Manager\nDate: April 8\nSubject: East elevator repairs\n\nThe elevator on the east side of our building will be closed from April 14 to April 16. During last week's safety inspection, a technician found two components [1] are no longer in good condition. Both of them will be [2] during these three days.\n\n[3] It is next to the cafeteria and stops at every floor. It may be crowded in the morning, so please allow extra time.\n\nIf you need to move heavy boxes or equipment between floors, please do so [4] April 14. Anyone who needs help can call the maintenance office at extension 205.\n\nWe are sorry for the inconvenience, and we thank you for your patience."
+        }
+      ],
+      "documentZh": "收件人：全體員工。寄件人：大樓經理 Henrik Larsen。日期：4 月 8 日。主旨：東側電梯維修。本大樓東側的電梯將在 4 月 14 日到 4 月 16 日停用。在上週的安全檢查中，一位技術人員發現有兩個零件的狀況已經不好了。這兩個零件都會在這三天內更換。維修期間，請使用西側的電梯。它在員工餐廳旁邊，每一層樓都會停。早上可能會很擁擠，所以請預留多一點時間。如果你需要在樓層之間搬運很重的箱子或設備，請在 4 月 14 日之前完成。需要協助的人可以撥分機 205 聯絡維修辦公室。造成不便，我們深感抱歉，也謝謝各位的耐心。",
+      "questions": [
+        {
+          "id": "d33-r1-q1",
+          "stem": "[1]",
+          "options": [
+            "who",
+            "that",
+            "they",
+            "it"
+          ],
+          "answer": 1,
+          "explain": "前面的 two components 是東西，後面直接接動詞 are，所以用 that 來說明是什麼樣的零件。who 用在人；they 和 it 是一般代名詞，不能把這段說明接到名詞後面，而且 it 是單數，也不能搭配 are。"
+        },
+        {
+          "id": "d33-r1-q2",
+          "stem": "[2]",
+          "options": [
+            "replace",
+            "replacing",
+            "replacement",
+            "replaced"
+          ],
+          "answer": 3,
+          "explain": "主詞 Both of them 指兩個零件，零件是「被更換」，要用 will be 加過去分詞 replaced。replace 是原形，不能放在 be 後面；will be replacing 表示主詞去更換別的東西，意思不對，後面也少了受詞；replacement 是名詞，零件不是「變成更換」，意思不通。"
+        },
+        {
+          "id": "d33-r1-q3",
+          "stem": "[3]",
+          "options": [
+            "During the repairs, please use the west elevator.",
+            "The technician has worked for our company for ten years.",
+            "The cafeteria will also be closed for painting next week.",
+            "Please return your visitor card to the front desk."
+          ],
+          "answer": 0,
+          "explain": "後面的句子說 It is next to the cafeteria and stops at every floor，It 指的是會停在每層樓的西側電梯，所以先請大家改用西側電梯。技術人員是人，不能用 It 來指；員工餐廳不會在自己旁邊，也不會停在每層樓；歸還訪客證和電梯停用無關。"
+        },
+        {
+          "id": "d33-r1-q4",
+          "stem": "[4]",
+          "options": [
+            "while",
+            "although",
+            "before",
+            "because"
+          ],
+          "answer": 2,
+          "explain": "電梯從 4 月 14 日開始停用，所以重物要在那天「之前」搬完，用 before。while（當…的時候）、although（雖然）和 because（因為）後面要接有主詞和動詞的句子，不能只接日期 April 14。"
+        }
+      ]
+    },
+    {
+      "id": "d33-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "form",
+          "text": "Silverline Travel\nRepair Request Form\n\nRequest number | 4172\nDate | September 9\nName | Priya Patel\nDepartment | Customer Service\nLocation | Room 305\nItem | Color printer\n\nWhat is the problem?\nThe printer makes a loud noise and stops after two or three pages. I turned it off and on again and changed the ink, but that did not help. The paper tray also has a crack in it.\n\nWhen do you need this repair?\nBy September 11. We have to print tickets for a tour group that leaves on September 12.\n\n--- For maintenance staff only ---\nTechnician | Kenji Mori\nDate of visit | September 10\nWork done | I replaced a faulty part and tested the printer. It is working well now.\nNotes | The paper tray needs to be replaced, but we have no spare ones. I ordered one that should arrive on September 16. Until then, please add only a little paper at a time."
+        }
+      ],
+      "documentZh": "Silverline Travel 維修申請單。申請編號：4172。日期：9 月 9 日。姓名：Priya Patel。部門：顧客服務部。地點：305 室。物品：彩色印表機。有什麼問題？印表機發出很大的噪音，印兩、三頁之後就停下來。我把它關掉再重新打開，也換了墨水，但都沒有用。紙匣上也有一道裂痕。你需要在什麼時候之前修好？9 月 11 日之前。我們必須為 9 月 12 日出發的旅行團列印票券。【以下由維修人員填寫】技術人員：Kenji Mori。到場日期：9 月 10 日。完成的工作：我更換了一個有故障的零件，並測試了印表機，現在運作正常。備註：紙匣需要更換，但我們沒有備用的。我訂了一個，應該會在 9 月 16 日送到。在那之前，請每次只放一點點紙。",
+      "questions": [
+        {
+          "id": "d33-r2-q1",
+          "stem": "What problem does Ms. Patel report?",
+          "options": [
+            "The printer stops after a few pages.",
+            "The printer is too slow for her team.",
+            "The printer prints in the wrong colors.",
+            "The printer cannot be turned on."
+          ],
+          "answer": 0,
+          "explain": "她寫 stops after two or three pages，也就是印幾頁就停，所以選這一項。速度太慢和顏色錯誤都沒有提到；她曾經把印表機關掉再打開，所以不是打不開。"
+        },
+        {
+          "id": "d33-r2-q2",
+          "stem": "What did Ms. Patel do before she sent the form?",
+          "options": [
+            "She ordered a paper tray.",
+            "She moved the printer.",
+            "She changed the ink.",
+            "She called Mr. Mori."
+          ],
+          "answer": 2,
+          "explain": "她在問題說明中寫 changed the ink，所以她先換了墨水。訂紙匣的是技術人員 Mr. Mori，不是她；搬動印表機和打電話給 Mr. Mori 都沒有提到。"
+        },
+        {
+          "id": "d33-r2-q3",
+          "stem": "Why did Ms. Patel need the printer by September 11?",
+          "options": [
+            "She was leaving on a tour.",
+            "She had to print some tickets.",
+            "A new technician was starting work.",
+            "Her office was moving to another room."
+          ],
+          "answer": 1,
+          "explain": "她寫必須為旅行團列印票券（print tickets for a tour group），所以選列印票券。9 月 12 日出發的是旅行團，不是她自己；新技術人員上班和辦公室搬遷都沒有提到。"
+        },
+        {
+          "id": "d33-r2-q4",
+          "stem": "What will most likely happen on September 16?",
+          "options": [
+            "A tour group will leave.",
+            "The printer will be tested.",
+            "A new printer will be bought.",
+            "A paper tray will be delivered."
+          ],
+          "answer": 3,
+          "explain": "備註寫訂購的紙匣 should arrive on September 16，所以那天紙匣會送到。旅行團是 9 月 12 日出發；印表機在 9 月 10 日就測試過了；更換的是紙匣，沒有說要買新的印表機。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d33-p1",
+      "stem": "The mechanic ___ repaired my car also checked the brakes.",
+      "options": [
+        "which",
+        "who",
+        "he",
+        "what"
+      ],
+      "answer": 1,
+      "explain": "The mechanic 是人，後面直接接動詞 repaired，所以用 who。which 用在東西；he 不能把 repaired my car 接到名詞後面，句子會有兩個主詞；what 前面不能再放它所指的名詞。"
+    },
+    {
+      "id": "d33-p2",
+      "stem": "Customers can return any product ___ has a defect.",
+      "options": [
+        "who",
+        "they",
+        "what",
+        "that"
+      ],
+      "answer": 3,
+      "explain": "any product 是東西，用 that 說明是「有瑕疵的」產品。who 用在人；they 不能把兩段話連在一起，而且複數不能搭配 has；what 前面不能再放名詞 product。"
+    },
+    {
+      "id": "d33-p3",
+      "stem": "The safety ___ of the factory will take place on March 5.",
+      "options": [
+        "inspect",
+        "inspected",
+        "inspection",
+        "inspector"
+      ],
+      "answer": 2,
+      "explain": "空格是主詞，要用名詞，而且 take place 表示事情「舉行」，所以用 inspection（檢查）。inspect 是動詞原形，inspected 是過去式或過去分詞，都不能當這句的主詞；inspector 是檢查員，人不能「舉行」。"
+    },
+    {
+      "id": "d33-p4",
+      "stem": "The copier on this floor is out of ___, so please use the one downstairs.",
+      "options": [
+        "order",
+        "stock",
+        "work",
+        "town"
+      ],
+      "answer": 0,
+      "explain": "要去用樓下那台，表示這台影印機故障了，用 out of order。out of stock 是商品缺貨，不會用來說已經放在這層樓的影印機；out of work 是人失業；out of town 是人出城、不在當地，都不能用來說機器故障。"
+    },
+    {
+      "id": "d33-p5",
+      "stem": "My new phone had a crack in the screen, so the store gave me a ___.",
+      "options": [
+        "defect",
+        "replacement",
+        "breakdown",
+        "leak"
+      ],
+      "answer": 1,
+      "explain": "新手機的螢幕有裂痕，所以店家換一支給你，用 replacement（替換品）。defect 是瑕疵，breakdown 是拋錨或故障，leak 是滲漏，這三個都是問題，不是店家會拿來補償顧客的東西。"
+    },
+    {
+      "id": "d33-p6",
+      "stem": "Water was coming from a pipe under the sink, so we called a ___.",
+      "options": [
+        "cashier",
+        "designer",
+        "plumber",
+        "receptionist"
+      ],
+      "answer": 2,
+      "explain": "水管漏水要找水管工 plumber。cashier 是收銀員，designer 是設計師，receptionist 是櫃檯接待人員，這三種工作都不負責修水管。"
+    },
+    {
+      "id": "d33-p7",
+      "stem": "Our team will ___ the cause of the breakdown and write a report.",
+      "options": [
+        "look into",
+        "look after",
+        "turn off",
+        "pick up"
+      ],
+      "answer": 0,
+      "explain": "要寫報告說明故障的原因，就要先「調查」，用 look into。look after 是照顧，turn off 是關掉機器或電燈，pick up 是接人或拿東西，受詞都不能是 the cause（原因）。"
+    },
+    {
+      "id": "d33-p8",
+      "stem": "Regular ___ helps the machines last longer.",
+      "options": [
+        "maintain",
+        "maintains",
+        "maintained",
+        "maintenance"
+      ],
+      "answer": 3,
+      "explain": "形容詞 Regular 後面要接名詞當主詞，所以用 maintenance（保養）。maintain 是動詞原形，maintains 是第三人稱單數動詞，maintained 是過去式或過去分詞，都不能放在 Regular 後面當主詞。"
+    },
+    {
+      "id": "d33-p9",
+      "stem": "The spare parts ___ last Monday have finally arrived.",
+      "options": [
+        "were ordered",
+        "we ordered",
+        "we ordered them",
+        "which ordered"
+      ],
+      "answer": 1,
+      "explain": "完整的說法是 the spare parts that we ordered，that 可以省略，所以用 we ordered。were ordered 前面少了 that 或 which，句子會有兩個動詞；we ordered them 的 them 重複了前面的 parts；which ordered 的意思是零件自己去訂購，不合理。"
+    },
+    {
+      "id": "d33-p10",
+      "stem": "Mr. Kumar, ___ manages the service center, will answer your questions.",
+      "options": [
+        "that",
+        "which",
+        "who",
+        "he"
+      ],
+      "answer": 2,
+      "explain": "Mr. Kumar 是人，逗號之間是補充說明，所以用 who。that 不能放在這種逗號後面；which 用在東西；he 是一般代名詞，不能把補充說明接進句子裡。"
+    }
+  ]
+}

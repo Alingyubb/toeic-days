@@ -1,0 +1,933 @@
+{
+  "day": 38,
+  "title": "合約與合作",
+  "goal": "能看懂合約條件和合作提案，並用 that 和 whether 把一整句話放進句子裡。",
+  "words": [
+    {
+      "id": "w-agreement-n",
+      "word": "agreement",
+      "pos": "n.",
+      "ipa": "/əˈɡriːmənt/",
+      "zh": "協議；同意",
+      "example": {
+        "en": "Both companies signed an agreement to share the cost.",
+        "zh": "兩家公司簽了協議，要共同分擔費用。"
+      },
+      "collocations": [
+        { "en": "sign an agreement", "zh": "簽協議" },
+        { "en": "reach an agreement", "zh": "達成協議" },
+        { "en": "a written agreement", "zh": "書面協議" }
+      ],
+      "usage": "新聞稿或會議摘要宣布兩家公司合作",
+      "note": "動詞是 agree；agreement 指協議時是可數名詞。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-partner-n",
+      "word": "partner",
+      "pos": "n.",
+      "ipa": "/ˈpɑːrtnɚ/",
+      "zh": "夥伴、合夥人",
+      "example": {
+        "en": "My partner and I opened this café together.",
+        "zh": "我和合夥人一起開了這家咖啡館。"
+      },
+      "collocations": [
+        { "en": "a business partner", "zh": "生意夥伴" },
+        { "en": "a partner company", "zh": "合作公司" }
+      ],
+      "usage": "公司介紹、新合作對象的公告",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-partnership-n",
+      "word": "partnership",
+      "pos": "n.",
+      "ipa": "/ˈpɑːrtnɚʃɪp/",
+      "zh": "合作關係、夥伴關係",
+      "example": {
+        "en": "The two firms formed a partnership to build a new hotel.",
+        "zh": "這兩家公司建立了合作關係，要一起蓋一間新飯店。"
+      },
+      "collocations": [
+        { "en": "form a partnership", "zh": "建立合作關係" },
+        { "en": "in partnership with", "zh": "與…合作" }
+      ],
+      "usage": "商業提案信、公司合作的新聞報導",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-negotiate-v",
+      "word": "negotiate",
+      "pos": "v.",
+      "ipa": "/nəˈɡoʊʃieɪt/",
+      "zh": "協商、洽談（條件）",
+      "example": {
+        "en": "Could we negotiate a lower price for large orders?",
+        "zh": "大量訂購的話，我們可以談個比較低的價格嗎？"
+      },
+      "collocations": [
+        { "en": "negotiate a contract", "zh": "洽談合約" },
+        { "en": "negotiate with a client", "zh": "和客戶協商" }
+      ],
+      "usage": "Part 3 討論價格、租約或合約內容",
+      "note": "negotiate 後面接要談的內容；要說和誰談，用 negotiate with＋人。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-negotiation-n",
+      "word": "negotiation",
+      "pos": "n.",
+      "ipa": "/nəˌɡoʊʃiˈeɪʃn/",
+      "zh": "協商過程、談判",
+      "example": {
+        "en": "It took weeks of negotiation to agree on a price.",
+        "zh": "經過好幾週的談判，才談定價格。"
+      },
+      "collocations": [
+        { "en": "contract negotiations", "zh": "合約談判" },
+        { "en": "under negotiation", "zh": "協商中" }
+      ],
+      "usage": "新聞報導或 email 中說明合約談到哪個階段",
+      "note": "主重音在倒數第二個音節（a 的位置）；指一連串的談判時常用複數 negotiations。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-proposal-n",
+      "word": "proposal",
+      "pos": "n.",
+      "ipa": "/prəˈpoʊzl/",
+      "zh": "提案",
+      "example": {
+        "en": "Read my proposal and tell me if you like the idea.",
+        "zh": "請看看我的提案，告訴我你喜不喜歡這個想法。"
+      },
+      "collocations": [
+        { "en": "submit a proposal", "zh": "提交提案" },
+        { "en": "a business proposal", "zh": "商業提案" }
+      ],
+      "usage": "Part 7 的合作提案信、會議中討論新計畫",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-approve-v",
+      "word": "approve",
+      "pos": "v.",
+      "ipa": "/əˈpruːv/",
+      "zh": "批准、核准",
+      "example": {
+        "en": "The director must approve the plan before we start.",
+        "zh": "我們開始之前，必須先由總監批准計畫。"
+      },
+      "collocations": [
+        { "en": "approve the plan", "zh": "批准計畫" },
+        { "en": "approve a budget", "zh": "核准預算" }
+      ],
+      "usage": "主管核准預算、請假或採購申請",
+      "note": "表示「批准」時直接接受詞；approve of 是「贊成、認同」。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-approval-n",
+      "word": "approval",
+      "pos": "n.",
+      "ipa": "/əˈpruːvl/",
+      "zh": "許可、批准",
+      "example": {
+        "en": "You cannot spend this money without your manager's approval.",
+        "zh": "沒有經理的許可，你不能花這筆錢。"
+      },
+      "collocations": [
+        { "en": "get approval", "zh": "得到批准" },
+        { "en": "written approval", "zh": "書面許可" },
+        { "en": "final approval", "zh": "最後核准" }
+      ],
+      "usage": "公司規定中說明哪些事要先經過主管同意",
+      "note": "字尾是 -al，但它是名詞，不是形容詞。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-term-n",
+      "word": "term",
+      "pos": "n.",
+      "ipa": "/tɝːm/",
+      "zh": "（合約的）條款；期限",
+      "example": {
+        "en": "We read every term of the contract before signing it.",
+        "zh": "簽約之前，我們看過合約的每一項條款。"
+      },
+      "collocations": [
+        { "en": "the terms of the contract", "zh": "合約條款" },
+        { "en": "a two-year term", "zh": "兩年的期限" },
+        { "en": "payment terms", "zh": "付款條件" }
+      ],
+      "usage": "租約、服務合約中說明條件和時間長度",
+      "note": "表示「條款」時多用複數 terms。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-condition-n",
+      "word": "condition",
+      "pos": "n.",
+      "ipa": "/kənˈdɪʃn/",
+      "zh": "條件；狀況",
+      "example": {
+        "en": "I'll lend you my car on one condition: drive slowly.",
+        "zh": "我可以借你車，但有一個條件：開慢一點。"
+      },
+      "collocations": [
+        { "en": "agree to the conditions", "zh": "同意條件" },
+        { "en": "in good condition", "zh": "狀況良好" },
+        { "en": "working conditions", "zh": "工作環境、勞動條件" }
+      ],
+      "usage": "合約中的附帶條件，或二手商品的狀況說明",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-requirement-n",
+      "word": "requirement",
+      "pos": "n.",
+      "ipa": "/rɪˈkwaɪɚmənt/",
+      "zh": "必要條件、規定的要求",
+      "example": {
+        "en": "A driver's license is a requirement for this delivery job.",
+        "zh": "應徵這份送貨工作，必須要有駕照。"
+      },
+      "collocations": [
+        { "en": "meet the requirements", "zh": "符合要求" },
+        { "en": "a job requirement", "zh": "工作的必要條件" }
+      ],
+      "usage": "徵才廣告的應徵條件、合約中對廠商的要求",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-legal-adj",
+      "word": "legal",
+      "pos": "adj.",
+      "ipa": "/ˈliːɡl/",
+      "zh": "合法的；法律的",
+      "example": {
+        "en": "Is it legal to park here at night?",
+        "zh": "晚上在這裡停車合法嗎？"
+      },
+      "collocations": [
+        { "en": "the legal department", "zh": "法務部門" },
+        { "en": "legal advice", "zh": "法律意見" }
+      ],
+      "usage": "對話中提到請法務部門檢查合約",
+      "note": "相反詞是 illegal（違法的）。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-renew-v",
+      "word": "renew",
+      "pos": "v.",
+      "ipa": "/rɪˈnuː/",
+      "zh": "續約、延長（期限）",
+      "example": {
+        "en": "I love this gym, so I will renew my membership.",
+        "zh": "我很喜歡這家健身房，所以我會續約會員。"
+      },
+      "collocations": [
+        { "en": "renew a contract", "zh": "續約" },
+        { "en": "renew a passport", "zh": "換發新護照" }
+      ],
+      "usage": "雜誌訂閱、會員或合約到期前的提醒信",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-expire-v",
+      "word": "expire",
+      "pos": "v.",
+      "ipa": "/ɪkˈspaɪɚ/",
+      "zh": "到期、失效",
+      "example": {
+        "en": "This coupon will expire tonight, so use it now.",
+        "zh": "這張優惠券今晚到期，現在就用掉吧。"
+      },
+      "collocations": [
+        { "en": "expire on May 31", "zh": "5 月 31 日到期" },
+        { "en": "an expired passport", "zh": "過期的護照" }
+      ],
+      "usage": "優惠券、會員資格和合約的期限說明",
+      "note": "後面不接受詞，主詞是會到期的東西，例如合約或證件。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-contractor-n",
+      "word": "contractor",
+      "pos": "n.",
+      "ipa": "/ˈkɑːntræktɚ/",
+      "zh": "承包商",
+      "example": {
+        "en": "We hired a contractor to build the new parking lot.",
+        "zh": "我們請了一家承包商來蓋新的停車場。"
+      },
+      "collocations": [
+        { "en": "a building contractor", "zh": "建築承包商" },
+        { "en": "an independent contractor", "zh": "獨立承攬人（接案者）" }
+      ],
+      "usage": "辦公室裝修、工程進度的對話和通知",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-clause-n",
+      "word": "clause",
+      "pos": "n.",
+      "ipa": "/klɔːz/",
+      "zh": "（合約中的一條）條文",
+      "example": {
+        "en": "A clause in the contract says we can end it early.",
+        "zh": "合約裡有一條條文說，我們可以提前終止合約。"
+      },
+      "collocations": [
+        { "en": "a contract clause", "zh": "合約條文" },
+        { "en": "add a clause", "zh": "增加一條條文" }
+      ],
+      "usage": "討論要修改合約的哪個部分",
+      "note": "clause 指合約中單獨的一條；terms 指雙方談好的整體條件。",
+      "category": "business",
+      "difficulty": 5
+    },
+    {
+      "id": "w-renewal-n",
+      "word": "renewal",
+      "pos": "n.",
+      "ipa": "/rɪˈnuːəl/",
+      "zh": "續約、續訂（這件事）",
+      "example": {
+        "en": "Your contract ends in May, so let's discuss its renewal.",
+        "zh": "你的合約五月結束，我們來談談續約的事吧。"
+      },
+      "collocations": [
+        { "en": "contract renewal", "zh": "合約續約" },
+        { "en": "a renewal notice", "zh": "續約通知" }
+      ],
+      "usage": "續約提醒 email 的主旨和表格",
+      "note": "renew 是動詞，renewal 是名詞，字尾 -al 不是形容詞。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-vendor-n",
+      "word": "vendor",
+      "pos": "n.",
+      "ipa": "/ˈvendɚ/",
+      "zh": "供應廠商；攤販",
+      "example": {
+        "en": "Which vendor sells us our coffee cups?",
+        "zh": "賣咖啡杯給我們的是哪一家廠商？"
+      },
+      "collocations": [
+        { "en": "choose a vendor", "zh": "挑選廠商" },
+        { "en": "a street vendor", "zh": "路邊攤販" }
+      ],
+      "usage": "比較廠商報價、採購部門的對話",
+      "note": "在公司採購的情境中，意思和 supplier 很接近。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-terms-and-conditions-n",
+      "word": "terms and conditions",
+      "pos": "n.",
+      "ipa": "/ˌtɝːmz ən kənˈdɪʃnz/",
+      "zh": "條款與細則",
+      "example": {
+        "en": "Please accept the terms and conditions before you download the app.",
+        "zh": "下載應用程式之前，請先同意條款與細則。"
+      },
+      "collocations": [
+        { "en": "read the terms and conditions", "zh": "閱讀條款與細則" },
+        { "en": "Terms and conditions apply.", "zh": "須遵守相關條款與細則。" }
+      ],
+      "usage": "廣告、優惠活動和網站最下方的小字說明",
+      "note": "固定用複數，兩個字的順序不對調。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-mutual-adj",
+      "word": "mutual",
+      "pos": "adj.",
+      "ipa": "/ˈmjuːtʃuəl/",
+      "zh": "相互的、共同的",
+      "example": {
+        "en": "Mutual trust means that both sides trust each other.",
+        "zh": "互信的意思是雙方彼此信任。"
+      },
+      "collocations": [
+        { "en": "by mutual agreement", "zh": "經雙方同意" },
+        { "en": "mutual respect", "zh": "互相尊重" },
+        { "en": "a mutual friend", "zh": "共同的朋友" }
+      ],
+      "usage": "合作提案和合約中描述雙方的關係",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-confidential-adj",
+      "word": "confidential",
+      "pos": "adj.",
+      "ipa": "/ˌkɑːnfɪˈdenʃl/",
+      "zh": "機密的",
+      "example": {
+        "en": "These salary records are confidential, so don't show them to anyone.",
+        "zh": "這些薪資紀錄是機密，不要給任何人看。"
+      },
+      "collocations": [
+        { "en": "confidential information", "zh": "機密資訊" },
+        { "en": "keep something confidential", "zh": "將某事保密" }
+      ],
+      "usage": "員工規定、合約中要求不可外流的資料",
+      "note": "不要和 confident（有信心的）混淆。",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-compliance-n",
+      "word": "compliance",
+      "pos": "n.",
+      "ipa": "/kəmˈplaɪəns/",
+      "zh": "遵守（規定）、合規",
+      "example": {
+        "en": "Inspectors check every kitchen for compliance with safety rules.",
+        "zh": "檢查人員會檢查每間廚房是否遵守安全規定。"
+      },
+      "collocations": [
+        { "en": "in compliance with the law", "zh": "遵守法律" },
+        { "en": "a compliance officer", "zh": "法規遵循人員" }
+      ],
+      "usage": "安全檢查通知、公司規定和合約條文",
+      "note": "後面用 with 接要遵守的規定。",
+      "category": "business",
+      "difficulty": 5
+    },
+    {
+      "id": "w-reject-v",
+      "word": "reject",
+      "pos": "v.",
+      "ipa": "/rɪˈdʒekt/",
+      "zh": "拒絕、否決",
+      "example": {
+        "en": "The committee may reject the plan because it costs too much.",
+        "zh": "委員會可能會否決計畫，因為費用太高了。"
+      },
+      "collocations": [
+        { "en": "reject the plan", "zh": "否決計畫" },
+        { "en": "reject an offer", "zh": "拒絕提議" }
+      ],
+      "usage": "說明提案或申請沒有通過",
+      "note": "當動詞時重音在第二音節；相反的意思可以用 accept 或 approve。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-whether-conj",
+      "word": "whether",
+      "pos": "conj.",
+      "ipa": "/ˈweðɚ/",
+      "zh": "是否",
+      "example": {
+        "en": "I'm not sure whether he's coming.",
+        "zh": "我不確定他會不會來。"
+      },
+      "collocations": [
+        { "en": "whether or not", "zh": "是否；不論是否" },
+        { "en": "decide whether to go", "zh": "決定要不要去" }
+      ],
+      "usage": "Part 5 常和 that 一起出現在選項裡",
+      "note": "發音和 weather（天氣）相同，拼字不同。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-deal-n",
+      "word": "deal",
+      "pos": "n.",
+      "ipa": "/diːl/",
+      "zh": "交易；划算的買賣",
+      "example": {
+        "en": "It's a deal! I'll buy all ten chairs.",
+        "zh": "成交！我十張椅子全買了。"
+      },
+      "collocations": [
+        { "en": "make a deal", "zh": "達成交易" },
+        { "en": "a good deal", "zh": "划算的買賣" }
+      ],
+      "usage": "商店特價廣告、公司之間談成生意的新聞",
+      "note": "當動詞時常用 deal with，意思是「處理」。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-lawyer-n",
+      "word": "lawyer",
+      "pos": "n.",
+      "ipa": "/ˈlɔɪɚ/",
+      "zh": "律師",
+      "example": {
+        "en": "Ask a lawyer to check the contract before you sign.",
+        "zh": "簽名之前，請律師檢查一下合約。"
+      },
+      "collocations": [
+        { "en": "a company lawyer", "zh": "公司律師" },
+        { "en": "speak with a lawyer", "zh": "和律師談" }
+      ],
+      "usage": "簽約前請人檢查合約內容的對話",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-cooperate-v",
+      "word": "cooperate",
+      "pos": "v.",
+      "ipa": "/koʊˈɑːpəreɪt/",
+      "zh": "合作、配合",
+      "example": {
+        "en": "If everyone cooperates, we can finish the move by noon.",
+        "zh": "如果大家都配合，我們中午前就能搬完。"
+      },
+      "collocations": [
+        { "en": "cooperate with a partner", "zh": "和夥伴合作" },
+        { "en": "cooperate on a project", "zh": "在專案上合作" }
+      ],
+      "usage": "公告中請員工或住戶配合，或公司之間的合作",
+      "note": "後面不直接接受詞：和誰合作用 with，合作做什麼用 on。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-relationship-n",
+      "word": "relationship",
+      "pos": "n.",
+      "ipa": "/rɪˈleɪʃnʃɪp/",
+      "zh": "關係",
+      "example": {
+        "en": "He visits his clients often to keep a good relationship with them.",
+        "zh": "他常常拜訪客戶，以維持和他們的良好關係。"
+      },
+      "collocations": [
+        { "en": "build a relationship", "zh": "建立關係" },
+        { "en": "a business relationship", "zh": "生意上的往來關係" }
+      ],
+      "usage": "感謝信、合作提案中提到長期往來",
+      "note": "表示和誰的關係，後面用 with。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-on-behalf-of-phr",
+      "word": "on behalf of",
+      "pos": "phr.",
+      "ipa": "/ˌɑːn bɪˈhæf əv/",
+      "zh": "代表（某人或某公司）",
+      "example": {
+        "en": "I accepted the award on behalf of our whole team.",
+        "zh": "我代表全體組員領獎。"
+      },
+      "collocations": [
+        { "en": "on behalf of the company", "zh": "代表公司" },
+        { "en": "speak on behalf of the team", "zh": "代表團隊發言" }
+      ],
+      "usage": "商業信件和致詞的開頭",
+      "note": "behalf 的 l 不發音；也可以說 on my behalf（代表我）。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-draft-n",
+      "word": "draft",
+      "pos": "n.",
+      "ipa": "/dræft/",
+      "zh": "草稿、草案",
+      "example": {
+        "en": "This is only a first draft, so please suggest changes.",
+        "zh": "這只是初稿，請提出修改建議。"
+      },
+      "collocations": [
+        { "en": "a first draft", "zh": "初稿" },
+        { "en": "a draft of the contract", "zh": "合約草案" }
+      ],
+      "usage": "email 中請對方檢查還沒定案的合約或報告",
+      "category": "office",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "名詞子句 that／whether",
+    "points": [
+      {
+        "heading": "把一整句話放進句子裡",
+        "body": "I know 後面可以接一個名詞，例如 I know the answer；也可以接一整句話，例如 I know that the price is fair。這句話的作用和名詞一樣，所以叫做「名詞子句」。that 在這裡沒有中文意思，只是告訴你後面還有一句話。在 think、know、say、hope 這類常用動詞後面，that 常常可以省略。",
+        "examples": [
+          {
+            "en": "We believe that the price is fair.",
+            "zh": "我們認為這個價格合理。"
+          },
+          {
+            "en": "The contract says that we must pay by June 1.",
+            "zh": "合約上寫，我們必須在 6 月 1 日前付款。"
+          },
+          {
+            "en": "I hope you like the proposal.",
+            "zh": "希望你喜歡這份提案。（省略了 that）"
+          }
+        ]
+      },
+      {
+        "heading": "說出一件事用 that，表示「是否」用 whether",
+        "body": "先看整句的意思。如果是說出一件事，用 that，常見的有 say、hope、believe、be confident。如果還不知道答案，中文可以說「是否、會不會、有沒有」，就用 whether，常見的有 ask、wonder、not sure、have not decided。同一個動詞也可能兩種都接，例如 know，所以不要只背動詞。",
+        "examples": [
+          {
+            "en": "I know that the store is open today.",
+            "zh": "我知道這家店今天有開。"
+          },
+          {
+            "en": "I don't know whether the store is open today.",
+            "zh": "我不知道這家店今天有沒有開。"
+          },
+          {
+            "en": "She asked whether the draft was ready.",
+            "zh": "她問草案是否準備好了。"
+          }
+        ]
+      },
+      {
+        "heading": "whether 後面的順序和兩個常考用法",
+        "body": "whether 雖然有「是否」的意思，後面還是用「主詞＋動詞」的順序，不用問句的順序。另外有兩個常考用法。第一，whether 可以接 to＋原形動詞，表示「要不要做某事」，that 不行。第二，on、about 這類介系詞後面可以接 whether 開頭的名詞子句，但通常不能接 that 開頭的名詞子句。",
+        "examples": [
+          {
+            "en": "Do you know whether the lawyer is free?",
+            "zh": "你知道律師有沒有空嗎？"
+          },
+          {
+            "en": "We must decide whether to accept the offer.",
+            "zh": "我們必須決定要不要接受這個提議。"
+          },
+          {
+            "en": "It depends on whether the price changes.",
+            "zh": "這要看價格會不會變。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d38-g1",
+        "stem": "We hope ___ you will renew your contract.",
+        "options": ["whether", "that", "for", "about"],
+        "answer": 1,
+        "explain": "hope 後面接一整句話，說出希望發生的事，所以用 that。whether 是「是否」，用在還不知道答案的時候，不能接在 hope 後面；for 和 about 是介系詞，不能直接接 you will renew 這種有主詞和動詞的句子。"
+      },
+      {
+        "id": "d38-g2",
+        "stem": "Mr. Kumar asked me ___ the lawyer was free on Friday.",
+        "options": ["that", "what", "whether", "about"],
+        "answer": 2,
+        "explain": "asked me 表示 Kumar 先生還不知道答案，「問我律師星期五是否有空」用 whether。that 用來說出一件事，不和「問」這個意思搭配；what 後面的句子會少一個主詞或受詞，但 the lawyer was free 已經完整；about 是介系詞，不能直接接句子。"
+      },
+      {
+        "id": "d38-g3",
+        "stem": "I don't know whether ___ ready.",
+        "options": ["the draft is", "is the draft", "the draft being", "does the draft"],
+        "answer": 0,
+        "explain": "whether 後面用「主詞＋動詞」的順序，所以是 the draft is。is the draft 是問句的順序；the draft being 沒有能當主要動詞的字；does the draft 也是問句的順序，而且 does 不能和形容詞 ready 搭配。"
+      },
+      {
+        "id": "d38-g4",
+        "stem": "They are discussing whether ___ the contract next year.",
+        "options": ["renew", "renewed", "renewing", "to renew"],
+        "answer": 3,
+        "explain": "whether 後面可以接 to＋原形動詞，whether to renew 是「要不要續約」。空格前面沒有主詞，所以不能直接放動詞 renew 或 renewed；whether 後面也不接 renewing 這種 V-ing。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d38-l1",
+      "part": 3,
+      "script": [
+        { "speaker": "W1", "text": "Hi, David. Thank you for sending the draft of our printing contract. I think that most of the terms are fine." },
+        { "speaker": "M1", "text": "I'm glad to hear that, Sofia. Is there anything you'd like to change?" },
+        { "speaker": "W1", "text": "Yes, the payment clause. It says that we have to pay within fifteen days, but our accounting team needs thirty." },
+        { "speaker": "M1", "text": "I see. I'll have to ask my director whether we can accept that." },
+        { "speaker": "W1", "text": "I understand. We could order five thousand brochures instead of three thousand if that helps." },
+        { "speaker": "M1", "text": "That would help a lot. I'll speak with her this afternoon and call you tomorrow." },
+        { "speaker": "W1", "text": "Perfect. We'd like to sign the agreement by Friday, if possible." }
+      ],
+      "scriptZh": "女：嗨，David。謝謝你寄來我們印刷合約的草案。我覺得大部分的條款都沒問題。男：很高興聽到妳這麼說，Sofia。有什麼地方想修改嗎？女：有，付款的條文。上面寫我們必須在十五天內付款，但是我們的會計團隊需要三十天。男：了解。我得問問我們總監，看能不能接受。女：我明白。如果有幫助的話，我們可以訂五千份宣傳冊，而不是三千份。男：那會很有幫助。我今天下午會跟她談，明天打電話給妳。女：太好了。可以的話，我們希望在星期五前簽約。",
+      "questions": [
+        {
+          "id": "d38-l1-q1",
+          "stem": "What does the woman want to change?",
+          "options": ["The delivery date", "The size of a brochure", "The payment period", "The name of a company"],
+          "answer": 2,
+          "explain": "女子說想修改 the payment clause，因為合約寫十五天內付款，但他們需要三十天，所以選 C。A 的交貨日期和 D 的公司名稱都沒有提到；對話中改變的是宣傳冊的數量，不是 B 說的尺寸。"
+        },
+        {
+          "id": "d38-l1-q2",
+          "stem": "What does the woman offer to do?",
+          "options": ["Place a larger order", "Pay a higher price", "Sign a longer contract", "Visit the man's office"],
+          "answer": 0,
+          "explain": "女子說可以訂五千份，而不是三千份，也就是增加訂購量，所以選 A。B 的提高價格沒有提到；C 的合約時間長短沒有談到，延長的是付款天數；D 的拜訪辦公室也沒有提到，男子說的是打電話。"
+        },
+        {
+          "id": "d38-l1-q3",
+          "stem": "What will the man do this afternoon?",
+          "options": ["Call the woman", "Print some brochures", "Sign an agreement", "Talk to his director"],
+          "answer": 3,
+          "explain": "男子先說要問他的總監，後來又說 I'll speak with her this afternoon，her 就是總監，所以選 D。A 的打電話是明天才做的事；B 的印刷要等簽約後，對話沒有說下午要印；C 的簽約是希望在星期五前完成。"
+        }
+      ]
+    },
+    {
+      "id": "d38-l2",
+      "part": 3,
+      "script": [
+        { "speaker": "M2", "text": "Mei-Ling, I have the price lists from the two cleaning companies." },
+        { "speaker": "W2", "text": "Thanks, Samuel. It looks like the first company is cheaper." },
+        { "speaker": "M2", "text": "It is, but its contract has a two-year term. I'm not sure whether we should agree to that." },
+        { "speaker": "W2", "text": "Good point. We may move to a bigger office next spring." },
+        { "speaker": "M2", "text": "The second company only asks for a six-month contract, and its customers are very satisfied." },
+        { "speaker": "W2", "text": "Then let's choose the second one. How often do we need them to come?" },
+        { "speaker": "M2", "text": "I think that twice a week is enough for our office." },
+        { "speaker": "W2", "text": "OK. Please ask them to send us a contract. I'll get Ms. Adeyemi's approval today." }
+      ],
+      "scriptZh": "男：Mei-Ling，我拿到這兩家清潔公司的價目表了。女：謝謝你，Samuel。看起來第一家公司比較便宜。男：是沒錯，但是它的合約期限是兩年，我不確定我們該不該同意。女：說得對。我們明年春天可能會搬到更大的辦公室。男：第二家公司只要求簽六個月的合約，而且它的顧客都很滿意。女：那我們就選第二家吧。我們需要他們多久來一次？男：我覺得對我們辦公室來說，一週兩次就夠了。女：好。請他們寄一份合約給我們，我今天會取得 Adeyemi 女士的批准。（圖表）公司｜每週次數｜每月價格。第一家｜2 次｜600 美元。第一家｜3 次｜800 美元。第二家｜2 次｜650 美元。第二家｜3 次｜900 美元。",
+      "graphic": "Company | Visits per Week | Monthly Price\nFirst company | 2 | $600\nFirst company | 3 | $800\nSecond company | 2 | $650\nSecond company | 3 | $900",
+      "questions": [
+        {
+          "id": "d38-l2-q1",
+          "stem": "What concern does the man have about the first company?",
+          "options": ["Its high prices", "Its small staff", "Its busy schedule", "Its long contract"],
+          "answer": 3,
+          "explain": "男子說第一家的合約 has a two-year term，不確定該不該同意，所以他擔心合約太長，選 D。第一家其實比較便宜，所以 A 不對；B 的員工人數少和 C 的行程很滿都沒有提到。"
+        },
+        {
+          "id": "d38-l2-q2",
+          "stem": "Look at the graphic. How much will the speakers most likely pay each month?",
+          "options": ["$600", "$650", "$800", "$900"],
+          "answer": 1,
+          "explain": "兩人決定選第二家公司，而且一週來兩次，對照圖表是每月 650 美元，所以選 B。A 是第一家一週兩次的價格；C 是第一家一週三次的價格；D 是第二家一週三次的價格。"
+        },
+        {
+          "id": "d38-l2-q3",
+          "stem": "What does the woman ask the man to do?",
+          "options": ["Request a contract", "Clean the office", "Find a bigger office", "Speak with Ms. Adeyemi"],
+          "answer": 0,
+          "explain": "女子說 Please ask them to send us a contract，也就是向清潔公司索取合約，所以選 A。B 的清潔是清潔公司的工作；C 的大辦公室只是明年春天可能搬去的地方，她沒有請男子去找；D 是女子自己要做的事。"
+        }
+      ]
+    },
+    {
+      "id": "d38-l3",
+      "part": 4,
+      "script": [
+        { "speaker": "M1", "text": "Good morning, everyone. I have some good news to share about Greenfield Market." },
+        { "speaker": "M1", "text": "Yesterday, we signed an agreement with a new partner, Northlake Supplies." },
+        { "speaker": "M1", "text": "Starting in March, Northlake will provide the boxes and bags for all of our stores." },
+        { "speaker": "M1", "text": "Our old vendor often delivered late, so several stores ran out of bags last year." },
+        { "speaker": "M1", "text": "Northlake has promised that every order will arrive within two days." },
+        { "speaker": "M1", "text": "The contract has a one-year term, and we will decide next January whether to renew it." },
+        { "speaker": "M1", "text": "Next week, Ana Souza from Northlake will visit us to explain the new ordering system." },
+        { "speaker": "M1", "text": "Please tell me by Wednesday whether you can attend her training session." }
+      ],
+      "scriptZh": "大家早安。我有一些關於 Greenfield Market 的好消息要分享。昨天，我們和新的合作夥伴 Northlake Supplies 簽了協議。從三月開始，Northlake 會提供我們所有分店的箱子和袋子。我們之前的廠商常常延遲送貨，所以去年有好幾家分店的袋子用完了。Northlake 承諾每筆訂單都會在兩天內送達。合約期限是一年，我們明年一月會決定要不要續約。下週，Northlake 的 Ana Souza 會來拜訪我們，說明新的訂購系統。請在星期三前告訴我，你能不能參加她的訓練課程。",
+      "questions": [
+        {
+          "id": "d38-l3-q1",
+          "stem": "What is the talk mainly about?",
+          "options": ["A store opening", "A change in prices", "A new business partner", "A safety inspection"],
+          "answer": 2,
+          "explain": "說話者宣布和 a new partner, Northlake Supplies 簽了協議，接著說明合作內容，所以選 C。A 只提到現有的分店，沒有說要開新店；B 的價格變動和 D 的安全檢查都沒有提到。"
+        },
+        {
+          "id": "d38-l3-q2",
+          "stem": "What was the problem with the old vendor?",
+          "options": ["Its prices went up.", "Its deliveries were late.", "Its bags broke easily.", "Its stores closed early."],
+          "answer": 1,
+          "explain": "說話者說 Our old vendor often delivered late，所以選 B。A 的漲價沒有提到；C 的袋子是用完了，不是容易破；D 的 stores 是 Greenfield Market 自己的分店，也沒有說提早關門。"
+        },
+        {
+          "id": "d38-l3-q3",
+          "stem": "What are the listeners asked to do by Wednesday?",
+          "options": ["Order more boxes and bags", "Decide whether to renew a contract", "Visit the Northlake Supplies office", "Reply about a training session"],
+          "answer": 3,
+          "explain": "最後一句請大家星期三前說明能不能參加訓練課程，所以選 D。A 的箱子和袋子從三月開始由 Northlake 提供，沒有要聽眾現在訂購；B 的續約是明年一月才決定；C 說反了，是 Northlake 的人要來拜訪他們。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d38-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "email",
+          "text": "To: Sofia Rossi, Silverline Travel\nFrom: Anil Kumar, Northlake Supplies\nSubject: Contract renewal\n\nDear Ms. Rossi,\n\nThank you for choosing Northlake Supplies for your office products. I am writing to remind you [1] your contract will expire on October 31.\n\nIf you renew by October 15, you will keep your current prices for another year. After that date, our prices will rise by five percent. [2]\n\nI have attached a draft of the new contract. Please look it over carefully. Most of the terms are the same, and we have changed only one [3]. It now says that delivery is free for all orders over $50.\n\nPlease let me know whether you [4] to renew. If you have any questions about the terms and conditions, I will be happy to discuss them by phone. We value our relationship with your company and hope that it will continue.\n\nSincerely,\n\nAnil Kumar\nCustomer Accounts Manager"
+        }
+      ],
+      "documentZh": "收件人：Silverline Travel，Sofia Rossi。寄件人：Northlake Supplies，Anil Kumar。主旨：合約續約。Rossi 女士您好：感謝您選用 Northlake Supplies 的辦公用品。寫這封信是要提醒您，您的合約將在 10 月 31 日到期。如果您在 10 月 15 日以前（含當天）續約，就可以再維持目前的價格一年。在那之後，我們的價格會調漲百分之五。因此，我們建議您提早續約。附件是新合約的草案，請仔細看過。大部分的條款都相同，我們只修改了一條條文。現在條文寫明，所有超過 50 美元的訂單都免運費。請告訴我您是否希望續約。如果您對條款與細則有任何問題，我很樂意用電話和您討論。我們很重視與貴公司的關係，希望能繼續合作。客戶經理 Anil Kumar 敬上。",
+      "questions": [
+        {
+          "id": "d38-r1-q1",
+          "stem": "[1]",
+          "options": ["what", "whether", "about", "that"],
+          "answer": 3,
+          "explain": "remind you that 後面接一整句話，提醒對方一件確定的事：合約 10 月 31 日到期。what 後面的句子會少主詞或受詞，但這句已經完整；whether 是「是否」，但到期日是確定的；about 是介系詞，後面不能直接接 your contract will expire 這個句子。"
+        },
+        {
+          "id": "d38-r1-q2",
+          "stem": "[2]",
+          "options": ["For this reason, we suggest that you renew early.", "Unfortunately, your job application was rejected.", "Your order will be delivered this afternoon.", "We are sorry that you decided to leave us."],
+          "answer": 0,
+          "explain": "前面說 10 月 15 日以後價格會上漲，所以接「因此，我們建議您提早續約」最通順。job application 是求職申請，和合約無關；信中沒有提到今天下午要送的訂單；Rossi 女士還沒決定是否續約，所以不會說「很遺憾您決定離開」。"
+        },
+        {
+          "id": "d38-r1-q3",
+          "stem": "[3]",
+          "options": ["vendor", "lawyer", "clause", "contractor"],
+          "answer": 2,
+          "explain": "前面在談合約的條款，下一句的 It now says 說明條文內容，所以選 clause（條文）。vendor 是廠商，lawyer 是律師，contractor 是承包商，都不是寫在合約裡、可以「寫明免運費」的內容。"
+        },
+        {
+          "id": "d38-r1-q4",
+          "stem": "[4]",
+          "options": ["wishing", "wish", "to wish", "wishes"],
+          "answer": 1,
+          "explain": "whether 後面是「主詞＋動詞」，主詞 you 搭配現在式動詞 wish。wishing 前面需要 be 動詞，不能單獨當主要動詞；to wish 也不能當主要動詞；wishes 用於 he、she、it，不搭配 you。"
+        }
+      ]
+    },
+    {
+      "id": "d38-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "letter",
+          "text": "Greenfield Market Catering\n18 Harbor Street\n\nMarch 3\n\nMs. Mei-Ling Chou\nOperations Manager, Silverline Travel\n\nDear Ms. Chou,\n\nI am writing on behalf of Greenfield Market to suggest a partnership between our companies. Our catering service has prepared meals for local businesses for twelve years.\n\nI understand that your day tours do not include lunch and that travelers often have trouble finding a restaurant quickly. We could deliver fresh lunch boxes to your buses by 9:00 A.M. every day.\n\nThe regular price is $10 per box. For orders of thirty boxes or more, we would charge only $8 per box. You could try our service for three months and then decide whether to sign a longer agreement.\n\nI would like to bring some sample lunches to your office next week. Please call me at 555-0142 and tell me whether Tuesday or Thursday is better for you.\n\nSincerely,\n\nSamuel Okafor\nCatering Director"
+        }
+      ],
+      "documentZh": "Greenfield Market 餐飲外燴部，Harbor 街 18 號。3 月 3 日。Silverline Travel 營運經理 Mei-Ling Chou 女士。Chou 女士您好：我謹代表 Greenfield Market 寫信給您，建議我們兩家公司合作。我們的外燴服務為本地企業準備餐點已經有十二年了。我了解貴公司的一日遊不包含午餐，而且旅客常常沒辦法很快找到餐廳。我們可以每天早上 9:00 以前，把新鮮的午餐餐盒送到您的巴士上。一般價格是每盒 10 美元。如果訂購三十盒以上，我們每盒只收 8 美元。您可以先試用我們的服務三個月，再決定是否簽訂更長期的協議。我想在下週帶一些午餐樣品到您的辦公室。請撥 555-0142 和我聯絡，告訴我星期二還是星期四對您比較方便。餐飲外燴總監 Samuel Okafor 敬上。",
+      "questions": [
+        {
+          "id": "d38-r2-q1",
+          "stem": "Why did Mr. Okafor write the letter?",
+          "options": ["To complain about a day tour", "To ask for a job at a restaurant", "To suggest working together", "To renew an old contract"],
+          "answer": 2,
+          "explain": "第一段寫 to suggest a partnership between our companies，也就是提議兩家公司合作。信中提到一日遊，但只是說明午餐的需求，不是投訴；他是外燴總監，不是在求職；兩家公司還沒有合約，所以也不是續約。"
+        },
+        {
+          "id": "d38-r2-q2",
+          "stem": "What problem with the day tours does the letter mention?",
+          "options": ["The buses often leave late.", "The tickets cost too much.", "The tours are sold out.", "Lunch is hard to find quickly."],
+          "answer": 3,
+          "explain": "第二段說一日遊不包含午餐，旅客 often have trouble finding a restaurant quickly，所以選「不容易很快找到午餐」。9:00 A.M. 是餐盒最晚送到的時間，沒有說巴士誤點；信中的價格是餐盒的價格，沒有提到票價；行程賣完也沒有提到。"
+        },
+        {
+          "id": "d38-r2-q3",
+          "stem": "If Silverline Travel orders forty boxes, how much will each box cost?",
+          "options": ["$8", "$9", "$10", "$30"],
+          "answer": 0,
+          "explain": "訂購三十盒以上，每盒是 8 美元，四十盒符合這個條件。$9 沒有出現在價格中，9:00 是送達時間；$10 是沒有達到三十盒時的一般價格；30 是享有優惠所需的盒數，不是價格。"
+        },
+        {
+          "id": "d38-r2-q4",
+          "stem": "What does Mr. Okafor want to do next week?",
+          "options": ["Join a day tour", "Bring some food samples", "Sign a long agreement", "Open a new office"],
+          "answer": 1,
+          "explain": "最後一段寫 I would like to bring some sample lunches to your office next week，所以選帶餐點樣品過去。他沒有說要參加一日遊；長期協議是試用三個月後才決定；辦公室是 Chou 女士的，他只是要去拜訪，不是要開新辦公室。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d38-p1",
+      "stem": "Ms. Souza is confident ___ the clients will accept the terms.",
+      "options": ["that", "whether", "about", "of"],
+      "answer": 0,
+      "explain": "be confident that 後面接一整句話，表示「有信心…」。whether 是「是否」，和有信心的意思矛盾；about 和 of 是介系詞，後面接名詞，不能直接接 the clients will accept 這種有主詞和動詞的句子。"
+    },
+    {
+      "id": "d38-p2",
+      "stem": "The committee will vote tomorrow on ___ the company should open a second office.",
+      "options": ["that", "because", "whether", "unless"],
+      "answer": 2,
+      "explain": "vote on whether 是「投票決定是否」，介系詞 on 後面可以接 whether 開頭的名詞子句。that 子句通常不放在介系詞後面；because（因為）和 unless（除非）說明原因和條件，不能當 on 的受詞。"
+    },
+    {
+      "id": "d38-p3",
+      "stem": "Mr. Farouk's work visa will ___ on June 30, so he must apply for a new one.",
+      "options": ["reject", "expire", "approve", "negotiate"],
+      "answer": 1,
+      "explain": "後面說必須申請新的，所以簽證是 6 月 30 日「到期」，用 expire。reject（拒絕）和 approve（批准）是人或單位做的動作，而且後面要有受詞；negotiate（協商）也是人做的事，簽證不會自己協商。"
+    },
+    {
+      "id": "d38-p4",
+      "stem": "The contractor cannot begin the work without written ___ from the building owner.",
+      "options": ["approve", "approved", "approving", "approval"],
+      "answer": 3,
+      "explain": "空格在形容詞 written 後面，要用名詞 approval，written approval 是「書面許可」。approve 是動詞原形，approved 是過去式或過去分詞，approving 是 V-ing 形式，都不能當這裡需要的名詞。"
+    },
+    {
+      "id": "d38-p5",
+      "stem": "Please do not show this report to anyone outside the company because it is ___.",
+      "options": ["mutual", "portable", "confidential", "legal"],
+      "answer": 2,
+      "explain": "不能給公司以外的人看，是因為報告是「機密的」，所以選 confidential。mutual 是相互的，用來說雙方的關係；portable 是方便攜帶的，legal 是合法的，都不是禁止給外人看的理由。"
+    },
+    {
+      "id": "d38-p6",
+      "stem": "Grace Adeyemi will sign the agreement ___ behalf of Greenfield Market.",
+      "options": ["at", "with", "by", "on"],
+      "answer": 3,
+      "explain": "on behalf of 是固定用法，意思是「代表」，這裡指代表 Greenfield Market 簽約。at、with、by 都不能和 behalf of 組成這個片語。"
+    },
+    {
+      "id": "d38-p7",
+      "stem": "Please let us know whether ___ able to attend the signing ceremony.",
+      "options": ["are you", "you are", "you being", "do you"],
+      "answer": 1,
+      "explain": "whether 後面用「主詞＋動詞」的順序，所以是 you are able to。are you 是問句的順序；you being 沒有能當主要動詞的字；do you 是問句的順序，而且 able 前面需要 be 動詞，不是 do。"
+    },
+    {
+      "id": "d38-p8",
+      "stem": "After a week of ___, the two sides finally agreed on a price.",
+      "options": ["negotiations", "negotiate", "negotiated", "negotiates"],
+      "answer": 0,
+      "explain": "介系詞 of 後面要接名詞，所以用 negotiations，表示經過一週的談判。negotiate 是動詞原形，negotiated 是過去式或過去分詞，negotiates 是第三人稱單數動詞，都不能直接放在 of 後面當名詞。"
+    },
+    {
+      "id": "d38-p9",
+      "stem": "The manager liked the idea but had to ___ the proposal because it cost too much.",
+      "options": ["approve", "reject", "expire", "cooperate"],
+      "answer": 1,
+      "explain": "but 表示轉折：雖然喜歡，但費用太高，所以只好「否決」提案，選 reject。approve 是批准，和費用太高的理由相反；expire（到期）和 cooperate（合作）後面都不能直接接受詞 the proposal，意思也不通。"
+    },
+    {
+      "id": "d38-p10",
+      "stem": "All of our vendors must be in ___ with the new safety rules.",
+      "options": ["requirement", "negotiation", "renewal", "compliance"],
+      "answer": 3,
+      "explain": "in compliance with 是「遵守」，後面接規定，這裡指所有廠商都必須遵守新的安全規定。requirement（必要條件）和 renewal（續約）沒有 be in … with 的用法；negotiation 是談判，談判的對象是人或公司，不是安全規定。"
+    }
+  ]
+}

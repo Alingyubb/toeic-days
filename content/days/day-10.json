@@ -1,0 +1,711 @@
+{
+  "day": 10,
+  "title": "購物與金錢",
+  "goal": "能詢問價錢和數量、看懂優惠券，並分清楚 how many 和 how much。",
+  "words": [
+    {
+      "id": "w-price-n",
+      "word": "price",
+      "pos": "n.",
+      "ipa": "/praɪs/",
+      "zh": "價格",
+      "example": { "en": "The price of this coffee is three dollars.", "zh": "這杯咖啡的價格是三美元。" },
+      "collocations": [
+        { "en": "a low price", "zh": "低價" },
+        { "en": "half price", "zh": "半價" },
+        { "en": "a price list", "zh": "價目表" }
+      ],
+      "usage": "商店廣告、價目表，以及詢問價錢的對話",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-cost-v",
+      "word": "cost",
+      "pos": "v. / n.",
+      "ipa": "/kɔːst/",
+      "zh": "要價、花費；成本",
+      "example": { "en": "I like this bag. How much does it cost?", "zh": "我喜歡這個包包。這要多少錢？" },
+      "collocations": [
+        { "en": "cost a lot", "zh": "要花很多錢" },
+        { "en": "cut costs", "zh": "降低成本" }
+      ],
+      "usage": "Part 2 用 How much does it cost? 詢問價錢",
+      "note": "當動詞時，主詞是東西，不是付錢的人。",
+      "category": "finance",
+      "difficulty": 1
+    },
+    {
+      "id": "w-money-n",
+      "word": "money",
+      "pos": "n.",
+      "ipa": "/ˈmʌni/",
+      "zh": "錢、金錢",
+      "example": { "en": "How much money do you have in the bank?", "zh": "你在銀行裡有多少錢？" },
+      "collocations": [
+        { "en": "save money", "zh": "省錢" },
+        { "en": "make money", "zh": "賺錢" }
+      ],
+      "usage": "廣告強調省錢、同事討論費用",
+      "note": "不可數名詞，問多少錢用 how much money。",
+      "category": "finance",
+      "difficulty": 1
+    },
+    {
+      "id": "w-cash-n",
+      "word": "cash",
+      "pos": "n.",
+      "ipa": "/kæʃ/",
+      "zh": "現金",
+      "example": { "en": "The bus driver takes only cash, not credit cards.", "zh": "公車司機只收現金，不收信用卡。" },
+      "collocations": [
+        { "en": "pay in cash", "zh": "付現金" },
+        { "en": "cash only", "zh": "只收現金" }
+      ],
+      "usage": "店家告示的付款方式、結帳對話",
+      "note": "不可數名詞，不加 s。",
+      "category": "finance",
+      "difficulty": 2
+    },
+    {
+      "id": "w-card-n",
+      "word": "card",
+      "pos": "n.",
+      "ipa": "/kɑːrd/",
+      "zh": "卡片",
+      "example": { "en": "I never carry cash, so I pay by card.", "zh": "我從不帶現金，所以都刷卡付款。" },
+      "collocations": [
+        { "en": "a credit card", "zh": "信用卡" },
+        { "en": "a gift card", "zh": "禮物卡" },
+        { "en": "a business card", "zh": "名片" }
+      ],
+      "usage": "結帳時選擇付款方式、初次見面交換名片",
+      "category": "finance",
+      "difficulty": 1
+    },
+    {
+      "id": "w-store-n",
+      "word": "store",
+      "pos": "n.",
+      "ipa": "/stɔːr/",
+      "zh": "商店",
+      "example": { "en": "Our store sells pens, paper, and notebooks.", "zh": "我們的商店賣筆、紙和筆記本。" },
+      "collocations": [
+        { "en": "a shoe store", "zh": "鞋店" },
+        { "en": "store hours", "zh": "商店營業時間" }
+      ],
+      "usage": "新店開幕公告、店內廣播",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-shop-n",
+      "word": "shop",
+      "pos": "n.",
+      "ipa": "/ʃɑːp/",
+      "zh": "小商店、店鋪",
+      "example": { "en": "My aunt has a small flower shop near the station.", "zh": "我阿姨在車站附近有一間小花店。" },
+      "collocations": [
+        { "en": "a coffee shop", "zh": "咖啡店" },
+        { "en": "a gift shop", "zh": "禮品店" }
+      ],
+      "usage": "問路對話、飯店或博物館的設施介紹",
+      "note": "shop 也可以當動詞，意思是購物。",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-sale-n",
+      "word": "sale",
+      "pos": "n.",
+      "ipa": "/seɪl/",
+      "zh": "特價、銷售",
+      "example": { "en": "All winter coats are on sale for half price this week.", "zh": "本週所有冬季大衣都半價特賣。" },
+      "collocations": [
+        { "en": "on sale", "zh": "特價中" },
+        { "en": "a summer sale", "zh": "夏季特賣" },
+        { "en": "for sale", "zh": "待售、出售中" }
+      ],
+      "usage": "Part 4 店內廣播、Part 7 特賣廣告",
+      "note": "on sale 通常指特價中，for sale 指待售，不一定有降價。",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-discount-n",
+      "word": "discount",
+      "pos": "n.",
+      "ipa": "/ˈdɪskaʊnt/",
+      "zh": "折扣",
+      "example": { "en": "Students pay less because they get a 20% discount.", "zh": "學生享有八折優惠，所以付比較少錢。" },
+      "collocations": [
+        { "en": "a 20% discount", "zh": "八折優惠" },
+        { "en": "a student discount", "zh": "學生優惠" }
+      ],
+      "usage": "廣告、優惠券和會員通知中的優惠內容",
+      "note": "20% discount 是減掉 20%，也就是打八折，不是打兩折。",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-receipt-n",
+      "word": "receipt",
+      "pos": "n.",
+      "ipa": "/rɪˈsiːt/",
+      "zh": "收據",
+      "example": { "en": "You need a receipt to return these shoes.", "zh": "你需要收據才能退這雙鞋。" },
+      "collocations": [
+        { "en": "keep your receipt", "zh": "保留收據" },
+        { "en": "print a receipt", "zh": "列印收據" }
+      ],
+      "usage": "退換貨規定、員工報帳說明",
+      "note": "p 不發音。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-amount-n",
+      "word": "amount",
+      "pos": "n.",
+      "ipa": "/əˈmaʊnt/",
+      "zh": "金額、數量",
+      "example": { "en": "Is fifty dollars the right amount?", "zh": "五十美元是正確的金額嗎？" },
+      "collocations": [
+        { "en": "a large amount", "zh": "大量" },
+        { "en": "the total amount", "zh": "總金額" }
+      ],
+      "usage": "帳單和發票上的應付金額",
+      "note": "a large amount of 後面通常接不可數名詞，例如 money。",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-coupon-n",
+      "word": "coupon",
+      "pos": "n.",
+      "ipa": "/ˈkuːpɑːn/",
+      "zh": "優惠券",
+      "example": { "en": "With this coupon, the second pizza is free.", "zh": "憑這張優惠券，第二個披薩免費。" },
+      "collocations": [
+        { "en": "use a coupon", "zh": "使用優惠券" },
+        { "en": "a discount coupon", "zh": "折價券" }
+      ],
+      "usage": "Part 7 優惠券，常考使用期限和限制",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-checkout-n",
+      "word": "checkout",
+      "pos": "n.",
+      "ipa": "/ˈtʃekaʊt/",
+      "zh": "結帳、結帳處",
+      "example": { "en": "Please take your things to the checkout and pay there.", "zh": "請把您的東西拿到結帳處付款。" },
+      "collocations": [
+        { "en": "a checkout counter", "zh": "結帳櫃檯" },
+        { "en": "a checkout line", "zh": "結帳隊伍" }
+      ],
+      "usage": "超市廣播、網路購物的付款頁面",
+      "note": "在飯店，checkout time 是退房時間。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-sales-tax-n",
+      "word": "sales tax",
+      "pos": "n.",
+      "ipa": "/ˈseɪlz ˌtæks/",
+      "zh": "銷售稅",
+      "example": { "en": "The sales tax here is eight percent of the price.", "zh": "這裡的銷售稅是價格的百分之八。" },
+      "collocations": [
+        { "en": "pay sales tax", "zh": "付銷售稅" },
+        { "en": "including sales tax", "zh": "含銷售稅" }
+      ],
+      "usage": "收據和發票上，列在商品金額下方的稅額",
+      "note": "在美國，標價通常不含銷售稅，結帳時才會加上去。",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-wallet-n",
+      "word": "wallet",
+      "pos": "n.",
+      "ipa": "/ˈwɑːlɪt/",
+      "zh": "錢包、皮夾",
+      "example": { "en": "There is no cash in my wallet, only two cards.", "zh": "我的錢包裡沒有現金，只有兩張卡。" },
+      "collocations": [
+        { "en": "a leather wallet", "zh": "皮製錢包" },
+        { "en": "lose your wallet", "zh": "弄丟錢包" }
+      ],
+      "usage": "失物招領公告、忘記帶錢的對話",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-clerk-n",
+      "word": "clerk",
+      "pos": "n.",
+      "ipa": "/klɝːk/",
+      "zh": "店員、職員",
+      "example": { "en": "The clerk is showing a customer some watches.", "zh": "店員正在拿幾支手錶給顧客看。" },
+      "collocations": [
+        { "en": "a store clerk", "zh": "店員" },
+        { "en": "an office clerk", "zh": "辦公室職員" }
+      ],
+      "usage": "Part 3 常考說話者的職業，例如店員",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-cashier-n",
+      "word": "cashier",
+      "pos": "n.",
+      "ipa": "/kæˈʃɪr/",
+      "zh": "收銀員",
+      "example": { "en": "A cashier takes your money and gives you a receipt.", "zh": "收銀員會收你的錢，並給你收據。" },
+      "collocations": [
+        { "en": "pay the cashier", "zh": "付錢給收銀員" },
+        { "en": "work as a cashier", "zh": "當收銀員" }
+      ],
+      "usage": "商店徵才廣告、優惠券的使用說明",
+      "note": "重音在第二音節。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-grocery-n",
+      "word": "grocery",
+      "pos": "n.",
+      "ipa": "/ˈɡroʊsəri/",
+      "zh": "食品雜貨",
+      "example": { "en": "Eggs, milk, and rice are on my grocery list.", "zh": "我的食品雜貨購物清單上有蛋、牛奶和米。" },
+      "collocations": [
+        { "en": "a grocery store", "zh": "超市、食品雜貨店" },
+        { "en": "buy groceries", "zh": "買食品雜貨" }
+      ],
+      "usage": "超市廣告、下班後採買的對話",
+      "note": "指買回來的東西時，通常用複數 groceries。",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-fit-v",
+      "word": "fit",
+      "pos": "v.",
+      "ipa": "/fɪt/",
+      "zh": "合身、大小適合",
+      "example": { "en": "These shoes don't fit. I need a bigger size.", "zh": "這雙鞋不合腳，我需要大一點的尺寸。" },
+      "collocations": [
+        { "en": "fit well", "zh": "很合身" },
+        { "en": "fit in the bag", "zh": "放得進袋子" }
+      ],
+      "usage": "服飾店試穿、因尺寸不合而退換貨",
+      "note": "fit 說的是大小合不合，不是好不好看。",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-try-on-phr",
+      "word": "try on",
+      "pos": "phr.",
+      "ipa": "/ˌtraɪ ˈɑːn/",
+      "zh": "試穿",
+      "example": { "en": "You can try on the pants in that small room.", "zh": "你可以在那個小房間試穿這件褲子。" },
+      "collocations": [
+        { "en": "try on a jacket", "zh": "試穿外套" },
+        { "en": "try on shoes", "zh": "試穿鞋子" }
+      ],
+      "usage": "服飾店對話、Part 1 顧客試穿的照片",
+      "note": "受詞是 it 或 them 時要放中間，例如 try it on。",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-cart-n",
+      "word": "cart",
+      "pos": "n.",
+      "ipa": "/kɑːrt/",
+      "zh": "推車",
+      "example": { "en": "Push the cart slowly because it is full of food.", "zh": "推車要慢慢推，因為裡面裝滿了食物。" },
+      "collocations": [
+        { "en": "a shopping cart", "zh": "購物車" },
+        { "en": "push a cart", "zh": "推推車" }
+      ],
+      "usage": "Part 1 超市照片，例如有人在推推車",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-counter-n",
+      "word": "counter",
+      "pos": "n.",
+      "ipa": "/ˈkaʊntɚ/",
+      "zh": "櫃檯",
+      "example": { "en": "Two people are waiting at the counter to pay.", "zh": "有兩個人正在櫃檯等著付錢。" },
+      "collocations": [
+        { "en": "at the counter", "zh": "在櫃檯" },
+        { "en": "a ticket counter", "zh": "售票櫃檯" }
+      ],
+      "usage": "Part 1 商店照片、機場和車站的指引",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-clothing-n",
+      "word": "clothing",
+      "pos": "n.",
+      "ipa": "/ˈkloʊðɪŋ/",
+      "zh": "衣服（總稱）",
+      "example": { "en": "We sell children's clothing, such as shirts and jackets.", "zh": "我們販售童裝，例如襯衫和外套。" },
+      "collocations": [
+        { "en": "a clothing store", "zh": "服飾店" },
+        { "en": "a piece of clothing", "zh": "一件衣服" }
+      ],
+      "usage": "百貨公司樓層介紹、服飾店廣告",
+      "note": "不可數名詞，不加 s；一件衣服是 a piece of clothing。",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-jewelry-n",
+      "word": "jewelry",
+      "pos": "n.",
+      "ipa": "/ˈdʒuːəlri/",
+      "zh": "珠寶、首飾",
+      "example": { "en": "Her favorite piece of jewelry is a gold ring.", "zh": "她最喜歡的首飾是一枚金戒指。" },
+      "collocations": [
+        { "en": "a jewelry shop", "zh": "珠寶店" },
+        { "en": "a piece of jewelry", "zh": "一件首飾" }
+      ],
+      "usage": "百貨公司專櫃廣告、詢問禮物的對話",
+      "note": "不可數名詞，不加 s。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-expensive-adj",
+      "word": "expensive",
+      "pos": "adj.",
+      "ipa": "/ɪkˈspensɪv/",
+      "zh": "昂貴的",
+      "example": { "en": "That hotel is too expensive, so let's find a cheaper one.", "zh": "那間飯店太貴了，我們找一間便宜一點的吧。" },
+      "collocations": [
+        { "en": "too expensive", "zh": "太貴" },
+        { "en": "an expensive watch", "zh": "昂貴的手錶" }
+      ],
+      "usage": "Part 3 顧客或同事嫌價錢太高，想找其他選擇",
+      "note": "expensive 形容東西；價格很高要說 The price is high。",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-choose-v",
+      "word": "choose",
+      "pos": "v.",
+      "ipa": "/tʃuːz/",
+      "zh": "選擇、挑選",
+      "example": { "en": "I can't choose between the red bag and the blue one.", "zh": "紅色包包和藍色包包，我沒辦法決定要選哪一個。" },
+      "collocations": [
+        { "en": "choose a color", "zh": "選一個顏色" },
+        { "en": "choose from five sizes", "zh": "從五種尺寸中挑選" }
+      ],
+      "usage": "訂購說明、請顧客挑選款式或日期",
+      "note": "choose 是動詞，名詞是 choice。",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-choice-n",
+      "word": "choice",
+      "pos": "n.",
+      "ipa": "/tʃɔɪs/",
+      "zh": "選項、選擇",
+      "example": { "en": "For lunch, you have a choice of soup or salad.", "zh": "午餐您可以選擇湯或沙拉。" },
+      "collocations": [
+        { "en": "a good choice", "zh": "好選擇" },
+        { "en": "make a choice", "zh": "做出選擇" }
+      ],
+      "usage": "餐廳菜單、活動報名時的餐點選項",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-total-n",
+      "word": "total",
+      "pos": "n. / adj.",
+      "ipa": "/ˈtoʊtl/",
+      "zh": "總數；總共的",
+      "example": { "en": "One hat costs $10, so the total for three is $30.", "zh": "一頂帽子十美元，所以三頂總共是三十美元。" },
+      "collocations": [
+        { "en": "the total price", "zh": "總價" },
+        { "en": "in total", "zh": "總共" }
+      ],
+      "usage": "收據、發票和訂單最下方的總金額",
+      "category": "finance",
+      "difficulty": 2
+    },
+    {
+      "id": "w-save-v",
+      "word": "save",
+      "pos": "v.",
+      "ipa": "/seɪv/",
+      "zh": "節省；儲存",
+      "example": { "en": "Buy two today and save five dollars.", "zh": "今天買兩件，就能省五美元。" },
+      "collocations": [
+        { "en": "save time", "zh": "節省時間" },
+        { "en": "save 10%", "zh": "省下 10%" },
+        { "en": "save a file", "zh": "儲存檔案" }
+      ],
+      "usage": "廣告標題，告訴顧客可以省多少錢",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-spend-v",
+      "word": "spend",
+      "pos": "v.",
+      "ipa": "/spend/",
+      "zh": "花（錢、時間）",
+      "example": { "en": "Most families spend a lot of money on food.", "zh": "大部分的家庭會花很多錢在食物上。" },
+      "collocations": [
+        { "en": "spend two hours", "zh": "花兩小時" },
+        { "en": "spend money on clothes", "zh": "花錢買衣服" }
+      ],
+      "usage": "優惠條件，例如消費滿多少錢才能折扣",
+      "note": "主詞通常是人或公司，不是東西；花錢在某樣東西上用 on。",
+      "category": "finance",
+      "difficulty": 1
+    }
+  ],
+  "grammar": {
+    "title": "可數與不可數：how many／how much",
+    "points": [
+      {
+        "heading": "先看名詞能不能一個一個數",
+        "body": "能數的是可數名詞，例如 coupon、store，兩個以上要用複數。不能直接數的是不可數名詞，例如 money、cash、rice、clothing、jewelry，通常不加 s，前面也不接 a 或 an。money 不可數，但單位 dollar 可以數，所以說 ten dollars。",
+        "examples": [
+          { "en": "I have three coupons.", "zh": "我有三張優惠券。" },
+          { "en": "There is some cash on the counter.", "zh": "櫃檯上有一些現金。" },
+          { "en": "This store sells clothing and jewelry.", "zh": "這家店賣衣服和首飾。" }
+        ]
+      },
+      {
+        "heading": "many 接可數，much 接不可數",
+        "body": "問「多少」時，看後面的名詞：how many 接可數名詞的複數，how much 接不可數名詞。否定句也一樣，用 not many 和 not much。a lot of 則兩種名詞都可以接。",
+        "examples": [
+          { "en": "How many bags do you need?", "zh": "你需要幾個袋子？" },
+          { "en": "How much money do you need?", "zh": "你需要多少錢？" },
+          { "en": "We don't have much time.", "zh": "我們的時間不多。" }
+        ]
+      },
+      {
+        "heading": "問價錢用 How much",
+        "body": "問「多少錢」時，how much 後面直接接 is、are 或 do、does，不管東西可不可數都用 much。be 動詞要看問的東西：單數和不可數用 is，複數用 are。用 do 或 does 時，後面還要有動詞 cost。",
+        "examples": [
+          { "en": "How much is this jacket?", "zh": "這件外套多少錢？" },
+          { "en": "How much are these shoes?", "zh": "這雙鞋多少錢？" },
+          { "en": "How much does this card cost?", "zh": "這張卡片要多少錢？" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d10-g1",
+        "stem": "How ___ coupons do you have?",
+        "options": ["much", "many", "often", "far"],
+        "answer": 1,
+        "explain": "coupons 有 s，是可數名詞的複數，所以用 many。much 要接不可數名詞；how often 問頻率，how far 問距離，後面都不能直接接 coupons。"
+      },
+      {
+        "id": "d10-g2",
+        "stem": "There isn't much ___ in my wallet.",
+        "options": ["cash", "cards", "coupons", "receipt"],
+        "answer": 0,
+        "explain": "much 後面接不可數名詞，所以選 cash。cards 和 coupons 是可數名詞的複數，要搭配 many；receipt 是可數名詞的單數，不能接在 much 後面。"
+      },
+      {
+        "id": "d10-g3",
+        "stem": "How much ___ these shoes?",
+        "options": ["is", "do", "does", "are"],
+        "answer": 3,
+        "explain": "these shoes 是複數，所以 be 動詞要用 are。is 搭配單數或不可數名詞；do 和 does 後面還需要 cost 這樣的動詞，這句沒有。"
+      },
+      {
+        "id": "d10-g4",
+        "stem": "How ___ do these two tickets cost?",
+        "options": ["many", "long", "much", "often"],
+        "answer": 2,
+        "explain": "cost 表示這句在問價錢，所以用 How much。many 是問數量，但這句已經說了是兩張票；how long 問時間多長，how often 問多久一次，都不是問票價。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d10-l1",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "How much is this jacket?" }],
+      "scriptZh": "這件外套多少錢？（A）是的，它很合身。（B）四十美元。（C）在服飾店。",
+      "questions": [
+        {
+          "id": "d10-l1-q1",
+          "options": ["Yes, it fits well.", "It's forty dollars.", "At the clothing store."],
+          "answer": 1,
+          "explain": "How much is 問價錢，所以回答四十美元。A 用 Yes 回答，但 How much 問句不能用 Yes 或 No 回答；C 回答的是地點。"
+        }
+      ]
+    },
+    {
+      "id": "d10-l2",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "How many bags do you need?" }],
+      "scriptZh": "您需要幾個袋子？（A）兩個就好，謝謝。（B）它在我的包包裡。（C）是的，我需要。",
+      "questions": [
+        {
+          "id": "d10-l2-q1",
+          "options": ["Just two, please.", "It's in my bag.", "Yes, I do."],
+          "answer": 0,
+          "explain": "How many 問數量，所以回答兩個。B 回答的是位置，只是重複 bag 這個字；C 的 Yes 不能回答 How many 問句。"
+        }
+      ]
+    },
+    {
+      "id": "d10-l3",
+      "part": 2,
+      "script": [{ "speaker": "M2", "text": "Where can I try on these shoes?" }],
+      "scriptZh": "我可以在哪裡試穿這雙鞋？（A）它們三十美元。（B）大約一小時。（C）那邊，鏡子旁邊。",
+      "questions": [
+        {
+          "id": "d10-l3-q1",
+          "options": ["They're thirty dollars.", "About an hour.", "Over there, by the mirror."],
+          "answer": 2,
+          "explain": "Where 問地點，所以回答鏡子旁邊。A 回答的是價錢，B 回答的是時間長短。"
+        }
+      ]
+    },
+    {
+      "id": "d10-l4",
+      "part": 2,
+      "script": [{ "speaker": "W2", "text": "Do you have a coupon?" }],
+      "scriptZh": "您有優惠券嗎？（A）請給我一杯茶。（B）有，在這裡。（C）她是收銀員。",
+      "questions": [
+        {
+          "id": "d10-l4-q1",
+          "options": ["A cup of tea, please.", "Yes, here it is.", "She's a cashier."],
+          "answer": 1,
+          "explain": "對方問有沒有優惠券，B 回答有並拿出來。A 的 cup 和 coupon 聽起來有點像，但內容是在點飲料；C 回答的是某人的職業，問句中也沒有提到 She 是誰。"
+        }
+      ]
+    },
+    {
+      "id": "d10-l5",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "Would you like to pay in cash or by card?" }],
+      "scriptZh": "您要付現金還是刷卡？（A）這是一張生日卡片。（B）是的，我想要。（C）刷卡，謝謝。",
+      "questions": [
+        {
+          "id": "d10-l5-q1",
+          "options": ["It's a birthday card.", "Yes, I would.", "By card, please."],
+          "answer": 2,
+          "explain": "問句用 or 請對方二選一，C 選了刷卡。A 只是重複 card，說的是生日卡片；B 只說 Yes，沒有說要用哪一種方式付款。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d10-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "coupon",
+          "text": "BRIGHTWAY FOODS\nSave $5 on your groceries!\n\nSpend $40 or more and get $5 off.\n\nHow to use this coupon:\n- Use it at any of our stores.\n- Use it from March 1 to March 31.\n- Give it to the cashier at the checkout.\n- Use only one coupon per visit.\n- You cannot use it online or for gift cards.\n\nMembers also get a 10% discount on bread every weekend. Join for free at the service counter!"
+        }
+      ],
+      "documentZh": "Brightway Foods。買食品雜貨省 5 美元！消費滿 40 美元，就能折抵 5 美元。優惠券使用方式：可在我們任何一家分店使用。使用期限為 3 月 1 日到 3 月 31 日。請在結帳處把優惠券交給收銀員。每次來店只能使用一張優惠券。不能在網路上使用，也不能用來買禮物卡。會員每個週末買麵包還享有九折優惠。請到服務櫃檯免費加入！",
+      "questions": [
+        {
+          "id": "d10-r1-q1",
+          "stem": "What is the purpose of the coupon?",
+          "options": [
+            "To find new cashiers",
+            "To help shoppers save money",
+            "To give away free bread",
+            "To announce a new store"
+          ],
+          "answer": 1,
+          "explain": "標題寫 Save $5 on your groceries，目的是讓顧客省錢。文中只請顧客把優惠券交給收銀員，沒有要徵收銀員；麵包是會員打九折，不是免費；也沒有提到新店開幕。"
+        },
+        {
+          "id": "d10-r1-q2",
+          "stem": "How much must a customer spend to get $5 off?",
+          "options": ["At least $5", "At least $10", "At least $40", "At least $50"],
+          "answer": 2,
+          "explain": "文中寫 Spend $40 or more and get $5 off，所以至少要消費 40 美元。$5 是折抵的金額；10 是麵包折扣的百分比，不是金額；$50 沒有出現在文中。"
+        },
+        {
+          "id": "d10-r1-q3",
+          "stem": "What can a customer do with this coupon?",
+          "options": [
+            "Buy food at a store",
+            "Buy a gift card",
+            "Order rice online",
+            "Use it in April"
+          ],
+          "answer": 0,
+          "explain": "標題寫 Save $5 on your groceries，規則又寫 Use it at any of our stores，所以可以在店裡買食品時使用。文中也寫 You cannot use it online or for gift cards，所以不能買禮物卡，也不能在網路上訂米；優惠券只能用到 3 月 31 日，所以 4 月不能用。"
+        },
+        {
+          "id": "d10-r1-q4",
+          "stem": "What do members get every weekend?",
+          "options": ["A $5 gift card", "A second coupon", "A free bag of rice", "A lower price on bread"],
+          "answer": 3,
+          "explain": "文中寫 Members also get a 10% discount on bread every weekend，也就是麵包比較便宜。$5 是優惠券折抵的金額，不是禮物卡；文中沒有說會員會拿到第二張優惠券，也沒有提到送米。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d10-p1",
+      "stem": "How much ___ do we need for dinner?",
+      "options": ["eggs", "rice", "plates", "bowls"],
+      "answer": 1,
+      "explain": "How much 後面接不可數名詞，所以選 rice。eggs、plates 和 bowls 都是可數名詞的複數，要用 How many 來問。"
+    },
+    {
+      "id": "d10-p2",
+      "stem": "This watch is $900. It's too ___ for me.",
+      "options": ["price", "money", "expensive", "cost"],
+      "answer": 2,
+      "explain": "這裡的 too 表示「太……」，後面接形容詞來形容手錶，所以選 expensive。price 和 money 是名詞，cost 是動詞或名詞，都不能這樣用。"
+    },
+    {
+      "id": "d10-p3",
+      "stem": "Keep your ___. You need it to return this shirt.",
+      "options": ["discount", "choice", "price", "receipt"],
+      "answer": 3,
+      "explain": "退貨需要收據，所以選 receipt。discount 是折扣、choice 是選項、price 是價格，都不是退貨時要保留並拿出來的東西。"
+    },
+    {
+      "id": "d10-p4",
+      "stem": "I want to ___ this jacket before I buy it.",
+      "options": ["try on", "wake up", "show up", "drop by"],
+      "answer": 0,
+      "explain": "買外套之前會先試穿，所以選 try on。wake up 是醒來或叫醒，外套不會睡覺；show up 是出現，後面不接 this jacket；drop by 是順道拜訪，要接地點。"
+    },
+    {
+      "id": "d10-p5",
+      "stem": "My parents ___ too much money on coffee.",
+      "options": ["cost", "spend", "buy", "choose"],
+      "answer": 1,
+      "explain": "人花錢在某樣東西上，用 spend money on。cost 的主詞要是東西，不是付錢的人；buy 是購買、choose 是挑選，後面都要接買的或挑的東西，不能和 money on 搭配。"
+    },
+    {
+      "id": "d10-p6",
+      "stem": "How many ___ does the store need?",
+      "options": ["cash", "cashier", "money", "cashiers"],
+      "answer": 3,
+      "explain": "How many 後面接可數名詞的複數，所以選 cashiers。cashier 是單數，少了 s；cash 和 money 都是不可數名詞，要用 How much 來問。"
+    }
+  ]
+}

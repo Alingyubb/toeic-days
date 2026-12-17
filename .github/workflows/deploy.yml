@@ -1,0 +1,54 @@
+# 只能手動部署：GitHub 網站 → Actions → 部署網站 → Run workflow
+# 開發期間的修改先在本機測試，確認沒問題再部署
+name: 部署網站
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run check:content
+      - run: npm run check:media
+      - run: npm test
+      - name: 確認已設定 Supabase
+        env:
+          URL: ${{ vars.VITE_SUPABASE_URL }}
+          KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY }}
+        run: |
+          case "$URL" in https://*) ;; *) echo "::error::尚未設定 Repository variable VITE_SUPABASE_URL"; exit 1;; esac
+          case "$KEY" in
+            sb_secret_*) echo "::error::VITE_SUPABASE_PUBLISHABLE_KEY 填成了 secret key，請立刻到 Supabase 更換"; exit 1;;
+            sb_publishable_*) ;;
+            eyJ*) node -e 'if (JSON.parse(Buffer.from(process.env.KEY.split(".")[1], "base64url").toString()).role !== "anon") process.exit(1)' ;;
+            *) echo "::error::尚未設定 Repository variable VITE_SUPABASE_PUBLISHABLE_KEY"; exit 1;;
+          esac
+      - run: npm run build
+        env:
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY }}
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v4

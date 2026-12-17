@@ -1,0 +1,13 @@
+{
+  "name": "toeic-audio-tool",
+  "private": true,
+  "type": "module",
+  "description": "用開源語音模型 Kokoro（Apache-2.0）在本機產生教材音檔。獨立安裝，不影響網站本身的套件。",
+  "scripts": {
+    "generate": "node generate.ts"
+  },
+  "dependencies": {
+    "kokoro-js": "^1.2.1",
+    "@huggingface/transformers": "3.8.1"
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "day": 7,
+  "title": "第一次階段測驗",
+  "goal": "檢查 Day 1～6 學過的單字、文法和題型，找出需要加強的地方。",
+  "listening": [
+    {
+      "id": "t07-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Where's the scanner?"
+        }
+      ],
+      "scriptZh": "掃描器在哪裡？（A）不，那是印表機。（B）在走廊對面的房間裡。（C）大約一分鐘。",
+      "questions": [
+        {
+          "id": "t07-l1-q1",
+          "options": [
+            "No, it's a printer.",
+            "In the room across the hallway.",
+            "For about a minute."
+          ],
+          "answer": 1,
+          "explain": "Where 問地點，所以回答在走廊對面的房間。Where 問句不能用 A 的 No 回答，而且 A 說的是印表機；C 回答的是時間長短。"
+        }
+      ]
+    },
+    {
+      "id": "t07-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "When are you going to leave for the airport?"
+        }
+      ],
+      "scriptZh": "你什麼時候要出發去機場？（A）午餐後馬上出發。（B）我想是搭計程車。（C）在主要出口附近。",
+      "questions": [
+        {
+          "id": "t07-l2-q1",
+          "options": [
+            "Right after lunch.",
+            "By taxi, I think.",
+            "Near the main exit."
+          ],
+          "answer": 0,
+          "explain": "When 問時間，所以回答午餐後馬上出發。B 回答的是交通方式，C 回答的是地點，都只是和機場有關。"
+        }
+      ]
+    },
+    {
+      "id": "t07-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Does Chloe work in the sales department?"
+        }
+      ],
+      "scriptZh": "Chloe 在業務部工作嗎？（A）是的，我是。（B）那家店有賣手機。（C）不是，她是工程師。",
+      "questions": [
+        {
+          "id": "t07-l3-q1",
+          "options": [
+            "Yes, I do.",
+            "The store sells phones.",
+            "No, she's an engineer."
+          ],
+          "answer": 2,
+          "explain": "問的是 Chloe 的工作，C 說她不在業務部，而是工程師。A 的主詞是 I，但問句問的是 Chloe，應該說 Yes, she does.；B 的 sells 只是和 sales 發音相近。"
+        }
+      ]
+    },
+    {
+      "id": "t07-l4",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Who's going to visit the client tomorrow?"
+        }
+      ],
+      "scriptZh": "明天誰要去拜訪客戶？（A）Marco 和我。（B）在他的辦公室。（C）是的，那是一趟短暫的拜訪。",
+      "questions": [
+        {
+          "id": "t07-l4-q1",
+          "options": [
+            "Marco and I are.",
+            "At his office.",
+            "Yes, it's a short visit."
+          ],
+          "answer": 0,
+          "explain": "Who 問的是人，所以回答 Marco 和我，are 後面省略了 going to visit the client。B 回答的是地點；Who 問句不能用 C 的 Yes 回答，C 只是重複 visit 這個字。"
+        }
+      ]
+    },
+    {
+      "id": "t07-l5",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Why is the cafeteria closed today?"
+        }
+      ],
+      "scriptZh": "員工餐廳今天為什麼沒開？（A）離樓梯很近。（B）請給我湯和麵包。（C）今天是假日。",
+      "questions": [
+        {
+          "id": "t07-l5-q1",
+          "options": [
+            "It's close to the stairs.",
+            "Soup and bread, please.",
+            "It's a holiday."
+          ],
+          "answer": 2,
+          "explain": "Why 問原因，C 說今天是假日，所以沒開，回答不一定要用 Because 開頭。A 說的是位置，close 在這裡是「近的」，只是聽起來和 closed 有點像；B 是點餐時說的話。"
+        }
+      ]
+    },
+    {
+      "id": "t07-l6",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Are there any more napkins?"
+        }
+      ],
+      "scriptZh": "還有餐巾紙嗎？（A）不，我不是。（B）有，在那個籃子裡。（C）晚餐是七點。",
+      "questions": [
+        {
+          "id": "t07-l6-q1",
+          "options": [
+            "No, I'm not.",
+            "Yes, in that basket.",
+            "Dinner is at seven."
+          ],
+          "answer": 1,
+          "explain": "Are there 問有沒有東西，B 說有，並指出在籃子裡。A 的主詞是 I，這題要說沒有，應該說 No, there aren't.；C 回答的是晚餐時間，只是和用餐有關。"
+        }
+      ]
+    },
+    {
+      "id": "t07-l7",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Can you remind Mr. Weber about his appointment?"
+        }
+      ],
+      "scriptZh": "你可以提醒 Weber 先生他有預約嗎？（A）是的，它在你後面。（B）好，我現在打給他。（C）在醫生的診所。",
+      "questions": [
+        {
+          "id": "t07-l7-q1",
+          "options": [
+            "Yes, it's behind you.",
+            "Sure, I'll call him now.",
+            "At the doctor's office."
+          ],
+          "answer": 1,
+          "explain": "Can you 在這裡是請對方幫忙，B 答應並說現在就打電話。A 說的是東西的位置，behind 只是和 remind 的發音有點像；C 回答的是地點，但對方沒有問預約的地點。"
+        }
+      ]
+    },
+    {
+      "id": "t07-l8",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "This keyboard isn't working."
+        }
+      ],
+      "scriptZh": "這個鍵盤壞了。（A）是的，她平日要上班。（B）鑰匙在我的包包裡。（C）你可以用我的。",
+      "questions": [
+        {
+          "id": "t07-l8-q1",
+          "options": [
+            "Yes, she works on weekdays.",
+            "The key is in my bag.",
+            "You can use mine."
+          ],
+          "answer": 2,
+          "explain": "對方說鍵盤壞了，C 表示可以把自己的鍵盤借給對方用，解決了問題。A 的 works 是「上班」，而且 she 在前面沒有對應的人；B 的 key 是鑰匙，只是和 keyboard 的前半部發音相同。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "t07-p1",
+      "stem": "Mr. Fischer and his assistant ___ in a meeting now.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 1,
+      "explain": "主詞是 Mr. Fischer 和他的助理，共兩個人，所以用 are。不要只看空格前的 assistant 就選單數的 is；am 只搭配 I，be 是原形，不能直接當這句的動詞。"
+    },
+    {
+      "id": "t07-p2",
+      "stem": "___ the consultants visit your office every week?",
+      "options": [
+        "Are",
+        "Does",
+        "Is",
+        "Do"
+      ],
+      "answer": 3,
+      "explain": "句中有一般動詞 visit，主詞 the consultants 是複數，所以疑問句用 Do 開頭。Does 用於單數主詞；Are 和 Is 是 be 動詞，後面不能直接接原形動詞 visit。"
+    },
+    {
+      "id": "t07-p3",
+      "stem": "The trip to the museum takes ___ hour by bus.",
+      "options": [
+        "an",
+        "a",
+        "two",
+        "many"
+      ],
+      "answer": 0,
+      "explain": "hour 的 h 不發音，開頭是母音，所以用 an。a 用在子音開頭的字前面；two 和 many 後面都要接複數 hours。"
+    },
+    {
+      "id": "t07-p4",
+      "stem": "The diner is usually very busy ___ the evening.",
+      "options": [
+        "on",
+        "at",
+        "in",
+        "to"
+      ],
+      "answer": 2,
+      "explain": "「在晚上」固定說 in the evening。on 用在某一天的晚上，例如 on Friday evening；at 用在幾點幾分，或 at night；to 不能用來表示在某個時段。"
+    },
+    {
+      "id": "t07-p5",
+      "stem": "___ there a theater in your neighborhood?",
+      "options": [
+        "Are",
+        "Is",
+        "Do",
+        "Does"
+      ],
+      "answer": 1,
+      "explain": "there 後面是單數 a theater，疑問句用 Is there。Are there 後面接複數；問「有沒有」的 there 句型用 be 動詞，不用 Do 或 Does。"
+    },
+    {
+      "id": "t07-p6",
+      "stem": "The clock is ___ the door, so look up to see it.",
+      "options": [
+        "above",
+        "among",
+        "between",
+        "under"
+      ],
+      "answer": 0,
+      "explain": "look up 是往上看，表示時鐘在門的上方，所以用 above。among 是在一群之中，後面接複數；between 是在兩者之間，但這裡只有一扇門；under 是在下面，和 look up（往上看）的方向相反。"
+    },
+    {
+      "id": "t07-p7",
+      "stem": "The executives ___ going to arrive early on Monday.",
+      "options": [
+        "will",
+        "is",
+        "do",
+        "are"
+      ],
+      "answer": 3,
+      "explain": "空格後面是 going to，前面要有 be 動詞，主詞 The executives 是複數，所以用 are。is 搭配單數；will 後面直接接原形動詞，不接 going to；do 也不能和 going to 一起用。"
+    },
+    {
+      "id": "t07-p8",
+      "stem": "There is water on the hallway floor. Please ___ it right away.",
+      "options": [
+        "invite",
+        "gather",
+        "mop",
+        "remind"
+      ],
+      "answer": 2,
+      "explain": "走廊地板上有水，所以要馬上拖乾淨，選 mop。invite 是邀請、remind 是提醒，後面都接人；gather 是聚集、收集，不能用來說清理地板上的水。"
+    },
+    {
+      "id": "t07-p9",
+      "stem": "The bakery stays open ___ eight in the evening.",
+      "options": [
+        "until",
+        "during",
+        "ago",
+        "without"
+      ],
+      "answer": 0,
+      "explain": "until 是「直到」，句子說麵包店一直開到晚上八點。during 後面接一段期間或活動，例如 during the meeting；ago 要放在時間長度的後面，例如 two hours ago；without 是「沒有」，意思不通。"
+    },
+    {
+      "id": "t07-p10",
+      "stem": "The train leaves at ten, so please ___ on time.",
+      "options": [
+        "look for",
+        "show up",
+        "wait for",
+        "take care of"
+      ],
+      "answer": 1,
+      "explain": "火車十點開，所以請大家準時出現，選 show up，後面不用再加受詞。look for（尋找）、wait for（等待）和 take care of（照顧、處理）後面都要接人或東西，不能直接接 on time。"
+    }
+  ],
+  "reading": [
+    {
+      "id": "t07-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "email",
+          "text": "To: Ethan Brooks\nFrom: Isabel Torres\nSubject: Our new office\n\nHi Ethan,\n\nI look forward to working with you at Northlake Supplies. Our new office is on Pine Street, opposite the museum. Take the stairs to the second floor.\n\nThe doors open at 8:30 on weekdays. We start work at nine. Lunch is from noon to one. There is a good diner on the corner.\n\nOn Monday, I will wait for you at the entrance. Please arrive by 8:45. First, we are going to set up your computer.\n\nSee you soon!\nIsabel"
+        }
+      ],
+      "documentZh": "收件人：Ethan Brooks。寄件人：Isabel Torres。主旨：我們的新辦公室。嗨，Ethan：我很期待和你在 Northlake Supplies 一起工作。我們的新辦公室在 Pine Street，博物館的對面。請走樓梯到二樓。平日 8:30 開門，我們九點開始工作，午餐時間是中午十二點到一點。轉角有一家不錯的小餐館。星期一我會在入口等你，請在 8:45 以前到。我們會先把你的電腦設定好。到時候見！Isabel。",
+      "questions": [
+        {
+          "id": "t07-r1-q1",
+          "stem": "Where is the new office?",
+          "options": [
+            "Inside a museum",
+            "Across from a museum",
+            "Above a diner",
+            "Beside a bakery"
+          ],
+          "answer": 1,
+          "explain": "文中寫 opposite the museum，意思是在博物館對面，和 across from 相同，不是在博物館裡面。小餐館在轉角，文中沒有說辦公室在它樓上；麵包店沒有提到。"
+        },
+        {
+          "id": "t07-r1-q2",
+          "stem": "What time does the team start work?",
+          "options": [
+            "At 8:30",
+            "At 8:45",
+            "At 9:00",
+            "At 12:00"
+          ],
+          "answer": 2,
+          "explain": "文中寫 We start work at nine，所以是 9:00。8:30 是開門的時間，8:45 是 Ethan 星期一最晚要到的時間，12:00 是午餐開始的時間。"
+        },
+        {
+          "id": "t07-r1-q3",
+          "stem": "What will Isabel and Ethan do first on Monday?",
+          "options": [
+            "Get a computer ready",
+            "Visit the museum",
+            "Have lunch at the diner",
+            "Move some desks"
+          ],
+          "answer": 0,
+          "explain": "文中寫 First, we are going to set up your computer，set up 就是把電腦裝好、準備好。博物館只是用來說明位置，不是要去參觀；文中只說轉角有小餐館，沒有說要先去吃飯；搬桌子沒有提到。"
+        }
+      ]
+    }
+  ]
+}

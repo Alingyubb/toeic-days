@@ -1,0 +1,35 @@
+# 資料庫自動備份範本。備份含有個人學習紀錄，只能放在「私人」repo，不可放進本專案的公開 repo。
+# 使用方式見 docs/BACKUP.md
+name: 備份學習紀錄
+
+on:
+  schedule:
+    # 每 3 天一次（台北時間凌晨 3 點），同時避免免費的 Supabase 專案因為閒置而暫停
+    - cron: '0 19 */3 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: 匯出資料庫
+        env:
+          DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          test -n "$DB_URL" || { echo "::error::尚未設定 secret SUPABASE_DB_URL"; exit 1; }
+          mkdir -p backups
+          docker run --rm -e DB_URL postgres:17 \
+            sh -c 'pg_dump "$DB_URL" --data-only --schema=public --no-owner --no-privileges' > "backups/$(date -u +%Y-%m-%d).sql"
+          test -s "backups/$(date -u +%Y-%m-%d).sql"
+      - name: 只保留最近 20 份
+        run: ls -1 backups/*.sql | sort -r | tail -n +21 | xargs -r rm
+      - name: 儲存
+        run: |
+          git config user.name "backup"
+          git config user.email "backup@users.noreply.github.com"
+          git add -A backups
+          git diff --cached --quiet || { git commit -m "備份 $(date -u +%Y-%m-%d)"; git push; }

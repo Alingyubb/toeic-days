@@ -1,0 +1,696 @@
+{
+  "day": 6,
+  "title": "約定與行程",
+  "goal": "能用 will 和 be going to 說出未來的計畫，並和別人約時間見面。",
+  "words": [
+    {
+      "id": "w-appointment-n",
+      "word": "appointment",
+      "pos": "n.",
+      "ipa": "/əˈpɔɪntmənt/",
+      "zh": "（看診、會面的）預約",
+      "example": { "en": "I have a dentist appointment at three today.", "zh": "我今天三點有預約看牙醫。" },
+      "collocations": [
+        { "en": "make an appointment", "zh": "預約時間" },
+        { "en": "cancel an appointment", "zh": "取消預約" }
+      ],
+      "usage": "打電話到診所或公司約時間的對話",
+      "note": "appointment 用於看診和會面；餐廳訂位或訂房要用 reservation。",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-plan-n",
+      "word": "plan",
+      "pos": "n.",
+      "ipa": "/plæn/",
+      "zh": "計畫",
+      "example": { "en": "What are your plans for this weekend?", "zh": "你這個週末有什麼計畫？" },
+      "collocations": [
+        { "en": "make plans", "zh": "訂計畫" },
+        { "en": "travel plans", "zh": "旅行計畫" },
+        { "en": "a change of plans", "zh": "計畫改變" }
+      ],
+      "usage": "Part 2 詢問週末或下班後要做什麼",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-visit-v",
+      "word": "visit",
+      "pos": "v.",
+      "ipa": "/ˈvɪzɪt/",
+      "zh": "拜訪、參觀",
+      "example": { "en": "My parents visit me in Taipei every summer.", "zh": "我爸媽每年夏天都會來台北看我。" },
+      "collocations": [
+        { "en": "visit a client", "zh": "拜訪客戶" },
+        { "en": "visit our website", "zh": "瀏覽我們的網站" }
+      ],
+      "usage": "廣告最後請讀者到店裡或網站看看",
+      "note": "後面直接接人或地點，不加 to，例如 visit Japan。",
+      "category": "travel",
+      "difficulty": 1
+    },
+    {
+      "id": "w-arrive-v",
+      "word": "arrive",
+      "pos": "v.",
+      "ipa": "/əˈraɪv/",
+      "zh": "抵達",
+      "example": { "en": "Our flight will arrive in Tokyo at noon.", "zh": "我們的班機中午會抵達東京。" },
+      "collocations": [
+        { "en": "arrive at the airport", "zh": "抵達機場" },
+        { "en": "arrive on time", "zh": "準時抵達" }
+      ],
+      "usage": "機場和車站廣播、詢問包裹何時送到",
+      "note": "機場、車站等地點用 arrive at，城市和國家用 arrive in。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-leave-v",
+      "word": "leave",
+      "pos": "v.",
+      "ipa": "/liːv/",
+      "zh": "離開；留下",
+      "example": { "en": "Please turn off the lights when you leave the room.", "zh": "離開房間時請關燈。" },
+      "collocations": [
+        { "en": "leave the office", "zh": "離開辦公室" },
+        { "en": "leave a message", "zh": "留言" },
+        { "en": "leave for Tokyo", "zh": "出發前往東京" }
+      ],
+      "usage": "詢問出發時間，或 Part 4 請對方留言",
+      "note": "leave Tokyo 是離開東京，leave for Tokyo 是出發前往東京。",
+      "category": "transport",
+      "difficulty": 1
+    },
+    {
+      "id": "w-start-v",
+      "word": "start",
+      "pos": "v.",
+      "ipa": "/stɑːrt/",
+      "zh": "開始",
+      "example": { "en": "The movie starts at seven, so come before then.", "zh": "電影七點開始，所以請在那之前到。" },
+      "collocations": [
+        { "en": "start work", "zh": "開始工作" },
+        { "en": "start a meeting", "zh": "開始開會" }
+      ],
+      "usage": "詢問會議、課程或活動幾點開始",
+      "category": "meeting",
+      "difficulty": 1
+    },
+    {
+      "id": "w-finish-v",
+      "word": "finish",
+      "pos": "v.",
+      "ipa": "/ˈfɪnɪʃ/",
+      "zh": "完成",
+      "example": { "en": "Finish your homework first, and then watch TV.", "zh": "先把作業寫完，再看電視。" },
+      "collocations": [
+        { "en": "finish the report", "zh": "完成報告" },
+        { "en": "finish work at six", "zh": "六點下班" }
+      ],
+      "usage": "詢問報告或工作什麼時候做得完",
+      "note": "後面接動詞時用 V-ing，例如 finish writing the email。",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-early-adj",
+      "word": "early",
+      "pos": "adj. / adv.",
+      "ipa": "/ˈɝːli/",
+      "zh": "早的；提早",
+      "example": { "en": "It's too early. The store isn't open yet.", "zh": "現在太早了，商店還沒開門。" },
+      "collocations": [
+        { "en": "arrive early", "zh": "提早到" },
+        { "en": "leave work early", "zh": "提早下班" },
+        { "en": "early in the morning", "zh": "一大早" }
+      ],
+      "usage": "活動通知提醒大家提早到場",
+      "note": "形容詞和副詞的拼法相同。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-late-adj",
+      "word": "late",
+      "pos": "adj.",
+      "ipa": "/leɪt/",
+      "zh": "遲到的、晚的",
+      "example": { "en": "Sorry I'm late. The bus didn't come.", "zh": "抱歉我遲到了，公車沒有來。" },
+      "collocations": [
+        { "en": "be late for work", "zh": "上班遲到" },
+        { "en": "a late lunch", "zh": "比較晚吃的午餐" }
+      ],
+      "usage": "為遲到道歉，或說明車班延誤",
+      "note": "lately 不是「遲到地」，意思是「最近」。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-busy-adj",
+      "word": "busy",
+      "pos": "adj.",
+      "ipa": "/ˈbɪzi/",
+      "zh": "忙碌的",
+      "example": { "en": "Mr. Novak is too busy to eat lunch today.", "zh": "Novak 先生今天忙到沒時間吃午餐。" },
+      "collocations": [
+        { "en": "a busy day", "zh": "忙碌的一天" },
+        { "en": "a busy street", "zh": "車水馬龍的街道" }
+      ],
+      "usage": "Part 2 用「我很忙」婉拒邀請",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-remind-v",
+      "word": "remind",
+      "pos": "v.",
+      "ipa": "/rɪˈmaɪnd/",
+      "zh": "提醒",
+      "example": { "en": "My phone reminds me to drink water every hour.", "zh": "我的手機每個小時都會提醒我喝水。" },
+      "collocations": [
+        { "en": "remind him to call", "zh": "提醒他打電話" },
+        { "en": "remind me about the meeting", "zh": "提醒我開會的事" }
+      ],
+      "usage": "電子郵件提醒員工日期或規定",
+      "note": "常用句型是 remind 某人 to 加動詞原形。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-invite-v",
+      "word": "invite",
+      "pos": "v.",
+      "ipa": "/ɪnˈvaɪt/",
+      "zh": "邀請",
+      "example": { "en": "We want to invite our neighbors to dinner.", "zh": "我們想邀請鄰居來吃晚餐。" },
+      "collocations": [
+        { "en": "invite some friends", "zh": "邀請幾個朋友" },
+        { "en": "invite her to the party", "zh": "邀請她參加派對" }
+      ],
+      "usage": "開幕、演講或公司聚餐的邀請信",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-join-v",
+      "word": "join",
+      "pos": "v.",
+      "ipa": "/dʒɔɪn/",
+      "zh": "參加、加入",
+      "example": { "en": "Would you like to join us for coffee?", "zh": "你想和我們一起喝杯咖啡嗎？" },
+      "collocations": [
+        { "en": "join a club", "zh": "加入社團" },
+        { "en": "join the sales team", "zh": "加入業務團隊" }
+      ],
+      "usage": "邀人一起吃飯，或介紹新進員工",
+      "note": "後面直接接人或團體，例如 join us，一般不說 join with us。",
+      "category": "meeting",
+      "difficulty": 1
+    },
+    {
+      "id": "w-checklist-n",
+      "word": "checklist",
+      "pos": "n.",
+      "ipa": "/ˈtʃeklɪst/",
+      "zh": "檢查清單",
+      "example": { "en": "The checklist shows ten things to do before we open.", "zh": "這張檢查清單列出開門前要做的十件事。" },
+      "collocations": [
+        { "en": "a travel checklist", "zh": "旅行檢查清單" },
+        { "en": "go through a checklist", "zh": "逐項核對清單" }
+      ],
+      "usage": "準備活動或打掃工作時的核對表",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-set-up-v",
+      "word": "set up",
+      "pos": "v.",
+      "ipa": "/ˌset ˈʌp/",
+      "zh": "設置、籌備",
+      "example": { "en": "Can you help me set up the tables outside?", "zh": "你可以幫我在外面把桌子擺好嗎？" },
+      "collocations": [
+        { "en": "set up a meeting", "zh": "安排會議" },
+        { "en": "set up a computer", "zh": "安裝電腦" }
+      ],
+      "usage": "活動前布置場地、安裝設備的對話",
+      "note": "受詞是 it 或 them 時要放在中間，例如 set it up。",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-executive-n",
+      "word": "executive",
+      "pos": "n. / adj.",
+      "ipa": "/ɪɡˈzekjətɪv/",
+      "zh": "高階主管；主管級的",
+      "example": { "en": "The executives decide how the company spends its money.", "zh": "高層主管決定公司要怎麼花錢。" },
+      "collocations": [
+        { "en": "a company executive", "zh": "公司高層" },
+        { "en": "an executive assistant", "zh": "高階主管助理" }
+      ],
+      "usage": "商業新聞、人事公告中的職稱",
+      "note": "重音在第二音節，x 唸 /ɡz/。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-administrator-n",
+      "word": "administrator",
+      "pos": "n.",
+      "ipa": "/ədˈmɪnɪstreɪtɚ/",
+      "zh": "行政人員、管理員",
+      "example": { "en": "Our administrator keeps all the office files in order.", "zh": "我們的行政人員把辦公室所有檔案整理得很整齊。" },
+      "collocations": [
+        { "en": "a school administrator", "zh": "學校行政人員" },
+        { "en": "a system administrator", "zh": "系統管理員" }
+      ],
+      "usage": "徵才廣告的職稱、公告中的聯絡窗口",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-consultant-n",
+      "word": "consultant",
+      "pos": "n.",
+      "ipa": "/kənˈsʌltənt/",
+      "zh": "顧問",
+      "example": { "en": "The company pays a consultant for advice on saving money.", "zh": "公司付費請顧問提供省錢的建議。" },
+      "collocations": [
+        { "en": "a business consultant", "zh": "企業顧問" },
+        { "en": "hire a consultant", "zh": "聘請顧問" }
+      ],
+      "usage": "公司請外部專家來開會或給建議",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-trip-n",
+      "word": "trip",
+      "pos": "n.",
+      "ipa": "/trɪp/",
+      "zh": "旅程、旅行",
+      "example": { "en": "How was your trip to Japan?", "zh": "你的日本之旅好玩嗎？" },
+      "collocations": [
+        { "en": "a business trip", "zh": "出差" },
+        { "en": "take a trip", "zh": "去旅行" },
+        { "en": "a day trip", "zh": "一日遊" }
+      ],
+      "usage": "安排出差、訂機票和飯店的對話",
+      "category": "travel",
+      "difficulty": 1
+    },
+    {
+      "id": "w-museum-n",
+      "word": "museum",
+      "pos": "n.",
+      "ipa": "/mjuˈziːəm/",
+      "zh": "博物館",
+      "example": { "en": "You can see very old cars in this museum.", "zh": "你可以在這間博物館看到非常古老的汽車。" },
+      "collocations": [
+        { "en": "visit the museum", "zh": "參觀博物館" },
+        { "en": "a science museum", "zh": "科學博物館" }
+      ],
+      "usage": "導覽廣播、開放時間和票價說明",
+      "note": "重音在第二音節。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-gallery-n",
+      "word": "gallery",
+      "pos": "n.",
+      "ipa": "/ˈɡæləri/",
+      "zh": "畫廊、美術館",
+      "example": { "en": "Her new paintings are in a gallery downtown.", "zh": "她的新畫作在市中心的一間畫廊展出。" },
+      "collocations": [
+        { "en": "visit a gallery", "zh": "參觀畫廊" },
+        { "en": "an art gallery", "zh": "藝廊" }
+      ],
+      "usage": "畫展開幕通知、藝文活動報導",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-theater-n",
+      "word": "theater",
+      "pos": "n.",
+      "ipa": "/ˈθiːətɚ/",
+      "zh": "劇院、電影院",
+      "example": { "en": "The theater sells popcorn and drinks before each movie.", "zh": "這家電影院在每場電影開始前賣爆米花和飲料。" },
+      "collocations": [
+        { "en": "a movie theater", "zh": "電影院" },
+        { "en": "theater tickets", "zh": "劇院門票" }
+      ],
+      "usage": "訂票對話、表演時刻表",
+      "note": "英式英文拼成 theatre。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-without-prep",
+      "word": "without",
+      "pos": "prep.",
+      "ipa": "/wɪˈðaʊt/",
+      "zh": "沒有",
+      "example": { "en": "He drinks his coffee without sugar.", "zh": "他喝咖啡不加糖。" },
+      "collocations": [
+        { "en": "without a ticket", "zh": "沒有票" },
+        { "en": "without any help", "zh": "沒有任何人幫忙" }
+      ],
+      "usage": "入場規定，例如沒有票不能進入",
+      "note": "後面接動詞時用 V-ing，例如 without calling first。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-look-forward-to-phr",
+      "word": "look forward to",
+      "pos": "phr.",
+      "ipa": "/ˌlʊk ˈfɔːrwɚd tə/",
+      "zh": "期待",
+      "example": { "en": "Kids always look forward to their birthday parties.", "zh": "小孩總是很期待自己的生日派對。" },
+      "collocations": [
+        { "en": "look forward to meeting you", "zh": "期待與您見面" },
+        { "en": "look forward to your reply", "zh": "期待您的回覆" }
+      ],
+      "usage": "電子郵件結尾的客氣說法",
+      "note": "這裡的 to 是介系詞，後面接名詞或 V-ing，不接動詞原形。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-show-up-phr",
+      "word": "show up",
+      "pos": "phr.",
+      "ipa": "/ˌʃoʊ ˈʌp/",
+      "zh": "出現、露面",
+      "example": { "en": "If he doesn't show up soon, we'll leave without him.", "zh": "如果他再不出現，我們就不等他，先走了。" },
+      "collocations": [
+        { "en": "show up late", "zh": "遲到、晚到" },
+        { "en": "show up for work", "zh": "到公司上班" }
+      ],
+      "usage": "對話中抱怨有人沒來開會或赴約",
+      "note": "比較口語，常用來說一個人有沒有來。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-take-part-in-phr",
+      "word": "take part in",
+      "pos": "phr.",
+      "ipa": "/ˌteɪk ˈpɑːrt ɪn/",
+      "zh": "參與（活動）",
+      "example": { "en": "Over two hundred runners take part in the race every year.", "zh": "每年有兩百多名跑者參加這場比賽。" },
+      "collocations": [
+        { "en": "take part in an event", "zh": "參與活動" },
+        { "en": "take part in a meeting", "zh": "參與會議" }
+      ],
+      "usage": "邀請員工或民眾參加活動的公告",
+      "note": "後面接活動，不接人；「和我們一起」要說 join us。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-wait-for-phr",
+      "word": "wait for",
+      "pos": "phr.",
+      "ipa": "/ˈweɪt fɔːr/",
+      "zh": "等待",
+      "example": { "en": "Let's wait for the rain to stop.", "zh": "我們等雨停吧。" },
+      "collocations": [
+        { "en": "wait for the bus", "zh": "等公車" },
+        { "en": "wait for a reply", "zh": "等待回覆" }
+      ],
+      "usage": "Part 1 乘客在車站等車的照片",
+      "note": "說出在等的人或東西時要加 for，例如 wait for me。",
+      "category": "transport",
+      "difficulty": 1
+    },
+    {
+      "id": "w-drop-by-phr",
+      "word": "drop by",
+      "pos": "phr.",
+      "ipa": "/ˌdrɑːp ˈbaɪ/",
+      "zh": "順道拜訪",
+      "example": { "en": "Feel free to drop by my office anytime this afternoon.", "zh": "今天下午隨時歡迎你順道來我的辦公室。" },
+      "collocations": [
+        { "en": "drop by the store", "zh": "順道去一下店裡" },
+        { "en": "drop by for coffee", "zh": "順道來喝杯咖啡" }
+      ],
+      "usage": "同事說等一下會過來拿文件或聊一下",
+      "note": "指短暫過去一下，通常不用事先約時間。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-in-time-phr",
+      "word": "in time",
+      "pos": "phr.",
+      "ipa": "/ɪn ˈtaɪm/",
+      "zh": "及時",
+      "example": { "en": "Run, or you won't get to the station in time.", "zh": "快跑，不然你會來不及趕到車站。" },
+      "collocations": [
+        { "en": "in time for lunch", "zh": "趕得上午餐" },
+        { "en": "just in time", "zh": "剛好趕上" }
+      ],
+      "usage": "說明趕不趕得上車、會議或期限",
+      "note": "in time 是「來得及」，on time 是「準時」。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-holiday-n",
+      "word": "holiday",
+      "pos": "n.",
+      "ipa": "/ˈhɑːlədeɪ/",
+      "zh": "假日、節日",
+      "example": { "en": "Banks are closed tomorrow because it's a holiday.", "zh": "明天是假日，所以銀行不營業。" },
+      "collocations": [
+        { "en": "a national holiday", "zh": "國定假日" },
+        { "en": "holiday hours", "zh": "假日營業時間" }
+      ],
+      "usage": "商店公告假日的營業時間",
+      "note": "美式英文中，個人請假去玩通常用 vacation。",
+      "category": "daily",
+      "difficulty": 1
+    }
+  ],
+  "grammar": {
+    "title": "未來式 will 與 be going to",
+    "points": [
+      {
+        "heading": "已經計畫好的事：be going to",
+        "body": "說話之前就打算好要做的事，常用 am／is／are going to，後面接動詞原形。be 動詞要跟著主詞變化。句中常有 tomorrow、next week 這類未來時間。",
+        "examples": [
+          { "en": "I am going to visit a client tomorrow.", "zh": "我明天要去拜訪客戶。" },
+          { "en": "She is going to leave the office early.", "zh": "她打算提早離開辦公室。" },
+          { "en": "They are going to take a trip next week.", "zh": "他們下星期要去旅行。" }
+        ]
+      },
+      {
+        "heading": "當下決定或答應別人：will",
+        "body": "說話時才決定、主動幫忙或答應別人，常用 will。will 後面接動詞原形，不管主詞是誰都不加 s。口語常縮寫成 I'll、she'll。如果只是說明未來會發生的事，兩種說法常常都可以用。",
+        "examples": [
+          { "en": "The phone is ringing. I'll get it.", "zh": "電話在響，我來接。" },
+          { "en": "I will remind him to call you.", "zh": "我會提醒他打電話給你。" },
+          { "en": "The meeting will start at ten.", "zh": "會議會在十點開始。" }
+        ]
+      },
+      {
+        "heading": "否定句和疑問句",
+        "body": "will 的否定是 will not，縮寫成 won't；be going to 的否定是在 be 動詞後面加 not。疑問句把 will 或 be 動詞移到主詞前面。",
+        "examples": [
+          { "en": "We won't be late.", "zh": "我們不會遲到。" },
+          { "en": "He isn't going to join us.", "zh": "他不打算加入我們。" },
+          { "en": "Are you going to take the train?", "zh": "你打算搭火車嗎？" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d06-g1",
+        "stem": "We will ___ the museum tomorrow.",
+        "options": ["visits", "visit", "visiting", "to visit"],
+        "answer": 1,
+        "explain": "will 後面接動詞原形，所以用 visit。visits 多了 s，visiting 是 V-ing，to visit 多了 to，都不能直接放在 will 後面。"
+      },
+      {
+        "id": "d06-g2",
+        "stem": "Linda is ___ to invite some friends.",
+        "options": ["go", "goes", "will", "going"],
+        "answer": 3,
+        "explain": "空格前有 is，後面有 to 加動詞原形，是 be going to 的句型，所以用 going。go 和 goes 不能直接放在 is 後面；will 不和 is 連用，後面也不加 to。"
+      },
+      {
+        "id": "d06-g3",
+        "stem": "___ you going to leave early today?",
+        "options": ["Are", "Will", "Do", "Is"],
+        "answer": 0,
+        "explain": "看到 going to，就知道疑問句要把 be 動詞移到最前面，主詞 you 用 Are。Will 和 Do 後面要用動詞原形，不能接 going；Is 搭配 he、she、it，不搭配 you。"
+      },
+      {
+        "id": "d06-g4",
+        "stem": "The consultant is sick. She ___ show up today.",
+        "options": ["isn't going", "not will", "won't", "don't"],
+        "answer": 2,
+        "explain": "顧問生病了，所以今天不會出現，won't 後面接動詞原形 show up。isn't going 後面少了 to；not will 的順序錯了，應該是 will not；主詞 She 是單數，不能用 don't。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d06-l1",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "What are you going to do this weekend?" }],
+      "scriptZh": "你這個週末打算做什麼？（A）是的，沒錯。（B）我要去看我爸媽。（C）那次很好玩。",
+      "questions": [
+        {
+          "id": "d06-l1-q1",
+          "options": ["Yes, I am.", "I'm going to visit my parents.", "It was great."],
+          "answer": 1,
+          "explain": "What 問打算做什麼，B 說出週末的計畫。What 問句不能用 A 的 Yes 回答；C 用過去式 was，說的是已經發生的事，問句問的是還沒到的週末。"
+        }
+      ]
+    },
+    {
+      "id": "d06-l2",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "When will Ms. Tanaka arrive?" }],
+      "scriptZh": "Tanaka 女士什麼時候會到？（A）大約十分鐘後。（B）在機場。（C）她是顧問。",
+      "questions": [
+        {
+          "id": "d06-l2-q1",
+          "options": ["In about ten minutes.", "At the airport.", "She's a consultant."],
+          "answer": 0,
+          "explain": "When 問時間，A 回答大約十分鐘後。B 回答的是地點，是 Where 的答案；C 回答的是她的工作。"
+        }
+      ]
+    },
+    {
+      "id": "d06-l3",
+      "part": 2,
+      "script": [{ "speaker": "W2", "text": "Will you join us for lunch?" }],
+      "scriptZh": "你要和我們一起吃午餐嗎？（A）她去年加入的。（B）不，那是我的清單。（C）好啊，幾點？",
+      "questions": [
+        {
+          "id": "d06-l3-q1",
+          "options": ["She joined last year.", "No, that's my list.", "Sure, what time?"],
+          "answer": 2,
+          "explain": "對方邀請一起吃午餐，C 先答應，再問時間。A 重複 join 這個字，但問句中沒有提到 She；B 的 list 和 lunch 開頭的音相近，但清單和午餐的邀請無關。"
+        }
+      ]
+    },
+    {
+      "id": "d06-l4",
+      "part": 2,
+      "script": [{ "speaker": "M2", "text": "The bus is going to be late." }],
+      "scriptZh": "公車會晚到。（A）不，日期是對的。（B）我昨天搭了公車。（C）那我們走路去吧。",
+      "questions": [
+        {
+          "id": "d06-l4-q1",
+          "options": ["No, the date is right.", "I took the bus yesterday.", "Then let's walk."],
+          "answer": 2,
+          "explain": "對方說公車會晚到，C 提出走路這個辦法，是合理的回應。A 的 date 和 late 發音相近，但沒有人提到日期；B 重複 bus，說的是昨天的事，沒有回應現在的問題。"
+        }
+      ]
+    },
+    {
+      "id": "d06-l5",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "Who's going to set up the meeting room?" }],
+      "scriptZh": "誰要布置會議室？（A）會議室很大。（B）Paul 會處理。（C）兩點鐘。",
+      "questions": [
+        {
+          "id": "d06-l5-q1",
+          "options": ["The meeting room is big.", "Paul will do it.", "At two o'clock."],
+          "answer": 1,
+          "explain": "Who 問的是人，B 說 Paul 會處理。A 只是重複 meeting room，說的是房間大小；C 回答的是時間，是 When 的答案。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d06-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "text message",
+          "text": "Olivia Martin (10:02 A.M.): Hi, Tony. Are you going to be at the Harborview Hotel today?\nTony Nguyen (10:04 A.M.): Yes. I have an appointment there with a client at two. Why?\nOlivia Martin (10:05 A.M.): I need your help with the plan for our trip. Can we meet after that?\nTony Nguyen (10:07 A.M.): Sure. My appointment will finish at three. Let's meet at the diner across from the hotel.\nOlivia Martin (10:08 A.M.): Great! I'll wait for you there at 3:15.\nTony Nguyen (10:09 A.M.): OK. I'll bring my checklist."
+        }
+      ],
+      "documentZh": "Olivia Martin（上午 10:02）：嗨，Tony。你今天會在 Harborview Hotel 嗎？\nTony Nguyen（上午 10:04）：會。我兩點在那裡和客戶有約。怎麼了？\nOlivia Martin（上午 10:05）：我們旅行的計畫需要你幫忙。我們可以在那之後見面嗎？\nTony Nguyen（上午 10:07）：沒問題。我的會面三點會結束。我們在飯店對面的小餐館見吧。\nOlivia Martin（上午 10:08）：太好了！我 3:15 在那裡等你。\nTony Nguyen（上午 10:09）：好。我會帶我的檢查清單去。",
+      "questions": [
+        {
+          "id": "d06-r1-q1",
+          "stem": "Why does Ms. Martin want to meet Mr. Nguyen?",
+          "options": ["To invite him to a movie theater", "To give him a hotel room key", "To get help with a trip plan", "To talk about a new client"],
+          "answer": 2,
+          "explain": "Martin 女士寫 I need your help with the plan for our trip，所以是想請他幫忙旅行計畫。電影院沒有提到；飯店只是 Nguyen 先生和客戶見面的地點，沒有提到房間鑰匙；客戶是 Nguyen 先生兩點要見的人，不是她想談的事。"
+        },
+        {
+          "id": "d06-r1-q2",
+          "stem": "Where will they meet?",
+          "options": ["At a diner", "At a hotel", "At an office", "At an airport"],
+          "answer": 0,
+          "explain": "Nguyen 先生寫 Let's meet at the diner across from the hotel，Martin 女士也說會在那裡等他，所以是在小餐館。飯店在小餐館對面，是他和客戶見面的地方；辦公室和機場都沒有提到。"
+        },
+        {
+          "id": "d06-r1-q3",
+          "stem": "What is Mr. Nguyen going to do at two o'clock?",
+          "options": ["Leave for a trip", "Meet with a client", "Wait for Ms. Martin", "Make a checklist"],
+          "answer": 1,
+          "explain": "他寫 I have an appointment there with a client at two，所以兩點要和客戶見面。旅行還在計畫中，沒有說今天出發；等人的是 Martin 女士，時間是 3:15；檢查清單是他見面時要帶去的東西，不是兩點要做的事。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d06-p1",
+      "stem": "Mr. Weber is going to ___ the office at six.",
+      "options": ["leaves", "leaving", "leave", "left"],
+      "answer": 2,
+      "explain": "be going to 後面接動詞原形，所以用 leave。leaves 多了 s，leaving 是 V-ing，left 是過去式，都不能放在 going to 後面。"
+    },
+    {
+      "id": "d06-p2",
+      "stem": "Please ___ him to call the client today.",
+      "options": ["remind", "arrive", "finish", "wait"],
+      "answer": 0,
+      "explain": "remind 某人 to 加動詞，意思是提醒某人做某事。arrive 是抵達，後面不能直接接人；finish 是完成，不能「完成他」；wait 要說 wait for him，這裡少了 for。"
+    },
+    {
+      "id": "d06-p3",
+      "stem": "I have a doctor's ___ at ten tomorrow.",
+      "options": ["museum", "checklist", "holiday", "appointment"],
+      "answer": 3,
+      "explain": "句子說明天十點和醫生有關的安排，doctor's appointment 就是看診預約。museum 是博物館，checklist 是檢查清單，holiday 是假日，都不能用來說明天十點的看診安排。"
+    },
+    {
+      "id": "d06-p4",
+      "stem": "Ms. Khan ___ the new gallery tomorrow.",
+      "options": ["visited", "will visit", "visiting", "has visited"],
+      "answer": 1,
+      "explain": "tomorrow 是未來時間，所以用 will visit。visited 是過去式，has visited 表示已經去過，都不能搭配 tomorrow；visiting 前面少了 be 動詞。"
+    },
+    {
+      "id": "d06-p5",
+      "stem": "You can't enter the theater ___ a ticket.",
+      "options": ["during", "between", "until", "without"],
+      "answer": 3,
+      "explain": "沒有票就不能進劇院，所以用 without。during 是「在……期間」，後面要接一段期間或活動；between 是「在兩者之間」，這裡只有一張票；until 是「直到」，後面要接時間或事件，不能接一張票。"
+    },
+    {
+      "id": "d06-p6",
+      "stem": "I look forward to ___ you next week.",
+      "options": ["meet", "meeting", "met", "meets"],
+      "answer": 1,
+      "explain": "look forward to 的 to 是介系詞，後面接 V-ing，所以用 meeting。meet 是原形，met 是過去式，meets 是現在式單數，都不能接在這個 to 後面。"
+    }
+  ]
+}

@@ -1,0 +1,1215 @@
+{
+  "day": 15,
+  "title": "電子郵件與聯絡",
+  "goal": "能看懂簡單的工作郵件，並用祈使句和禮貌問句請對方幫忙。",
+  "words": [
+    {
+      "id": "w-message-n",
+      "word": "message",
+      "pos": "n.",
+      "ipa": "/ˈmesɪdʒ/",
+      "zh": "訊息、留言",
+      "example": {
+        "en": "Mr. Fischer is out, so please leave a message.",
+        "zh": "Fischer 先生外出了，請留言。"
+      },
+      "collocations": [
+        {
+          "en": "leave a message",
+          "zh": "留言"
+        },
+        {
+          "en": "take a message",
+          "zh": "幫人記下留言"
+        },
+        {
+          "en": "text message",
+          "zh": "簡訊"
+        }
+      ],
+      "usage": "電話語音信箱、請同事轉達事情的對話",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-reply-v",
+      "word": "reply",
+      "pos": "v. / n.",
+      "ipa": "/rɪˈplaɪ/",
+      "zh": "回覆",
+      "example": {
+        "en": "Please reply to this email with your answer by Friday.",
+        "zh": "請在星期五前回覆這封電子郵件，告訴我們你的答案。"
+      },
+      "collocations": [
+        {
+          "en": "reply to an email",
+          "zh": "回覆電子郵件"
+        },
+        {
+          "en": "wait for a reply",
+          "zh": "等候回覆"
+        }
+      ],
+      "usage": "郵件結尾請對方在期限前回信",
+      "note": "當動詞時，回覆的對象前面要加 to，例如 reply to the client。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-forward-v",
+      "word": "forward",
+      "pos": "v. / adv.",
+      "ipa": "/ˈfɔːrwɚd/",
+      "zh": "轉寄；向前",
+      "example": {
+        "en": "Tony sent me the photos, so I'll forward them to you.",
+        "zh": "Tony 把照片寄給我了，我會轉寄給你。"
+      },
+      "collocations": [
+        {
+          "en": "forward an email",
+          "zh": "轉寄郵件"
+        },
+        {
+          "en": "forward it to me",
+          "zh": "把它轉寄給我"
+        },
+        {
+          "en": "step forward",
+          "zh": "向前一步"
+        }
+      ],
+      "usage": "請同事把收到的郵件或檔案轉給別人",
+      "note": "片語 look forward to 的意思是「期待」，不是轉寄。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-attach-v",
+      "word": "attach",
+      "pos": "v.",
+      "ipa": "/əˈtætʃ/",
+      "zh": "附上、附加",
+      "example": {
+        "en": "Don't forget to attach your photo to the email.",
+        "zh": "別忘了把你的照片附在電子郵件裡。"
+      },
+      "collocations": [
+        {
+          "en": "attach a file",
+          "zh": "附上檔案"
+        },
+        {
+          "en": "attach a receipt",
+          "zh": "附上收據"
+        }
+      ],
+      "usage": "應徵工作或申請退款時，說明要附上哪些檔案",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-attachment-n",
+      "word": "attachment",
+      "pos": "n.",
+      "ipa": "/əˈtætʃmənt/",
+      "zh": "附件",
+      "example": {
+        "en": "The attachment in this email is too big to open.",
+        "zh": "這封電子郵件裡的附件太大，打不開。"
+      },
+      "collocations": [
+        {
+          "en": "see the attachment",
+          "zh": "請見附件"
+        },
+        {
+          "en": "open an attachment",
+          "zh": "打開附件"
+        },
+        {
+          "en": "email attachment",
+          "zh": "電子郵件附件"
+        }
+      ],
+      "usage": "郵件中請對方查看檔案；附件打不開的對話",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-contact-v",
+      "word": "contact",
+      "pos": "v. / n.",
+      "ipa": "/ˈkɑːntækt/",
+      "zh": "聯絡；聯絡人",
+      "example": {
+        "en": "If your order is late, contact our store by phone.",
+        "zh": "如果你訂的東西晚到了，請打電話聯絡我們店裡。"
+      },
+      "collocations": [
+        {
+          "en": "contact us by phone",
+          "zh": "用電話聯絡我們"
+        },
+        {
+          "en": "contact information",
+          "zh": "聯絡資訊"
+        },
+        {
+          "en": "business contact",
+          "zh": "生意上的聯絡人"
+        }
+      ],
+      "usage": "公告和廣告最後告訴讀者有問題該找誰",
+      "note": "當動詞時後面直接接人，不加 to 或 with，例如 contact me。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-confirm-v",
+      "word": "confirm",
+      "pos": "v.",
+      "ipa": "/kənˈfɝːm/",
+      "zh": "確認",
+      "example": {
+        "en": "Please call the hotel to confirm our room for tonight.",
+        "zh": "請打電話給飯店，確認我們今晚的房間。"
+      },
+      "collocations": [
+        {
+          "en": "confirm the date",
+          "zh": "確認日期"
+        },
+        {
+          "en": "confirm an appointment",
+          "zh": "確認預約"
+        }
+      ],
+      "usage": "看診前一天的提醒電話、訂房和訂票的確認信",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-request-n",
+      "word": "request",
+      "pos": "n. / v.",
+      "ipa": "/rɪˈkwest/",
+      "zh": "請求、要求",
+      "example": {
+        "en": "My boss said no to my request for a new chair.",
+        "zh": "我請求換一張新椅子，老闆沒有答應。"
+      },
+      "collocations": [
+        {
+          "en": "request a refund",
+          "zh": "要求退款"
+        },
+        {
+          "en": "a request for information",
+          "zh": "索取資料的請求"
+        }
+      ],
+      "usage": "向客服要求退款、向供應商索取資料的郵件",
+      "note": "當名詞時說 a request for，當動詞時後面直接接東西，不加 for。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-information-n",
+      "word": "information",
+      "pos": "n.",
+      "ipa": "/ˌɪnfɚˈmeɪʃn/",
+      "zh": "資訊",
+      "example": {
+        "en": "This page has information about our hours, prices, and address.",
+        "zh": "這一頁有我們的營業時間、價格和地址等資訊。"
+      },
+      "collocations": [
+        {
+          "en": "more information",
+          "zh": "更多資訊"
+        },
+        {
+          "en": "personal information",
+          "zh": "個人資料"
+        },
+        {
+          "en": "information desk",
+          "zh": "服務台"
+        }
+      ],
+      "usage": "廣告和公告的最後一句，說明到哪裡查更多資料",
+      "note": "不可數名詞，不加 s，也不說 an information。",
+      "category": "business",
+      "difficulty": 1
+    },
+    {
+      "id": "w-detail-n",
+      "word": "detail",
+      "pos": "n.",
+      "ipa": "/ˈdiːteɪl/",
+      "zh": "細節",
+      "example": {
+        "en": "Chloe told us every detail of her trip, hour by hour.",
+        "zh": "Chloe 把旅行的每個細節都告訴我們，連每個小時做了什麼都說了。"
+      },
+      "collocations": [
+        {
+          "en": "for more details",
+          "zh": "想知道更多細節"
+        },
+        {
+          "en": "in detail",
+          "zh": "詳細地"
+        },
+        {
+          "en": "order details",
+          "zh": "訂單明細"
+        }
+      ],
+      "usage": "活動公告請讀者到網站查看詳細內容",
+      "note": "指「詳細資料」時，常用複數 details；重音也可以放在後面，唸成 /dɪˈteɪl/。",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-subject-n",
+      "word": "subject",
+      "pos": "n.",
+      "ipa": "/ˈsʌbdʒekt/",
+      "zh": "主旨、主題",
+      "example": {
+        "en": "The email had no subject, so I didn't know its topic.",
+        "zh": "那封電子郵件沒有主旨，所以我不知道它在談什麼。"
+      },
+      "collocations": [
+        {
+          "en": "subject line",
+          "zh": "主旨欄"
+        },
+        {
+          "en": "change the subject",
+          "zh": "換個話題"
+        }
+      ],
+      "usage": "Part 7 郵件開頭的 Subject 欄，先看就能知道全文重點",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-address-n",
+      "word": "address",
+      "pos": "n. / v.",
+      "ipa": "/əˈdres/",
+      "zh": "地址；處理（問題）",
+      "example": {
+        "en": "Write the address clearly so the package arrives at your house.",
+        "zh": "把地址寫清楚，包裹才能送到你家。"
+      },
+      "collocations": [
+        {
+          "en": "your home address",
+          "zh": "你家的地址"
+        },
+        {
+          "en": "email address",
+          "zh": "電子郵件地址"
+        },
+        {
+          "en": "address a problem",
+          "zh": "處理問題"
+        }
+      ],
+      "usage": "填寫送貨資料；主管說明如何處理顧客的問題",
+      "note": "當「地址」時，也有人把重音放在前面，唸成 /ˈædres/。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-notify-v",
+      "word": "notify",
+      "pos": "v.",
+      "ipa": "/ˈnoʊtɪfaɪ/",
+      "zh": "通知",
+      "example": {
+        "en": "The bank will notify you by email when your card is ready.",
+        "zh": "你的卡片準備好時，銀行會用電子郵件通知你。"
+      },
+      "collocations": [
+        {
+          "en": "notify the manager",
+          "zh": "通知經理"
+        },
+        {
+          "en": "notify customers of a change",
+          "zh": "通知顧客有變動"
+        }
+      ],
+      "usage": "規定中說明發生狀況時要告訴誰",
+      "note": "後面先接人，再用 of 接事情：notify someone of something。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-respond-v",
+      "word": "respond",
+      "pos": "v.",
+      "ipa": "/rɪˈspɑːnd/",
+      "zh": "回應、做出反應",
+      "example": {
+        "en": "The store responded to my question in only ten minutes.",
+        "zh": "那家店只花十分鐘就回應了我的問題。"
+      },
+      "collocations": [
+        {
+          "en": "respond quickly",
+          "zh": "很快回應"
+        },
+        {
+          "en": "respond to a question",
+          "zh": "回應問題"
+        }
+      ],
+      "usage": "客服說明多久會處理顧客的來信",
+      "note": "回應的對象前面要加 to，例如 respond to a customer。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-regarding-prep",
+      "word": "regarding",
+      "pos": "prep.",
+      "ipa": "/rɪˈɡɑːrdɪŋ/",
+      "zh": "關於",
+      "example": {
+        "en": "I have a question regarding the price of this table.",
+        "zh": "我有一個關於這張桌子價格的問題。"
+      },
+      "collocations": [
+        {
+          "en": "regarding your order",
+          "zh": "關於您的訂單"
+        },
+        {
+          "en": "questions regarding the schedule",
+          "zh": "關於行程的問題"
+        }
+      ],
+      "usage": "正式郵件的主旨和第一句，說明為什麼寫信",
+      "note": "意思和 about 相同，但語氣比較正式。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-inbox-n",
+      "word": "inbox",
+      "pos": "n.",
+      "ipa": "/ˈɪnbɑːks/",
+      "zh": "收件匣",
+      "example": {
+        "en": "After my holiday, there were 200 new emails in my inbox.",
+        "zh": "放完假後，我的收件匣裡有 200 封新郵件。"
+      },
+      "collocations": [
+        {
+          "en": "check your inbox",
+          "zh": "查看你的收件匣"
+        },
+        {
+          "en": "a full inbox",
+          "zh": "滿了的收件匣"
+        }
+      ],
+      "usage": "說明有沒有收到郵件、請對方查收確認信",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-sender-n",
+      "word": "sender",
+      "pos": "n.",
+      "ipa": "/ˈsendɚ/",
+      "zh": "寄件者",
+      "example": {
+        "en": "Look at the sender's name before you open a strange email.",
+        "zh": "打開奇怪的電子郵件之前，先看寄件者的名字。"
+      },
+      "collocations": [
+        {
+          "en": "return to sender",
+          "zh": "退回給寄件者"
+        },
+        {
+          "en": "the sender's address",
+          "zh": "寄件者的地址"
+        }
+      ],
+      "usage": "包裹表格上的寄件欄位、電腦安全的提醒",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-recipient-n",
+      "word": "recipient",
+      "pos": "n.",
+      "ipa": "/rɪˈsɪpiənt/",
+      "zh": "收件者",
+      "example": {
+        "en": "The letter had the wrong address and never got to the recipient.",
+        "zh": "那封信的地址寫錯了，一直沒有送到收件者手上。"
+      },
+      "collocations": [
+        {
+          "en": "the recipient's name",
+          "zh": "收件者的姓名"
+        },
+        {
+          "en": "email recipient",
+          "zh": "電子郵件收件者"
+        }
+      ],
+      "usage": "郵局或快遞的寄送表格，和 sender 成對出現",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-delete-v",
+      "word": "delete",
+      "pos": "v.",
+      "ipa": "/dɪˈliːt/",
+      "zh": "刪除",
+      "example": {
+        "en": "My phone was full, so I deleted some old photos.",
+        "zh": "我的手機滿了，所以我刪除了一些舊照片。"
+      },
+      "collocations": [
+        {
+          "en": "delete a file",
+          "zh": "刪除檔案"
+        },
+        {
+          "en": "delete a message",
+          "zh": "刪除訊息"
+        }
+      ],
+      "usage": "電腦問題的對話，例如不小心刪掉檔案",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-subscribe-v",
+      "word": "subscribe",
+      "pos": "v.",
+      "ipa": "/səbˈskraɪb/",
+      "zh": "訂閱",
+      "example": {
+        "en": "Many office workers subscribe to this magazine and get it every month.",
+        "zh": "很多上班族訂閱這本雜誌，每個月都會收到。"
+      },
+      "collocations": [
+        {
+          "en": "subscribe to a magazine",
+          "zh": "訂閱雜誌"
+        },
+        {
+          "en": "subscribe to a newsletter",
+          "zh": "訂閱電子報"
+        }
+      ],
+      "usage": "雜誌和網站的廣告，鼓勵讀者訂閱並享有優惠",
+      "note": "訂閱的東西前面要加 to。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-unsubscribe-v",
+      "word": "unsubscribe",
+      "pos": "v.",
+      "ipa": "/ˌʌnsəbˈskraɪb/",
+      "zh": "取消訂閱",
+      "example": {
+        "en": "To stop getting our emails, click here to unsubscribe.",
+        "zh": "如果不想再收到我們的電子郵件，請點這裡取消訂閱。"
+      },
+      "collocations": [
+        {
+          "en": "unsubscribe from a newsletter",
+          "zh": "取消訂閱電子報"
+        },
+        {
+          "en": "unsubscribe at any time",
+          "zh": "隨時取消訂閱"
+        }
+      ],
+      "usage": "廣告郵件最下方的小字說明",
+      "note": "後面用 from，和 subscribe to 不同。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-correspondence-n",
+      "word": "correspondence",
+      "pos": "n.",
+      "ipa": "/ˌkɔːrəˈspɑːndəns/",
+      "zh": "往來信件",
+      "example": {
+        "en": "Keep all correspondence with the client, both letters and emails.",
+        "zh": "和客戶的所有往來信件都要留著，包括信件和電子郵件。"
+      },
+      "collocations": [
+        {
+          "en": "business correspondence",
+          "zh": "商業書信"
+        },
+        {
+          "en": "correspondence with a client",
+          "zh": "和客戶的往來信件"
+        }
+      ],
+      "usage": "祕書或助理的徵才廣告，說明要處理公司信件",
+      "note": "這個意思是不可數名詞，不加 s。",
+      "category": "business",
+      "difficulty": 5
+    },
+    {
+      "id": "w-response-n",
+      "word": "response",
+      "pos": "n.",
+      "ipa": "/rɪˈspɑːns/",
+      "zh": "答覆、反應",
+      "example": {
+        "en": "I wrote to the hotel two days ago but got no response.",
+        "zh": "我兩天前寫信給飯店，但沒有得到答覆。"
+      },
+      "collocations": [
+        {
+          "en": "a quick response",
+          "zh": "快速的回應"
+        },
+        {
+          "en": "in response to your email",
+          "zh": "回覆您的電子郵件"
+        }
+      ],
+      "usage": "感謝對方很快回信、說明顧客對新產品的反應",
+      "note": "這是名詞，動詞是 respond。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-mail-n",
+      "word": "mail",
+      "pos": "n. / v.",
+      "ipa": "/meɪl/",
+      "zh": "郵件；郵寄",
+      "example": {
+        "en": "Are there any letters for me in the mail today?",
+        "zh": "今天的郵件裡有我的信嗎？"
+      },
+      "collocations": [
+        {
+          "en": "check the mail",
+          "zh": "查看信件"
+        },
+        {
+          "en": "mail a letter",
+          "zh": "寄信"
+        },
+        {
+          "en": "by mail",
+          "zh": "用郵寄的方式"
+        }
+      ],
+      "usage": "說明文件或商品用什麼方式寄送",
+      "note": "當名詞時不可數，不加 s。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-stamp-n",
+      "word": "stamp",
+      "pos": "n.",
+      "ipa": "/stæmp/",
+      "zh": "郵票；印章",
+      "example": {
+        "en": "You need a stamp on that envelope before you send it.",
+        "zh": "那個信封要貼郵票才能寄。"
+      },
+      "collocations": [
+        {
+          "en": "buy some stamps",
+          "zh": "買幾張郵票"
+        },
+        {
+          "en": "put a stamp on an envelope",
+          "zh": "在信封上貼郵票"
+        },
+        {
+          "en": "a date stamp",
+          "zh": "日期章"
+        }
+      ],
+      "usage": "郵局櫃檯的對話",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-reach-v",
+      "word": "reach",
+      "pos": "v.",
+      "ipa": "/riːtʃ/",
+      "zh": "聯絡到；抵達；伸手拿",
+      "example": {
+        "en": "I can't reach Aisha because her phone is off.",
+        "zh": "我聯絡不到 Aisha，因為她的手機關機了。"
+      },
+      "collocations": [
+        {
+          "en": "reach me by email",
+          "zh": "用電子郵件聯絡我"
+        },
+        {
+          "en": "reach the airport",
+          "zh": "抵達機場"
+        },
+        {
+          "en": "reach for a book",
+          "zh": "伸手拿書"
+        }
+      ],
+      "usage": "留下聯絡方式；Part 1 照片中伸手拿東西的人",
+      "note": "當「聯絡到」和「抵達」時直接接人或地點，不加 to。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-online-adj",
+      "word": "online",
+      "pos": "adj.",
+      "ipa": "/ˌɑːnˈlaɪn/",
+      "zh": "線上的、網路上的",
+      "example": {
+        "en": "Ryan is taking an online class, so he studies at home.",
+        "zh": "Ryan 正在上網路課程，所以他在家裡學習。"
+      },
+      "collocations": [
+        {
+          "en": "online store",
+          "zh": "網路商店"
+        },
+        {
+          "en": "online form",
+          "zh": "線上表格"
+        }
+      ],
+      "usage": "網路購物、線上報名的說明",
+      "note": "也可以當副詞，例如 buy tickets online。",
+      "category": "shopping",
+      "difficulty": 1
+    },
+    {
+      "id": "w-website-n",
+      "word": "website",
+      "pos": "n.",
+      "ipa": "/ˈwebsaɪt/",
+      "zh": "網站",
+      "example": {
+        "en": "On our website, you can see pictures of every room.",
+        "zh": "在我們的網站上，你可以看到每個房間的照片。"
+      },
+      "collocations": [
+        {
+          "en": "visit our website",
+          "zh": "瀏覽我們的網站"
+        },
+        {
+          "en": "company website",
+          "zh": "公司網站"
+        }
+      ],
+      "usage": "廣告和語音公告請聽眾上網查看內容",
+      "category": "business",
+      "difficulty": 1
+    },
+    {
+      "id": "w-as-soon-as-possible-phr",
+      "word": "as soon as possible",
+      "pos": "phr.",
+      "ipa": "/əz ˌsuːn əz ˈpɑːsəbl/",
+      "zh": "盡快",
+      "example": {
+        "en": "The client is waiting, so send the file as soon as possible.",
+        "zh": "客戶正在等，所以請盡快把檔案寄出去。"
+      },
+      "collocations": [
+        {
+          "en": "reply as soon as possible",
+          "zh": "盡快回覆"
+        },
+        {
+          "en": "call me as soon as possible",
+          "zh": "盡快打電話給我"
+        }
+      ],
+      "usage": "郵件和電話留言中請對方趕快處理",
+      "note": "常縮寫成 ASAP。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-sincerely-adv",
+      "word": "sincerely",
+      "pos": "adv.",
+      "ipa": "/sɪnˈsɪrli/",
+      "zh": "真誠地、衷心地",
+      "example": {
+        "en": "We sincerely thank you for your help and your kindness.",
+        "zh": "我們衷心感謝您的幫助和好意。"
+      },
+      "collocations": [
+        {
+          "en": "sincerely thank you",
+          "zh": "衷心感謝您"
+        },
+        {
+          "en": "Sincerely yours",
+          "zh": "敬上（信末用語）"
+        }
+      ],
+      "usage": "正式信件的最後，後面接寄件者的名字",
+      "note": "信末單獨寫 Sincerely, 時，意思是「敬上」。",
+      "category": "business",
+      "difficulty": 4
+    }
+  ],
+  "grammar": {
+    "title": "祈使句與禮貌請求",
+    "points": [
+      {
+        "heading": "請對方做事：用動詞原形開頭",
+        "body": "叫對方做某件事時，不用寫主詞 you，直接用動詞原形開頭，這就是祈使句。be 動詞的原形是 be，所以說 Be careful。前面加 Please 會比較客氣，後面的動詞還是用原形。",
+        "examples": [
+          {
+            "en": "Check your inbox.",
+            "zh": "查看你的收件匣。"
+          },
+          {
+            "en": "Please sign your name here.",
+            "zh": "請在這裡簽名。"
+          },
+          {
+            "en": "Be on time for the meeting.",
+            "zh": "開會要準時。"
+          }
+        ]
+      },
+      {
+        "heading": "請對方不要做：Don't＋動詞原形",
+        "body": "在動詞原形前面加 Don't，就是「不要做」。公告和正式信件常寫成完整的 Do not。遇到 be 動詞時也一樣，說 Don't be。",
+        "examples": [
+          {
+            "en": "Don't delete this message.",
+            "zh": "不要刪除這則訊息。"
+          },
+          {
+            "en": "Do not use this elevator today.",
+            "zh": "今天請勿使用這部電梯。"
+          },
+          {
+            "en": "Please don't be late.",
+            "zh": "請不要遲到。"
+          }
+        ]
+      },
+      {
+        "heading": "更客氣的請求：Could you、Would you＋動詞原形",
+        "body": "用問句請人幫忙會更有禮貌。Can you、Could you、Would you 後面都接動詞原形，其中 Could 和 Would 比 Can 更客氣，在這裡不是指過去的事。有一個常見的例外：Would you mind 後面的動詞要加 ing，意思是「你介意……嗎？」，回答 Not at all 表示「不介意、可以」。",
+        "examples": [
+          {
+            "en": "Could you call me after lunch?",
+            "zh": "你可以午餐後打電話給我嗎？"
+          },
+          {
+            "en": "Would you please wait outside?",
+            "zh": "請您在外面等候好嗎？"
+          },
+          {
+            "en": "Would you mind closing the door?",
+            "zh": "你介意關一下門嗎？"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d15-g1",
+        "stem": "Please ___ your name and address on this form.",
+        "options": [
+          "writes",
+          "writing",
+          "write",
+          "to write"
+        ],
+        "answer": 2,
+        "explain": "這句請對方做事，沒有主詞，Please 後面用動詞原形 write。writes 要配 he、she 這類主詞；writing 前面需要 be 動詞；to write 不能單獨當句子的動詞。"
+      },
+      {
+        "id": "d15-g2",
+        "stem": "___ open this attachment. It is not safe.",
+        "options": [
+          "Don't",
+          "Doesn't",
+          "Not",
+          "No"
+        ],
+        "answer": 0,
+        "explain": "後句說附件不安全，所以要叫對方不要打開，用 Don't 加動詞原形 open。Doesn't 要配 he、she 這類主詞，不能用來開頭下指令；Not 和 No 不能直接放在動詞原形前面表示「不要」。"
+      },
+      {
+        "id": "d15-g3",
+        "stem": "Could you ___ this letter for me?",
+        "options": [
+          "mails",
+          "mail",
+          "mailed",
+          "mailing"
+        ],
+        "answer": 1,
+        "explain": "Could you 後面接動詞原形，所以用 mail（郵寄）。mails 是配單數主詞的形式；mailed 是過去式，但這裡的 Could 是客氣的說法，不是在談過去；mailing 不能直接接在 Could you 後面。"
+      },
+      {
+        "id": "d15-g4",
+        "stem": "Would you mind ___ me the details by email?",
+        "options": [
+          "send",
+          "sends",
+          "sent",
+          "sending"
+        ],
+        "answer": 3,
+        "explain": "Would you mind 後面的動詞要加 ing，所以用 sending。send 是原形，要像 Would you send 或 Could you send 這樣，直接接在 you 後面才對，這句多了 mind，所以不行；sends 是配單數主詞的現在式，sent 是過去式，都不能接在 mind 後面。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d15-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Could you forward that email to me?"
+        }
+      ],
+      "scriptZh": "你可以把那封電子郵件轉寄給我嗎？（A）沿著走廊直走。（B）當然，我現在就處理。（C）這是一台新電腦。",
+      "questions": [
+        {
+          "id": "d15-l1-q1",
+          "options": [
+            "Go straight down the hall.",
+            "Sure, I'll do it now.",
+            "It's a new computer."
+          ],
+          "answer": 1,
+          "explain": "Could you 是請對方幫忙，B 用 Sure 答應，並說現在就處理。A 是在指路，利用 forward 也有「向前」的意思來混淆；C 說的是電腦，沒有回答要不要轉寄。"
+        }
+      ]
+    },
+    {
+      "id": "d15-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "How can I contact Ms. Walsh?"
+        }
+      ],
+      "scriptZh": "我要怎麼聯絡 Walsh 女士？（A）是的，她是我的經理。（B）合約在你的桌上。（C）打她辦公室的電話看看。",
+      "questions": [
+        {
+          "id": "d15-l2-q1",
+          "options": [
+            "Yes, she's my manager.",
+            "The contract is on your desk.",
+            "Try her office phone."
+          ],
+          "answer": 2,
+          "explain": "How 問聯絡的方法，C 建議打辦公室電話。How 問句不能用 A 的 Yes 回答；B 的 contract 是「合約」，和 contact 發音相近，但意思不同。"
+        }
+      ]
+    },
+    {
+      "id": "d15-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Would you mind checking this email for me?"
+        }
+      ],
+      "scriptZh": "你介意幫我檢查這封電子郵件嗎？（A）不介意，沒問題。（B）我是用支票付款的。（C）今天的郵件來晚了。",
+      "questions": [
+        {
+          "id": "d15-l3-q1",
+          "options": [
+            "No, not at all.",
+            "I paid by check.",
+            "The mail is late today."
+          ],
+          "answer": 0,
+          "explain": "Would you mind 問的是「你介意嗎」，所以 A 的 not at all 表示不介意、願意幫忙。B 的 check 是「支票」，和問句的 checking（檢查）意思不同；C 用 mail 和 email 的相近發音混淆，沒有回答要不要幫忙。"
+        }
+      ]
+    },
+    {
+      "id": "d15-l4",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Did you get my message?"
+        }
+      ],
+      "scriptZh": "你有收到我的訊息嗎？（A）在網站上。（B）沒有，我的手機關機了。（C）他今天早上很早就離開了。",
+      "questions": [
+        {
+          "id": "d15-l4-q1",
+          "options": [
+            "On the website.",
+            "No, my phone was off.",
+            "He left early this morning."
+          ],
+          "answer": 1,
+          "explain": "Did you 開頭的問句可以用 Yes 或 No 回答，B 說沒有收到，還說明原因是手機關機。A 回答的是地點；C 的 He 在問句中沒有對應的人，left 是「離開」，只是讓人聯想到 leave a message。"
+        }
+      ]
+    },
+    {
+      "id": "d15-l5",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Hi, Paul. I got your email, but I can't open the attachment."
+        },
+        {
+          "speaker": "M1",
+          "text": "Oh, I'm sorry. Is that the price list for our new lamps?"
+        },
+        {
+          "speaker": "W1",
+          "text": "Yes. Could you send it again, please? I'm meeting a client at two."
+        },
+        {
+          "speaker": "M1",
+          "text": "Sure, Aisha. I'll email you a new file right away."
+        },
+        {
+          "speaker": "W1",
+          "text": "Thank you. I'll check my inbox in a few minutes."
+        }
+      ],
+      "scriptZh": "女：嗨，Paul。我收到你的電子郵件了，但是附件打不開。男：喔，抱歉。是我們新檯燈的價目表嗎？女：對。可以請你再寄一次嗎？我兩點要和客戶見面。男：當然可以，Aisha。我馬上用電子郵件寄一個新的檔案給你。女：謝謝。我過幾分鐘會查看收件匣。",
+      "questions": [
+        {
+          "id": "d15-l5-q1",
+          "stem": "What is the woman's problem?",
+          "options": [
+            "She lost her phone.",
+            "She is late for a meeting.",
+            "She cannot open a file.",
+            "She forgot a client's name."
+          ],
+          "answer": 2,
+          "explain": "女子說 I can't open the attachment，附件就是郵件裡的檔案，所以選 C。A，對話中沒有提到手機；B，她兩點才要見客戶，並沒有遲到；D，她提到客戶，但沒有說忘記名字。"
+        },
+        {
+          "id": "d15-l5-q2",
+          "stem": "What will the woman do at two o'clock?",
+          "options": [
+            "Meet with a client",
+            "Go to a lamp store",
+            "Leave the office early",
+            "Have a job interview"
+          ],
+          "answer": 0,
+          "explain": "女子說 I'm meeting a client at two，所以選 A。B，檯燈是價目表上的產品，她沒有說要去店裡；C 的提早離開和 D 的工作面試都沒有提到。"
+        },
+        {
+          "id": "d15-l5-q3",
+          "stem": "What will the man probably do next?",
+          "options": [
+            "Call a client",
+            "Print a price list",
+            "Order new lamps",
+            "Send an email"
+          ],
+          "answer": 3,
+          "explain": "男子說 I'll email you a new file right away，所以選 D。A，客戶是女子要見的人，男子沒有說要打電話；B，價目表是要用電子郵件寄的，沒有說要列印；C，他只是問價目表是不是新檯燈的，沒有要訂購。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d15-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "email",
+          "text": "To: Sales Department, Summit Electronics\nFrom: Fatima Hassan, Brightway Foods\nSubject: Request for product catalog\n\nDear Sales Team,\n\nI am the office manager at Brightway Foods. We are opening a new branch in May. We need ten laptops and two printers for it. I looked at your website, but I could not find any prices.\n\nCould you please send me your product catalog with a price list? Please do not mail a paper copy. Just attach the file to your reply. I also have a question regarding delivery. How many days does it usually take?\n\nPlease respond by March 20. You can also reach me at 555-0142.\n\nSincerely,\nFatima Hassan"
+        }
+      ],
+      "documentZh": "收件人：Summit Electronics 業務部。寄件人：Brightway Foods 的 Fatima Hassan。主旨：索取產品目錄。業務團隊您好，我是 Brightway Foods 的辦公室經理。我們五月要開一家新分店，店裡需要十台筆記型電腦和兩台印表機。我看過貴公司的網站，但找不到任何價格。可以請您寄給我附有價目表的產品目錄嗎？請不要郵寄紙本，只要把檔案附在回信裡就可以了。我還有一個關於送貨的問題：通常需要幾天？請在 3 月 20 日前回覆。您也可以打 555-0142 聯絡我。Fatima Hassan 敬上。",
+      "questions": [
+        {
+          "id": "d15-r1-q1",
+          "stem": "Why did Ms. Hassan write the email?",
+          "options": [
+            "To return two printers",
+            "To ask for a catalog",
+            "To confirm an order",
+            "To apply for a job"
+          ],
+          "answer": 1,
+          "explain": "主旨是 Request for product catalog，內文也寫 Could you please send me your product catalog，所以是索取目錄。兩台印表機是她需要的東西，不是要退貨；她還在查價格，沒有訂購，所以不是確認訂單；信中也沒有提到應徵工作。"
+        },
+        {
+          "id": "d15-r1-q2",
+          "stem": "What will Brightway Foods do in May?",
+          "options": [
+            "Change its website",
+            "Sell laptops online",
+            "Hire a new manager",
+            "Open a new branch"
+          ],
+          "answer": 3,
+          "explain": "文中寫 We are opening a new branch in May，所以是開新分店。網站是 Summit Electronics 的，沒有說要更改；筆記型電腦是 Brightway Foods 要買的，不是要賣的；經理是寄件人自己，文中沒有說要找新經理。"
+        },
+        {
+          "id": "d15-r1-q3",
+          "stem": "What could Ms. Hassan not find on the website?",
+          "options": [
+            "Prices",
+            "A phone number",
+            "Photos of products",
+            "The company's address"
+          ],
+          "answer": 0,
+          "explain": "文中寫 I looked at your website, but I could not find any prices，所以她找不到的是價格。信中的電話號碼是她自己的；產品照片和公司地址都沒有提到。"
+        },
+        {
+          "id": "d15-r1-q4",
+          "stem": "How does Ms. Hassan want to receive the catalog?",
+          "options": [
+            "By mail",
+            "In person",
+            "By email",
+            "By text message"
+          ],
+          "answer": 2,
+          "explain": "文中寫 Just attach the file to your reply，要對方把檔案附在回信裡，所以是用電子郵件。她特別說 do not mail a paper copy，所以不是郵寄；親自拿和簡訊都沒有提到。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d15-p1",
+      "stem": "Please ___ the file to your email before you send it.",
+      "options": [
+        "arrive",
+        "attach",
+        "reply",
+        "agree"
+      ],
+      "answer": 1,
+      "explain": "attach A to B 是「把 A 附在 B 上」，把檔案附在郵件裡，所以選 attach。arrive（抵達）和 agree（同意）後面不能直接接 the file；reply（回覆）要說 reply to，也不能直接接檔案。"
+    },
+    {
+      "id": "d15-p2",
+      "stem": "___ careful when you open emails from people you don't know.",
+      "options": [
+        "Be",
+        "Is",
+        "Are",
+        "Being"
+      ],
+      "answer": 0,
+      "explain": "這句提醒對方小心，沒有主詞，是祈使句，要用原形 Be 開頭。Is 和 Are 前面都需要主詞，而且這句不是疑問句；用 Being 開頭的話，整句就沒有主要動詞了。"
+    },
+    {
+      "id": "d15-p3",
+      "stem": "Would you please ___ the time of the meeting?",
+      "options": [
+        "confirms",
+        "confirmed",
+        "confirm",
+        "confirming"
+      ],
+      "answer": 2,
+      "explain": "Would you please 後面接動詞原形，所以用 confirm。confirms 是配單數主詞的形式；confirmed 是過去式，但這裡是客氣的請求，不是談過去；confirming 要用在 Would you mind 後面，這句沒有 mind。"
+    },
+    {
+      "id": "d15-p4",
+      "stem": "For more ___, please visit our website.",
+      "options": [
+        "inform",
+        "informed",
+        "informs",
+        "information"
+      ],
+      "answer": 3,
+      "explain": "For more 後面要接名詞，所以用 information，意思是「想知道更多資訊」。inform 和 informs 都是動詞「通知」；informed 是動詞的過去式，或是形容詞「了解情況的」，都不能當這裡的名詞。"
+    },
+    {
+      "id": "d15-p5",
+      "stem": "If you have questions ___ your order, please call us.",
+      "options": [
+        "across",
+        "regarding",
+        "until",
+        "between"
+      ],
+      "answer": 1,
+      "explain": "questions regarding your order 是「關於您訂單的問題」，所以選 regarding。across 是「橫越」，until 是「直到」，後面接時間；between 是「在兩者之間」，這裡只有一份訂單，意思都不通。"
+    },
+    {
+      "id": "d15-p6",
+      "stem": "The ___ wrote the wrong address, so the package came back.",
+      "options": [
+        "sender",
+        "stamp",
+        "inbox",
+        "website"
+      ],
+      "answer": 0,
+      "explain": "寫地址的是人，包裹退回來，可見是寄件者寫錯，所以選 sender。stamp 是郵票、inbox 是收件匣、website 是網站，都不是人，不會自己寫地址。"
+    },
+    {
+      "id": "d15-p7",
+      "stem": "You can ___ our office by phone from nine to five.",
+      "options": [
+        "arrive",
+        "respond",
+        "reply",
+        "reach"
+      ],
+      "answer": 3,
+      "explain": "reach 可以直接接人或單位，reach our office by phone 是「打電話聯絡我們辦公室」。respond（回應）和 reply（回覆）後面要先加 to；arrive（抵達）後面要先加 at，而且「用電話抵達」意思也不通。"
+    },
+    {
+      "id": "d15-p8",
+      "stem": "Please do not reply ___ this email. No one checks this inbox.",
+      "options": [
+        "of",
+        "for",
+        "to",
+        "into"
+      ],
+      "answer": 2,
+      "explain": "reply 要用 to 接回覆的對象，reply to this email 是「回覆這封電子郵件」。of 是「……的」，for 是「為了」，into 是「進到……裡面」，都不能和 reply 搭配表示回覆的對象。"
+    }
+  ]
+}

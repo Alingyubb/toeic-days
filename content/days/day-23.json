@@ -1,0 +1,926 @@
+{
+  "day": 23,
+  "title": "顧客服務",
+  "goal": "能聽懂退換貨和客服電話，並用比較級比較兩個人或兩樣東西。",
+  "words": [
+    {
+      "id": "w-service-n",
+      "word": "service",
+      "pos": "n.",
+      "ipa": "/ˈsɝːvɪs/",
+      "zh": "服務",
+      "example": {
+        "en": "The food was good, but the service was slow.",
+        "zh": "食物很好吃，但是服務很慢。"
+      },
+      "collocations": [
+        { "en": "customer service", "zh": "顧客服務、客服" },
+        { "en": "service desk", "zh": "服務台" },
+        { "en": "provide a service", "zh": "提供服務" }
+      ],
+      "usage": "餐廳和飯店評論、客服電話",
+      "category": "business",
+      "difficulty": 1
+    },
+    {
+      "id": "w-complaint-n",
+      "word": "complaint",
+      "pos": "n.",
+      "ipa": "/kəmˈpleɪnt/",
+      "zh": "投訴（名詞）、客訴",
+      "example": {
+        "en": "Two guests made a complaint about their dirty room.",
+        "zh": "兩位房客投訴房間很髒。"
+      },
+      "collocations": [
+        { "en": "a customer complaint", "zh": "顧客投訴" },
+        { "en": "make a complaint", "zh": "提出投訴" },
+        { "en": "a letter of complaint", "zh": "投訴信" }
+      ],
+      "usage": "Part 6、7 顧客投訴信和公司的回信",
+      "note": "字尾有 t 的是名詞；動詞是 complain。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-solve-v",
+      "word": "solve",
+      "pos": "v.",
+      "ipa": "/sɑːlv/",
+      "zh": "解決（問題、難題）",
+      "example": {
+        "en": "A new battery solved the problem with my phone.",
+        "zh": "換了新電池，我手機的問題就解決了。"
+      },
+      "collocations": [
+        { "en": "solve a problem", "zh": "解決問題" },
+        { "en": "easy to solve", "zh": "容易解決的" }
+      ],
+      "usage": "Part 3 同事討論怎麼處理問題",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-issue-n",
+      "word": "issue",
+      "pos": "n. / v.",
+      "ipa": "/ˈɪʃuː/",
+      "zh": "問題、議題；發行、核發",
+      "example": {
+        "en": "Our website is down because of a technical issue.",
+        "zh": "我們的網站因為技術問題無法使用。"
+      },
+      "collocations": [
+        { "en": "a technical issue", "zh": "技術問題" },
+        { "en": "an important issue", "zh": "重要的議題" },
+        { "en": "issue a refund", "zh": "辦理退款" }
+      ],
+      "usage": "系統故障公告、會議討論的事項",
+      "note": "當名詞也可以指雜誌的「一期」，例如 the May issue（五月號）。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-support-v",
+      "word": "support",
+      "pos": "v. / n.",
+      "ipa": "/səˈpɔːrt/",
+      "zh": "支持、支援",
+      "example": {
+        "en": "My family supported me when I lost my job.",
+        "zh": "我失業的時候，家人一直支持我。"
+      },
+      "collocations": [
+        { "en": "technical support", "zh": "技術支援" },
+        { "en": "customer support", "zh": "客戶支援、客服" },
+        { "en": "support a plan", "zh": "支持一項計畫" }
+      ],
+      "usage": "電腦出問題時聯絡的部門、會議中表示贊成",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-satisfy-v",
+      "word": "satisfy",
+      "pos": "v.",
+      "ipa": "/ˈsætɪsfaɪ/",
+      "zh": "使滿意、滿足",
+      "example": {
+        "en": "Good food and low prices will satisfy most customers.",
+        "zh": "好吃的食物和便宜的價格會讓大多數顧客滿意。"
+      },
+      "collocations": [
+        { "en": "satisfy customers", "zh": "讓顧客滿意" },
+        { "en": "satisfy a need", "zh": "滿足需求" }
+      ],
+      "usage": "公司介紹、說明如何留住顧客",
+      "note": "後面接人時，意思是「讓那個人滿意」，不是「對那個人滿意」。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-satisfaction-n",
+      "word": "satisfaction",
+      "pos": "n.",
+      "ipa": "/ˌsætɪsˈfækʃn/",
+      "zh": "滿意、滿意度",
+      "example": {
+        "en": "Customer satisfaction went up after we cut our prices.",
+        "zh": "我們降價之後，顧客滿意度上升了。"
+      },
+      "collocations": [
+        { "en": "customer satisfaction", "zh": "顧客滿意度" },
+        { "en": "job satisfaction", "zh": "工作滿意度" }
+      ],
+      "usage": "顧客問卷、業績報告",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-refund-n",
+      "word": "refund",
+      "pos": "n. / v.",
+      "ipa": "/ˈriːfʌnd/",
+      "zh": "退款",
+      "example": {
+        "en": "The shoes were too small, so I asked for a refund.",
+        "zh": "鞋子太小了，所以我要求退款。"
+      },
+      "collocations": [
+        { "en": "get a full refund", "zh": "拿到全額退款" },
+        { "en": "ask for a refund", "zh": "要求退款" }
+      ],
+      "usage": "Part 3 退貨對話、商店的退貨規定",
+      "note": "名詞重音在前面，動詞重音在後面，唸 /rɪˈfʌnd/。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-exchange-v",
+      "word": "exchange",
+      "pos": "v. / n.",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "zh": "更換、交換",
+      "example": {
+        "en": "Could I exchange this blue cup for a red one?",
+        "zh": "我可以把這個藍色杯子換成紅色的嗎？"
+      },
+      "collocations": [
+        { "en": "exchange this shirt", "zh": "換這件襯衫" },
+        { "en": "exchange A for B", "zh": "把 A 換成 B" },
+        { "en": "exchange business cards", "zh": "交換名片" }
+      ],
+      "usage": "商店換貨對話、初次見面交換名片",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-policy-n",
+      "word": "policy",
+      "pos": "n.",
+      "ipa": "/ˈpɑːləsi/",
+      "zh": "政策、規定",
+      "example": {
+        "en": "Under the store's policy, you can return clothes within 30 days.",
+        "zh": "依照店裡的規定，衣服可以在 30 天內退貨。"
+      },
+      "collocations": [
+        { "en": "a new company policy", "zh": "公司的新規定" },
+        { "en": "return policy", "zh": "退貨規定" }
+      ],
+      "usage": "公司內部公告、網路商店的說明頁",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-guarantee-v",
+      "word": "guarantee",
+      "pos": "v. / n.",
+      "ipa": "/ˌɡerənˈtiː/",
+      "zh": "保證",
+      "example": {
+        "en": "We guarantee that your order will arrive by Friday.",
+        "zh": "我們保證您訂的商品最晚星期五會送到。"
+      },
+      "collocations": [
+        { "en": "a money-back guarantee", "zh": "退款保證" },
+        { "en": "guarantee quality", "zh": "保證品質" }
+      ],
+      "usage": "廣告中強調品質或送達時間",
+      "note": "重音在最後面的 -tee。",
+      "category": "shopping",
+      "difficulty": 4
+    },
+    {
+      "id": "w-warranty-n",
+      "word": "warranty",
+      "pos": "n.",
+      "ipa": "/ˈwɔːrənti/",
+      "zh": "保固、保固期",
+      "example": {
+        "en": "The repair was free because my laptop was still under warranty.",
+        "zh": "我的筆電還在保固期內，所以維修免費。"
+      },
+      "collocations": [
+        { "en": "a two-year warranty", "zh": "兩年保固" },
+        { "en": "under warranty", "zh": "在保固期內" }
+      ],
+      "usage": "電器和家具的廣告、維修對話",
+      "note": "two-year 當形容詞用時，year 不加 s。",
+      "category": "shopping",
+      "difficulty": 4
+    },
+    {
+      "id": "w-assist-v",
+      "word": "assist",
+      "pos": "v.",
+      "ipa": "/əˈsɪst/",
+      "zh": "協助（動詞）",
+      "example": {
+        "en": "Friendly clerks are ready to assist you with heavy bags.",
+        "zh": "親切的店員隨時可以幫您提重的袋子。"
+      },
+      "collocations": [
+        { "en": "assist customers", "zh": "協助顧客" },
+        { "en": "assist with a project", "zh": "協助進行專案" }
+      ],
+      "usage": "徵才廣告的工作內容、店家的服務說明",
+      "note": "意思和 help 相近，但比較正式。",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-apologize-v",
+      "word": "apologize",
+      "pos": "v.",
+      "ipa": "/əˈpɑːlədʒaɪz/",
+      "zh": "道歉（動詞）",
+      "example": {
+        "en": "He apologized to the customer for being late.",
+        "zh": "他因為遲到向顧客道歉。"
+      },
+      "collocations": [
+        { "en": "apologize for the delay", "zh": "為延誤道歉" },
+        { "en": "apologize to a customer", "zh": "向顧客道歉" }
+      ],
+      "usage": "車站廣播、客服信件的開頭",
+      "note": "for 後面接道歉的原因，to 後面接道歉的對象。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-resolve-v",
+      "word": "resolve",
+      "pos": "v.",
+      "ipa": "/rɪˈzɑːlv/",
+      "zh": "解決、化解（糾紛）",
+      "example": {
+        "en": "It took three phone calls to resolve the payment problem.",
+        "zh": "打了三通電話，才把付款的問題解決。"
+      },
+      "collocations": [
+        { "en": "resolve an issue", "zh": "解決問題" },
+        { "en": "resolve a complaint", "zh": "處理好一件投訴" }
+      ],
+      "usage": "客服信件，說明問題已經處理好",
+      "note": "比 solve 正式，常用在糾紛或投訴上。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-feedback-n",
+      "word": "feedback",
+      "pos": "n.",
+      "ipa": "/ˈfiːdbæk/",
+      "zh": "意見回饋",
+      "example": {
+        "en": "Customers can give feedback about our food on this card.",
+        "zh": "顧客可以在這張卡片上寫下對餐點的意見。"
+      },
+      "collocations": [
+        { "en": "give feedback", "zh": "給意見" },
+        { "en": "customer feedback", "zh": "顧客意見" }
+      ],
+      "usage": "顧客問卷、主管和員工討論工作表現",
+      "note": "不可數名詞，不加 s。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-courtesy-n",
+      "word": "courtesy",
+      "pos": "n.",
+      "ipa": "/ˈkɝːtəsi/",
+      "zh": "禮貌、禮節",
+      "example": {
+        "en": "Saying thank you is a simple act of courtesy.",
+        "zh": "說謝謝是一種簡單的禮貌。"
+      },
+      "collocations": [
+        { "en": "common courtesy", "zh": "基本禮貌" },
+        { "en": "treat customers with courtesy", "zh": "以禮對待顧客" }
+      ],
+      "usage": "員工手冊中的服務態度要求",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-representative-n",
+      "word": "representative",
+      "pos": "n.",
+      "ipa": "/ˌreprɪˈzentətɪv/",
+      "zh": "代表、客服人員",
+      "example": {
+        "en": "A service representative answered my call and checked my order.",
+        "zh": "一位客服人員接了我的電話，並查看我的訂單。"
+      },
+      "collocations": [
+        { "en": "sales representative", "zh": "業務代表" },
+        { "en": "customer service representative", "zh": "客服人員" }
+      ],
+      "usage": "客服電話語音、徵才廣告的職稱",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-assistance-n",
+      "word": "assistance",
+      "pos": "n.",
+      "ipa": "/əˈsɪstəns/",
+      "zh": "協助（名詞）、幫助",
+      "example": {
+        "en": "If you need assistance, please press this button.",
+        "zh": "如果您需要協助，請按這個按鈕。"
+      },
+      "collocations": [
+        { "en": "need assistance", "zh": "需要協助" },
+        { "en": "technical assistance", "zh": "技術協助" }
+      ],
+      "usage": "公共場所的告示、信件結尾",
+      "note": "不可數名詞；assistant 是「助理」，不要看錯。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-inconvenience-n",
+      "word": "inconvenience",
+      "pos": "n.",
+      "ipa": "/ˌɪnkənˈviːniəns/",
+      "zh": "不便、麻煩",
+      "example": {
+        "en": "Sorry for the inconvenience, but the elevator is broken today.",
+        "zh": "很抱歉造成不便，電梯今天故障了。"
+      },
+      "collocations": [
+        { "en": "apologize for the inconvenience", "zh": "為造成的不便道歉" },
+        { "en": "cause inconvenience", "zh": "造成不便" }
+      ],
+      "usage": "施工、停電或班次取消的公告",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-courteous-adj",
+      "word": "courteous",
+      "pos": "adj.",
+      "ipa": "/ˈkɝːtiəs/",
+      "zh": "殷勤有禮的",
+      "example": {
+        "en": "Even when guests are angry, our waiters are always courteous.",
+        "zh": "就算客人生氣，我們的服務生也總是彬彬有禮。"
+      },
+      "collocations": [
+        { "en": "courteous staff", "zh": "有禮貌的員工" },
+        { "en": "courteous service", "zh": "有禮貌的服務" }
+      ],
+      "usage": "飯店和餐廳的評論、徵才條件",
+      "note": "比 polite 正式，常用來形容服務人員。",
+      "category": "business",
+      "difficulty": 5
+    },
+    {
+      "id": "w-patient-n",
+      "word": "patient",
+      "pos": "n. / adj.",
+      "ipa": "/ˈpeɪʃnt/",
+      "zh": "病人；有耐心的",
+      "example": {
+        "en": "Please be patient. The doctor will see you soon.",
+        "zh": "請耐心等候，醫生很快就會為您看診。"
+      },
+      "collocations": [
+        { "en": "be patient with customers", "zh": "對顧客有耐心" },
+        { "en": "a new patient", "zh": "初診病人" }
+      ],
+      "usage": "電話等候的語音、診所的預約對話",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-follow-up-n",
+      "word": "follow-up",
+      "pos": "n.",
+      "ipa": "/ˈfɑːloʊ ʌp/",
+      "zh": "後續追蹤",
+      "example": {
+        "en": "A week after the repair, the shop made a follow-up call.",
+        "zh": "修好一個星期後，店家打了一通電話追蹤後續情況。"
+      },
+      "collocations": [
+        { "en": "a follow-up call", "zh": "追蹤情況的電話" },
+        { "en": "a follow-up email", "zh": "後續聯絡的電子郵件" }
+      ],
+      "usage": "開完會或服務完成後的再次聯絡",
+      "note": "常放在另一個名詞前面；當動詞時寫成兩個字 follow up。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-complain-v",
+      "word": "complain",
+      "pos": "v.",
+      "ipa": "/kəmˈpleɪn/",
+      "zh": "抱怨、投訴（動詞）",
+      "example": {
+        "en": "My neighbors complained about the loud music last night.",
+        "zh": "鄰居昨晚抱怨音樂太大聲。"
+      },
+      "collocations": [
+        { "en": "complain about the noise", "zh": "抱怨噪音" },
+        { "en": "complain to the manager", "zh": "向經理投訴" }
+      ],
+      "usage": "Part 3 顧客或住戶反映問題",
+      "note": "about 後面接抱怨的事，to 後面接聽你抱怨的人。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-apology-n",
+      "word": "apology",
+      "pos": "n.",
+      "ipa": "/əˈpɑːlədʒi/",
+      "zh": "道歉（名詞）、歉意",
+      "example": {
+        "en": "I was rude yesterday, so I wrote a letter of apology.",
+        "zh": "我昨天很沒禮貌，所以寫了一封道歉信。"
+      },
+      "collocations": [
+        { "en": "accept my apology", "zh": "接受我的道歉" },
+        { "en": "a letter of apology", "zh": "道歉信" }
+      ],
+      "usage": "Part 6 公司寫給顧客的道歉信",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-solution-n",
+      "word": "solution",
+      "pos": "n.",
+      "ipa": "/səˈluːʃn/",
+      "zh": "解決方法",
+      "example": {
+        "en": "Working from home was a good solution to the parking problem.",
+        "zh": "在家工作是解決停車問題的好方法。"
+      },
+      "collocations": [
+        { "en": "find a solution", "zh": "找到解決方法" },
+        { "en": "a solution to the problem", "zh": "這個問題的解決方法" }
+      ],
+      "usage": "會議討論、公司介紹自己的服務",
+      "note": "後面接問題時，介系詞通常用 to。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-satisfied-adj",
+      "word": "satisfied",
+      "pos": "adj.",
+      "ipa": "/ˈsætɪsfaɪd/",
+      "zh": "滿意的",
+      "example": {
+        "en": "Nine out of ten customers were satisfied with our service.",
+        "zh": "十位顧客中有九位對我們的服務感到滿意。"
+      },
+      "collocations": [
+        { "en": "satisfied customers", "zh": "滿意的顧客" },
+        { "en": "be satisfied with the result", "zh": "對結果感到滿意" }
+      ],
+      "usage": "商品評論、問卷調查的結果",
+      "note": "對某事滿意要用 with。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-helpful-adj",
+      "word": "helpful",
+      "pos": "adj.",
+      "ipa": "/ˈhelpfəl/",
+      "zh": "有幫助的、樂於助人的",
+      "example": {
+        "en": "Your map was very helpful, and we found the hotel easily.",
+        "zh": "你的地圖很有幫助，我們很容易就找到飯店了。"
+      },
+      "collocations": [
+        { "en": "helpful advice", "zh": "有用的建議" },
+        { "en": "helpful staff", "zh": "樂於助人的員工" }
+      ],
+      "usage": "評論中稱讚店員，或說明資料好不好用",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-polite-adj",
+      "word": "polite",
+      "pos": "adj.",
+      "ipa": "/pəˈlaɪt/",
+      "zh": "有禮貌的、客氣的",
+      "example": {
+        "en": "It is polite to knock before you enter a room.",
+        "zh": "進房間前先敲門才有禮貌。"
+      },
+      "collocations": [
+        { "en": "a polite answer", "zh": "客氣的回答" },
+        { "en": "be polite to customers", "zh": "對顧客有禮貌" }
+      ],
+      "usage": "描述服務態度、員工訓練內容",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-deal-with-phr",
+      "word": "deal with",
+      "pos": "phr.",
+      "ipa": "/ˈdiːl wɪð/",
+      "zh": "處理、應付",
+      "example": {
+        "en": "Who can deal with this angry customer?",
+        "zh": "誰能來應付這位生氣的顧客？"
+      },
+      "collocations": [
+        { "en": "deal with a problem", "zh": "處理問題" },
+        { "en": "deal with complaints", "zh": "處理投訴" }
+      ],
+      "usage": "分配工作、說明誰負責處理事情",
+      "note": "過去式是 dealt with，dealt 唸 /delt/。",
+      "category": "office",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "比較級",
+    "points": [
+      {
+        "heading": "比較兩個人或兩樣東西，看到 than 就想到比較級",
+        "body": "than 的意思是「比」。短的字（多半是一個音節）在字尾加 -er，例如 cheap → cheaper；字尾是子音加 y 時，改成 -ier，例如 busy → busier。比較長的字多半不改字尾，而是在前面加 more，例如 helpful → more helpful。-er 和 more 只選一個，不能一起用。",
+        "examples": [
+          {
+            "en": "This lamp is cheaper than that one.",
+            "zh": "這盞燈比那盞便宜。"
+          },
+          {
+            "en": "The store is busier today than yesterday.",
+            "zh": "店裡今天比昨天忙。"
+          },
+          {
+            "en": "The new manual is more helpful than the old one.",
+            "zh": "新手冊比舊手冊更有幫助。"
+          }
+        ]
+      },
+      {
+        "heading": "不規則變化要背，加強語氣用 much",
+        "body": "最常考的是 good → better、bad → worse、many／much → more。想說「比……好得多」，就在比較級前面加 much；想說「好一點」，就加 a little。very 不能放在比較級前面。",
+        "examples": [
+          {
+            "en": "Their service is better than ours.",
+            "zh": "他們的服務比我們的好。"
+          },
+          {
+            "en": "The noise is much worse at night.",
+            "zh": "晚上的噪音嚴重得多。"
+          },
+          {
+            "en": "We need a little more time.",
+            "zh": "我們需要多一點時間。"
+          }
+        ]
+      },
+      {
+        "heading": "先看修飾什麼，再選形容詞或副詞的比較級",
+        "body": "說明人或東西怎麼樣，用形容詞的比較級；說明動作做得怎麼樣，用副詞的比較級。字尾是 -ly 的副詞多半在前面加 more，例如 more quickly。fast 和 hard 當形容詞和副詞時長得一樣，直接加 -er。well 的比較級是 better。",
+        "examples": [
+          {
+            "en": "Ms. Tanaka is more polite than her coworker.",
+            "zh": "Tanaka 女士比她的同事更有禮貌。"
+          },
+          {
+            "en": "She speaks more politely than her coworker.",
+            "zh": "她說話比她的同事更有禮貌。"
+          },
+          {
+            "en": "The new team works faster than the old one.",
+            "zh": "新團隊做事比舊團隊快。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d23-g1",
+        "stem": "This phone is ___ than my old one.",
+        "options": ["cheap", "cheaply", "cheaper", "cheapest"],
+        "answer": 2,
+        "explain": "句中有 than，是在比較兩支手機，所以用比較級 cheaper。cheap 是原級，不能直接接 than；cheaply 是副詞，不能放在 is 後面說明手機；cheapest 是最高級，表示三個以上當中最便宜的，也不接 than。"
+      },
+      {
+        "id": "d23-g2",
+        "stem": "The second solution was ___ than the first one, so we chose it.",
+        "options": ["helpful", "more helpful", "helpfully", "most helpful"],
+        "answer": 1,
+        "explain": "than 表示比較，helpful 是比較長的字，前面加 more。helpful 是原級，缺少 more，不能接 than；helpfully 是副詞，不能放在 was 後面說明 solution；most helpful 是最高級，不和 than 一起用。"
+      },
+      {
+        "id": "d23-g3",
+        "stem": "The service here is ___ better than it was last year.",
+        "options": ["much", "very", "more", "many"],
+        "answer": 0,
+        "explain": "要加強比較級 better 的語氣，用 much，意思是「好得多」。very 用來加強原級，例如 very good，不能加強比較級；better 已經是比較級，不能再加 more；many 後面要接複數名詞，不能修飾 better。"
+      },
+      {
+        "id": "d23-g4",
+        "stem": "Ms. Martin checks each order ___ than her coworkers do.",
+        "options": ["carefully", "more careful", "careful", "more carefully"],
+        "answer": 3,
+        "explain": "空格說明怎麼檢查，修飾動詞 checks 要用副詞；後面又有 than，所以用副詞的比較級 more carefully。carefully 是副詞，但不是比較級；more careful 是比較級，但屬於形容詞，不能修飾動詞；careful 既不是副詞，也不是比較級。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d23-l1",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "How can I get a refund for this coat?" }],
+      "scriptZh": "這件外套要怎麼退款？（A）今天冷多了。（B）給我們看您的收據就可以了。（C）對，紅色的那件。",
+      "questions": [
+        {
+          "id": "d23-l1-q1",
+          "options": ["It's much colder today.", "Just show us your receipt.", "Yes, the red one."],
+          "answer": 1,
+          "explain": "How can I 問的是方法，B 說明出示收據就能退款。A 說的是天氣，只是利用 coat 讓人聯想到冷；How 問句不能用 C 的 Yes 回答，C 說的顏色也和退款方法無關。"
+        }
+      ]
+    },
+    {
+      "id": "d23-l2",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "Which printer is faster, this one or that one?" }],
+      "scriptZh": "哪一台印表機比較快，這台還是那台？（A）是的，它很快。（B）抽屜裡有紙。（C）左邊那台。",
+      "questions": [
+        {
+          "id": "d23-l2-q1",
+          "options": ["Yes, it's very fast.", "There's paper in the drawer.", "The one on the left."],
+          "answer": 2,
+          "explain": "對方請你從兩台中選一台，C 指出是左邊那台。A 用 Yes 回答，沒有說是哪一台，只是用 fast 呼應題目的 faster；B 回答的是紙在哪裡，只是利用 printer 讓人聯想到 paper。"
+        }
+      ]
+    },
+    {
+      "id": "d23-l3",
+      "part": 2,
+      "script": [{ "speaker": "W2", "text": "Why did the customer complain?" }],
+      "scriptZh": "那位顧客為什麼投訴？（A）他的訂單晚了兩天。（B）向店經理。（C）對，今天早上。",
+      "questions": [
+        {
+          "id": "d23-l3-q1",
+          "options": ["His order was two days late.", "To the store manager.", "Yes, this morning."],
+          "answer": 0,
+          "explain": "Why 問原因，A 說訂單晚了兩天，就是投訴的理由。B 回答的是向誰投訴；Why 問句不能用 C 的 Yes 回答，C 說的也是時間。"
+        }
+      ]
+    },
+    {
+      "id": "d23-l4",
+      "part": 3,
+      "script": [
+        { "speaker": "W1", "text": "Good morning. How can I help you?" },
+        { "speaker": "M1", "text": "Hi. I bought this lamp here last week, but the light goes off every few minutes." },
+        { "speaker": "W1", "text": "I'm sorry for the inconvenience. Would you like a refund or an exchange?" },
+        { "speaker": "M1", "text": "An exchange, please. Do you have a brighter one? I need it for my home office." },
+        { "speaker": "W1", "text": "Yes, this one is brighter, and it has a two-year warranty. But it's ten dollars more." },
+        { "speaker": "M1", "text": "That's fine. Here's my old receipt. I'll pay the ten dollars by card." }
+      ],
+      "scriptZh": "女：早安，需要什麼服務嗎？男：嗨，我上星期在這裡買了這盞燈，可是每隔幾分鐘燈就會熄掉。女：很抱歉造成您的不便。您想要退款還是換貨？男：我想換貨。你們有比較亮的嗎？我要放在家裡辦公的房間用。女：有，這盞比較亮，還有兩年保固，不過要多十美元。男：沒關係。這是我原本的收據，十美元我刷卡付。",
+      "questions": [
+        {
+          "id": "d23-l4-q1",
+          "stem": "What is the problem with the lamp?",
+          "options": ["It does not stay on.", "It is too heavy to move.", "It arrived late.", "It is the wrong color."],
+          "answer": 0,
+          "explain": "男子說 the light goes off every few minutes，燈每隔幾分鐘就熄掉，也就是無法一直亮著，所以選 A。B 的太重和 D 的顏色都沒有提到；C，燈是男子自己在店裡買的，沒有說送貨晚到。"
+        },
+        {
+          "id": "d23-l4-q2",
+          "stem": "What does the man ask for?",
+          "options": ["A full refund", "A free repair", "A longer warranty", "A brighter lamp"],
+          "answer": 3,
+          "explain": "男子說 Do you have a brighter one，想換一盞比較亮的燈，所以選 D。A，女子問過要不要退款，但他選擇換貨；B 的免費維修沒有提到；C，保固是女子主動介紹的，男子沒有要求更長的保固。"
+        },
+        {
+          "id": "d23-l4-q3",
+          "stem": "What will the man probably do next?",
+          "options": ["Call another store", "Make a payment", "Go to his office", "Look for his receipt"],
+          "answer": 1,
+          "explain": "男子最後說 I'll pay the ten dollars by card，接下來會付款，所以選 B。A 的打給別家店沒有提到；C，他只說燈要放在家裡辦公的房間，沒有說現在要去辦公室；D，他說 Here's my old receipt，收據已經拿出來了，不必再找。"
+        }
+      ]
+    },
+    {
+      "id": "d23-l5",
+      "part": 4,
+      "script": [
+        { "speaker": "M2", "text": "Hello, Ms. Tanaka. This is Peter Novak from customer service at Riverside Fitness." },
+        { "speaker": "M2", "text": "I'm returning your call about your April bill." },
+        { "speaker": "M2", "text": "You are right. You paid twice, and I apologize for our mistake." },
+        { "speaker": "M2", "text": "We will send a refund to your card within three business days." },
+        { "speaker": "M2", "text": "We would also like to give you two free yoga classes for the inconvenience." },
+        { "speaker": "M2", "text": "If you have any questions, please call me at 555-0142 before six o'clock today." }
+      ],
+      "scriptZh": "Tanaka 女士您好，我是 Riverside Fitness 客服部的 Peter Novak。您先前來電詢問四月的帳單，我現在回電給您。您說得沒錯，您付了兩次錢，我為我們的錯誤向您道歉。我們會在三個工作天內把款項退到您的卡片。造成您的不便，我們也想送您兩堂免費的瑜伽課。如果有任何問題，請在今天六點以前撥打 555-0142 找我。",
+      "questions": [
+        {
+          "id": "d23-l5-q1",
+          "stem": "Why is the man calling?",
+          "options": ["To sell a new service", "To change a class time", "To talk about a bill", "To ask for a phone number"],
+          "answer": 2,
+          "explain": "男子說 I'm returning your call about your April bill，是回電說明帳單的問題，所以選 C。A，他沒有推銷服務，瑜伽課是免費送的；B，他沒有說要更改上課時間；D，他是留下自己的電話，不是詢問對方的電話。"
+        },
+        {
+          "id": "d23-l5-q2",
+          "stem": "When will the company send the refund?",
+          "options": ["By six o'clock today", "Within three business days", "In about two weeks", "At the end of April"],
+          "answer": 1,
+          "explain": "男子說 We will send a refund to your card within three business days，公司會在三個工作天內退款，所以選 B。A 是可以打電話找他的時間；C 的兩週沒有提到，two 說的是兩堂課；D，April 是那張帳單的月份，不是退款的時間。"
+        },
+        {
+          "id": "d23-l5-q3",
+          "stem": "What else will Ms. Tanaka receive?",
+          "options": ["A new card", "A letter of apology", "A gym bag", "Some free classes"],
+          "answer": 3,
+          "explain": "男子說 We would also like to give you two free yoga classes，會送她免費的課程，所以選 D。A，card 是收到退款的卡片，沒有說要換新的；B，他已經在電話中道歉，沒有說會寄道歉信；C 的健身包沒有提到。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d23-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "letter",
+          "text": "Harborview Hotel\nMay 20\n\nDear Mr. Fischer,\n\nThank you for your letter about your stay at our hotel last week. You wrote that your room was [1] than you expected because of repair work on the floor above.\n\nWe did not tell our guests about this work before they arrived. That was our mistake. Please [2] our apology. [3] In addition, we have a new policy. Our staff will now call every guest before any repair work begins.\n\nThe work is now finished, and the hotel is quiet again. We hope you will stay with us again soon. If you need further [4], please call me at 555-0168.\n\nSincerely,\n\nLinda Walsh\nGuest Services Manager"
+        }
+      ],
+      "documentZh": "Harborview Hotel，5 月 20 日。親愛的 Fischer 先生：謝謝您來信說明上週在本飯店住宿的情形。您在信中提到，因為樓上正在維修，您的房間比您預期的還要吵。我們沒有在房客抵達之前告知這項工程，這是我們的錯，請接受我們的道歉。為了彌補您，我們會退還您一晚的房費。此外，我們有一項新規定：從現在起，任何維修工程開始之前，員工都會先打電話通知每一位房客。目前工程已經結束，飯店又恢復安靜了。希望您很快能再次入住。如果您需要進一步的協助，請撥打 555-0168 與我聯絡。賓客服務部經理 Linda Walsh 敬上。",
+      "questions": [
+        {
+          "id": "d23-r1-q1",
+          "stem": "[1]",
+          "options": ["noisy", "noisily", "noisier", "noisiest"],
+          "answer": 2,
+          "explain": "後面有 than you expected，是拿實際情況和預期比較，所以用比較級 noisier。noisy 是原級，不能接 than；noisily 是副詞，不能放在 was 後面說明房間；noisiest 是最高級，不和 than 一起用。"
+        },
+        {
+          "id": "d23-r1-q2",
+          "stem": "[2]",
+          "options": ["accept", "apply", "agree", "attend"],
+          "answer": 0,
+          "explain": "accept our apology 是「接受我們的道歉」，是道歉信的固定說法。apply 是申請或應用，意思不通；agree 是同意，後面要先有 to 或 with，不能直接接 apology；attend 是出席會議或課程，不能搭配道歉。"
+        },
+        {
+          "id": "d23-r1-q3",
+          "stem": "[3]",
+          "options": [
+            "The restaurant on the first floor opens at seven every morning.",
+            "You can apply for this position on our website.",
+            "We are happy to hear that your room was quiet.",
+            "To make this right, we will refund one night of your stay."
+          ],
+          "answer": 3,
+          "explain": "前面剛道歉，後面用 In addition（此外）補充另一項處理方式，所以這裡要先說一項補償，也就是退還一晚的房費。餐廳的開門時間和應徵職位都與投訴無關；說很高興聽到房間安靜，和顧客抱怨吵鬧的內容互相矛盾。"
+        },
+        {
+          "id": "d23-r1-q4",
+          "stem": "[4]",
+          "options": ["assist", "assistance", "assistant", "assisted"],
+          "answer": 1,
+          "explain": "空格是 need 的受詞，前面有形容詞 further（進一步的），所以用名詞 assistance（協助）。assist 是動詞原形；assisted 是動詞的過去式或過去分詞；assistant 是名詞，但意思是助理，而且是可數名詞，單數時前面要有 an 之類的字。"
+        }
+      ]
+    },
+    {
+      "id": "d23-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "review",
+          "text": "Oakridge Furniture Online Store\nRating: 4 out of 5 stars\nReviewed by Aisha Khan, June 8\n\nI ordered a desk and two chairs from this store last month. The prices were lower than at other stores, and the website was easy to use. Everything arrived on time, but one chair had a broken leg.\n\nI called customer service and talked to a representative, Tony Nguyen. He was polite and very patient. He apologized and sent me a new chair for free. It came two days later.\n\nWhy didn't I give five stars? The instructions for the desk were difficult to follow, and it took me three hours to put it together. My advice is to ask a friend to help you with it. But I am satisfied with my furniture, and I will shop here again."
+        }
+      ],
+      "documentZh": "Oakridge Furniture 網路商店。評分：5 顆星中的 4 顆星。評論者：Aisha Khan，6 月 8 日。我上個月向這家店訂了一張書桌和兩把椅子。價格比其他店便宜，網站也很好用。所有東西都準時送到，但是有一把椅子的椅腳斷了。我打電話給客服，和客服人員 Tony Nguyen 談過。他很有禮貌，也非常有耐心。他向我道歉，並免費寄給我一把新椅子，兩天後就送到了。為什麼我沒有給五顆星呢？因為書桌的組裝說明很難看懂，我花了三個小時才組好。我的建議是找朋友幫你一起組裝。不過我對買到的家具很滿意，以後還會再來這裡買。",
+      "questions": [
+        {
+          "id": "d23-r2-q1",
+          "stem": "What was the problem with Ms. Khan's order?",
+          "options": ["The desk was too small.", "A chair was broken.", "It arrived a week late.", "The price was wrong."],
+          "answer": 1,
+          "explain": "文中寫 one chair had a broken leg，有一把椅子壞了。書桌太小沒有提到；文中寫 Everything arrived on time，所以沒有晚到；她說價格比其他店低，沒有說價格有錯。"
+        },
+        {
+          "id": "d23-r2-q2",
+          "stem": "What does Ms. Khan say about Mr. Nguyen?",
+          "options": ["He was patient with her.", "He visited her home.", "He answered her email late.", "He gave her a refund."],
+          "answer": 0,
+          "explain": "文中寫 He was polite and very patient，說他很有耐心。她是打電話和他談的，文中沒有說他到過她家，也沒有提到電子郵件；他寄了一把新椅子，並沒有退款。"
+        },
+        {
+          "id": "d23-r2-q3",
+          "stem": "Why didn't Ms. Khan give the store five stars?",
+          "options": [
+            "The website was hard to use.",
+            "The new chair did not arrive.",
+            "The furniture was more expensive than at other stores.",
+            "The desk instructions were not easy to understand."
+          ],
+          "answer": 3,
+          "explain": "文中寫 The instructions for the desk were difficult to follow，書桌的說明不容易看懂。她說網站 easy to use，並不難用；新椅子兩天後就送到了；價格是 lower than at other stores，比較便宜，不是比較貴。"
+        },
+        {
+          "id": "d23-r2-q4",
+          "stem": "What does Ms. Khan tell readers to do?",
+          "options": ["Call the store before they order", "Shop at other stores first", "Get help with the desk", "Buy more than one chair"],
+          "answer": 2,
+          "explain": "文中寫 My advice is to ask a friend to help you with it，it 指的是書桌，所以建議是找人幫忙組裝書桌。先打電話、先去別家店看看都沒有提到；買兩把椅子是她自己的訂單內容，不是給讀者的建議。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d23-p1",
+      "stem": "Please bring your receipt if you want to get a full ___.",
+      "options": ["refund", "courtesy", "complaint", "patient"],
+      "answer": 0,
+      "explain": "get a full refund 是「拿到全額退款」，退款時通常要帶收據。courtesy 是禮貌，complaint 是投訴，都不能和 get a full 搭配；patient 當名詞是病人，放在這裡意思不通。"
+    },
+    {
+      "id": "d23-p2",
+      "stem": "This sofa is ___ than the one by the window.",
+      "options": ["comfortable", "more comfortable", "comfortably", "most comfortable"],
+      "answer": 1,
+      "explain": "than 表示兩張沙發在比較，comfortable 是長的字，前面加 more。comfortable 是原級，不能直接接 than；comfortably 是副詞，不能放在 is 後面說明沙發；most comfortable 是最高級，不接 than。"
+    },
+    {
+      "id": "d23-p3",
+      "stem": "We apologize ___ the delay in sending your order.",
+      "options": ["to", "at", "with", "for"],
+      "answer": 3,
+      "explain": "apologize for 後面接道歉的原因，這裡是延誤。apologize to 後面要接道歉的對象，也就是人，而 the delay 不是人；apologize 不用 at 或 with 來帶出道歉的原因。"
+    },
+    {
+      "id": "d23-p4",
+      "stem": "The representative was very ___ and answered all of my questions.",
+      "options": ["patience", "patiently", "patient", "patients"],
+      "answer": 2,
+      "explain": "空格在 was very 後面，說明客服人員的態度，要用形容詞 patient（有耐心的）。patience（耐心）和 patients（病人，複數）都是名詞，前面不能加 very；patiently 是副詞，用來修飾動作，不能放在 was 後面說明人。"
+    },
+    {
+      "id": "d23-p5",
+      "stem": "Sales are ___ this month than last month, so we need a new plan.",
+      "options": ["bad", "worse", "worst", "badly"],
+      "answer": 1,
+      "explain": "句中有 than，拿這個月和上個月比較，bad 的比較級是不規則變化 worse。bad 是原級，不能接 than；worst 是最高級，也不接 than；badly 是副詞，而且不是比較級。"
+    },
+    {
+      "id": "d23-p6",
+      "stem": "The printer has a two-year ___, so this repair is free.",
+      "options": ["feedback", "apology", "warranty", "solution"],
+      "answer": 2,
+      "explain": "維修免費，是因為印表機有兩年保固，所以選 warranty。feedback 是意見回饋，是不可數名詞，前面不能加 a；apology 是道歉，solution 是解決方法，都不會用「兩年」來形容，也不能說明維修為什麼免費。"
+    },
+    {
+      "id": "d23-p7",
+      "stem": "The store manager will ___ with this customer complaint.",
+      "options": ["deal", "solve", "satisfy", "resolve"],
+      "answer": 0,
+      "explain": "deal with 是「處理」，後面可以接 complaint。solve 和 resolve 是解決，後面直接接問題或投訴，不加 with；satisfy 是使滿意，後面直接接人或需求，也不加 with。"
+    },
+    {
+      "id": "d23-p8",
+      "stem": "Mr. Weber works ___ than anyone else on the support team.",
+      "options": ["hard", "hardly", "hardest", "harder"],
+      "answer": 3,
+      "explain": "空格說明工作得怎麼樣，後面又有 than，所以用副詞 hard 的比較級 harder，意思是更努力。hard 是原級，不能接 than；hardly 的意思是「幾乎不」，不是努力；hardest 是最高級，不和 than 一起用。"
+    }
+  ]
+}

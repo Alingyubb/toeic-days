@@ -1,0 +1,784 @@
+{
+  "day": 4,
+  "title": "日期與時間",
+  "goal": "能說出事情發生的日期和時間，並正確使用 in、on、at。",
+  "words": [
+    {
+      "id": "w-morning-n",
+      "word": "morning",
+      "pos": "n.",
+      "ipa": "/ˈmɔːrnɪŋ/",
+      "zh": "早上",
+      "example": {
+        "en": "The sun comes up in the morning.",
+        "zh": "太陽在早上升起。"
+      },
+      "collocations": [
+        { "en": "in the morning", "zh": "在早上" },
+        { "en": "morning shift", "zh": "早班" }
+      ],
+      "usage": "說明班次、上午的會議時間",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-afternoon-n",
+      "word": "afternoon",
+      "pos": "n.",
+      "ipa": "/ˌæftɚˈnuːn/",
+      "zh": "下午",
+      "example": {
+        "en": "Children go home from school at four in the afternoon.",
+        "zh": "孩子們下午四點放學回家。"
+      },
+      "collocations": [
+        { "en": "this afternoon", "zh": "今天下午" },
+        { "en": "in the afternoon", "zh": "在下午" }
+      ],
+      "usage": "Part 2、Part 3 中約見面的時間",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-evening-n",
+      "word": "evening",
+      "pos": "n.",
+      "ipa": "/ˈiːvnɪŋ/",
+      "zh": "傍晚、晚上",
+      "example": {
+        "en": "My parents cook dinner together in the evening.",
+        "zh": "我爸媽晚上會一起煮晚餐。"
+      },
+      "collocations": [
+        { "en": "this evening", "zh": "今天晚上" },
+        { "en": "evening class", "zh": "夜間課程" }
+      ],
+      "usage": "晚餐訂位、夜間課程和活動公告",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-today-adv",
+      "word": "today",
+      "pos": "adv.",
+      "ipa": "/təˈdeɪ/",
+      "zh": "今天",
+      "example": {
+        "en": "Is it Monday today, or is it Tuesday?",
+        "zh": "今天是星期一，還是星期二？"
+      },
+      "collocations": [
+        { "en": "later today", "zh": "今天稍晚" },
+        { "en": "start today", "zh": "今天開始" }
+      ],
+      "usage": "電話留言、說明今天要完成的工作",
+      "note": "today 前面不加 in、on、at。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-tomorrow-adv",
+      "word": "tomorrow",
+      "pos": "adv.",
+      "ipa": "/təˈmɑːroʊ/",
+      "zh": "明天",
+      "example": {
+        "en": "It's late. Let's finish this work tomorrow.",
+        "zh": "時間晚了，這份工作我們明天再完成吧。"
+      },
+      "collocations": [
+        { "en": "tomorrow morning", "zh": "明天早上" },
+        { "en": "the day after tomorrow", "zh": "後天" }
+      ],
+      "usage": "Part 2 回答 When 問句的常見答案",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-yesterday-adv",
+      "word": "yesterday",
+      "pos": "adv.",
+      "ipa": "/ˈjestɚdeɪ/",
+      "zh": "昨天",
+      "example": {
+        "en": "The store was closed yesterday, but it is open now.",
+        "zh": "那家店昨天沒開，但現在有營業。"
+      },
+      "collocations": [
+        { "en": "yesterday afternoon", "zh": "昨天下午" },
+        { "en": "the day before yesterday", "zh": "前天" }
+      ],
+      "usage": "客服信件中說明何時訂購或收到商品",
+      "note": "句中有 yesterday 時，動詞通常用過去式。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-week-n",
+      "word": "week",
+      "pos": "n.",
+      "ipa": "/wiːk/",
+      "zh": "星期、一週",
+      "example": {
+        "en": "There are seven days in a week.",
+        "zh": "一個星期有七天。"
+      },
+      "collocations": [
+        { "en": "next week", "zh": "下週" },
+        { "en": "twice a week", "zh": "一週兩次" }
+      ],
+      "usage": "安排下週的會議、說明送貨所需時間",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-month-n",
+      "word": "month",
+      "pos": "n.",
+      "ipa": "/mʌnθ/",
+      "zh": "月份、一個月",
+      "example": {
+        "en": "December is the last month of the year.",
+        "zh": "十二月是一年的最後一個月。"
+      },
+      "collocations": [
+        { "en": "last month", "zh": "上個月" },
+        { "en": "at the end of the month", "zh": "在月底" }
+      ],
+      "usage": "帳單、房租和每月報告",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-date-n",
+      "word": "date",
+      "pos": "n.",
+      "ipa": "/deɪt/",
+      "zh": "日期",
+      "example": {
+        "en": "What's the date today? It's May 5.",
+        "zh": "今天是幾月幾日？是五月五日。"
+      },
+      "collocations": [
+        { "en": "due date", "zh": "截止日期" },
+        { "en": "date of birth", "zh": "出生日期" }
+      ],
+      "usage": "表格欄位、帳單上的付款期限",
+      "note": "問幾月幾日用 What's the date?，問星期幾用 What day is it?",
+      "category": "office",
+      "difficulty": 1
+    },
+    {
+      "id": "w-hour-n",
+      "word": "hour",
+      "pos": "n.",
+      "ipa": "/ˈaʊɚ/",
+      "zh": "小時",
+      "example": {
+        "en": "The flight from Taipei to Tokyo takes about three hours.",
+        "zh": "從台北飛到東京大約要三個小時。"
+      },
+      "collocations": [
+        { "en": "half an hour", "zh": "半小時" },
+        { "en": "business hours", "zh": "營業時間" }
+      ],
+      "usage": "商店營業時間、說明車程或會議長度",
+      "note": "字首的 h 不發音，所以用 an hour，不用 a hour。",
+      "category": "transport",
+      "difficulty": 1
+    },
+    {
+      "id": "w-minute-n",
+      "word": "minute",
+      "pos": "n.",
+      "ipa": "/ˈmɪnɪt/",
+      "zh": "分鐘",
+      "example": {
+        "en": "Boil the egg for ten minutes, then take it out.",
+        "zh": "把蛋煮十分鐘，然後拿出來。"
+      },
+      "collocations": [
+        { "en": "in a few minutes", "zh": "再過幾分鐘" },
+        { "en": "wait a minute", "zh": "等一下" }
+      ],
+      "usage": "車站或機場廣播、說明要等多久",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-noon-n",
+      "word": "noon",
+      "pos": "n.",
+      "ipa": "/nuːn/",
+      "zh": "中午十二點",
+      "example": {
+        "en": "At noon, everyone stops work and eats lunch.",
+        "zh": "中午十二點，大家都停下工作去吃午餐。"
+      },
+      "collocations": [
+        { "en": "at noon", "zh": "在中午" },
+        { "en": "before noon", "zh": "中午以前" }
+      ],
+      "usage": "午餐會、中午截止的公告",
+      "note": "noon 是一個時間點，所以用 at，不用 in。",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-midnight-n",
+      "word": "midnight",
+      "pos": "n.",
+      "ipa": "/ˈmɪdnaɪt/",
+      "zh": "午夜",
+      "example": {
+        "en": "The streets are dark and quiet at midnight.",
+        "zh": "午夜的街道又暗又安靜。"
+      },
+      "collocations": [
+        { "en": "at midnight", "zh": "在午夜十二點" },
+        { "en": "after midnight", "zh": "午夜過後" }
+      ],
+      "usage": "線上優惠的截止時間、末班車時刻",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-decade-n",
+      "word": "decade",
+      "pos": "n.",
+      "ipa": "/ˈdekeɪd/",
+      "zh": "十年",
+      "example": {
+        "en": "Our store sold phones for a decade, from 2010 to 2020.",
+        "zh": "我們店賣手機賣了十年，從 2010 年到 2020 年。"
+      },
+      "collocations": [
+        { "en": "the past decade", "zh": "過去十年" },
+        { "en": "for decades", "zh": "長達數十年" }
+      ],
+      "usage": "公司歷史介紹、員工退休的報導",
+      "note": "decade 本身就是十年，two decades 是二十年。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-quarter-n",
+      "word": "quarter",
+      "pos": "n.",
+      "ipa": "/ˈkwɔːrtɚ/",
+      "zh": "季度；四分之一",
+      "example": {
+        "en": "Sales are best in the first quarter, January to March.",
+        "zh": "第一季，也就是一月到三月，業績最好。"
+      },
+      "collocations": [
+        { "en": "the first quarter", "zh": "第一季" },
+        { "en": "a quarter of the staff", "zh": "四分之一的員工" },
+        { "en": "a quarter past three", "zh": "三點十五分" }
+      ],
+      "usage": "業績報告、公司財務新聞",
+      "category": "finance",
+      "difficulty": 3
+    },
+    {
+      "id": "w-soon-adv",
+      "word": "soon",
+      "pos": "adv.",
+      "ipa": "/suːn/",
+      "zh": "很快、不久",
+      "example": {
+        "en": "I'm only five minutes away. See you soon!",
+        "zh": "我再五分鐘就到，很快再見！"
+      },
+      "collocations": [
+        { "en": "coming soon", "zh": "即將推出" },
+        { "en": "as soon as possible", "zh": "盡快" }
+      ],
+      "usage": "信件結尾、新店開幕廣告",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-until-prep",
+      "word": "until",
+      "pos": "prep. / conj.",
+      "ipa": "/ənˈtɪl/",
+      "zh": "直到",
+      "example": {
+        "en": "Wait here until the light turns green.",
+        "zh": "在這裡等到綠燈亮。"
+      },
+      "collocations": [
+        { "en": "open until nine", "zh": "營業到九點" },
+        { "en": "until the end of the month", "zh": "直到月底" }
+      ],
+      "usage": "營業時間、特價活動結束日期",
+      "note": "until 表示一直持續到那時；「最晚在那時以前完成」要用 by。",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-during-prep",
+      "word": "during",
+      "pos": "prep.",
+      "ipa": "/ˈdʊrɪŋ/",
+      "zh": "在…期間",
+      "example": {
+        "en": "Please turn off your phone during the movie.",
+        "zh": "電影放映期間請把手機關機。"
+      },
+      "collocations": [
+        { "en": "during the meeting", "zh": "會議期間" },
+        { "en": "during the day", "zh": "在白天" }
+      ],
+      "usage": "Part 5 常考介系詞、活動注意事項",
+      "note": "後面接名詞，不接完整的句子。",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-weekday-n",
+      "word": "weekday",
+      "pos": "n.",
+      "ipa": "/ˈwiːkdeɪ/",
+      "zh": "平日（週一到週五）",
+      "example": {
+        "en": "Banks are open on weekdays, Monday to Friday.",
+        "zh": "銀行平日營業，也就是星期一到星期五。"
+      },
+      "collocations": [
+        { "en": "open on weekdays", "zh": "平日營業" },
+        { "en": "weekday mornings", "zh": "平日早上" }
+      ],
+      "usage": "商店營業時間、公車時刻表",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-within-prep",
+      "word": "within",
+      "pos": "prep.",
+      "ipa": "/wɪˈðɪn/",
+      "zh": "在…之內",
+      "example": {
+        "en": "We answer every email within one day, often faster.",
+        "zh": "每封電子郵件我們都在一天之內回覆，常常更快。"
+      },
+      "collocations": [
+        { "en": "within three days", "zh": "三天之內" },
+        { "en": "within walking distance", "zh": "在步行可到的距離內" }
+      ],
+      "usage": "退貨期限、客服回覆時間",
+      "note": "後面常接一段時間，例如 within two weeks。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-throughout-prep",
+      "word": "throughout",
+      "pos": "prep.",
+      "ipa": "/θruːˈaʊt/",
+      "zh": "從頭到尾、整個期間；遍及",
+      "example": {
+        "en": "The hotel is busy throughout the year, even in winter.",
+        "zh": "這間飯店一整年都很忙，連冬天也是。"
+      },
+      "collocations": [
+        { "en": "throughout the year", "zh": "一整年" },
+        { "en": "throughout the country", "zh": "全國各地" }
+      ],
+      "usage": "觀光介紹、公司分店分布的說明",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-except-prep",
+      "word": "except",
+      "pos": "prep.",
+      "ipa": "/ɪkˈsept/",
+      "zh": "除了…以外（不含）",
+      "example": {
+        "en": "Everyone is here except Ken. He is sick today.",
+        "zh": "除了 Ken 以外，大家都到了。他今天生病。"
+      },
+      "collocations": [
+        { "en": "every day except Sunday", "zh": "週日以外的每一天" },
+        { "en": "everyone except me", "zh": "除了我以外的每個人" }
+      ],
+      "usage": "營業時間、優惠不適用的項目",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-weekend-n",
+      "word": "weekend",
+      "pos": "n.",
+      "ipa": "/ˈwiːkend/",
+      "zh": "週末",
+      "example": {
+        "en": "I don't work on weekends. I stay home and rest.",
+        "zh": "我週末不上班，都在家休息。"
+      },
+      "collocations": [
+        { "en": "this weekend", "zh": "這個週末" },
+        { "en": "weekend plans", "zh": "週末計畫" }
+      ],
+      "usage": "同事閒聊、旅遊和特價活動廣告",
+      "note": "美式英文說 on the weekend 或 on weekends。",
+      "category": "travel",
+      "difficulty": 1
+    },
+    {
+      "id": "w-daily-adj",
+      "word": "daily",
+      "pos": "adj.",
+      "ipa": "/ˈdeɪli/",
+      "zh": "每天的、日常的",
+      "example": {
+        "en": "Grandpa takes a daily walk, even on rainy days.",
+        "zh": "爺爺每天都散步，連下雨天也一樣。"
+      },
+      "collocations": [
+        { "en": "daily schedule", "zh": "每日行程" },
+        { "en": "daily life", "zh": "日常生活" }
+      ],
+      "usage": "每日特餐、每日工作報告",
+      "note": "當形容詞時放在名詞前面，例如 a daily report。",
+      "category": "dining",
+      "difficulty": 2
+    },
+    {
+      "id": "w-by-prep",
+      "word": "by",
+      "pos": "prep.",
+      "ipa": "/baɪ/",
+      "zh": "最晚在…以前；藉由、搭乘",
+      "example": {
+        "en": "Please send the form by Friday. Saturday is too late.",
+        "zh": "請最晚在星期五以前寄出表格，星期六就太晚了。"
+      },
+      "collocations": [
+        { "en": "by tomorrow morning", "zh": "最晚明天早上" },
+        { "en": "by train", "zh": "搭火車" }
+      ],
+      "usage": "交件期限、報名截止日",
+      "note": "by Friday 包含星期五當天。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-once-adv",
+      "word": "once",
+      "pos": "adv.",
+      "ipa": "/wʌns/",
+      "zh": "一次；曾經",
+      "example": {
+        "en": "Brush your teeth twice a day, not just once.",
+        "zh": "一天要刷牙兩次，不是只刷一次。"
+      },
+      "collocations": [
+        { "en": "once a week", "zh": "每週一次" },
+        { "en": "once more", "zh": "再一次" }
+      ],
+      "usage": "回答 How often 問句、說明會議頻率",
+      "note": "一次是 once，兩次是 twice，三次以上用 three times 這種說法。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-right-away-phr",
+      "word": "right away",
+      "pos": "phr.",
+      "ipa": "/ˌraɪt əˈweɪ/",
+      "zh": "立刻、馬上",
+      "example": {
+        "en": "The kitchen is on fire! Call for help right away!",
+        "zh": "廚房著火了！馬上打電話求救！"
+      },
+      "collocations": [
+        { "en": "start right away", "zh": "立刻開始" },
+        { "en": "reply right away", "zh": "馬上回覆" }
+      ],
+      "usage": "同事或服務人員答應馬上處理事情",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-on-time-phr",
+      "word": "on time",
+      "pos": "phr.",
+      "ipa": "/ˌɑːn ˈtaɪm/",
+      "zh": "準時",
+      "example": {
+        "en": "Our train is never late. It always comes on time.",
+        "zh": "我們的火車從不誤點，總是準時到。"
+      },
+      "collocations": [
+        { "en": "arrive on time", "zh": "準時抵達" },
+        { "en": "pay on time", "zh": "準時付款" }
+      ],
+      "usage": "班機和火車廣播、交貨時間",
+      "note": "on time 是準時，in time 是及時、趕得上。",
+      "category": "transport",
+      "difficulty": 2
+    },
+    {
+      "id": "w-so-far-phr",
+      "word": "so far",
+      "pos": "phr.",
+      "ipa": "/ˌsoʊ ˈfɑːr/",
+      "zh": "到目前為止",
+      "example": {
+        "en": "The game is only half over, and so far we're winning.",
+        "zh": "比賽才進行到一半，到目前為止是我們領先。"
+      },
+      "collocations": [
+        { "en": "so far this year", "zh": "今年到目前為止" },
+        { "en": "so far, so good", "zh": "到目前為止都很順利" }
+      ],
+      "usage": "會議中報告工作進度",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-ago-adv",
+      "word": "ago",
+      "pos": "adv.",
+      "ipa": "/əˈɡoʊ/",
+      "zh": "（一段時間）以前、…前",
+      "example": {
+        "en": "I finished lunch ten minutes ago, so I'm not hungry.",
+        "zh": "我十分鐘前吃完午餐，所以不餓。"
+      },
+      "collocations": [
+        { "en": "two days ago", "zh": "兩天前" },
+        { "en": "a long time ago", "zh": "很久以前" }
+      ],
+      "usage": "說明何時訂購、何時開始工作",
+      "note": "放在一段時間的後面，動詞用過去式。",
+      "category": "daily",
+      "difficulty": 2
+    }
+  ],
+  "grammar": {
+    "title": "時間介系詞 in／on／at",
+    "points": [
+      {
+        "heading": "at：幾點幾分",
+        "body": "看到幾點幾分，或 noon、midnight 這種時間點，就用 at。at night（在晚上）是固定說法，直接記起來。如果要說「持續到幾點」或「最晚幾點」，就改用 until 或 by。",
+        "examples": [
+          { "en": "The store opens at ten.", "zh": "這家店十點開門。" },
+          { "en": "We eat lunch at noon.", "zh": "我們中午十二點吃午餐。" },
+          { "en": "He works at night.", "zh": "他在晚上工作。" }
+        ]
+      },
+      {
+        "heading": "on：某一天",
+        "body": "看到星期幾或幾月幾日，就用 on。某一天的早上、下午或晚上也用 on，例如 on Monday morning。平日和週末也用 on：on weekdays、on weekends。",
+        "examples": [
+          { "en": "The team meets on Monday.", "zh": "這個團隊在星期一開會。" },
+          { "en": "The party is on June 3.", "zh": "派對在六月三日。" },
+          { "en": "I have a class on Friday evening.", "zh": "我星期五晚上有一堂課。" }
+        ]
+      },
+      {
+        "heading": "in：月份、季節、年份和一天中的時段",
+        "body": "時間比一天長，例如月份、季節和年份，就用 in。早上、下午、晚上也用 in：in the morning、in the afternoon、in the evening。另外，today、tomorrow，以及 this、next、last、every 開頭的時間，前面通常不加介系詞。",
+        "examples": [
+          { "en": "The hotel is full in August.", "zh": "這間飯店八月會客滿。" },
+          { "en": "I check my email in the morning.", "zh": "我早上會查看電子郵件。" },
+          { "en": "We have a meeting every Tuesday.", "zh": "我們每個星期二都有會議。" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d04-g1",
+        "stem": "The bank opens ___ nine o'clock.",
+        "options": ["in", "at", "on", "of"],
+        "answer": 1,
+        "explain": "nine o'clock 是幾點，用 at。in 用於月份、季節或早上這類時段，on 用於某一天，of 表示「…的」，不能用來說明幾點開門。"
+      },
+      {
+        "id": "d04-g2",
+        "stem": "We have a team lunch ___ Friday.",
+        "options": ["at", "in", "of", "on"],
+        "answer": 3,
+        "explain": "Friday 是某一天，用 on。at 用於幾點幾分，in 用於月份或季節這類比一天長的時間，of 表示「…的」，不能放在星期前說明哪一天。"
+      },
+      {
+        "id": "d04-g3",
+        "stem": "Harborview Hotel is always busy ___ July.",
+        "options": ["in", "on", "at", "to"],
+        "answer": 0,
+        "explain": "July 是月份，比一天長，用 in。on 要接某一天，例如 on July 5；at 接幾點幾分；to 表示「到、往」，不能說明在哪個月。"
+      },
+      {
+        "id": "d04-g4",
+        "stem": "Mr. Farouk has a meeting ___ Tuesday morning.",
+        "options": ["in", "at", "on", "to"],
+        "answer": 2,
+        "explain": "morning 前面有 Tuesday，指的是某一天的早上，所以用 on。只說「在早上」才用 in the morning；at 接幾點幾分；to 表示「到、往」，不能說明哪一天。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d04-l1",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "What time does the bank open?" }],
+      "scriptZh": "銀行幾點開門？（A）在我辦公室附近。（B）九點半。（C）是的，我有鑰匙。",
+      "questions": [
+        {
+          "id": "d04-l1-q1",
+          "options": ["It's near my office.", "At nine thirty.", "Yes, I have a key."],
+          "answer": 1,
+          "explain": "What time 問幾點，所以回答九點半。A 回答的是地點；What time 問句不能用 Yes 回答，C 只是用 key 讓人聯想到開門。"
+        }
+      ]
+    },
+    {
+      "id": "d04-l2",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "When do you need these files?" }],
+      "scriptZh": "你什麼時候需要這些檔案？（A）在我的桌上。（B）是的，我需要。（C）最晚明天下午。",
+      "questions": [
+        {
+          "id": "d04-l2-q1",
+          "options": ["On my desk.", "Yes, I do.", "By tomorrow afternoon."],
+          "answer": 2,
+          "explain": "When 問時間，C 的 by 說明最晚的期限。A 回答的是地點；When 問句不能用 B 的 Yes 回答。"
+        }
+      ]
+    },
+    {
+      "id": "d04-l3",
+      "part": 2,
+      "script": [{ "speaker": "M2", "text": "Are you free this weekend?" }],
+      "scriptZh": "你這個週末有空嗎？（A）沒有，我星期六要上班。（B）那是兩週前的事。（C）咖啡是免費的。",
+      "questions": [
+        {
+          "id": "d04-l3-q1",
+          "options": ["No, I work on Saturday.", "It was two weeks ago.", "The coffee is free."],
+          "answer": 0,
+          "explain": "對方問週末有沒有空，A 回答沒空並說明原因。B 說的是過去的事，並用 weeks 混淆 weekend；C 的 free 是「免費的」，題目的 free 是「有空的」。"
+        }
+      ]
+    },
+    {
+      "id": "d04-l4",
+      "part": 2,
+      "script": [{ "speaker": "W2", "text": "How long is your lunch break?" }],
+      "scriptZh": "你的午休時間有多長？（A）在中午。（B）我想要一個三明治。（C）只有一個小時。",
+      "questions": [
+        {
+          "id": "d04-l4-q1",
+          "options": ["At noon.", "I'd like a sandwich.", "Just one hour."],
+          "answer": 2,
+          "explain": "How long 問時間有多長，所以回答一個小時。A 說的是幾點，要問 When 或 What time 才這樣回答；B 說的是想吃什麼，只是和 lunch 有關。"
+        }
+      ]
+    },
+    {
+      "id": "d04-l5",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "The train is late again." }],
+      "scriptZh": "火車又誤點了。（A）訓練課程在星期一。（B）那我們搭公車吧。（C）他很晚起床。",
+      "questions": [
+        {
+          "id": "d04-l5-q1",
+          "options": ["The training is on Monday.", "Let's take the bus, then.", "He gets up late."],
+          "answer": 1,
+          "explain": "對方說火車又誤點，B 提議改搭公車，是合理的回應。A 的 training 是「訓練」，只是和 train 發音相近；C 重複 late，但題目沒有提到任何人，He 不知道是指誰。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d04-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "schedule",
+          "text": "Lakeside Community Center\nWeekly Class Schedule\n\nDay | Time | Class | Teacher\nMonday | 9:00 A.M. | Yoga | Ana Souza\nTuesday | 7:00 P.M. | Cooking | Anil Kumar\nWednesday | 2:00 P.M. | Drawing | Mei-Ling Chou\nThursday | 7:00 P.M. | English | Samuel Okafor\nFriday | – | No classes | –\nSaturday | 10:00 A.M. | Swimming | Grace Adeyemi\n\nAll classes are free except Cooking ($10 a week).\nTo join a class, call 555-0142 by noon on Saturday.\nThe center is open every day except Sunday."
+        }
+      ],
+      "documentZh": "Lakeside 社區活動中心，每週課表。星期一上午 9:00，瑜伽，老師 Ana Souza。星期二晚上 7:00，烹飪，老師 Anil Kumar。星期三下午 2:00，繪畫，老師 Mei-Ling Chou。星期四晚上 7:00，英文，老師 Samuel Okafor。星期五沒有課程。星期六上午 10:00，游泳，老師 Grace Adeyemi。除了烹飪課（每週 10 美元）以外，所有課程都免費。想參加課程，請最晚在星期六中午以前撥打 555-0142。活動中心除了星期日以外每天開放。",
+      "questions": [
+        {
+          "id": "d04-r1-q1",
+          "stem": "When is the drawing class?",
+          "options": ["In the morning", "At noon", "In the afternoon", "In the evening"],
+          "answer": 2,
+          "explain": "課表上 Drawing 的時間是 2:00 P.M.，也就是下午兩點。早上的課是瑜伽和游泳，晚上的課是烹飪和英文；noon 是打電話報名的期限，不是上課時間。"
+        },
+        {
+          "id": "d04-r1-q2",
+          "stem": "Which class is not free?",
+          "options": ["Yoga", "Cooking", "English", "Swimming"],
+          "answer": 1,
+          "explain": "文中寫 All classes are free except Cooking，except 表示烹飪課不包含在內，每週要付 10 美元。瑜伽、英文和游泳都屬於免費的課程。"
+        },
+        {
+          "id": "d04-r1-q3",
+          "stem": "What is true about Friday?",
+          "options": ["There are no classes.", "The center is closed all day.", "Ms. Adeyemi teaches a class.", "The English class meets."],
+          "answer": 0,
+          "explain": "課表上星期五寫 No classes，所以當天沒有課。活動中心只有星期日不開放，星期五仍然有開；Ms. Adeyemi 的游泳課在星期六；英文課在星期四。"
+        },
+        {
+          "id": "d04-r1-q4",
+          "stem": "What should people do to join a class?",
+          "options": ["Send an email", "Write to a teacher", "Visit the center on Sunday", "Make a phone call"],
+          "answer": 3,
+          "explain": "文中寫 To join a class, call 555-0142，所以要打電話。文中沒有提到寄電子郵件或寫信給老師；活動中心星期日不開放，也不能在那天去報名。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d04-p1",
+      "stem": "Sofia Rossi's birthday is ___ May 12.",
+      "options": ["at", "in", "to", "on"],
+      "answer": 3,
+      "explain": "May 12 是某一天，用 on。只說月份 May 才用 in；at 接幾點幾分；to 表示「到、往」，不能說明生日是哪一天。"
+    },
+    {
+      "id": "d04-p2",
+      "stem": "The park is very quiet ___ winter.",
+      "options": ["in", "on", "at", "of"],
+      "answer": 0,
+      "explain": "winter 是季節，用 in。on 接某一天，at 接幾點幾分，of 表示「…的」，不能用來說明在哪個季節。"
+    },
+    {
+      "id": "d04-p3",
+      "stem": "Please don't use your phone ___ the meeting.",
+      "options": ["ago", "soon", "during", "daily"],
+      "answer": 2,
+      "explain": "空格後面是名詞 the meeting，用介系詞 during 表示「在會議期間」。ago 要放在一段時間的後面；soon 是副詞，後面不能直接接 the meeting；daily 是形容詞，不能放在 the 的前面。"
+    },
+    {
+      "id": "d04-p4",
+      "stem": "We are open every day ___ Sunday. We are closed that day.",
+      "options": ["during", "except", "within", "at"],
+      "answer": 1,
+      "explain": "後句說那天不營業，所以用 except 表示「除了星期日以外」。during 表示在某段期間，within 表示在一段時間之內，兩者都沒有排除的意思；at 接幾點幾分，不接星期。"
+    },
+    {
+      "id": "d04-p5",
+      "stem": "Mr. Cho started this job two weeks ___.",
+      "options": ["once", "during", "until", "ago"],
+      "answer": 3,
+      "explain": "started 是過去式，two weeks ago 表示「兩週前」，ago 放在一段時間的後面。once 是「一次」，不能接在 two weeks 後面；during 和 until 後面都還要接時間或事件，不能放在這句的句尾。"
+    },
+    {
+      "id": "d04-p6",
+      "stem": "Please call me ___. I need your help now.",
+      "options": ["so far", "right away", "yesterday", "throughout"],
+      "answer": 1,
+      "explain": "後句說現在就需要幫忙，所以用 right away 表示「馬上」。so far 是「到目前為止」，不能用來請人做事；yesterday 是昨天，不能請人在過去打電話；throughout 是「整個期間」，後面通常要接名詞，也沒有「馬上」的意思。"
+    }
+  ]
+}

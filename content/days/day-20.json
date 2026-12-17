@@ -1,0 +1,816 @@
+{
+  "day": 20,
+  "title": "教育與訓練",
+  "goal": "能談論課程與報名，看懂課程簡介，並分辨動詞後面要接 to＋原形還是 V-ing。",
+  "words": [
+    {
+      "id": "w-training-n",
+      "word": "training",
+      "pos": "n.",
+      "ipa": "/ˈtreɪnɪŋ/",
+      "zh": "訓練",
+      "example": {
+        "en": "New drivers get two weeks of training before their first trip.",
+        "zh": "新司機第一次出車前要接受兩週的訓練。"
+      },
+      "collocations": [
+        { "en": "a training program", "zh": "訓練課程" },
+        { "en": "staff training", "zh": "員工訓練" }
+      ],
+      "usage": "人事部門通知員工參加訓練的郵件或公告",
+      "note": "通常當不可數名詞，前面不加 a，字尾不加 s；要說「一場訓練」時用 a training session。",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-course-n",
+      "word": "course",
+      "pos": "n.",
+      "ipa": "/kɔːrs/",
+      "zh": "課程",
+      "example": {
+        "en": "This ten-week course teaches you how to cook Italian food.",
+        "zh": "這個為期十週的課程教你做義大利菜。"
+      },
+      "collocations": [
+        { "en": "take a course", "zh": "修一門課" },
+        { "en": "an online course", "zh": "線上課程" }
+      ],
+      "usage": "課程簡介中的開課時間、費用和報名方式",
+      "note": "course 指上好幾次課的整門課，lesson 通常指其中一堂課。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-workshop-n",
+      "word": "workshop",
+      "pos": "n.",
+      "ipa": "/ˈwɝːkʃɑːp/",
+      "zh": "工作坊、實作課程",
+      "example": {
+        "en": "At the workshop, everyone made a small wooden box by hand.",
+        "zh": "在工作坊裡，每個人都親手做了一個小木盒。"
+      },
+      "collocations": [
+        { "en": "a one-day workshop", "zh": "一日工作坊" },
+        { "en": "attend a workshop", "zh": "參加工作坊" }
+      ],
+      "usage": "Part 3 同事討論要不要報名公司的工作坊",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-seminar-n",
+      "word": "seminar",
+      "pos": "n.",
+      "ipa": "/ˈsemɪnɑːr/",
+      "zh": "研討會、專題講座",
+      "example": {
+        "en": "Three doctors gave talks about sleep at yesterday's seminar.",
+        "zh": "三位醫師在昨天的研討會上發表了關於睡眠的演講。"
+      },
+      "collocations": [
+        { "en": "hold a seminar", "zh": "舉辦研討會" },
+        { "en": "a business seminar", "zh": "商業研討會" }
+      ],
+      "usage": "研討會的邀請函、議程表和講者介紹",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-instructor-n",
+      "word": "instructor",
+      "pos": "n.",
+      "ipa": "/ɪnˈstrʌktɚ/",
+      "zh": "講師、教練",
+      "example": {
+        "en": "My driving instructor tells me to slow down at corners.",
+        "zh": "我的駕駛教練叫我在轉角處放慢速度。"
+      },
+      "collocations": [
+        { "en": "a yoga instructor", "zh": "瑜伽老師" },
+        { "en": "a course instructor", "zh": "課程講師" }
+      ],
+      "usage": "課程簡介中的師資說明、健身房或駕訓班廣告",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-learn-v",
+      "word": "learn",
+      "pos": "v.",
+      "ipa": "/lɝːn/",
+      "zh": "學習、學會",
+      "example": {
+        "en": "Children learn new words quickly by listening to stories.",
+        "zh": "孩子聽故事就能很快學會新的字。"
+      },
+      "collocations": [
+        { "en": "learn a language", "zh": "學習一種語言" },
+        { "en": "learn from mistakes", "zh": "從錯誤中學習" }
+      ],
+      "usage": "課程廣告說明學員可以學到什麼",
+      "note": "後面接動作時用 to＋原形：learn to drive（學開車）。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-practice-v",
+      "word": "practice",
+      "pos": "v.",
+      "ipa": "/ˈpræktɪs/",
+      "zh": "練習",
+      "example": {
+        "en": "You should practice your talk several times before the meeting.",
+        "zh": "你應該在開會前把要講的內容練習幾次。"
+      },
+      "collocations": [
+        { "en": "practice speaking English", "zh": "練習說英文" },
+        { "en": "practice the piano", "zh": "練鋼琴" }
+      ],
+      "usage": "同事建議先練習簡報或面試",
+      "note": "後面接動作時用 V-ing：practice speaking，不說 practice to speak。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-improve-v",
+      "word": "improve",
+      "pos": "v.",
+      "ipa": "/ɪmˈpruːv/",
+      "zh": "改善、進步",
+      "example": {
+        "en": "Her English improved a lot after a year in Canada.",
+        "zh": "她在加拿大待了一年後，英文進步很多。"
+      },
+      "collocations": [
+        { "en": "improve our service", "zh": "改善我們的服務" },
+        { "en": "improve your skills", "zh": "提升你的技能" }
+      ],
+      "usage": "顧客問卷、公司說明如何把服務做得更好",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-develop-v",
+      "word": "develop",
+      "pos": "v.",
+      "ipa": "/dɪˈveləp/",
+      "zh": "開發、發展",
+      "example": {
+        "en": "It took our engineers two years to develop this phone.",
+        "zh": "我們的工程師花了兩年開發這款手機。"
+      },
+      "collocations": [
+        { "en": "develop an app", "zh": "開發 App" },
+        { "en": "develop new products", "zh": "開發新產品" }
+      ],
+      "usage": "介紹新產品的新聞稿、工程師的職務說明",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-knowledge-n",
+      "word": "knowledge",
+      "pos": "n.",
+      "ipa": "/ˈnɑːlɪdʒ/",
+      "zh": "知識",
+      "example": {
+        "en": "Tour guides need a lot of knowledge about the city's history.",
+        "zh": "導遊需要具備很多關於這座城市歷史的知識。"
+      },
+      "collocations": [
+        { "en": "basic knowledge", "zh": "基本知識" },
+        { "en": "knowledge of computers", "zh": "電腦知識" }
+      ],
+      "usage": "徵才廣告列出應徵者需要具備的知識",
+      "note": "不可數名詞，不加 s。字首的 k 不發音。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-certificate-n",
+      "word": "certificate",
+      "pos": "n.",
+      "ipa": "/sɚˈtɪfɪkət/",
+      "zh": "證書",
+      "example": {
+        "en": "The nurse hung her first-aid certificate on the clinic wall.",
+        "zh": "護理師把她的急救證書掛在診所的牆上。"
+      },
+      "collocations": [
+        { "en": "receive a certificate", "zh": "拿到證書" },
+        { "en": "a gift certificate", "zh": "禮券" }
+      ],
+      "usage": "課程簡介說明上完課可以拿到證書",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-material-n",
+      "word": "material",
+      "pos": "n.",
+      "ipa": "/məˈtɪriəl/",
+      "zh": "材料；資料",
+      "example": {
+        "en": "Wood is a common material for tables and chairs.",
+        "zh": "木頭是製作桌椅常用的材料。"
+      },
+      "collocations": [
+        { "en": "raw materials", "zh": "原料" },
+        { "en": "course materials", "zh": "上課教材" }
+      ],
+      "usage": "工廠採購原料、課程說明費用是否包含教材",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-lesson-n",
+      "word": "lesson",
+      "pos": "n.",
+      "ipa": "/ˈlesn/",
+      "zh": "（一堂）課；教訓",
+      "example": {
+        "en": "Does your son have a piano lesson after school today?",
+        "zh": "你兒子今天放學後有鋼琴課嗎？"
+      },
+      "collocations": [
+        { "en": "take swimming lessons", "zh": "上游泳課" },
+        { "en": "learn a lesson", "zh": "學到教訓" }
+      ],
+      "usage": "才藝班或語言中心的廣告、預約上課時間",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-ability-n",
+      "word": "ability",
+      "pos": "n.",
+      "ipa": "/əˈbɪləti/",
+      "zh": "能力",
+      "example": {
+        "en": "Some birds have the ability to copy human voices.",
+        "zh": "有些鳥有能力模仿人的聲音。"
+      },
+      "collocations": [
+        { "en": "the ability to work alone", "zh": "獨立工作的能力" },
+        { "en": "speaking ability", "zh": "口說能力" }
+      ],
+      "usage": "徵才廣告的應徵條件、推薦信",
+      "note": "後面接動作時用 to＋原形：the ability to lead（領導的能力）。",
+      "category": "jobs",
+      "difficulty": 2
+    },
+    {
+      "id": "w-instruction-n",
+      "word": "instruction",
+      "pos": "n.",
+      "ipa": "/ɪnˈstrʌkʃn/",
+      "zh": "說明、指示",
+      "example": {
+        "en": "Read the instructions on the box before you use the machine.",
+        "zh": "使用機器前，請先閱讀盒子上的說明。"
+      },
+      "collocations": [
+        { "en": "follow the instructions", "zh": "依照說明" },
+        { "en": "clear instructions", "zh": "清楚的說明" }
+      ],
+      "usage": "產品使用說明、考試或填表前的指示",
+      "note": "表示「使用說明」時通常用複數 instructions。",
+      "category": "office",
+      "difficulty": 2
+    },
+    {
+      "id": "w-trainee-n",
+      "word": "trainee",
+      "pos": "n.",
+      "ipa": "/ˌtreɪˈniː/",
+      "zh": "受訓人員",
+      "example": {
+        "en": "The cook is teaching three trainees how to cut fish.",
+        "zh": "廚師正在教三位受訓人員怎麼切魚。"
+      },
+      "collocations": [
+        { "en": "new trainees", "zh": "新的受訓人員" },
+        { "en": "a management trainee", "zh": "儲備幹部" }
+      ],
+      "usage": "新人訓練的通知、主管分配帶新人的工作",
+      "note": "字尾 -ee 常表示「接受動作的人」：trainer 負責訓練別人，trainee 接受訓練。重音在最後一個音節。",
+      "category": "jobs",
+      "difficulty": 3
+    },
+    {
+      "id": "w-tutorial-n",
+      "word": "tutorial",
+      "pos": "n.",
+      "ipa": "/tuːˈtɔːriəl/",
+      "zh": "操作教學、教學影片",
+      "example": {
+        "en": "I watched an online tutorial and fixed the printer myself.",
+        "zh": "我看了線上的教學影片，自己把印表機修好了。"
+      },
+      "collocations": [
+        { "en": "a video tutorial", "zh": "教學影片" },
+        { "en": "follow a tutorial", "zh": "跟著教學做" }
+      ],
+      "usage": "軟體公司或網站教使用者一步一步操作",
+      "category": "office",
+      "difficulty": 4
+    },
+    {
+      "id": "w-performance-n",
+      "word": "performance",
+      "pos": "n.",
+      "ipa": "/pɚˈfɔːrməns/",
+      "zh": "表現；表演",
+      "example": {
+        "en": "Because of her excellent performance at work, Hannah got a raise.",
+        "zh": "Hannah 因為工作表現優秀而獲得加薪。"
+      },
+      "collocations": [
+        { "en": "job performance", "zh": "工作表現" },
+        { "en": "a performance review", "zh": "績效評估" },
+        { "en": "a live performance", "zh": "現場表演" }
+      ],
+      "usage": "主管評估員工表現；劇院的表演時間公告",
+      "category": "office",
+      "difficulty": 3
+    },
+    {
+      "id": "w-curriculum-n",
+      "word": "curriculum",
+      "pos": "n.",
+      "ipa": "/kəˈrɪkjələm/",
+      "zh": "整套課程、課程規劃",
+      "example": {
+        "en": "Math and science are part of every school's curriculum.",
+        "zh": "數學和自然是每所學校課程的一部分。"
+      },
+      "collocations": [
+        { "en": "the school curriculum", "zh": "學校的整套課程" },
+        { "en": "develop a curriculum", "zh": "規劃整套課程" }
+      ],
+      "usage": "學校或訓練中心的介紹、教育類新聞",
+      "note": "curriculum 指學校教的全部科目，course 指其中一門課。",
+      "category": "daily",
+      "difficulty": 5
+    },
+    {
+      "id": "w-orientation-n",
+      "word": "orientation",
+      "pos": "n.",
+      "ipa": "/ˌɔːriənˈteɪʃn/",
+      "zh": "新人訓練、新生說明會",
+      "example": {
+        "en": "On their first day, new employees tour the office during orientation.",
+        "zh": "新員工第一天在新人訓練時會參觀辦公室。"
+      },
+      "collocations": [
+        { "en": "new employee orientation", "zh": "新進員工訓練" },
+        { "en": "attend an orientation", "zh": "參加新人訓練" }
+      ],
+      "usage": "人事部門寄給新員工的第一天行程",
+      "category": "jobs",
+      "difficulty": 4
+    },
+    {
+      "id": "w-proficiency-n",
+      "word": "proficiency",
+      "pos": "n.",
+      "ipa": "/prəˈfɪʃnsi/",
+      "zh": "熟練程度、精通",
+      "example": {
+        "en": "This test shows your proficiency in speaking and writing English.",
+        "zh": "這項測驗可以看出你說和寫英文的熟練程度。"
+      },
+      "collocations": [
+        { "en": "language proficiency", "zh": "語言能力" },
+        { "en": "proficiency in English", "zh": "英文的熟練程度" }
+      ],
+      "usage": "徵才廣告要求的語言或軟體能力",
+      "note": "說明精通哪一方面時，後面常接 in。",
+      "category": "jobs",
+      "difficulty": 5
+    },
+    {
+      "id": "w-scholarship-n",
+      "word": "scholarship",
+      "pos": "n.",
+      "ipa": "/ˈskɑːlɚʃɪp/",
+      "zh": "獎學金",
+      "example": {
+        "en": "Thanks to a scholarship, he studied at the university for free.",
+        "zh": "多虧有獎學金，他免費在大學念書。"
+      },
+      "collocations": [
+        { "en": "win a scholarship", "zh": "獲得獎學金" },
+        { "en": "apply for a scholarship", "zh": "申請獎學金" }
+      ],
+      "usage": "學校或公司贊助學生的公告、申請表",
+      "category": "finance",
+      "difficulty": 4
+    },
+    {
+      "id": "w-assessment-n",
+      "word": "assessment",
+      "pos": "n.",
+      "ipa": "/əˈsesmənt/",
+      "zh": "評量、評估",
+      "example": {
+        "en": "Students take a short assessment to find the right class.",
+        "zh": "學生會做一份簡短的評量，找出適合的班級。"
+      },
+      "collocations": [
+        { "en": "a skills assessment", "zh": "技能評量" },
+        { "en": "a risk assessment", "zh": "風險評估" }
+      ],
+      "usage": "課程開始前的程度測驗、公司的安全評估報告",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-sign-up-for-phr",
+      "word": "sign up for",
+      "pos": "phr.",
+      "ipa": "/ˌsaɪn ˈʌp fɚ/",
+      "zh": "報名參加、註冊",
+      "example": {
+        "en": "If you like dancing, sign up for our Saturday class online.",
+        "zh": "如果你喜歡跳舞，就上網報名我們的星期六課程。"
+      },
+      "collocations": [
+        { "en": "sign up for a workshop", "zh": "報名工作坊" },
+        { "en": "sign up for a free account", "zh": "註冊免費帳號" }
+      ],
+      "usage": "活動公告和課程廣告中的報名說明",
+      "note": "後面沒有說出活動名稱時，只說 sign up：How do I sign up?",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-session-n",
+      "word": "session",
+      "pos": "n.",
+      "ipa": "/ˈseʃn/",
+      "zh": "（活動或課程的）一場、場次",
+      "example": {
+        "en": "The morning session ends at noon, and the next begins at one.",
+        "zh": "上午場在中午結束，下一場一點開始。"
+      },
+      "collocations": [
+        { "en": "a training session", "zh": "一場訓練" },
+        { "en": "a question-and-answer session", "zh": "問答時間" }
+      ],
+      "usage": "研討會議程表上的各個場次、更改上課時間的通知",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-exam-n",
+      "word": "exam",
+      "pos": "n.",
+      "ipa": "/ɪɡˈzæm/",
+      "zh": "考試",
+      "example": {
+        "en": "Put your books away because the exam is starting now.",
+        "zh": "請把書收起來，因為考試現在要開始了。"
+      },
+      "collocations": [
+        { "en": "take an exam", "zh": "參加考試" },
+        { "en": "a final exam", "zh": "期末考" }
+      ],
+      "usage": "證照考試的日期、地點和注意事項",
+      "note": "「參加考試」說 take an exam，不說 join an exam。",
+      "category": "daily",
+      "difficulty": 1
+    },
+    {
+      "id": "w-pass-v",
+      "word": "pass",
+      "pos": "v.",
+      "ipa": "/pæs/",
+      "zh": "通過、及格；傳遞",
+      "example": {
+        "en": "With only 40 points out of 100, he didn't pass.",
+        "zh": "滿分 100 分他只拿了 40 分，所以沒有及格。"
+      },
+      "collocations": [
+        { "en": "pass an exam", "zh": "通過考試" },
+        { "en": "pass the salt", "zh": "把鹽遞過來" }
+      ],
+      "usage": "談論考試或檢查結果；Part 1 照片中傳遞物品",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-beginner-n",
+      "word": "beginner",
+      "pos": "n.",
+      "ipa": "/bɪˈɡɪnɚ/",
+      "zh": "初學者",
+      "example": {
+        "en": "No experience is needed because this yoga class is for beginners.",
+        "zh": "不需要經驗，因為這堂瑜伽課是給初學者上的。"
+      },
+      "collocations": [
+        { "en": "a class for beginners", "zh": "初學者課程" },
+        { "en": "a complete beginner", "zh": "完全沒學過的初學者" }
+      ],
+      "usage": "課程簡介說明這門課適合誰參加",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-advanced-adj",
+      "word": "advanced",
+      "pos": "adj.",
+      "ipa": "/ədˈvænst/",
+      "zh": "進階的、先進的",
+      "example": {
+        "en": "This advanced math book is too difficult for first-year students.",
+        "zh": "這本進階數學書對一年級學生來說太難了。"
+      },
+      "collocations": [
+        { "en": "an advanced course", "zh": "進階課程" },
+        { "en": "advanced technology", "zh": "先進的科技" }
+      ],
+      "usage": "課程表標示難度、產品廣告強調技術先進",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-level-n",
+      "word": "level",
+      "pos": "n.",
+      "ipa": "/ˈlevl/",
+      "zh": "程度、等級",
+      "example": {
+        "en": "Is this level right for you, or is it too easy?",
+        "zh": "這個等級適合你嗎，還是太簡單了？"
+      },
+      "collocations": [
+        { "en": "beginner level", "zh": "初級程度" },
+        { "en": "a high level of skill", "zh": "高水準的技能" }
+      ],
+      "usage": "語言或電腦課程依程度分班的說明",
+      "category": "daily",
+      "difficulty": 2
+    }
+  ],
+  "grammar": {
+    "title": "動名詞與不定詞（一）",
+    "points": [
+      {
+        "heading": "want、need、plan 這類動詞：後面接 to＋原形",
+        "body": "一句話已經有動詞，後面還要再說一個動作時，先看前面的動詞。want、need、plan、hope、decide、agree、learn 後面接 to＋原形動詞，叫做不定詞。這些動作多半是「打算做、還沒做」的事。",
+        "examples": [
+          { "en": "I want to improve my English.", "zh": "我想要加強我的英文。" },
+          { "en": "We plan to hold a seminar in June.", "zh": "我們打算在六月舉辦研討會。" },
+          { "en": "She decided to take the advanced course.", "zh": "她決定上進階課程。" }
+        ]
+      },
+      {
+        "heading": "enjoy、finish、practice 這類動詞：後面接 V-ing",
+        "body": "enjoy、finish、practice、suggest、keep 後面接 V-ing，叫做動名詞。enjoy、finish、practice、keep 多半是「正在做、做過或常做」的事；suggest（建議）說的是還沒做的事，但一樣接 V-ing，要特別記。也有像 start、like 這樣的動詞，接 to＋原形或 V-ing 都可以。",
+        "examples": [
+          { "en": "He enjoys teaching beginners.", "zh": "他喜歡教初學者。" },
+          { "en": "Did you finish reading the instructions?", "zh": "你把說明看完了嗎？" },
+          { "en": "The trainees practice answering the phone.", "zh": "受訓人員練習接電話。" }
+        ]
+      },
+      {
+        "heading": "把動作當名詞用：介系詞後面和句首用 V-ing",
+        "body": "in、for、by、about、without 這類介系詞後面要接名詞，所以接動作時改成 V-ing。動作放在句首當主詞時，也常用 V-ing，並且算單數。小心 look forward to 的 to 是介系詞，後面同樣接 V-ing。",
+        "examples": [
+          { "en": "Are you interested in learning Japanese?", "zh": "你有興趣學日文嗎？" },
+          { "en": "Taking notes helps you remember the lesson.", "zh": "做筆記能幫助你記住上課內容。" },
+          { "en": "We look forward to meeting you.", "zh": "我們期待和您見面。" }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d20-g1",
+        "stem": "We plan ___ a new course in May.",
+        "options": ["to offer", "offering", "offered", "offers"],
+        "answer": 0,
+        "explain": "plan 後面接 to＋原形，所以用 to offer，意思是「打算開設」。offering 是 V-ing，不能接在 plan 後面；offered 是過去式，offers 是現在式，但句子已經有動詞 plan，不能再直接放一個動詞。"
+      },
+      {
+        "id": "d20-g2",
+        "stem": "Ms. Kim enjoys ___ new employees.",
+        "options": ["train", "to train", "trains", "training"],
+        "answer": 3,
+        "explain": "enjoy 後面的動作要用 V-ing，所以選 training。to train 是不定詞，enjoy 不接 to；train 是原形，trains 是現在式，都不能直接放在動詞 enjoys 後面。"
+      },
+      {
+        "id": "d20-g3",
+        "stem": "Thank you for ___ our orientation yesterday.",
+        "options": ["attend", "attending", "to attend", "attended"],
+        "answer": 1,
+        "explain": "for 是介系詞，後面的動作要用 V-ing，所以選 attending。attend 是原形，to attend 是不定詞，attended 是過去式，都不能放在介系詞 for 後面；不要因為看到 yesterday 就選過去式。"
+      },
+      {
+        "id": "d20-g4",
+        "stem": "___ English every day improves your speaking ability.",
+        "options": ["Practice", "Practiced", "Practicing", "Practices"],
+        "answer": 2,
+        "explain": "improves 是這句的動詞，前面整段「每天練習英文」是主詞，動作當主詞要用 Practicing。Practice 放在句首會變成命令句，和後面的 improves 衝突；Practiced 是過去式，Practices 是現在式，當動詞時前面都還缺少主詞。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d20-l1",
+      "part": 2,
+      "script": [{ "speaker": "M1", "text": "Who is teaching the computer course?" }],
+      "scriptZh": "誰教這門電腦課？（A）是 Hassan 女士。（B）在五號教室。（C）是的，當然。",
+      "questions": [
+        {
+          "id": "d20-l1-q1",
+          "options": ["Ms. Hassan is.", "In Room 5.", "Yes, of course."],
+          "answer": 0,
+          "explain": "Who 問人，所以回答授課的人是 Hassan 女士。B 回答的是地點；Who 問句不能用 C 的 Yes 回答，而且 C 的 of course 只是重複 course 這個音來混淆。"
+        }
+      ]
+    },
+    {
+      "id": "d20-l2",
+      "part": 2,
+      "script": [{ "speaker": "W1", "text": "How long is the training session?" }],
+      "scriptZh": "這場訓練有多長？（A）在星期一早上。（B）大約兩個小時。（C）火車誤點了。",
+      "questions": [
+        {
+          "id": "d20-l2-q1",
+          "options": ["On Monday morning.", "About two hours.", "The train is late."],
+          "answer": 1,
+          "explain": "How long 問時間長度，所以回答大約兩個小時。A 說的是哪一天舉行，是回答 When 的答案；C 的 train 是火車，只是和 training 發音相近。"
+        }
+      ]
+    },
+    {
+      "id": "d20-l3",
+      "part": 2,
+      "script": [{ "speaker": "M2", "text": "Would you like to sign up for the workshop?" }],
+      "scriptZh": "你想報名工作坊嗎？（A）那家店六點關門。（B）告示在門上。（C）好啊，要多少錢？",
+      "questions": [
+        {
+          "id": "d20-l3-q1",
+          "options": ["The shop closes at six.", "The sign is on the door.", "Sure, how much is it?"],
+          "answer": 2,
+          "explain": "對方邀請你報名，C 先答應，再問費用。A 的 shop 是商店，只是和 workshop 的後半相同；B 的 sign 是名詞「告示」，和 sign up 的意思無關。"
+        }
+      ]
+    },
+    {
+      "id": "d20-l4",
+      "part": 2,
+      "script": [{ "speaker": "W2", "text": "Did you pass the final exam?" }],
+      "scriptZh": "你期末考及格了嗎？（A）請把檔案遞給我。（B）我明天才會知道。（C）在窗戶旁邊。",
+      "questions": [
+        {
+          "id": "d20-l4-q1",
+          "options": ["Please pass me the file.", "I'll find out tomorrow.", "Next to the window."],
+          "answer": 1,
+          "explain": "對方問考試有沒有及格，B 表示成績還沒公布，明天才知道，是沒有直接說 Yes 或 No 的合理回答。A 的 pass 是「傳遞」，意思不同；C 回答的是地點。"
+        }
+      ]
+    },
+    {
+      "id": "d20-l5",
+      "part": 3,
+      "script": [
+        { "speaker": "W1", "text": "Hi, Ryan. Are you going to sign up for Tuesday's design workshop?" },
+        { "speaker": "M1", "text": "I want to go, but I need to meet a client that afternoon." },
+        { "speaker": "W1", "text": "There's another session on Thursday. It's from two to four." },
+        { "speaker": "M1", "text": "Great, I'm free then. How do I sign up?" },
+        { "speaker": "W1", "text": "Just fill out the form on the website by Monday." }
+      ],
+      "scriptZh": "女：嗨，Ryan。你要報名星期二的設計工作坊嗎？男：我想去，但是那天下午我得和一位客戶見面。女：星期四還有另一場，從兩點到四點。男：太好了，我那時候有空。要怎麼報名？女：只要填好網站上的表格就可以了，最晚星期一要完成。",
+      "questions": [
+        {
+          "id": "d20-l5-q1",
+          "stem": "What are the speakers mainly discussing?",
+          "options": ["A client's order", "A workshop", "A job opening", "A new website"],
+          "answer": 1,
+          "explain": "女子一開始就問要不要報名 design workshop，後面也都在談場次和報名方式，所以選 B。A 的客戶只是男子星期二沒空的原因，沒有提到訂單；C 的職缺沒有提到；D 的網站只是填表格的地方，不是談話主題。"
+        },
+        {
+          "id": "d20-l5-q2",
+          "stem": "When will the man most likely attend the workshop?",
+          "options": ["On Monday", "On Tuesday", "On Wednesday", "On Thursday"],
+          "answer": 3,
+          "explain": "女子說星期四還有一場，男子回答 I'm free then，所以選 D。A 的星期一是填表格的期限；B 的星期二他要和客戶見面；C 的星期三沒有提到。"
+        },
+        {
+          "id": "d20-l5-q3",
+          "stem": "What does the woman tell the man to do?",
+          "options": ["Complete an online form", "Call the instructor", "Pay at the front desk", "Bring a laptop computer"],
+          "answer": 0,
+          "explain": "女子說 fill out the form on the website，就是填寫線上表格，A 用 complete an online form 換句話說。B 的打電話給講師、C 的到櫃檯付款、D 的帶筆記型電腦，對話中都沒有提到。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d20-r1",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "brochure",
+          "text": "Summit Electronics\nEvening Computer Courses\n\nDo you want to improve your computer skills after work? Our friendly instructors enjoy helping people at every level.\n\nCourse | Day | Time\nComputer Basics | Monday | 6:30–8:00 P.M.\nMaking Charts | Tuesday | 6:30–8:00 P.M.\nBuilding Websites | Thursday | 7:00–9:00 P.M.\n\nEach course is six weeks long and costs $120. Computer Basics is for beginners. For the other two courses, you need to pass a short online test first.\n\nAll course materials are free. You will receive a certificate on the last day.\n\nTo sign up, call us at 555-0142 or visit our store."
+        }
+      ],
+      "documentZh": "Summit Electronics 夜間電腦課程。你想在下班後提升電腦技能嗎？我們親切的講師樂於幫助各種程度的學員。課程、日期和時間：電腦基礎，星期一，晚上 6:30 到 8:00；製作圖表，星期二，晚上 6:30 到 8:00；架設網站，星期四，晚上 7:00 到 9:00。每門課為期六週，費用 120 美元。電腦基礎是給初學者上的。另外兩門課則需要先通過一個簡短的線上測驗。所有教材都免費，你會在最後一天拿到證書。報名請撥打 555-0142，或親自到我們的店裡。",
+      "questions": [
+        {
+          "id": "d20-r1-q1",
+          "stem": "What is the brochure mainly about?",
+          "options": ["A sale on computers", "Job openings for instructors", "Computer classes at night", "A new store location"],
+          "answer": 2,
+          "explain": "標題是 Evening Computer Courses，內容也是課程時間和費用，所以選 Computer classes at night。文中賣的是課程，沒有電腦特價；講師已經在教課，不是在徵人；store 只是報名的地方，沒有說開了新店。"
+        },
+        {
+          "id": "d20-r1-q2",
+          "stem": "What must people do before they take Making Charts?",
+          "options": ["Buy course materials", "Pass an online test", "Finish Computer Basics", "Get a certificate"],
+          "answer": 1,
+          "explain": "Computer Basics 以外的兩門課都要先 pass a short online test，Making Charts 是其中之一。教材是免費的，不用買；文中只要求通過測驗，沒有要求先上完 Computer Basics；證書是在課程最後一天拿到，不是上課前。"
+        },
+        {
+          "id": "d20-r1-q3",
+          "stem": "What is true about all three courses?",
+          "options": ["They start at 6:30 P.M.", "They are for beginners.", "They meet twice a week.", "They last for six weeks."],
+          "answer": 3,
+          "explain": "文中寫 Each course is six weeks long，每門課都是六週。Building Websites 是 7:00 開始，不是 6:30；只有 Computer Basics 是給初學者的；課表上每門課都只有一天，所以是一週一次，不是兩次。"
+        },
+        {
+          "id": "d20-r1-q4",
+          "stem": "How can people sign up for a course?",
+          "options": ["By phone", "By email", "By mail", "On a website"],
+          "answer": 0,
+          "explain": "最後一句說報名請 call us 或到店裡，所以可以用電話報名。電子郵件和郵寄都沒有提到；網路上進行的是測驗，文中沒有說可以在網站報名。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d20-p1",
+      "stem": "Every new driver needs ___ the safety course by Friday.",
+      "options": ["take", "to take", "taking", "took"],
+      "answer": 1,
+      "explain": "need 後面接 to＋原形，表示「需要做」，所以用 to take。take 前面少了 to；taking 是 V-ing，不能用在「人需要做某事」的句型；took 是過去式，不能直接接在動詞 needs 後面。"
+    },
+    {
+      "id": "d20-p2",
+      "stem": "Please ___ the instructions on the screen to start the machine.",
+      "options": ["follow", "invite", "wear", "arrive"],
+      "answer": 0,
+      "explain": "follow the instructions 是「依照說明操作」，意思正確。invite 是邀請，對象是人；wear 是穿戴，後面接衣物；arrive 是抵達，後面不能直接接名詞。"
+    },
+    {
+      "id": "d20-p3",
+      "stem": "Mr. Mori is interested in ___ a mobile app.",
+      "options": ["develop", "to develop", "developed", "developing"],
+      "answer": 3,
+      "explain": "in 是介系詞，後面的動作要用 V-ing，所以選 developing。develop 是原形，to develop 是不定詞，developed 是過去式，都不能放在介系詞 in 後面。"
+    },
+    {
+      "id": "d20-p4",
+      "stem": "Our instructor has a lot of ___ about online safety.",
+      "options": ["knows", "knew", "knowledge", "knowledgeable"],
+      "answer": 2,
+      "explain": "a lot of 後面要接名詞，所以用 knowledge「知識」。knows 是現在式動詞，knew 是過去式動詞，knowledgeable 是形容詞「知識豐富的」，都不能放在這裡。"
+    },
+    {
+      "id": "d20-p5",
+      "stem": "Karen suggests ___ the first session before lunch.",
+      "options": ["hold", "holding", "to hold", "held"],
+      "answer": 1,
+      "explain": "suggest 後面的動作要用 V-ing，所以選 holding，意思是「建議舉行」。suggest 不接 to，所以 to hold 不對；hold 是原形，held 是過去式，都不能直接放在動詞 suggests 後面。"
+    },
+    {
+      "id": "d20-p6",
+      "stem": "Lucas studied hard every night and ___ the final exam.",
+      "options": ["hired", "poured", "invited", "passed"],
+      "answer": 3,
+      "explain": "每晚努力讀書的結果是通過考試，所以選 passed。hired 是雇用，invited 是邀請，對象都是人；poured 是倒液體，不能接 exam。"
+    },
+    {
+      "id": "d20-p7",
+      "stem": "This class is for ___ with no computer experience.",
+      "options": ["certificates", "lessons", "beginners", "levels"],
+      "answer": 2,
+      "explain": "「沒有電腦經驗」描述的是人，所以選 beginners「初學者」。certificates 是證書，lessons 是一堂堂的課，levels 是等級，都不是人，不會有經驗。"
+    },
+    {
+      "id": "d20-p8",
+      "stem": "The director agreed ___ the training session to Thursday.",
+      "options": ["to move", "moving", "moved", "move"],
+      "answer": 0,
+      "explain": "agree 後面接 to＋原形，表示「同意做」，所以用 to move。moving 是 V-ing，不能直接接在 agree 後面；moved 是過去式，move 是原形，句子已經有動詞 agreed，不能再直接放一個動詞。"
+    }
+  ]
+}

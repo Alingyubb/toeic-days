@@ -1,0 +1,579 @@
+{
+  "day": 28,
+  "title": "第四次階段測驗",
+  "goal": "檢查 Day 22～27 學過的單字、文法和題型，找出需要加強的地方。",
+  "listening": [
+    {
+      "id": "t28-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Has the taxi arrived yet?"
+        }
+      ],
+      "scriptZh": "計程車到了嗎？（A）到了，在外面等。（B）包含營業稅。（C）我上星期一到這裡的。",
+      "questions": [
+        {
+          "id": "t28-l1-q1",
+          "options": [
+            "Yes, it's waiting outside.",
+            "It includes sales tax.",
+            "I arrived here last Monday."
+          ],
+          "answer": 0,
+          "explain": "Has 開頭的問句在問計程車到了沒有，A 用 Yes 回答，並補充車子在外面等。B 用發音相近的 tax（稅）混淆 taxi；C 只是重複 arrived，說的是自己什麼時候到，不是計程車。"
+        }
+      ]
+    },
+    {
+      "id": "t28-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W2",
+          "text": "Why was the flight to Denver delayed?"
+        }
+      ],
+      "scriptZh": "飛往丹佛的班機為什麼延誤了？（A）那是一張去丹佛的來回機票。（B）大約兩個小時。（C）有一扇門出了問題。",
+      "questions": [
+        {
+          "id": "t28-l2-q1",
+          "options": [
+            "It's a round-trip ticket to Denver.",
+            "For about two hours.",
+            "There was a problem with a door."
+          ],
+          "answer": 2,
+          "explain": "Why 問原因，C 說飛機的門出了問題，這就是延誤的原因；回答原因不一定要有 because。A 只是重複 Denver，說的是機票種類；B 回答的是延誤多久，對方問的是為什麼延誤。"
+        }
+      ]
+    },
+    {
+      "id": "t28-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Which restaurant would you recommend for seafood?"
+        }
+      ],
+      "scriptZh": "想吃海鮮的話，你推薦哪一家餐廳？（A）我從這裡看得到。（B）試試港口旁邊的那一家。（C）不用了，謝謝，我已經吃飽了。",
+      "questions": [
+        {
+          "id": "t28-l3-q1",
+          "options": [
+            "I can see it from here.",
+            "Try the one by the harbor.",
+            "No, thanks. I'm already full."
+          ],
+          "answer": 1,
+          "explain": "對方問推薦哪一家餐廳，B 的 the one 就是 the restaurant，建議港口旁邊那一家。A 用 see（看見）混淆發音相同的 sea，it 也沒有對應的東西；C 是別人請你吃東西時的婉拒，但對方是在請你推薦。"
+        }
+      ]
+    },
+    {
+      "id": "t28-l4",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "I'm not satisfied with this room."
+        }
+      ],
+      "scriptZh": "我對這個房間不滿意。（A）很抱歉，有什麼問題嗎？（B）有，還有空間再容納一個人。（C）謝謝，很高興您喜歡。",
+      "questions": [
+        {
+          "id": "t28-l4-q1",
+          "options": [
+            "I'm sorry. What's the problem?",
+            "Yes, there's room for one more.",
+            "Thanks. I'm glad you like it."
+          ],
+          "answer": 0,
+          "explain": "對方說對房間不滿意，A 先道歉再詢問問題，回應最自然。B 的 room 是「空間」的意思，只是重複同一個字；C 說很高興你喜歡，和對方的不滿意剛好相反。"
+        }
+      ]
+    },
+    {
+      "id": "t28-l5",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Is the express train more expensive than the local one?"
+        }
+      ],
+      "scriptZh": "特快車比普通車貴嗎？（A）它從第二月台開出。（B）不，我們喜歡吃當地的食物。（C）是的，不過快多了。",
+      "questions": [
+        {
+          "id": "t28-l5-q1",
+          "options": [
+            "It leaves from Platform 2.",
+            "No, we like to eat local food.",
+            "Yes, but it's much faster."
+          ],
+          "answer": 2,
+          "explain": "對方比較兩種火車的票價，C 先用 Yes 說比較貴，再補充快很多。A 回答的是在哪裡上車；B 的 local 是「當地的」，只是重複同一個字，說的是食物，不是火車。"
+        }
+      ]
+    },
+    {
+      "id": "t28-l6",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Good morning, Mr. Fischer. Are you ready to check out?"
+        },
+        {
+          "speaker": "M1",
+          "text": "Yes. Here's my key card. But I think there's a mistake on my bill. I was charged for room service, and I didn't order any."
+        },
+        {
+          "speaker": "W1",
+          "text": "Oh, I'm very sorry. That dinner was ordered by the guest in the next room. I'll print a new bill for you right away."
+        },
+        {
+          "speaker": "M1",
+          "text": "Thank you. Also, can I leave my suitcase here until three? I want to go to the old market before my train departs."
+        },
+        {
+          "speaker": "W1",
+          "text": "Of course. We can keep it behind the front desk."
+        },
+        {
+          "speaker": "M1",
+          "text": "Great. That's very helpful."
+        }
+      ],
+      "scriptZh": "女：Fischer 先生早安。您準備好退房了嗎？男：好了，這是我的房卡。不過我想我的帳單有錯。上面收了我客房服務的費用，可是我沒有點。女：噢，真的很抱歉。那份晚餐是隔壁房間的客人點的。我馬上印一張新的帳單給您。男：謝謝。另外，我的行李箱可以放在這裡到三點嗎？我想在火車出發前去舊市場。女：當然可以，我們可以把它放在櫃檯後面。男：太好了，真是幫了大忙。",
+      "questions": [
+        {
+          "id": "t28-l6-q1",
+          "stem": "What problem does the man mention?",
+          "options": [
+            "His room was too noisy.",
+            "His key card was lost.",
+            "His bill is not correct.",
+            "His dinner was served late."
+          ],
+          "answer": 2,
+          "explain": "男子說 there's a mistake on my bill，帳單有錯，所以選 C。A 的房間太吵沒有提到；B，他把房卡交給女子，卡片沒有不見；D，那份晚餐不是他點的，也沒有說送得太晚。"
+        },
+        {
+          "id": "t28-l6-q2",
+          "stem": "What does the woman say she will do?",
+          "options": [
+            "Order dinner for the man",
+            "Speak to another guest",
+            "Clean the next room",
+            "Print a new bill"
+          ],
+          "answer": 3,
+          "explain": "女子說 I'll print a new bill for you right away，所以選 D。A，晚餐是隔壁客人之前點的，她沒有要幫男子點餐；B 和 C，她只說明晚餐是隔壁房間的客人點的，沒有說要去找那位客人，也沒有說要打掃房間。"
+        },
+        {
+          "id": "t28-l6-q3",
+          "stem": "What does the man want to do before his train departs?",
+          "options": [
+            "Visit a market",
+            "Buy a suitcase",
+            "Have breakfast",
+            "Meet a client"
+          ],
+          "answer": 0,
+          "explain": "男子說 I want to go to the old market before my train departs，所以選 A。B，他是想寄放自己的行李箱，不是要買；C 的吃早餐和 D 的見客戶都沒有提到。"
+        }
+      ]
+    },
+    {
+      "id": "t28-l7",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Thank you for calling Lakeside Café. This is Tony. How can I help you?"
+        },
+        {
+          "speaker": "W2",
+          "text": "Hi, this is Aisha Khan. I reserved a table for four at six thirty this Friday. Three more coworkers have decided to come, so we need a larger table."
+        },
+        {
+          "speaker": "M2",
+          "text": "Let me check. I'm sorry, but our largest table is already booked at six thirty. It's free at eight, though."
+        },
+        {
+          "speaker": "W2",
+          "text": "Eight is fine. Also, one of my coworkers is a vegetarian. Is that a problem?"
+        },
+        {
+          "speaker": "M2",
+          "text": "Not at all. We have several vegetarian dishes. I'll email you our menu this afternoon."
+        },
+        {
+          "speaker": "W2",
+          "text": "Perfect. Thank you for your help."
+        }
+      ],
+      "scriptZh": "男：感謝您來電 Lakeside Café，我是 Tony，有什麼可以為您服務的嗎？女：你好，我是 Aisha Khan。我訂了這星期五六點半的四人桌。又有三位同事決定要來，所以我們需要大一點的桌子。男：我查一下。很抱歉，我們最大的桌子六點半已經有人訂了，不過八點是空的。女：八點可以。另外，我有一位同事吃素，這樣有問題嗎？男：完全沒問題，我們有好幾道素食料理。我今天下午會把菜單用電子郵件寄給您。女：太好了，謝謝你的幫忙。",
+      "questions": [
+        {
+          "id": "t28-l7-q1",
+          "stem": "Why does the woman need to change her reservation?",
+          "options": [
+            "She has to work on Friday.",
+            "More people will join her.",
+            "She does not like the menu.",
+            "Her coworkers will be late."
+          ],
+          "answer": 1,
+          "explain": "女子說 Three more coworkers have decided to come，多了三位同事要來，需要大一點的桌子，所以選 B。A，她還是星期五去吃飯，沒有說要上班；C，她還沒看到菜單，沒有說不喜歡；D，同事是決定要來，沒有說會遲到。"
+        },
+        {
+          "id": "t28-l7-q2",
+          "stem": "What time will the woman's group have dinner?",
+          "options": [
+            "At 6:30",
+            "At 7:00",
+            "At 8:00",
+            "At 8:30"
+          ],
+          "answer": 2,
+          "explain": "男子說大桌子八點是空的（It's free at eight），女子回答 Eight is fine，所以選 C。A 是原本訂的時間，那時大桌子已經有人訂了；B 的七點和 D 的八點半都沒有提到。"
+        },
+        {
+          "id": "t28-l7-q3",
+          "stem": "What will the man do this afternoon?",
+          "options": [
+            "Move some tables",
+            "Cook a vegetarian meal",
+            "Call the woman again",
+            "Send a menu"
+          ],
+          "answer": 3,
+          "explain": "男子說 I'll email you our menu this afternoon，所以選 D，send 就是對話中的 email。A，他只查了哪張桌子是空的，沒有要搬桌子；B，他說店裡有素食料理，沒有說下午要煮；C，他會寄電子郵件，沒有說要再打電話。"
+        }
+      ]
+    },
+    {
+      "id": "t28-l8",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Attention, passengers."
+        },
+        {
+          "speaker": "M1",
+          "text": "The 5:15 express train to Milton was canceled because of engine trouble."
+        },
+        {
+          "speaker": "M1",
+          "text": "The next train to Milton is the local train, and it departs at 5:40 from Platform 6."
+        },
+        {
+          "speaker": "M1",
+          "text": "It makes more stops than the express, so your ride will take about thirty minutes longer."
+        },
+        {
+          "speaker": "M1",
+          "text": "You can use your express ticket on this train."
+        },
+        {
+          "speaker": "M1",
+          "text": "If you do not want to wait, please go to the ticket office near the main entrance to get a refund."
+        },
+        {
+          "speaker": "M1",
+          "text": "We apologize for the inconvenience."
+        }
+      ],
+      "scriptZh": "各位旅客請注意。5:15 開往 Milton 的特快車因為引擎故障已經取消。下一班開往 Milton 的是普通車，5:40 從第六月台出發。它停的站比特快車多，所以車程大約會多三十分鐘。您可以用特快車的車票搭乘這班車。如果您不想等，請到大門附近的售票處辦理退款。造成不便，我們深感抱歉。",
+      "questions": [
+        {
+          "id": "t28-l8-q1",
+          "stem": "Why was the express train canceled?",
+          "options": [
+            "There was engine trouble.",
+            "The weather was bad.",
+            "The platform was too crowded.",
+            "There were not enough passengers."
+          ],
+          "answer": 0,
+          "explain": "廣播說 canceled because of engine trouble，因為引擎故障，所以選 A。B 的天氣不好、C 的月台太擁擠和 D 的乘客不夠都沒有提到。"
+        },
+        {
+          "id": "t28-l8-q2",
+          "stem": "What does the speaker say about the local train?",
+          "options": [
+            "It does not go to Milton.",
+            "It is slower than the express.",
+            "It leaves from Platform 5.",
+            "It needs a different ticket."
+          ],
+          "answer": 1,
+          "explain": "廣播說普通車停的站比特快車多，your ride will take about thirty minutes longer，車程多三十分鐘，意思就是比較慢，所以選 B。A 和廣播相反，這班車就是開往 Milton；C，月台是第六月台，5:40 是出發時間；D，旅客可以用原本的特快車車票搭乘。"
+        },
+        {
+          "id": "t28-l8-q3",
+          "stem": "What should listeners do to get a refund?",
+          "options": [
+            "Call the station",
+            "Fill out an online form",
+            "Talk to the train driver",
+            "Go to the ticket office"
+          ],
+          "answer": 3,
+          "explain": "廣播說 please go to the ticket office near the main entrance to get a refund，所以選 D。A 的打電話、B 的填寫線上表格和 C 的找列車司機都沒有提到。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "t28-p1",
+      "stem": "Mr. Novak ___ the project plan yet, so the team can't start working.",
+      "options": [
+        "haven't completed",
+        "isn't completed",
+        "doesn't complete",
+        "hasn't completed"
+      ],
+      "answer": 3,
+      "explain": "yet 放在否定句的句尾，表示「還沒」，常配現在完成式；主詞 Mr. Novak 是單數，所以用 hasn't completed。haven't completed 要配 I、you、we、they 或複數名詞；isn't completed 是被動式，後面不能再接受詞 the project plan；doesn't complete 說的是平常不做這件事，不能表示「到現在還沒完成」。"
+    },
+    {
+      "id": "t28-p2",
+      "stem": "The new return form is ___ to fill out than the old one.",
+      "options": [
+        "easily",
+        "easier",
+        "easiest",
+        "easy"
+      ],
+      "answer": 1,
+      "explain": "看到 than，知道是比較新舊兩種表格，所以用比較級 easier。easily 是副詞，不能放在 is 後面說明表格怎麼樣；easiest 是最高級，用在三個以上的比較，前面通常要有 the；easy 是原級，不能和 than 一起用。"
+    },
+    {
+      "id": "t28-p3",
+      "stem": "Main Street has the ___ traffic of all the roads downtown.",
+      "options": [
+        "heavy",
+        "heavier",
+        "heaviest",
+        "heavily"
+      ],
+      "answer": 2,
+      "explain": "of all the roads downtown 表示從市中心所有道路中選出第一名，前面又有 the，所以用最高級 heaviest。heavy 是原級，沒有比較的意思，不能配 of all；heavier 是比較級，用來比較兩者；heavily 是副詞，不能修飾名詞 traffic。"
+    },
+    {
+      "id": "t28-p4",
+      "stem": "This suitcase is as ___ as my old one, but it holds much more.",
+      "options": [
+        "light",
+        "lighter",
+        "lightest",
+        "lightly"
+      ],
+      "answer": 0,
+      "explain": "as…as 中間用原級，前面是 be 動詞 is，要用形容詞說明行李箱怎麼樣，所以選 light。lighter 是比較級，要配 than；lightest 是最高級，兩者都不能放在 as…as 中間；lightly 是副詞，不能放在 is 後面說明行李箱的重量。"
+    },
+    {
+      "id": "t28-p5",
+      "stem": "The customs forms ___ to the wrong office last week, so we have to fill out new ones.",
+      "options": [
+        "sent",
+        "was sent",
+        "were sent",
+        "are sent"
+      ],
+      "answer": 2,
+      "explain": "表格是「被寄到」錯的辦公室，要用被動式；last week 是過去的時間，主詞 The customs forms 是複數，所以用 were sent。sent 前面少了 be 動詞，當主動的過去式時，意思會變成表格自己寄東西；was sent 要配單數主詞；are sent 是現在式，和 last week 不合。"
+    },
+    {
+      "id": "t28-p6",
+      "stem": "The company will pay ___ the catering at the banquet.",
+      "options": [
+        "of",
+        "for",
+        "to",
+        "with"
+      ],
+      "answer": 1,
+      "explain": "pay for 是「付……的費用」，後面接付錢買的東西或服務，所以選 for。pay 後面不接 of；pay to 後面如果接名詞，要接收錢的人，the catering 是服務，不是收錢的人；pay with 後面接付款工具，例如 pay with cash。"
+    },
+    {
+      "id": "t28-p7",
+      "stem": "The chef tastes every soup ___ the flavor before it is served.",
+      "options": [
+        "to check",
+        "check",
+        "checks",
+        "checked"
+      ],
+      "answer": 0,
+      "explain": "The chef tastes every soup 已經是完整的句子，後面說明嚐湯的目的，所以用 to check。句子已經有動詞 tastes，沒有連接詞就不能再放動詞 check、checks 或 checked。"
+    },
+    {
+      "id": "t28-p8",
+      "stem": "Please look at the ___ to find out what time each tour begins.",
+      "options": [
+        "luggage",
+        "appetizer",
+        "accommodation",
+        "itinerary"
+      ],
+      "answer": 3,
+      "explain": "要知道每個行程幾點開始，就要看行程表 itinerary。luggage 是行李，appetizer 是開胃菜，accommodation 是住宿，都不會寫出各個行程的開始時間。"
+    },
+    {
+      "id": "t28-p9",
+      "stem": "Ms. Schmidt will ___ the work of all three design teams.",
+      "options": [
+        "apologize",
+        "coordinate",
+        "satisfy",
+        "board"
+      ],
+      "answer": 1,
+      "explain": "coordinate 是「協調」，coordinate the work 表示協調各組的工作，意思最合理。apologize 是道歉，後面要先接 to 或 for，不能直接接 the work；satisfy 是使人滿意，後面通常接人或需求，不接 the work；board 是登上飛機或車船，不能用在工作上。"
+    },
+    {
+      "id": "t28-p10",
+      "stem": "Passengers on this flight have a three-hour ___ in Tokyo before they fly to Sydney.",
+      "options": [
+        "layover",
+        "fare",
+        "aisle",
+        "toll"
+      ],
+      "answer": 0,
+      "explain": "飛往雪梨之前在東京停留三小時，就是轉機停留 layover。fare 是車票或機票的票價，toll 是道路或橋梁的通行費，都是錢，不能用 three-hour 說明；aisle 是走道，也沒有「三小時」的說法。"
+    }
+  ],
+  "reading": [
+    {
+      "id": "t28-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "email",
+          "text": "To: Thomas Weber\nFrom: Nina Petrova, Harborview Hotel\nSubject: Your questions about our rooms\n\nDear Mr. Weber,\n\nThank you for [1] Harborview Hotel. Two double rooms are available for your stay from June 10 to June 13.\n\nThe price is $120 per room per night. Breakfast [2] in this price, so you will not have to pay extra for it.\n\nYou also asked about the view. [3] They cost $20 more per night, but they are quieter and more comfortable than our other rooms.\n\nTo [4] your rooms, please reply to this email or call our front desk at 555-0160 before May 25. Please also tell us if you want rooms with a view.\n\nWe look forward to your stay.\n\nSincerely,\n\nNina Petrova\nGuest Services"
+        }
+      ],
+      "documentZh": "收件人：Thomas Weber。寄件人：Harborview 飯店 Nina Petrova。主旨：您詢問的客房問題。親愛的 Weber 先生，感謝您聯絡 Harborview 飯店。您要入住的 6 月 10 日到 6 月 13 日，還有兩間雙人房。價格是每間每晚 120 美元。早餐包含在這個價格裡，所以您不必另外付費。您也問到了景觀。我們頂樓的客房看得到海。這些房間每晚多 20 美元，但是比我們其他客房更安靜、更舒適。要預訂客房，請在 5 月 25 日前回覆這封郵件，或撥打櫃檯電話 555-0160，也請告訴我們您是否想要有景觀的客房。期待您的入住。賓客服務部 Nina Petrova 敬上。",
+      "questions": [
+        {
+          "id": "t28-r1-q1",
+          "stem": "[1]",
+          "options": [
+            "contact",
+            "contacts",
+            "contacted",
+            "contacting"
+          ],
+          "answer": 3,
+          "explain": "介系詞 for 後面要接動詞時，動詞要加 -ing，而且空格後面有受詞 Harborview Hotel，所以選 contacting。contact 是原形，contacts 是單數現在式，contacted 是過去式，都不能這樣放在 for 後面再接受詞。"
+        },
+        {
+          "id": "t28-r1-q2",
+          "stem": "[2]",
+          "options": [
+            "includes",
+            "is included",
+            "are included",
+            "including"
+          ],
+          "answer": 1,
+          "explain": "早餐是「被包含」在價格裡，要用被動式；主詞 Breakfast 是單數，所以用 is included。includes 是主動，後面要直接接包含的東西；are included 要配複數主詞；including 前面沒有 be 動詞，不能當這句的動詞。"
+        },
+        {
+          "id": "t28-r1-q3",
+          "stem": "[3]",
+          "options": [
+            "Our top-floor rooms look out over the sea.",
+            "Our shuttle buses leave the airport every hour.",
+            "Our front desk staff can speak three languages.",
+            "Our restaurant was closed last week for repairs."
+          ],
+          "answer": 0,
+          "explain": "前一句提到對方詢問景觀，後一句的 They 指某些每晚多 20 美元、比其他客房安靜的房間，所以中間要介紹看得到海的頂樓客房。Our shuttle buses 說的是接駁巴士，Our front desk staff 說的是櫃檯人員，都和景觀無關，也不是每晚多收 20 美元的客房；Our restaurant 說的是餐廳上週因維修沒有營業，和景觀無關，餐廳也不會以每晚計價。"
+        },
+        {
+          "id": "t28-r1-q4",
+          "stem": "[4]",
+          "options": [
+            "depart",
+            "refund",
+            "reserve",
+            "satisfy"
+          ],
+          "answer": 2,
+          "explain": "飯店請客人在期限前回信或打電話，目的是預訂客房，所以選 reserve。depart 是出發，不能直接接 your rooms；refund 是退款，但客人還沒訂房，也還沒付錢；satisfy 是使人滿意，後面要接人或需求，不接客房。"
+        }
+      ]
+    },
+    {
+      "id": "t28-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "web page",
+          "text": "PORT LINDEN ONE-DAY CITY TOUR\n\nSee the most famous places in Port Linden in just one day! Our guides know the city well and speak English and Spanish.\n\nTime | Plan\n9:00 A.M. | Meet at Central Station\n9:30 A.M. | Walk around the old town\n11:00 A.M. | Visit the City Museum\n12:30 P.M. | Have lunch near the harbor\n2:00 P.M. | Take a ferry ride\n4:30 P.M. | Return to Central Station\n\nPrice: $65 per person\nLunch, museum tickets, and the ferry ride are included. Beverages at lunch are not.\n\nPlease note:\n- Wear comfortable shoes.\n- To order a vegetarian lunch, please email us two days before the tour.\n- If the ferry is canceled because of bad weather, we will go to Hilltop Park to enjoy the view.\n\nBook your tour on this page today!"
+        }
+      ],
+      "documentZh": "Port Linden 城市一日遊。只要一天，就能看遍 Port Linden 最有名的地方！我們的導遊很熟悉這座城市，會說英語和西班牙語。時間｜行程：上午 9:00｜在中央車站集合；上午 9:30｜逛舊城區；上午 11:00｜參觀市立博物館；中午 12:30｜在港口附近吃午餐；下午 2:00｜搭渡輪遊覽；下午 4:30｜回到中央車站。價格：每人 65 美元，包含午餐、博物館門票和渡輪，午餐的飲料不包含在內。請注意：請穿舒適的鞋子。要訂素食午餐，請在旅遊兩天前寄電子郵件給我們。如果渡輪因為天氣不好而取消，我們會改去 Hilltop Park 欣賞風景。今天就在本頁預訂行程！",
+      "questions": [
+        {
+          "id": "t28-r2-q1",
+          "stem": "What is the purpose of the web page?",
+          "options": [
+            "To advertise a city tour",
+            "To introduce a new museum",
+            "To announce a change in ferry times",
+            "To find guides who speak Spanish"
+          ],
+          "answer": 0,
+          "explain": "網頁介紹一日遊的行程和價格，最後請大家預訂，所以目的是宣傳城市旅遊。博物館只是其中一站，也沒有說是新開的；網頁沒有公布渡輪時間的更改；文中說導遊會說西班牙語，不是在招募導遊。"
+        },
+        {
+          "id": "t28-r2-q2",
+          "stem": "What is NOT included in the price of the tour?",
+          "options": [
+            "Lunch",
+            "A ferry ride",
+            "Drinks at lunch",
+            "Museum tickets"
+          ],
+          "answer": 2,
+          "explain": "文中寫 Beverages at lunch are not，後面省略了 included，表示午餐的飲料不包含在內；beverages 就是 drinks。前一句寫午餐、博物館門票和渡輪都 are included，所以 Lunch、A ferry ride 和 Museum tickets 都包含在價格裡。"
+        },
+        {
+          "id": "t28-r2-q3",
+          "stem": "What should people do if they want a vegetarian meal?",
+          "options": [
+            "Pay an extra fee",
+            "Tell the guide at the station",
+            "Bring food from home",
+            "Send an email in advance"
+          ],
+          "answer": 3,
+          "explain": "文中寫要訂素食午餐，please email us two days before the tour，兩天前寄信就是提前寄電子郵件（in advance）。文中沒有說素食要另外付費；在車站集合時才告訴導遊就太晚了；自己帶食物也沒有提到。"
+        },
+        {
+          "id": "t28-r2-q4",
+          "stem": "What will the group do if the ferry does not run?",
+          "options": [
+            "Return to the old town",
+            "Go to a park",
+            "Stay at the museum",
+            "Choose another date"
+          ],
+          "answer": 1,
+          "explain": "文中寫如果渡輪取消，we will go to Hilltop Park，所以會去公園。舊城區和博物館都是上午的行程，沒有說要再回到舊城區或留在博物館；改選其他日期也沒有提到。"
+        }
+      ]
+    }
+  ]
+}

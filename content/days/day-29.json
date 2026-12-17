@@ -1,0 +1,935 @@
+{
+  "day": 29,
+  "title": "活動與展覽",
+  "goal": "能看懂活動邀請和展覽資訊，並正確使用 and、but、or、so，以及 both…and、either…or。",
+  "words": [
+    {
+      "id": "w-event-n",
+      "word": "event",
+      "pos": "n.",
+      "ipa": "/ɪˈvent/",
+      "zh": "活動",
+      "example": {
+        "en": "This year's biggest event is a company dinner for 300 people.",
+        "zh": "今年最大的活動是一場三百人的公司晚宴。"
+      },
+      "collocations": [
+        { "en": "a special event", "zh": "特別活動" },
+        { "en": "attend an event", "zh": "參加活動" },
+        { "en": "an event planner", "zh": "活動企劃人員" }
+      ],
+      "usage": "活動公告、邀請函，以及同事討論籌備工作的對話",
+      "category": "business",
+      "difficulty": 2
+    },
+    {
+      "id": "w-exhibition-n",
+      "word": "exhibition",
+      "pos": "n.",
+      "ipa": "/ˌeksɪˈbɪʃn/",
+      "zh": "展覽",
+      "example": {
+        "en": "We saw paintings by young artists at the exhibition.",
+        "zh": "我們在展覽上看到了年輕藝術家的畫作。"
+      },
+      "collocations": [
+        { "en": "an art exhibition", "zh": "藝術展" },
+        { "en": "a photo exhibition", "zh": "攝影展" },
+        { "en": "visit an exhibition", "zh": "參觀展覽" }
+      ],
+      "usage": "博物館或美術館的公告、開幕致詞",
+      "note": "h 不發音。",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-display-v",
+      "word": "display",
+      "pos": "v. / n.",
+      "ipa": "/dɪˈspleɪ/",
+      "zh": "陳列、展示",
+      "example": {
+        "en": "The shop displays its newest shoes in the front window.",
+        "zh": "這家店把最新的鞋子陳列在前面的櫥窗裡。"
+      },
+      "collocations": [
+        { "en": "on display", "zh": "展示中" },
+        { "en": "display products", "zh": "陳列商品" },
+        { "en": "a window display", "zh": "櫥窗陳列" }
+      ],
+      "usage": "Part 1 商店照片中擺放的商品、展覽介紹",
+      "note": "動詞和名詞的拼字、發音都相同；on display 是固定用法，中間不加 a 或 the。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-booth-n",
+      "word": "booth",
+      "pos": "n.",
+      "ipa": "/buːθ/",
+      "zh": "攤位",
+      "example": {
+        "en": "Stop by our booth and try a free cup of tea.",
+        "zh": "歡迎來我們的攤位，免費試喝一杯茶。"
+      },
+      "collocations": [
+        { "en": "set up a booth", "zh": "架設攤位" },
+        { "en": "an exhibition booth", "zh": "展覽攤位" },
+        { "en": "a ticket booth", "zh": "售票亭" }
+      ],
+      "usage": "商展的攤位安排、市集和美食節的報導",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-venue-n",
+      "word": "venue",
+      "pos": "n.",
+      "ipa": "/ˈvenjuː/",
+      "zh": "活動場地",
+      "example": {
+        "en": "With 500 guests coming, we need a bigger venue.",
+        "zh": "有五百位賓客要來，我們需要更大的場地。"
+      },
+      "collocations": [
+        { "en": "change the venue", "zh": "更換場地" },
+        { "en": "book a venue", "zh": "預訂場地" },
+        { "en": "a wedding venue", "zh": "婚禮場地" }
+      ],
+      "usage": "籌備活動時找場地的對話、場地變更的通知",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-audience-n",
+      "word": "audience",
+      "pos": "n.",
+      "ipa": "/ˈɔːdiəns/",
+      "zh": "觀眾、聽眾",
+      "example": {
+        "en": "When the singer finished, the whole audience stood up and clapped.",
+        "zh": "歌手唱完後，全場觀眾都站起來鼓掌。"
+      },
+      "collocations": [
+        { "en": "a large audience", "zh": "很多觀眾" },
+        { "en": "a live audience", "zh": "現場觀眾" },
+        { "en": "in front of an audience", "zh": "在觀眾面前" }
+      ],
+      "usage": "演講、表演的報導，Part 1 台下有人坐著聽講的照片",
+      "note": "指在場的全體觀眾，觀眾很多要說 a large audience，不說 many audience。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-speaker-n",
+      "word": "speaker",
+      "pos": "n.",
+      "ipa": "/ˈspiːkɚ/",
+      "zh": "演講者；喇叭",
+      "example": {
+        "en": "Tonight's speaker will talk about saving money.",
+        "zh": "今晚的講者要談的是存錢。"
+      },
+      "collocations": [
+        { "en": "a guest speaker", "zh": "客座講者" },
+        { "en": "introduce the speaker", "zh": "介紹講者" },
+        { "en": "a wireless speaker", "zh": "無線喇叭" }
+      ],
+      "usage": "研討會流程表；Part 3、4 題目中的 the speaker 指「說話的人」",
+      "category": "meeting",
+      "difficulty": 2
+    },
+    {
+      "id": "w-invitation-n",
+      "word": "invitation",
+      "pos": "n.",
+      "ipa": "/ˌɪnvɪˈteɪʃn/",
+      "zh": "邀請、邀請函",
+      "example": {
+        "en": "I got an invitation to Priya's wedding in the mail.",
+        "zh": "我收到了郵寄來的邀請函，邀請我參加 Priya 的婚禮。"
+      },
+      "collocations": [
+        { "en": "send an invitation", "zh": "寄邀請函" },
+        { "en": "accept an invitation", "zh": "接受邀請" },
+        { "en": "a wedding invitation", "zh": "喜帖" }
+      ],
+      "usage": "Part 6、7 的活動邀請函、確認出席的電子郵件",
+      "note": "「參加某活動的邀請」用 an invitation to。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-register-v",
+      "word": "register",
+      "pos": "v.",
+      "ipa": "/ˈredʒɪstɚ/",
+      "zh": "報名、登記",
+      "example": {
+        "en": "You must register online before the class begins.",
+        "zh": "你必須在開課前上網報名。"
+      },
+      "collocations": [
+        { "en": "register for a class", "zh": "報名課程" },
+        { "en": "register online", "zh": "線上報名" },
+        { "en": "register early", "zh": "提早報名" }
+      ],
+      "usage": "研討會、課程和活動公告中說明報名方式",
+      "note": "報名某個活動要加 for，例如 register for the event。",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-registration-n",
+      "word": "registration",
+      "pos": "n.",
+      "ipa": "/ˌredʒɪˈstreɪʃn/",
+      "zh": "報名手續、登記手續",
+      "example": {
+        "en": "To finish your registration, fill out this form and pay the fee.",
+        "zh": "要完成報名手續，請填寫這張表格並付費。"
+      },
+      "collocations": [
+        { "en": "registration fee", "zh": "報名費" },
+        { "en": "registration form", "zh": "報名表" },
+        { "en": "online registration", "zh": "線上報名" }
+      ],
+      "usage": "研討會的報名表、報到時間和費用說明",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-ceremony-n",
+      "word": "ceremony",
+      "pos": "n.",
+      "ipa": "/ˈserəmoʊni/",
+      "zh": "典禮",
+      "example": {
+        "en": "At the school's opening ceremony, the mayor cut a red ribbon.",
+        "zh": "在學校的開幕典禮上，市長剪了紅色彩帶。"
+      },
+      "collocations": [
+        { "en": "an opening ceremony", "zh": "開幕典禮" },
+        { "en": "an awards ceremony", "zh": "頒獎典禮" },
+        { "en": "a wedding ceremony", "zh": "結婚典禮" }
+      ],
+      "usage": "頒獎典禮公告、新大樓或新店開幕的新聞",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-exhibit-n",
+      "word": "exhibit",
+      "pos": "n.",
+      "ipa": "/ɪɡˈzɪbɪt/",
+      "zh": "展品",
+      "example": {
+        "en": "Please do not touch the exhibits in the museum.",
+        "zh": "請勿觸摸博物館裡的展品。"
+      },
+      "collocations": [
+        { "en": "a museum exhibit", "zh": "博物館展品" },
+        { "en": "the main exhibit", "zh": "主要展品" }
+      ],
+      "usage": "博物館的參觀規定、導覽員的介紹",
+      "note": "h 不發音；在美式英文中也可以指整個展覽，還可以當動詞「展出」。",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-admission-n",
+      "word": "admission",
+      "pos": "n.",
+      "ipa": "/ədˈmɪʃn/",
+      "zh": "入場、入場費；錄取",
+      "example": {
+        "en": "Admission is ten dollars, but children can enter for free.",
+        "zh": "入場費是十美元，但兒童可以免費進場。"
+      },
+      "collocations": [
+        { "en": "free admission", "zh": "免費入場" },
+        { "en": "an admission ticket", "zh": "入場券" },
+        { "en": "apply for admission", "zh": "申請入學" }
+      ],
+      "usage": "博物館、展覽和音樂會的票價說明",
+      "note": "表示入場或入場費時是不可數名詞，不加 s。",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-sponsor-n",
+      "word": "sponsor",
+      "pos": "n. / v.",
+      "ipa": "/ˈspɑːnsɚ/",
+      "zh": "贊助商；贊助",
+      "example": {
+        "en": "Our main sponsor, a local bank, paid for the team's uniforms.",
+        "zh": "我們的主要贊助商是一家本地銀行，他們出錢買了球隊的制服。"
+      },
+      "collocations": [
+        { "en": "sponsor a game", "zh": "贊助比賽" },
+        { "en": "the main sponsor", "zh": "主要贊助商" },
+        { "en": "a corporate sponsor", "zh": "企業贊助商" }
+      ],
+      "usage": "活動致詞感謝贊助商、比賽和節慶的報導",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-attendee-n",
+      "word": "attendee",
+      "pos": "n.",
+      "ipa": "/əˌtenˈdiː/",
+      "zh": "出席者",
+      "example": {
+        "en": "Each attendee will receive a name tag at the door.",
+        "zh": "每位出席者都會在門口拿到一張名牌。"
+      },
+      "collocations": [
+        { "en": "over 200 attendees", "zh": "超過兩百位出席者" },
+        { "en": "a list of attendees", "zh": "出席者名單" },
+        { "en": "conference attendees", "zh": "研討會出席者" }
+      ],
+      "usage": "研討會通知、說明活動人數",
+      "note": "重音在最後的 -dee，動詞是 attend（出席）。",
+      "category": "meeting",
+      "difficulty": 4
+    },
+    {
+      "id": "w-organizer-n",
+      "word": "organizer",
+      "pos": "n.",
+      "ipa": "/ˈɔːrɡənaɪzɚ/",
+      "zh": "主辦單位、主辦人",
+      "example": {
+        "en": "Because of the rain, the organizer moved the concert indoors.",
+        "zh": "因為下雨，主辦單位把音樂會移到室內。"
+      },
+      "collocations": [
+        { "en": "an event organizer", "zh": "活動主辦人" },
+        { "en": "contact the organizer", "zh": "聯絡主辦單位" }
+      ],
+      "usage": "活動公告最後的聯絡資訊、新聞報導中受訪的人",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-keynote-n",
+      "word": "keynote",
+      "pos": "n.",
+      "ipa": "/ˈkiːnoʊt/",
+      "zh": "主題演講",
+      "example": {
+        "en": "Dr. Mori gave the keynote, the main speech of the conference.",
+        "zh": "Mori 博士發表了主題演講，也就是這場研討會最主要的演講。"
+      },
+      "collocations": [
+        { "en": "a keynote speech", "zh": "主題演講" },
+        { "en": "a keynote speaker", "zh": "主題演講者" },
+        { "en": "give the keynote", "zh": "發表主題演講" }
+      ],
+      "usage": "研討會流程表、主持人介紹講者",
+      "note": "常放在另一個名詞前面，例如 keynote speaker。",
+      "category": "meeting",
+      "difficulty": 4
+    },
+    {
+      "id": "w-spectator-n",
+      "word": "spectator",
+      "pos": "n.",
+      "ipa": "/ˈspekteɪtɚ/",
+      "zh": "觀眾（看比賽或戶外活動）",
+      "example": {
+        "en": "Thousands of spectators watched the baseball game.",
+        "zh": "數千名觀眾到場觀看了這場棒球賽。"
+      },
+      "collocations": [
+        { "en": "a crowd of spectators", "zh": "一大群觀眾" },
+        { "en": "spectator seating", "zh": "觀眾席" }
+      ],
+      "usage": "運動比賽的報導、Part 1 球場照片",
+      "note": "多指看比賽的人；看表演或聽演講的全體觀眾通常用 audience。",
+      "category": "daily",
+      "difficulty": 4
+    },
+    {
+      "id": "w-exhibitor-n",
+      "word": "exhibitor",
+      "pos": "n.",
+      "ipa": "/ɪɡˈzɪbɪtɚ/",
+      "zh": "參展者、參展廠商",
+      "example": {
+        "en": "Over eighty exhibitors showed their products at the trade show.",
+        "zh": "超過八十家參展廠商在商展上展示產品。"
+      },
+      "collocations": [
+        { "en": "a list of exhibitors", "zh": "參展廠商名單" },
+        { "en": "an exhibitor badge", "zh": "參展證" }
+      ],
+      "usage": "商展報名表、寄給參展廠商的通知",
+      "note": "h 不發音；字尾 -or 表示人或公司，動詞是 exhibit（展出）。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-brochure-n",
+      "word": "brochure",
+      "pos": "n.",
+      "ipa": "/broʊˈʃʊr/",
+      "zh": "小冊子",
+      "example": {
+        "en": "The brochure has photos and prices for every tour.",
+        "zh": "這本小冊子裡有每個行程的照片和價格。"
+      },
+      "collocations": [
+        { "en": "a travel brochure", "zh": "旅遊手冊" },
+        { "en": "a product brochure", "zh": "產品型錄" },
+        { "en": "a free brochure", "zh": "免費的小冊子" }
+      ],
+      "usage": "旅行社對話、請對方寄產品資料的信件",
+      "note": "ch 唸 /ʃ/，重音在後面的音節。",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-flyer-n",
+      "word": "flyer",
+      "pos": "n.",
+      "ipa": "/ˈflaɪɚ/",
+      "zh": "傳單",
+      "example": {
+        "en": "Two students are handing out flyers for the school concert.",
+        "zh": "兩個學生正在發學校音樂會的傳單。"
+      },
+      "collocations": [
+        { "en": "hand out flyers", "zh": "發傳單" },
+        { "en": "an advertising flyer", "zh": "廣告傳單" }
+      ],
+      "usage": "討論怎麼宣傳活動的對話、Part 7 的活動傳單",
+      "note": "也可以拼成 flier。",
+      "category": "shopping",
+      "difficulty": 3
+    },
+    {
+      "id": "w-networking-n",
+      "word": "networking",
+      "pos": "n.",
+      "ipa": "/ˈnetwɝːkɪŋ/",
+      "zh": "建立人脈",
+      "example": {
+        "en": "Business lunches are good for networking and meeting new clients.",
+        "zh": "商務午餐很適合建立人脈和認識新客戶。"
+      },
+      "collocations": [
+        { "en": "a networking event", "zh": "人脈交流活動" },
+        { "en": "networking opportunities", "zh": "拓展人脈的機會" }
+      ],
+      "usage": "研討會流程表上的交流時間、說明參加活動的好處",
+      "note": "不可數名詞，不加 s。",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-press-release-n",
+      "word": "press release",
+      "pos": "n.",
+      "ipa": "/ˈpres rɪˌliːs/",
+      "zh": "新聞稿",
+      "example": {
+        "en": "Reporters read about the new phone in the company's press release.",
+        "zh": "記者們從公司的新聞稿得知這款新手機的消息。"
+      },
+      "collocations": [
+        { "en": "issue a press release", "zh": "發布新聞稿" },
+        { "en": "write a press release", "zh": "撰寫新聞稿" }
+      ],
+      "usage": "公司公布新產品或重要消息，也是 Part 7 的文章類型",
+      "category": "business",
+      "difficulty": 4
+    },
+    {
+      "id": "w-celebrate-v",
+      "word": "celebrate",
+      "pos": "v.",
+      "ipa": "/ˈselɪbreɪt/",
+      "zh": "慶祝",
+      "example": {
+        "en": "Let's celebrate Anil's new job with a nice dinner!",
+        "zh": "我們吃一頓好的，慶祝 Anil 找到新工作吧！"
+      },
+      "collocations": [
+        { "en": "celebrate a birthday", "zh": "慶生" },
+        { "en": "celebrate an anniversary", "zh": "慶祝週年" }
+      ],
+      "usage": "公司週年活動公告、同事約聚餐的對話",
+      "note": "後面直接接要慶祝的事，對象不是人；恭喜某人要用 congratulate。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-celebration-n",
+      "word": "celebration",
+      "pos": "n.",
+      "ipa": "/ˌselɪˈbreɪʃn/",
+      "zh": "慶祝活動",
+      "example": {
+        "en": "There will be music, games, and cake at the celebration.",
+        "zh": "慶祝活動上會有音樂、遊戲和蛋糕。"
+      },
+      "collocations": [
+        { "en": "a holiday celebration", "zh": "節慶活動" },
+        { "en": "an anniversary celebration", "zh": "週年慶祝活動" },
+        { "en": "a birthday celebration", "zh": "生日慶祝會" }
+      ],
+      "usage": "公司內部公告、社區活動通知",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-festival-n",
+      "word": "festival",
+      "pos": "n.",
+      "ipa": "/ˈfestɪvl/",
+      "zh": "節慶",
+      "example": {
+        "en": "Every spring, the town has a flower festival in the park.",
+        "zh": "每年春天，這個小鎮都會在公園舉辦花卉節。"
+      },
+      "collocations": [
+        { "en": "a music festival", "zh": "音樂節" },
+        { "en": "a film festival", "zh": "電影節" },
+        { "en": "a food festival", "zh": "美食節" }
+      ],
+      "usage": "地方新聞、觀光網站的活動介紹",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-host-v",
+      "word": "host",
+      "pos": "v. / n.",
+      "ipa": "/hoʊst/",
+      "zh": "主辦；主持人、主人",
+      "example": {
+        "en": "Which city will host the next Olympic Games?",
+        "zh": "下一屆奧運會由哪個城市主辦？"
+      },
+      "collocations": [
+        { "en": "host a party", "zh": "舉辦派對" },
+        { "en": "host an event", "zh": "主辦活動" },
+        { "en": "a radio show host", "zh": "廣播節目主持人" }
+      ],
+      "usage": "公司舉辦活動的公告、Part 4 廣播節目開場",
+      "category": "meeting",
+      "difficulty": 3
+    },
+    {
+      "id": "w-both-adj",
+      "word": "both",
+      "pos": "adj. / pron.",
+      "ipa": "/boʊθ/",
+      "zh": "兩者都",
+      "example": {
+        "en": "Grace has two dogs, and both are very friendly.",
+        "zh": "Grace 有兩隻狗，兩隻都很友善。"
+      },
+      "collocations": [
+        { "en": "both Tom and Amy", "zh": "Tom 和 Amy 兩人都" },
+        { "en": "both of us", "zh": "我們兩個都" },
+        { "en": "both days", "zh": "兩天都" }
+      ],
+      "usage": "Part 5 考 both A and B 的搭配",
+      "note": "只用在兩個人或兩件事；both 後面的名詞用複數，例如 both days。",
+      "category": "daily",
+      "difficulty": 2
+    },
+    {
+      "id": "w-either-adj",
+      "word": "either",
+      "pos": "adj. / conj.",
+      "ipa": "/ˈiːðɚ/",
+      "zh": "兩者之一",
+      "example": {
+        "en": "There are two doors, and you can use either one.",
+        "zh": "這裡有兩扇門，你走哪一扇都可以。"
+      },
+      "collocations": [
+        { "en": "either today or tomorrow", "zh": "今天或明天" },
+        { "en": "either one", "zh": "兩個中的任何一個" }
+      ],
+      "usage": "Part 5 考 either A or B 的搭配、Part 2 的二選一回答",
+      "note": "後面直接接名詞時用單數，例如 either day。",
+      "category": "daily",
+      "difficulty": 3
+    },
+    {
+      "id": "w-neither-adj",
+      "word": "neither",
+      "pos": "adj. / conj.",
+      "ipa": "/ˈniːðɚ/",
+      "zh": "兩者都不",
+      "example": {
+        "en": "I tried two keys, but neither one opened the door.",
+        "zh": "我試了兩把鑰匙，但兩把都打不開門。"
+      },
+      "collocations": [
+        { "en": "neither hot nor cold", "zh": "不熱也不冷" },
+        { "en": "neither one", "zh": "兩個都不" }
+      ],
+      "usage": "Part 5 考 neither A nor B 的搭配、Part 2 兩個選項都拒絕的回答",
+      "note": "本身已有「不」的意思，同一個動詞不要再加 not。",
+      "category": "daily",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "對等連接詞：and／but／or／so 與 both…and、either…or",
+    "points": [
+      {
+        "heading": "先看前後兩邊的意思",
+        "body": "後面是補充，用 and（而且）；後面和前面相反或出乎意料，用 but（但是）；後面是另一個選擇，用 or（或者）；後面是結果，用 so（所以）。中文常說「因為…所以…」，英文的 because 和 so 只要用一個。",
+        "examples": [
+          {
+            "en": "The venue is small, but it is very popular.",
+            "zh": "這個場地很小，但是很受歡迎。"
+          },
+          {
+            "en": "It was raining, so we moved the party indoors.",
+            "zh": "當時在下雨，所以我們把派對移到室內。"
+          },
+          {
+            "en": "Would you like coffee or tea?",
+            "zh": "你想喝咖啡還是茶？"
+          }
+        ]
+      },
+      {
+        "heading": "and、but、or 的兩邊，形式要一樣",
+        "body": "看到 and、but、or，先看另一邊是什麼形式：一邊是形容詞，另一邊也用形容詞；一邊是動詞原形，另一邊也用動詞原形。so 的後面則通常接一個完整的句子。",
+        "examples": [
+          {
+            "en": "The speaker was funny and friendly.",
+            "zh": "那位講者風趣又親切。（形容詞＋形容詞）"
+          },
+          {
+            "en": "You can call or email the organizer.",
+            "zh": "你可以打電話或寄電子郵件給主辦單位。（動詞＋動詞）"
+          }
+        ]
+      },
+      {
+        "heading": "成對出現：both 找 and，either 找 or",
+        "body": "both A and B 是「A 和 B 都」，either A or B 是「A 或 B 其中一個」，neither A nor B 是「A 和 B 都不」。當主詞時，both A and B 用複數動詞；either…or 和 neither…nor 的動詞，通常看離動詞最近的 B。",
+        "examples": [
+          {
+            "en": "Both Karen and Anil are coming to the festival.",
+            "zh": "Karen 和 Anil 兩個人都會來參加節慶活動。"
+          },
+          {
+            "en": "The ceremony will be either on Monday or on Tuesday.",
+            "zh": "典禮會在星期一或星期二舉行。"
+          },
+          {
+            "en": "Neither the manager nor the interns are here.",
+            "zh": "經理和實習生都不在這裡。（動詞看靠近的 interns，所以用 are）"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d29-g1",
+        "stem": "I wanted to go to the festival, ___ I had to work that day.",
+        "options": ["so", "but", "or", "both"],
+        "answer": 1,
+        "explain": "「想去」和「必須上班」是相反的情況，所以用 but（但是）。so 表示結果，但要上班不是想去節慶活動造成的；or 表示選擇，這裡不是二選一；both 要和 and 搭配，不能單獨連接兩個句子。"
+      },
+      {
+        "id": "d29-g2",
+        "stem": "The event is free for ___ members and guests.",
+        "options": ["either", "neither", "so", "both"],
+        "answer": 3,
+        "explain": "空格後面是 members and guests，看到 and 就找 both，both A and B 表示「A 和 B 都」。either 要搭配 or，neither 要搭配 nor；so 連接前因和後果，不能放在介系詞 for 和名詞中間。"
+      },
+      {
+        "id": "d29-g3",
+        "stem": "Visitors can pay for tickets either by card ___ in cash.",
+        "options": ["or", "and", "but", "so"],
+        "answer": 0,
+        "explain": "前面有 either，後面要用 or，表示「刷卡或付現其中一種」。and 要和 both 搭配；but 表示相反，so 表示結果，都不能和 either 成對使用。"
+      },
+      {
+        "id": "d29-g4",
+        "stem": "The staff members at the booth were friendly and ___.",
+        "options": ["help", "helps", "helpful", "helpfully"],
+        "answer": 2,
+        "explain": "and 兩邊的形式要一樣，前面的 friendly 是形容詞，所以後面用形容詞 helpful（樂於幫忙的）。help 是動詞原形或名詞，helps 是動詞的現在式，都不能和形容詞並列；helpfully 是副詞，不能放在 were 後面描述主詞。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d29-l1",
+      "part": 2,
+      "script": [
+        { "speaker": "W1", "text": "Where will the company hold its anniversary party?" }
+      ],
+      "scriptZh": "公司的週年派對會在哪裡舉辦？（A）在市中心的一家飯店。（B）在七點。（C）是的，我玩得很開心。",
+      "questions": [
+        {
+          "id": "d29-l1-q1",
+          "options": ["At a hotel downtown.", "At seven o'clock.", "Yes, I had a great time."],
+          "answer": 0,
+          "explain": "Where 問地點，所以回答在市中心的飯店。B 同樣用 At 開頭，但說的是時間；C 用 Yes 回答，不能用來回答 Where 問句，而且派對還沒舉行，也不會說已經玩得很開心。"
+        }
+      ]
+    },
+    {
+      "id": "d29-l2",
+      "part": 2,
+      "script": [
+        { "speaker": "M1", "text": "Should I print the flyers in color or in black and white?" }
+      ],
+      "scriptZh": "我應該把傳單印成彩色還是黑白？（A）印表機在左邊。（B）彩色會比較好看。（C）大約來了兩百個人。",
+      "questions": [
+        {
+          "id": "d29-l2-q1",
+          "options": ["The printer is on the left.", "Color would look better.", "About 200 people came."],
+          "answer": 1,
+          "explain": "A or B 的問句要從兩個選擇中挑一個，B 選了彩色並說明理由。A 用發音相近的 printer 混淆 print，回答的是印表機的位置；C 回答的是來了多少人，和印刷顏色無關。"
+        }
+      ]
+    },
+    {
+      "id": "d29-l3",
+      "part": 2,
+      "script": [
+        { "speaker": "W2", "text": "We need a bigger venue for the awards ceremony." }
+      ],
+      "scriptZh": "我們的頒獎典禮需要更大的場地。（A）這份菜單看起來不錯。（B）她去年得了獎。（C）我今天下午會打電話給幾家飯店。",
+      "questions": [
+        {
+          "id": "d29-l3-q1",
+          "options": ["The menu looks good.", "She won an award last year.", "I'll call some hotels this afternoon."],
+          "answer": 2,
+          "explain": "對方說需要更大的場地，C 表示會打電話問飯店，也就是幫忙找場地。A 用發音相近的 menu 混淆 venue；B 重複 award，但 She 在題目中沒有對應的人，也沒有回應場地的問題。"
+        }
+      ]
+    },
+    {
+      "id": "d29-l4",
+      "part": 3,
+      "script": [
+        { "speaker": "M1", "text": "Karen, have you found a venue for our company's tenth anniversary party?" },
+        { "speaker": "W1", "text": "Not yet. The Garden Hotel is beautiful, but it's too expensive." },
+        { "speaker": "M1", "text": "How about the City Museum? Its hall is big, and the price is low." },
+        { "speaker": "W1", "text": "Good idea! Can we bring our own food there?" },
+        { "speaker": "M1", "text": "I'm not sure, so I'll call the museum right now and ask." },
+        { "speaker": "W1", "text": "Thanks, Kenji. I have to send the invitations by Friday." }
+      ],
+      "scriptZh": "男：Karen，你找到公司十週年派對的場地了嗎？女：還沒。Garden Hotel 很漂亮，但是太貴了。男：市立博物館怎麼樣？那裡的大廳很大，價格也低。女：好主意！我們可以自己帶食物進去嗎？男：我不確定，所以我現在就打電話問博物館。女：謝謝你，Kenji。我必須在星期五之前寄出邀請函。",
+      "questions": [
+        {
+          "id": "d29-l4-q1",
+          "stem": "What are the speakers planning?",
+          "options": ["A museum tour", "An art exhibition", "A wedding dinner", "A company party"],
+          "answer": 3,
+          "explain": "男子一開始就問 our company's tenth anniversary party 的場地，所以他們在籌備公司派對，選 D。A 和 B 利用 museum 來混淆，但博物館只是可能的場地，他們不是要參觀或辦展覽；C 的婚宴沒有提到。"
+        },
+        {
+          "id": "d29-l4-q2",
+          "stem": "What problem does the woman mention about the Garden Hotel?",
+          "options": ["It is too small.", "It costs too much.", "It is far from the office.", "It is not open on Friday."],
+          "answer": 1,
+          "explain": "女子說 it's too expensive，也就是太貴，所以選 B。A，對話只說博物館的大廳很大，沒有說飯店太小；C，沒有提到距離；D，Friday 是寄出邀請函的期限，和飯店的營業時間無關。"
+        },
+        {
+          "id": "d29-l4-q3",
+          "stem": "What will the man do next?",
+          "options": ["Send invitations", "Order some food", "Make a phone call", "Visit a hotel"],
+          "answer": 2,
+          "explain": "男子說 I'll call the museum right now，表示現在就要打電話，所以選 C。A 是女子要做的事；B，他們只是想知道能不能自己帶食物，還沒有要訂餐；D，女子覺得那家飯店太貴，男子也沒有說要去看飯店。"
+        }
+      ]
+    },
+    {
+      "id": "d29-l5",
+      "part": 4,
+      "script": [
+        { "speaker": "M2", "text": "Good evening, and welcome to the opening of our summer photo exhibition." },
+        { "speaker": "M2", "text": "I'm Henrik Larsen, the director of the Lakeside Gallery." },
+        { "speaker": "M2", "text": "Tonight you can see sixty photos by ten local artists." },
+        { "speaker": "M2", "text": "All of the photos show daily life in our city." },
+        { "speaker": "M2", "text": "In a few minutes, our guest speaker, Ana Souza, will talk about her work." },
+        { "speaker": "M2", "text": "After her talk, please enjoy some tea and cake in the lobby." },
+        { "speaker": "M2", "text": "The photos will be on display until August 31, and admission is free." }
+      ],
+      "scriptZh": "各位晚安，歡迎參加我們夏季攝影展的開幕活動。我是湖畔藝廊的總監 Henrik Larsen。今晚各位可以看到十位本地藝術家的六十張照片，所有照片呈現的都是我們城市的日常生活。幾分鐘後，我們的客座講者 Ana Souza 會談談她的作品。演講結束後，請到大廳享用茶和蛋糕。這些照片會展出到 8 月 31 日，免費入場。",
+      "questions": [
+        {
+          "id": "d29-l5-q1",
+          "stem": "Who is Henrik Larsen?",
+          "options": ["A gallery director", "A local photographer", "A news reporter", "A city tour guide"],
+          "answer": 0,
+          "explain": "說話者說 I'm Henrik Larsen, the director of the Lakeside Gallery，所以 Henrik Larsen 是藝廊總監，選 A。B，攝影師是展出作品的人，例如客座講者 Ana Souza，不是他；C 的記者和 D 的城市導遊都沒有提到。"
+        },
+        {
+          "id": "d29-l5-q2",
+          "stem": "What do the photos show?",
+          "options": ["Famous old buildings", "Animals and plants", "Life in the city", "Summer sports events"],
+          "answer": 2,
+          "explain": "說話者說 All of the photos show daily life in our city，所以選 C。A 的老建築和 B 的動植物都沒有提到；D，summer 只是說這是夏季展覽，照片內容不是運動賽事。"
+        },
+        {
+          "id": "d29-l5-q3",
+          "stem": "What will happen in a few minutes?",
+          "options": ["Cake will be served.", "A guest will give a talk.", "The gallery will close.", "A prize will be given."],
+          "answer": 1,
+          "explain": "說話者說 In a few minutes, our guest speaker, Ana Souza, will talk about her work，所以選 B。A 的蛋糕是演講結束後才有的；C，活動才剛開始，沒有說要關門；D 的頒獎沒有提到。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d29-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "invitation",
+          "text": "Dear Mr. Okafor,\n\nYou are [1] to a special event hosted by Highland Tools! On the afternoon of October 8, we will show our newest garden tools at Central Hall. All of the tools will be on display, and you can try them yourself.\n\nAt 3:00 P.M., our chief engineer, Priya Patel, will give a short talk. [2]\n\nAfter the talk, there will be coffee and time for networking. Every [3] will also receive a product brochure and a small gift.\n\nAdmission is free, but the hall is small, so please register by September 30. You can do this [4] on our website or by phone.\n\nWe hope to see you there!\n\nSincerely,\nAnil Kumar\nSales Manager, Highland Tools"
+        }
+      ],
+      "documentZh": "親愛的 Okafor 先生：誠摯邀請您參加 Highland Tools 主辦的特別活動！10 月 8 日下午，我們將在 Central Hall 展示最新的園藝工具。所有工具都會在現場展示，您也可以親自試用。下午三點，我們的總工程師 Priya Patel 會進行一場簡短的演講。她也會回答您的問題。演講結束後，會有咖啡和交流時間。每位出席者還會收到一本產品型錄和一份小禮物。活動免費入場，但場地不大，所以請在 9 月 30 日前報名。您可以透過我們的網站或電話報名。期待見到您！Highland Tools 業務經理 Anil Kumar 敬上。",
+      "questions": [
+        {
+          "id": "d29-r1-q1",
+          "stem": "[1]",
+          "options": ["invite", "invited", "inviting", "invitation"],
+          "answer": 1,
+          "explain": "收信人 You 是「被邀請」的人，所以用被動式 are invited。invite 是原形，不能直接放在 are 後面；inviting 會變成「你正在邀請」，而且後面缺少被邀請的人；invitation 是名詞「邀請函」，人不會是一張邀請函。"
+        },
+        {
+          "id": "d29-r1-q2",
+          "stem": "[2]",
+          "options": ["Your order will arrive on Monday.", "The soup is also very popular.", "She will also answer your questions.", "He left the company last year."],
+          "answer": 2,
+          "explain": "前一句說工程師 Priya Patel 會演講，She 指的就是她，演講時也會回答問題，意思連貫。「Your order will arrive on Monday.」突然談到訂單，「The soup is also very popular.」突然談到湯，都和演講無關；「He left the company last year.」說某位男性已離職，但前面只提到要演講的 Priya Patel，意思接不上。"
+        },
+        {
+          "id": "d29-r1-q3",
+          "stem": "[3]",
+          "options": ["attendee", "ceremony", "venue", "registration"],
+          "answer": 0,
+          "explain": "會收到型錄和禮物的是人，所以選 attendee（出席者）。ceremony 是典禮，venue 是場地，registration 是報名手續，都不是人，不會收到禮物。"
+        },
+        {
+          "id": "d29-r1-q4",
+          "stem": "[4]",
+          "options": ["both", "neither", "and", "either"],
+          "answer": 3,
+          "explain": "後面有 on our website or by phone，看到 or 就用 either，表示兩種報名方式選一種。both 要搭配 and；neither 要搭配 nor，意思也會變成兩種方式都不行；and 不能和 or 成對，這裡前面也沒有可以用 and 連接的報名方式。"
+        }
+      ]
+    },
+    {
+      "id": "d29-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "article",
+          "text": "Food Festival Brings Neighbors Together\n\nMore than 2,000 people came to the Riverside Food Festival in Green Park on Saturday. The one-day event was twice as big as last year's.\n\nThirty local restaurants had booths in the park. Visitors could try both hot dishes and desserts from many countries. The noodle booth was the most popular, and some people waited for 40 minutes.\n\nThe main sponsor was Brightway Foods. All the money from ticket sales will go to the town library, so it can buy new books for children.\n\n“Next year, we will need a larger venue,” said the organizer, Grace Adeyemi. “We will use either the sports field or the beach.” She will announce the new place in March."
+        }
+      ],
+      "documentZh": "美食節讓鄰居齊聚一堂。星期六有超過兩千人來到 Green Park 參加 Riverside 美食節。這個為期一天的活動規模是去年的兩倍。三十家本地餐廳在公園裡擺了攤位，遊客可以品嚐來自許多國家的熱食和甜點。麵食攤位最受歡迎，有些人等了四十分鐘。主要贊助商是 Brightway Foods。門票收入會全部捐給鎮上的圖書館，讓圖書館購買新的童書。主辦人 Grace Adeyemi 說：「明年我們會需要更大的場地，會使用運動場或海灘。」她會在三月公布新的地點。",
+      "questions": [
+        {
+          "id": "d29-r2-q1",
+          "stem": "What is the article mainly about?",
+          "options": ["A new noodle restaurant", "A town library opening", "A plan for a sports field", "A community food event"],
+          "answer": 3,
+          "explain": "標題和第一段都在談 Riverside Food Festival，所以主題是社區美食活動。noodle 只是其中一個攤位賣的食物，不是新餐廳；library 是收到門票收入的單位，沒有說要開幕；sports field 只是明年可能使用的場地，沒有要建造。"
+        },
+        {
+          "id": "d29-r2-q2",
+          "stem": "How will the money from ticket sales be used?",
+          "options": ["To rent a larger venue", "To buy children's books", "To pay local restaurants", "To repair the park"],
+          "answer": 1,
+          "explain": "文中寫門票收入會給鎮上的圖書館，so it can buy new books for children，所以是用來買童書。larger venue 是明年活動的需要，沒有說用這筆錢支付；restaurants 是擺攤的店家，park 是活動地點，文中都沒有說會把錢用在它們身上。"
+        },
+        {
+          "id": "d29-r2-q3",
+          "stem": "What is true about this year's festival?",
+          "options": ["It was held inside a hotel.", "It was a two-day event.", "It was bigger than last year's.", "It was free for all visitors."],
+          "answer": 2,
+          "explain": "文中寫 twice as big as last year's，規模是去年的兩倍，所以比去年大。活動在 Green Park 舉行，不是在飯店裡；文中寫 one-day event，只有一天，不是兩天；文中提到 ticket sales，表示有賣門票，不是所有人都免費。"
+        },
+        {
+          "id": "d29-r2-q4",
+          "stem": "What will Ms. Adeyemi do in March?",
+          "options": ["Announce a location", "Open a food booth", "Visit the town library", "Meet with a sponsor"],
+          "answer": 0,
+          "explain": "最後一句寫 She will announce the new place in March，也就是公布明年的活動地點，location 就是 place 的意思。擺食物攤位的是當地餐廳；圖書館是收到門票收入的單位，沒有說她要去；贊助商是 Brightway Foods，也沒有提到三月要見面。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d29-p1",
+      "stem": "Clearwater Design will ___ a party for its clients next Friday.",
+      "options": ["register", "host", "speak", "solve"],
+      "answer": 1,
+      "explain": "host a party 是「舉辦派對」。register 是報名，要說 register for a party，而且公司是辦派對的一方；speak 是說話，後面不能直接接 a party；solve 是解決問題，派對不是要解決的問題。"
+    },
+    {
+      "id": "d29-p2",
+      "stem": "The main road was closed, ___ we had to take another road to the festival.",
+      "options": ["so", "or", "but", "either"],
+      "answer": 0,
+      "explain": "主要道路封閉是原因，必須改走另一條路是結果，所以用 so。or 表示選擇，但這兩件事不是二選一；but 表示相反或出乎意料，但封路後要改道是很自然的結果；either 要和 or 搭配，不能單獨連接兩個句子。"
+    },
+    {
+      "id": "d29-p3",
+      "stem": "___ to the art museum is free for children under twelve.",
+      "options": ["Audience", "Spectator", "Admission", "Organizer"],
+      "answer": 2,
+      "explain": "admission to the museum 是「進入博物館參觀」，free 說明不用付入場費。Audience 是觀眾，Spectator 是看比賽的人，Organizer 是主辦人，都是指人，不能說「對兒童免費」。"
+    },
+    {
+      "id": "d29-p4",
+      "stem": "Please ___ for the photography workshop before June 5.",
+      "options": ["registration", "registers", "registering", "register"],
+      "answer": 3,
+      "explain": "Please 開頭的祈使句要用動詞原形，所以用 register，register for 是「報名」。registration 是名詞；registers 加了 s，要搭配 he、she 這類第三人稱單數主詞；registering 是 -ing 形式，不能直接放在 Please 後面當祈使句的動詞。"
+    },
+    {
+      "id": "d29-p5",
+      "stem": "Both the speaker ___ the audience enjoyed the discussion.",
+      "options": ["or", "but", "and", "so"],
+      "answer": 2,
+      "explain": "句首有 Both，後面要用 and，表示講者和聽眾都很喜歡。or 要和 either 搭配；but 表示相反，so 表示結果，都不能和 both 成對使用。"
+    },
+    {
+      "id": "d29-p6",
+      "stem": "Neither the organizer nor the sponsors ___ ready for the meeting.",
+      "options": ["is", "are", "was", "be"],
+      "answer": 1,
+      "explain": "neither A nor B 當主詞時，動詞看靠近的 B。the sponsors 是複數，所以用 are。is 和 was 都搭配單數，但靠近動詞的是複數的 sponsors，不是 organizer；be 是原形，不能直接當這句的動詞。"
+    },
+    {
+      "id": "d29-p7",
+      "stem": "Ms. Adeyemi will be the guest ___ at the opening ceremony.",
+      "options": ["speak", "speaks", "spoken", "speaker"],
+      "answer": 3,
+      "explain": "the guest 後面要接名詞，說明她的身分，guest speaker 是「客座講者」。speak 是動詞原形，speaks 是動詞的現在式，spoken 是過去分詞，都不能表示人的身分。"
+    },
+    {
+      "id": "d29-p8",
+      "stem": "The photos will be on ___ in the lobby until Sunday.",
+      "options": ["display", "venue", "audience", "ceremony"],
+      "answer": 0,
+      "explain": "on display 是固定用法，意思是「展示中」。venue 是活動場地，audience 是觀眾，ceremony 是典禮，都不能直接接在 on 後面說明照片的狀態。"
+    }
+  ]
+}

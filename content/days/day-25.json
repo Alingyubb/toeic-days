@@ -1,0 +1,1318 @@
+{
+  "day": 25,
+  "title": "機場與旅行",
+  "goal": "能聽懂機場的報到和登機廣播，看懂行程表，並用被動式說明東西「被」怎麼處理。",
+  "words": [
+    {
+      "id": "w-flight-n",
+      "word": "flight",
+      "pos": "n.",
+      "ipa": "/flaɪt/",
+      "zh": "航班、班機",
+      "example": {
+        "en": "Our flight from Taipei to Tokyo takes three hours.",
+        "zh": "我們從台北到東京的班機要飛三小時。"
+      },
+      "collocations": [
+        {
+          "en": "miss a flight",
+          "zh": "錯過班機"
+        },
+        {
+          "en": "a direct flight",
+          "zh": "直飛班機"
+        },
+        {
+          "en": "a flight attendant",
+          "zh": "空服員"
+        }
+      ],
+      "usage": "機場廣播的班機號碼，以及行程表上的起飛時間",
+      "category": "travel",
+      "difficulty": 1
+    },
+    {
+      "id": "w-airline-n",
+      "word": "airline",
+      "pos": "n.",
+      "ipa": "/ˈerlaɪn/",
+      "zh": "航空公司",
+      "example": {
+        "en": "Which airline flies from Taipei to London every day?",
+        "zh": "哪一家航空公司每天有從台北飛倫敦的班機？"
+      },
+      "collocations": [
+        {
+          "en": "an airline ticket",
+          "zh": "機票"
+        },
+        {
+          "en": "an airline employee",
+          "zh": "航空公司員工"
+        }
+      ],
+      "usage": "航空公司寄來的通知信、比較票價的對話",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-boarding-n",
+      "word": "boarding",
+      "pos": "n.",
+      "ipa": "/ˈbɔːrdɪŋ/",
+      "zh": "登機（名詞）",
+      "example": {
+        "en": "Boarding begins at 9:10, so please be at the gate early.",
+        "zh": "9:10 開始登機，所以請提早到登機門。"
+      },
+      "collocations": [
+        {
+          "en": "boarding time",
+          "zh": "登機時間"
+        },
+        {
+          "en": "begin boarding",
+          "zh": "開始登機"
+        }
+      ],
+      "usage": "Part 4 登機門廣播，常考幾點開始登機",
+      "note": "登機時間比起飛時間早，聽力題常同時出現這兩個時間。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-gate-n",
+      "word": "gate",
+      "pos": "n.",
+      "ipa": "/ɡeɪt/",
+      "zh": "登機門；大門",
+      "example": {
+        "en": "Wait at Gate 12 until someone calls your seat number.",
+        "zh": "請在 12 號登機門等候，直到有人叫到你的座位號碼。"
+      },
+      "collocations": [
+        {
+          "en": "Gate 12",
+          "zh": "12 號登機門"
+        },
+        {
+          "en": "the departure gate",
+          "zh": "（出發的）登機門"
+        },
+        {
+          "en": "the main gate",
+          "zh": "正門、大門口"
+        }
+      ],
+      "usage": "機場廣播更改登機門，或約在園區大門口見面",
+      "note": "後面有號碼時不加 the：at Gate 12。",
+      "category": "travel",
+      "difficulty": 1
+    },
+    {
+      "id": "w-luggage-n",
+      "word": "luggage",
+      "pos": "n.",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "zh": "行李（日常說法）",
+      "example": {
+        "en": "She put her luggage in the back of the taxi.",
+        "zh": "她把行李放到計程車後面。"
+      },
+      "collocations": [
+        {
+          "en": "carry-on luggage",
+          "zh": "隨身行李"
+        },
+        {
+          "en": "a piece of luggage",
+          "zh": "一件行李"
+        }
+      ],
+      "usage": "飯店寄放行李；Part 1 旅客拉著行李的照片",
+      "note": "不可數名詞，不加 s；要算幾件時說 two pieces of luggage。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-baggage-n",
+      "word": "baggage",
+      "pos": "n.",
+      "ipa": "/ˈbæɡɪdʒ/",
+      "zh": "行李（機場標示常用）",
+      "example": {
+        "en": "How many pieces of baggage do you want to check?",
+        "zh": "您要託運幾件行李？"
+      },
+      "collocations": [
+        {
+          "en": "baggage claim",
+          "zh": "（機場）提領行李處"
+        },
+        {
+          "en": "checked baggage",
+          "zh": "託運行李"
+        }
+      ],
+      "usage": "機場指標、航空公司的行李規定",
+      "note": "意思和 luggage 相同，也是不可數名詞，不加 s。",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-passport-n",
+      "word": "passport",
+      "pos": "n.",
+      "ipa": "/ˈpæspɔːrt/",
+      "zh": "護照",
+      "example": {
+        "en": "You must show your passport when you enter another country.",
+        "zh": "進入另一個國家時，你必須出示護照。"
+      },
+      "collocations": [
+        {
+          "en": "a valid passport",
+          "zh": "有效的護照"
+        },
+        {
+          "en": "renew a passport",
+          "zh": "換發護照"
+        }
+      ],
+      "usage": "報到櫃檯請旅客出示證件",
+      "category": "travel",
+      "difficulty": 1
+    },
+    {
+      "id": "w-reservation-n",
+      "word": "reservation",
+      "pos": "n.",
+      "ipa": "/ˌrezɚˈveɪʃn/",
+      "zh": "預訂、訂位（名詞）",
+      "example": {
+        "en": "I'd like to make a dinner reservation for four people.",
+        "zh": "我想訂四個人的晚餐座位。"
+      },
+      "collocations": [
+        {
+          "en": "make a reservation",
+          "zh": "訂位、訂房"
+        },
+        {
+          "en": "confirm a reservation",
+          "zh": "確認預訂"
+        }
+      ],
+      "usage": "打電話訂飯店或餐廳、更改預訂日期",
+      "note": "用在座位、房間或車票；和醫生或客戶約時間用 appointment。",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-book-v",
+      "word": "book",
+      "pos": "v.",
+      "ipa": "/bʊk/",
+      "zh": "預訂（動詞）",
+      "example": {
+        "en": "Book your hotel room online to get a lower price.",
+        "zh": "在網路上預訂飯店房間，可以拿到比較低的價格。"
+      },
+      "collocations": [
+        {
+          "en": "book a room",
+          "zh": "訂房"
+        },
+        {
+          "en": "book a flight",
+          "zh": "訂機票"
+        },
+        {
+          "en": "fully booked",
+          "zh": "全部訂滿的"
+        }
+      ],
+      "usage": "安排出差時訂機票、訂房",
+      "note": "和名詞「書」拼法、發音都一樣，後面接 room、flight 或 table 時，多半是「預訂」。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-travel-v",
+      "word": "travel",
+      "pos": "v. / n.",
+      "ipa": "/ˈtrævl/",
+      "zh": "旅行；旅遊",
+      "example": {
+        "en": "Many visitors travel by train because it is cheap and fast.",
+        "zh": "許多遊客搭火車旅行，因為便宜又快速。"
+      },
+      "collocations": [
+        {
+          "en": "travel by train",
+          "zh": "搭火車旅行"
+        },
+        {
+          "en": "travel abroad",
+          "zh": "出國旅行"
+        },
+        {
+          "en": "a travel agency",
+          "zh": "旅行社"
+        }
+      ],
+      "usage": "討論出差的交通方式、旅行社廣告",
+      "note": "名詞 travel 不可數，「一趟旅行」要說 a trip，不說 a travel。",
+      "category": "travel",
+      "difficulty": 1
+    },
+    {
+      "id": "w-itinerary-n",
+      "word": "itinerary",
+      "pos": "n.",
+      "ipa": "/aɪˈtɪnəreri/",
+      "zh": "旅行行程表",
+      "example": {
+        "en": "The itinerary shows our hotel, flights, and meeting times for each day.",
+        "zh": "行程表上列出我們每天的飯店、班機和會議時間。"
+      },
+      "collocations": [
+        {
+          "en": "a travel itinerary",
+          "zh": "旅遊行程表"
+        },
+        {
+          "en": "send an itinerary",
+          "zh": "寄行程表"
+        }
+      ],
+      "usage": "Part 7 的文章類型，列出出差每一天的安排",
+      "category": "travel",
+      "difficulty": 4
+    },
+    {
+      "id": "w-journey-n",
+      "word": "journey",
+      "pos": "n.",
+      "ipa": "/ˈdʒɝːni/",
+      "zh": "旅程、路程",
+      "example": {
+        "en": "After a ten-hour journey by bus, everyone was tired.",
+        "zh": "搭了十個小時的巴士後，大家都累了。"
+      },
+      "collocations": [
+        {
+          "en": "a long journey",
+          "zh": "漫長的旅程"
+        },
+        {
+          "en": "a train journey",
+          "zh": "火車之旅"
+        }
+      ],
+      "usage": "旅遊文章、車上廣播祝乘客旅途愉快",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-domestic-adj",
+      "word": "domestic",
+      "pos": "adj.",
+      "ipa": "/dəˈmestɪk/",
+      "zh": "國內的",
+      "example": {
+        "en": "You usually don't need a passport for a domestic flight.",
+        "zh": "搭國內線班機通常不需要護照。"
+      },
+      "collocations": [
+        {
+          "en": "a domestic flight",
+          "zh": "國內線班機"
+        },
+        {
+          "en": "the domestic market",
+          "zh": "國內市場"
+        }
+      ],
+      "usage": "機場區分國內線與國際線、公司的銷售報告",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-international-adj",
+      "word": "international",
+      "pos": "adj.",
+      "ipa": "/ˌɪntɚˈnæʃnəl/",
+      "zh": "國際的",
+      "example": {
+        "en": "People from thirty countries came to the international food show.",
+        "zh": "來自三十個國家的人參加了這場國際美食展。"
+      },
+      "collocations": [
+        {
+          "en": "an international flight",
+          "zh": "國際線班機"
+        },
+        {
+          "en": "international business",
+          "zh": "國際商務"
+        }
+      ],
+      "usage": "機場指標、公司介紹海外業務",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-cancel-v",
+      "word": "cancel",
+      "pos": "v.",
+      "ipa": "/ˈkænsl/",
+      "zh": "取消",
+      "example": {
+        "en": "Heavy rain made us cancel the picnic in the park.",
+        "zh": "大雨讓我們取消了公園的野餐。"
+      },
+      "collocations": [
+        {
+          "en": "cancel an order",
+          "zh": "取消訂單"
+        },
+        {
+          "en": "cancel a flight",
+          "zh": "取消班機"
+        },
+        {
+          "en": "cancel a reservation",
+          "zh": "取消預訂"
+        }
+      ],
+      "usage": "班機取消的廣播、客服信件中的退訂說明",
+      "note": "美式的過去式和過去分詞是 canceled，英式拼成 cancelled。",
+      "category": "shopping",
+      "difficulty": 2
+    },
+    {
+      "id": "w-terminal-n",
+      "word": "terminal",
+      "pos": "n.",
+      "ipa": "/ˈtɝːmɪnl/",
+      "zh": "航廈",
+      "example": {
+        "en": "Does this bus stop at Terminal 2 of the airport?",
+        "zh": "這班公車會停機場的第二航廈嗎？"
+      },
+      "collocations": [
+        {
+          "en": "Terminal 2",
+          "zh": "第二航廈"
+        },
+        {
+          "en": "the international terminal",
+          "zh": "國際線航廈"
+        },
+        {
+          "en": "a bus terminal",
+          "zh": "公車總站"
+        }
+      ],
+      "usage": "告訴司機要去哪個航廈、行程表上的出發地點",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-visa-n",
+      "word": "visa",
+      "pos": "n.",
+      "ipa": "/ˈviːzə/",
+      "zh": "簽證",
+      "example": {
+        "en": "My uncle got a visa to work in Canada for two years.",
+        "zh": "我叔叔拿到了在加拿大工作兩年的簽證。"
+      },
+      "collocations": [
+        {
+          "en": "apply for a visa",
+          "zh": "申請簽證"
+        },
+        {
+          "en": "a work visa",
+          "zh": "工作簽證"
+        },
+        {
+          "en": "a tourist visa",
+          "zh": "觀光簽證"
+        }
+      ],
+      "usage": "出國前的準備事項、海外工作的條件",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-customs-n",
+      "word": "customs",
+      "pos": "n.",
+      "ipa": "/ˈkʌstəmz/",
+      "zh": "海關",
+      "example": {
+        "en": "At customs, an officer opened my bag and checked everything.",
+        "zh": "在海關，一位官員打開我的袋子，檢查了所有東西。"
+      },
+      "collocations": [
+        {
+          "en": "go through customs",
+          "zh": "通過海關"
+        },
+        {
+          "en": "a customs officer",
+          "zh": "海關人員"
+        },
+        {
+          "en": "a customs form",
+          "zh": "海關申報單"
+        }
+      ],
+      "usage": "抵達機場後的流程、國外包裹延誤的說明",
+      "note": "表示「海關」時要有 s；沒有 s 的 custom 是「習俗」。",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-boarding-pass-n",
+      "word": "boarding pass",
+      "pos": "n.",
+      "ipa": "/ˈbɔːrdɪŋ pæs/",
+      "zh": "登機證",
+      "example": {
+        "en": "Your seat number is on your boarding pass.",
+        "zh": "你的座位號碼在登機證上。"
+      },
+      "collocations": [
+        {
+          "en": "show your boarding pass",
+          "zh": "出示登機證"
+        },
+        {
+          "en": "print a boarding pass",
+          "zh": "列印登機證"
+        }
+      ],
+      "usage": "報到後拿到的文件，登機門廣播請旅客準備好",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-layover-n",
+      "word": "layover",
+      "pos": "n.",
+      "ipa": "/ˈleɪoʊvɚ/",
+      "zh": "中途轉機停留",
+      "example": {
+        "en": "During our five-hour layover in Seoul, we waited for the next flight.",
+        "zh": "我們在首爾轉機停留五小時，等下一班飛機。"
+      },
+      "collocations": [
+        {
+          "en": "a two-hour layover",
+          "zh": "兩小時的轉機停留"
+        },
+        {
+          "en": "have a layover in Seoul",
+          "zh": "在首爾轉機停留"
+        }
+      ],
+      "usage": "訂機票時比較直飛和轉機的時間",
+      "category": "travel",
+      "difficulty": 4
+    },
+    {
+      "id": "w-carry-on-n",
+      "word": "carry-on",
+      "pos": "n.",
+      "ipa": "/ˈkæri ɑːn/",
+      "zh": "隨身行李",
+      "example": {
+        "en": "My carry-on is small enough to go under the seat.",
+        "zh": "我的隨身行李夠小，可以放在座位底下。"
+      },
+      "collocations": [
+        {
+          "en": "a carry-on bag",
+          "zh": "隨身行李袋"
+        },
+        {
+          "en": "one carry-on per passenger",
+          "zh": "每位乘客一件隨身行李"
+        }
+      ],
+      "usage": "報到時確認哪些行李可以帶上飛機",
+      "note": "carry-on 本身可數，可以說 two carry-ons，和不可數的 luggage 不同。",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-round-trip-adj",
+      "word": "round-trip",
+      "pos": "adj.",
+      "ipa": "/ˌraʊnd ˈtrɪp/",
+      "zh": "往返的、來回的",
+      "example": {
+        "en": "A round-trip ticket takes you there and brings you back.",
+        "zh": "有了來回票，去程和回程都能搭。"
+      },
+      "collocations": [
+        {
+          "en": "a round-trip ticket",
+          "zh": "來回票"
+        },
+        {
+          "en": "round-trip airfare",
+          "zh": "來回機票票價"
+        }
+      ],
+      "usage": "買機票或車票時說明票種，旅遊廣告的價格",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-one-way-adj",
+      "word": "one-way",
+      "pos": "adj.",
+      "ipa": "/ˌwʌn ˈweɪ/",
+      "zh": "單程的；單行的",
+      "example": {
+        "en": "He bought a one-way ticket because he isn't coming back.",
+        "zh": "他買了單程票，因為他不會再回來。"
+      },
+      "collocations": [
+        {
+          "en": "a one-way ticket",
+          "zh": "單程票"
+        },
+        {
+          "en": "a one-way street",
+          "zh": "單行道"
+        }
+      ],
+      "usage": "在售票處選單程票或來回票、開車時看到的路標",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-check-in-counter-n",
+      "word": "check-in counter",
+      "pos": "n.",
+      "ipa": "/ˈtʃek ɪn ˌkaʊntɚ/",
+      "zh": "報到櫃檯",
+      "example": {
+        "en": "There is a long line of passengers at the check-in counter.",
+        "zh": "報到櫃檯前有很長一排旅客。"
+      },
+      "collocations": [
+        {
+          "en": "go to the check-in counter",
+          "zh": "前往報到櫃檯"
+        },
+        {
+          "en": "an airline check-in counter",
+          "zh": "航空公司報到櫃檯"
+        }
+      ],
+      "usage": "Part 3 旅客報到、託運行李的對話地點",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-tourism-n",
+      "word": "tourism",
+      "pos": "n.",
+      "ipa": "/ˈtʊrɪzəm/",
+      "zh": "觀光業、旅遊業",
+      "example": {
+        "en": "Tourism brings a lot of money to this small island.",
+        "zh": "觀光業為這座小島帶來很多收入。"
+      },
+      "collocations": [
+        {
+          "en": "the tourism industry",
+          "zh": "觀光產業"
+        },
+        {
+          "en": "promote tourism",
+          "zh": "推廣觀光"
+        }
+      ],
+      "usage": "新聞報導地方經濟、城市的推廣活動",
+      "note": "不可數名詞，不加 s；「遊客」是 tourist。",
+      "category": "business",
+      "difficulty": 3
+    },
+    {
+      "id": "w-suitcase-n",
+      "word": "suitcase",
+      "pos": "n.",
+      "ipa": "/ˈsuːtkeɪs/",
+      "zh": "行李箱",
+      "example": {
+        "en": "Clothes, shoes, and books filled her large suitcase.",
+        "zh": "衣服、鞋子和書塞滿了她的大行李箱。"
+      },
+      "collocations": [
+        {
+          "en": "pack a suitcase",
+          "zh": "打包行李箱"
+        },
+        {
+          "en": "a heavy suitcase",
+          "zh": "很重的行李箱"
+        }
+      ],
+      "usage": "Part 1 照片中旅客拉著或提著行李箱",
+      "note": "可數名詞，可以說 two suitcases。",
+      "category": "travel",
+      "difficulty": 1
+    },
+    {
+      "id": "w-board-v",
+      "word": "board",
+      "pos": "v. / n.",
+      "ipa": "/bɔːrd/",
+      "zh": "登機、上車；板子；董事會",
+      "example": {
+        "en": "Passengers with children can board the plane first.",
+        "zh": "帶小孩的旅客可以先登機。"
+      },
+      "collocations": [
+        {
+          "en": "board the plane",
+          "zh": "登機"
+        },
+        {
+          "en": "board a bus",
+          "zh": "上公車"
+        },
+        {
+          "en": "a board meeting",
+          "zh": "董事會會議"
+        }
+      ],
+      "usage": "Part 1 乘客上車或登機的照片、機場廣播",
+      "note": "動詞 board 可以直接接交通工具，不加 on：board the train。",
+      "category": "travel",
+      "difficulty": 3
+    },
+    {
+      "id": "w-land-v",
+      "word": "land",
+      "pos": "v. / n.",
+      "ipa": "/lænd/",
+      "zh": "降落；土地",
+      "example": {
+        "en": "The plane has landed, so you can turn on your phone.",
+        "zh": "飛機已降落，所以你可以打開手機了。"
+      },
+      "collocations": [
+        {
+          "en": "land at the airport",
+          "zh": "降落在機場"
+        },
+        {
+          "en": "land safely",
+          "zh": "安全降落"
+        },
+        {
+          "en": "a piece of land",
+          "zh": "一塊土地"
+        }
+      ],
+      "usage": "機上廣播降落時間、接機的對話",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-take-off-phr",
+      "word": "take off",
+      "pos": "phr.",
+      "ipa": "/ˌteɪk ˈɔːf/",
+      "zh": "起飛；脫下",
+      "example": {
+        "en": "Please sit down. The plane will take off soon.",
+        "zh": "請坐下，飛機即將起飛。"
+      },
+      "collocations": [
+        {
+          "en": "take off on time",
+          "zh": "準時起飛"
+        },
+        {
+          "en": "take off your coat",
+          "zh": "脫下外套"
+        }
+      ],
+      "usage": "機上廣播；Part 1 照片中的人正在脫外套",
+      "note": "「起飛」的相反是 land，「脫下」的相反是 put on。",
+      "category": "travel",
+      "difficulty": 2
+    },
+    {
+      "id": "w-aisle-n",
+      "word": "aisle",
+      "pos": "n.",
+      "ipa": "/aɪl/",
+      "zh": "走道",
+      "example": {
+        "en": "An aisle seat makes it easy to get up and walk around.",
+        "zh": "坐靠走道的座位，要起來走動很方便。"
+      },
+      "collocations": [
+        {
+          "en": "an aisle seat",
+          "zh": "靠走道座位"
+        },
+        {
+          "en": "Aisle 5",
+          "zh": "（賣場的）第五走道"
+        }
+      ],
+      "usage": "報到時選座位、在賣場詢問商品在哪一排",
+      "note": "s 不發音，念起來和 I'll 一樣。",
+      "category": "travel",
+      "difficulty": 3
+    }
+  ],
+  "grammar": {
+    "title": "被動式：現在與過去",
+    "points": [
+      {
+        "heading": "主詞「被……」時，用 be 動詞＋過去分詞",
+        "body": "先問主詞是「做動作」還是「被處理」。主詞自己做動作，用一般的動詞；主詞是被檢查、被取消、被寄出的東西，就用 be 動詞加過去分詞，這叫做被動式。空格後面的線索也有用：如果動詞後面直接接一個受詞，通常是主動；如果沒有受詞，而是接時間、地點或 by，常常是被動。arrive、happen 這類動詞本來就不接受詞，沒有被動式。",
+        "examples": [
+          {
+            "en": "The officer checks every passport.",
+            "zh": "官員檢查每一本護照。（主動）"
+          },
+          {
+            "en": "Every passport is checked at the gate.",
+            "zh": "每一本護照都會在登機門接受檢查。（被動）"
+          }
+        ]
+      },
+      {
+        "heading": "時間看 be 動詞：am、is、are 或 was、were",
+        "body": "說平常的情況，用 am、is、are；說過去的事，用 was、were。be 動詞還要配合主詞的單複數，後面的過去分詞則不變。過去分詞多半和過去式一樣加 ed，但也有不規則的字，例如 send 變成 sent、make 變成 made、put 還是 put。",
+        "examples": [
+          {
+            "en": "Boarding passes are printed at this counter.",
+            "zh": "登機證是在這個櫃檯列印的。"
+          },
+          {
+            "en": "Our flight was canceled last night.",
+            "zh": "我們的班機昨晚被取消了。"
+          },
+          {
+            "en": "The suitcases were sent to the hotel yesterday.",
+            "zh": "行李箱昨天已送到飯店。"
+          }
+        ]
+      },
+      {
+        "heading": "否定加 not，疑問句把 be 動詞移到前面，by 說明是誰做的",
+        "body": "否定句在 be 動詞後面加 not。疑問句把 be 動詞移到主詞前面，不用 do、does 或 did。想說明是誰做的，就在後面加「by＋人或單位」，例如 by my assistant、by the airport；不知道是誰或不重要時，通常省略不說。",
+        "examples": [
+          {
+            "en": "The ticket was not used.",
+            "zh": "這張票沒有被使用。"
+          },
+          {
+            "en": "Is breakfast included in the price?",
+            "zh": "價格包含早餐嗎？"
+          },
+          {
+            "en": "The rooms were booked by my assistant.",
+            "zh": "房間是我的助理訂的。"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "d25-g1",
+        "stem": "Passports ___ at this counter every day.",
+        "options": [
+          "check",
+          "is checked",
+          "are checked",
+          "checking"
+        ],
+        "answer": 2,
+        "explain": "護照是「被檢查」的東西，而且 Passports 是複數，所以用 are checked。check 是主動，會變成護照自己去檢查；is checked 搭配單數主詞；checking 前面沒有 be 動詞，不能當這句的動詞。"
+      },
+      {
+        "id": "d25-g2",
+        "stem": "The flight to Seoul ___ last night because of the heavy snow.",
+        "options": [
+          "was canceled",
+          "is canceled",
+          "were canceled",
+          "cancels"
+        ],
+        "answer": 0,
+        "explain": "班機是被取消的，last night 表示過去，主詞 flight 是單數，所以用 was canceled。is canceled 是現在式，和 last night 不合；were canceled 搭配複數主詞；cancels 是現在式的主動，後面還缺少被取消的東西。"
+      },
+      {
+        "id": "d25-g3",
+        "stem": "Ms. Chou ___ her hotel reservation yesterday.",
+        "options": [
+          "was canceled",
+          "is canceled",
+          "cancels",
+          "canceled"
+        ],
+        "answer": 3,
+        "explain": "Ms. Chou 是做動作的人，空格後面有受詞 her hotel reservation，所以用主動；yesterday 表示過去，選 canceled。was canceled 和 is canceled 都是被動，後面不能再接這個受詞；cancels 是現在式，和 yesterday 不合。"
+      },
+      {
+        "id": "d25-g4",
+        "stem": "___ your bags opened by customs officers yesterday?",
+        "options": [
+          "Did",
+          "Were",
+          "Was",
+          "Have"
+        ],
+        "answer": 1,
+        "explain": "袋子是被海關人員打開的，疑問句把 be 動詞移到前面。bags 是複數，yesterday 表示過去，所以用 Were。Did 後面要用原形動詞 open，而且是主動；Was 搭配單數；Have 後面要有 been 才能表示被動，也不和 yesterday 一起用。"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "d25-l1",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Where is the check-in counter for international flights?"
+        }
+      ],
+      "scriptZh": "國際線班機的報到櫃檯在哪裡？（A）不，是國內線班機。（B）在三樓。（C）大約三小時。",
+      "questions": [
+        {
+          "id": "d25-l1-q1",
+          "options": [
+            "No, it's a domestic flight.",
+            "On the third floor.",
+            "For about three hours."
+          ],
+          "answer": 1,
+          "explain": "Where 問地點，所以回答在三樓。A 重複 flight 來混淆，而且 Where 問句不能用 No 回答；C 回答的是時間多長，要用 How long 來問。"
+        }
+      ]
+    },
+    {
+      "id": "d25-l2",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Was your flight canceled yesterday?"
+        }
+      ],
+      "scriptZh": "你昨天的班機被取消了嗎？（A）對，因為下雪。（B）請給我靠窗的座位。（C）我會取消訂單。",
+      "questions": [
+        {
+          "id": "d25-l2-q1",
+          "options": [
+            "Yes, because of the snow.",
+            "A window seat, please.",
+            "I'll cancel the order."
+          ],
+          "answer": 0,
+          "explain": "Was 開頭的問句可以用 Yes 或 No 回答，A 還說明取消的原因是下雪。B 是在選座位，和班機有沒有取消無關；C 只是重複 cancel，說的卻是以後要取消訂單。"
+        }
+      ]
+    },
+    {
+      "id": "d25-l3",
+      "part": 2,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "How long is our layover in Singapore?"
+        }
+      ],
+      "scriptZh": "我們在新加坡轉機停留多久？（A）就在那邊。（B）我想是搭計程車。（C）只有九十分鐘。",
+      "questions": [
+        {
+          "id": "d25-l3-q1",
+          "options": [
+            "It's over there.",
+            "By taxi, I think.",
+            "Only ninety minutes."
+          ],
+          "answer": 2,
+          "explain": "How long 問時間多長，所以回答九十分鐘。A 回答的是地點，over 和 layover 的發音相近，容易混淆；B 回答的是交通方式，要用 How 來問。"
+        }
+      ]
+    },
+    {
+      "id": "d25-l4",
+      "part": 3,
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Good morning. May I see your passport, please?"
+        },
+        {
+          "speaker": "M1",
+          "text": "Here it is. I'm flying to Singapore, and I'd like an aisle seat."
+        },
+        {
+          "speaker": "W1",
+          "text": "I'm sorry, but all the aisle seats are taken. I can give you a window seat."
+        },
+        {
+          "speaker": "M1",
+          "text": "That's fine. I also have one suitcase to check. Can I keep this small bag as my carry-on?"
+        },
+        {
+          "speaker": "W1",
+          "text": "Yes, you can. Here's your boarding pass, Mr. Cho. Boarding starts at ten thirty at Gate 12."
+        },
+        {
+          "speaker": "M1",
+          "text": "Thank you. I still have an hour, so I'll go and get some coffee now."
+        }
+      ],
+      "scriptZh": "女：早安，可以看一下您的護照嗎？男：在這裡。我要飛往新加坡，想要靠走道的座位。女：很抱歉，靠走道的座位都有人坐了。我可以給您靠窗的座位。男：沒關係。我還有一個行李箱要託運。這個小袋子可以當隨身行李嗎？女：可以。這是您的登機證，Cho 先生。十點半在 12 號登機門開始登機。男：謝謝。我還有一個小時，所以我現在去買杯咖啡。",
+      "questions": [
+        {
+          "id": "d25-l4-q1",
+          "stem": "Where most likely are the speakers?",
+          "options": [
+            "At a hotel front desk",
+            "At an airline counter",
+            "On an airplane",
+            "At a train station"
+          ],
+          "answer": 1,
+          "explain": "女子查看護照、安排座位、收託運的行李箱，還給了登機證，這些都是在航空公司櫃檯做的事，所以選 B。A，對話中沒有提到訂房或入住；C，十點半才開始登機，男子還沒上飛機；D，男子是搭飛機（I'm flying），不是搭火車。"
+        },
+        {
+          "id": "d25-l4-q2",
+          "stem": "What problem does the woman mention?",
+          "options": [
+            "The man's suitcase is too heavy.",
+            "The man's passport is too old.",
+            "There are no aisle seats left.",
+            "The flight will leave late."
+          ],
+          "answer": 2,
+          "explain": "女子說 all the aisle seats are taken，表示靠走道的座位都沒了，所以選 C。A，男子有行李箱要託運，但沒有人說太重；B，女子只是要看護照，沒有說護照有問題；D，女子只說了登機時間，沒有說班機會晚飛。"
+        },
+        {
+          "id": "d25-l4-q3",
+          "stem": "What will the man probably do next?",
+          "options": [
+            "Get a drink",
+            "Change his ticket",
+            "Pack his suitcase",
+            "Call his office"
+          ],
+          "answer": 0,
+          "explain": "男子最後說 I'll go and get some coffee now，也就是去買飲料，所以選 A。B，他接受了靠窗的座位，沒有要換機票；C，他的行李箱已經要託運了，不用再打包；D 的打電話沒有提到。"
+        }
+      ]
+    },
+    {
+      "id": "d25-l5",
+      "part": 4,
+      "script": [
+        {
+          "speaker": "M2",
+          "text": "Good afternoon. This is an announcement for passengers on Flight 308 to Vancouver."
+        },
+        {
+          "speaker": "M2",
+          "text": "Your flight is delayed because of heavy snow in Vancouver."
+        },
+        {
+          "speaker": "M2",
+          "text": "The plane will now take off at four o'clock, not at two fifteen."
+        },
+        {
+          "speaker": "M2",
+          "text": "The departure gate was also changed, so please move to Gate 27."
+        },
+        {
+          "speaker": "M2",
+          "text": "Boarding will begin there at three thirty."
+        },
+        {
+          "speaker": "M2",
+          "text": "We are sorry for the delay, and thank you for waiting."
+        }
+      ],
+      "scriptZh": "午安，這是給搭乘 308 號班機前往溫哥華的旅客的廣播。由於溫哥華下大雪，您的班機延誤了。飛機現在將於四點起飛，而不是兩點十五分。登機門也更改了，所以請移動到 27 號登機門。三點半會在那裡開始登機。很抱歉造成延誤，謝謝您的等候。",
+      "questions": [
+        {
+          "id": "d25-l5-q1",
+          "stem": "Why is the flight delayed?",
+          "options": [
+            "The plane is being repaired.",
+            "Some passengers are late.",
+            "The airport is crowded.",
+            "The weather is bad."
+          ],
+          "answer": 3,
+          "explain": "廣播說 because of heavy snow in Vancouver，大雪就是天氣不好，所以選 D。A 的飛機維修、B 的旅客遲到和 C 的機場擁擠，廣播都沒有提到。"
+        },
+        {
+          "id": "d25-l5-q2",
+          "stem": "What time will boarding begin?",
+          "options": [
+            "At 2:15",
+            "At 3:30",
+            "At 4:00",
+            "At 4:30"
+          ],
+          "answer": 1,
+          "explain": "廣播說 Boarding will begin there at three thirty，所以選 B。A 是原本的起飛時間；C 是新的起飛時間，不是登機時間；D 沒有提到。"
+        },
+        {
+          "id": "d25-l5-q3",
+          "stem": "What are the listeners asked to do?",
+          "options": [
+            "Go to a different gate",
+            "Buy another ticket",
+            "Pick up their baggage again",
+            "Wait until the next day"
+          ],
+          "answer": 0,
+          "explain": "廣播說登機門更改了，please move to Gate 27，請旅客到另一個登機門，所以選 A。B 的另外買票和 C 的領回行李都沒有提到；D，飛機當天四點就會起飛，不用等到隔天。"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "d25-r1",
+      "part": 6,
+      "documents": [
+        {
+          "kind": "email",
+          "text": "To: Ana Souza\nFrom: Airline Customer Service\nSubject: New time for Flight 516\n\nDear Ms. Souza,\n\nThank you for booking your trip with us. We are writing about Flight 516 to Chicago on May 14. A new summer schedule [1] by the airport last week, so your departure time is different. The flight will now take off at 11:40 A.M., not at 9:20 A.M.\n\n[2] Please be at the check-in counter there two hours before departure. Your seat is still 14C, so you do not need to make a new [3].\n\nIf the new time is not convenient, you can [4] your ticket before May 10. A full refund will be sent to you within seven days.\n\nWe are sorry for the inconvenience.\n\nSincerely,\nKaren Olsen\nCustomer Service Manager"
+        }
+      ],
+      "documentZh": "收件人：Ana Souza。寄件人：航空公司客戶服務部。主旨：516 號班機的新時間。Souza 女士您好，感謝您向我們預訂行程。我們要通知您 5 月 14 日飛往芝加哥的 516 號班機的相關事項。機場上週訂出了新的夏季時刻表，所以您的起飛時間不同了。班機現在將於上午 11:40 起飛，而不是上午 9:20。您的班機仍然從第二航廈出發。請在起飛前兩小時到那裡的報到櫃檯。您的座位仍然是 14C，所以不需要重新訂位。如果新的時間不方便，您可以在 5 月 10 日前取消機票，我們會在七天內全額退款給您。造成不便，我們深感抱歉。客戶服務經理 Karen Olsen 敬上。",
+      "questions": [
+        {
+          "id": "d25-r1-q1",
+          "stem": "[1]",
+          "options": [
+            "made",
+            "is made",
+            "was made",
+            "were made"
+          ],
+          "answer": 2,
+          "explain": "時刻表是被訂出來的，後面有 by the airport，last week 表示過去，主詞 schedule 是單數，所以用 was made。made 少了 be 動詞，會變成時刻表自己去做；is made 是現在式，和 last week 不合；were made 搭配複數主詞。"
+        },
+        {
+          "id": "d25-r1-q2",
+          "stem": "[2]",
+          "options": [
+            "Your flight still leaves from Terminal 2.",
+            "We do not have any flights to Chicago.",
+            "Your suitcase was found yesterday.",
+            "The plane has landed safely."
+          ],
+          "answer": 0,
+          "explain": "下一句說請到「那裡」（there）的報到櫃檯，所以前面要先說出地點，也就是第二航廈。We do not have any flights to Chicago. 和前面說班機仍會飛往芝加哥互相矛盾；Your suitcase was found yesterday. 說的是找到行李箱，但信中沒有提到遺失行李；The plane has landed safely. 說飛機已降落，但這班飛機還沒有起飛。"
+        },
+        {
+          "id": "d25-r1-q3",
+          "stem": "[3]",
+          "options": [
+            "terminal",
+            "suitcase",
+            "airline",
+            "reservation"
+          ],
+          "answer": 3,
+          "explain": "座位仍然是 14C，所以不用重新訂位，make a reservation 是「訂位」的固定說法。terminal 是航廈、suitcase 是行李箱、airline 是航空公司，都不是乘客因為座位問題需要重新「做」的東西，意思不通。"
+        },
+        {
+          "id": "d25-r1-q4",
+          "stem": "[4]",
+          "options": [
+            "land",
+            "cancel",
+            "board",
+            "pack"
+          ],
+          "answer": 1,
+          "explain": "前面說新的時間不方便，後面說會全額退款，所以是取消機票。land 是飛機降落；board 是登上飛機或車船，不能接 ticket；pack 是打包，不會因此得到退款。"
+        }
+      ]
+    },
+    {
+      "id": "d25-r2",
+      "part": 7,
+      "documents": [
+        {
+          "kind": "itinerary",
+          "text": "Travel Itinerary\nName: Samuel Okafor, Sales Manager, Crestview Books\nTrip: Boston, October 6–8\n\nOctober 6\n8:30 A.M. | Flight 742 to Boston, Terminal 1\n11:00 A.M. | Check in at the Harborview Hotel\n2:00 P.M. | Meeting with store managers, hotel conference room\n\nOctober 7\n9:30 A.M. | Visit to the downtown bookstore\n12:30 P.M. | Lunch with Grace Adeyemi (not confirmed)\n7:00 P.M. | Show at the Willow Street Theater\n\nOctober 8\n10:00 A.M. | Sales presentation, city library\n5:20 P.M. | Flight 745 home\n\nNotes\n- Your hotel room was booked and paid for by Crestview Books. Breakfast is included.\n- Taxi fares are not paid in advance. Please keep your receipts and give them to the office after the trip.\n- Ms. Adeyemi will call you on October 6 about lunch."
+        }
+      ],
+      "documentZh": "出差行程表。姓名：Samuel Okafor，Crestview Books 業務經理。行程：波士頓，10 月 6 日至 8 日。10 月 6 日：上午 8:30 搭 742 號班機前往波士頓，第一航廈；上午 11:00 在 Harborview Hotel 辦理入住；下午 2:00 在飯店會議室和各店經理開會。10 月 7 日：上午 9:30 參觀市中心的書店；中午 12:30 和 Grace Adeyemi 吃午餐（尚未確認）；晚上 7:00 在 Willow Street Theater 看表演。10 月 8 日：上午 10:00 在市立圖書館做銷售簡報；下午 5:20 搭 745 號班機回家。備註：您的飯店房間已由 Crestview Books 預訂並付款，含早餐。計程車費沒有預先支付，請保留收據，出差後交給辦公室。Adeyemi 女士會在 10 月 6 日打電話給您，談午餐的事。",
+      "questions": [
+        {
+          "id": "d25-r2-q1",
+          "stem": "Why is Mr. Okafor traveling to Boston?",
+          "options": [
+            "To take a family vacation",
+            "To do work for his company",
+            "To interview for a new job",
+            "To open a new theater"
+          ],
+          "answer": 1,
+          "explain": "行程包含和店經理開會、參觀書店和銷售簡報，飯店也由 Crestview Books 付款，所以是為公司出差。文中沒有提到家人或求職面試；劇院是他晚上去看表演的地方，不是他要開幕的。"
+        },
+        {
+          "id": "d25-r2-q2",
+          "stem": "Where will the meeting with store managers be held?",
+          "options": [
+            "At a bookstore",
+            "At an airport",
+            "At a library",
+            "At a hotel"
+          ],
+          "answer": 3,
+          "explain": "10 月 6 日下午 2:00 的會議寫著 hotel conference room，所以在飯店。書店是 10 月 7 日上午要參觀的地方，機場是搭飛機的地方，圖書館是 10 月 8 日做銷售簡報的地方。"
+        },
+        {
+          "id": "d25-r2-q3",
+          "stem": "What part of the trip may change?",
+          "options": [
+            "The lunch on October 7",
+            "The hotel for both nights",
+            "The flight on October 8",
+            "The visit to a bookstore"
+          ],
+          "answer": 0,
+          "explain": "10 月 7 日的午餐標示 not confirmed，Ms. Adeyemi 還會打電話來談，所以可能會改變。飯店已經訂好並付款；回程班機和參觀書店都有固定時間，也沒有標示尚未確認。"
+        },
+        {
+          "id": "d25-r2-q4",
+          "stem": "What is indicated about the hotel room?",
+          "options": [
+            "It is next to the airport.",
+            "Breakfast costs extra.",
+            "The company paid for it.",
+            "It was booked by Ms. Adeyemi."
+          ],
+          "answer": 2,
+          "explain": "備註寫 Your hotel room was booked and paid for by Crestview Books，也就是公司付的錢。文中沒有說飯店在機場旁邊；Breakfast is included 表示早餐不用另外付費；房間是公司訂的，不是 Ms. Adeyemi。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "d25-p1",
+      "stem": "Please show your passport and ___ at Gate 12 before you get on the plane.",
+      "options": [
+        "layover",
+        "boarding pass",
+        "customs",
+        "tourism"
+      ],
+      "answer": 1,
+      "explain": "上飛機前在登機門要出示的是登機證 boarding pass。layover 是中途轉機停留、customs 是海關、tourism 是觀光業，都不是可以拿出來給人看的證件。"
+    },
+    {
+      "id": "d25-p2",
+      "stem": "The travel itinerary ___ to Mr. Larsen yesterday afternoon.",
+      "options": [
+        "sent",
+        "is sent",
+        "were sent",
+        "was sent"
+      ],
+      "answer": 3,
+      "explain": "行程表是被寄出的，itinerary 是單數，yesterday 表示過去，所以用 was sent。sent 單獨使用是主動，會變成行程表自己去寄東西；is sent 是現在式，和 yesterday 不合；were sent 搭配複數主詞。"
+    },
+    {
+      "id": "d25-p3",
+      "stem": "Mr. Kumar wants an ___ seat because he often gets up during long flights.",
+      "options": [
+        "aisle",
+        "itinerary",
+        "international",
+        "hourly"
+      ],
+      "answer": 0,
+      "explain": "他在長途班機上常常起來走動，所以想要靠走道的座位 aisle seat。itinerary 是行程表；international 是國際的，可以形容班機，但不能說明座位的位置；hourly 是每小時的，形容座位不通。"
+    },
+    {
+      "id": "d25-p4",
+      "stem": "Mr. Larsen made a ___ for two nights at the Harborview Hotel.",
+      "options": [
+        "reserve",
+        "reserved",
+        "reservation",
+        "reserving"
+      ],
+      "answer": 2,
+      "explain": "a 後面要接單數名詞，make a reservation 是「訂房、訂位」的固定說法，字尾 -tion 也是名詞的線索。reserve 在訂房時當動詞用，意思是「預訂」，不能接在 a 後面表示「一筆預訂」；reserved 是過去式或過去分詞；reserving 是 -ing 形式，都不能放在這裡當名詞。"
+    },
+    {
+      "id": "d25-p5",
+      "stem": "During the long delay last night, the airline ___ every passenger a free meal.",
+      "options": [
+        "gave",
+        "was given",
+        "were given",
+        "gives"
+      ],
+      "answer": 0,
+      "explain": "航空公司是給餐點的一方，後面有 every passenger 和 a free meal，所以用主動；last night 表示過去，選 gave。was given 和 were given 是被動，會變成航空公司「被給」東西，意思相反，後面也不能再接 every passenger；gives 是現在式，和 last night 不合。"
+    },
+    {
+      "id": "d25-p6",
+      "stem": "Our flights were booked ___ Mr. Okafor's assistant last week.",
+      "options": [
+        "at",
+        "of",
+        "into",
+        "by"
+      ],
+      "answer": 3,
+      "explain": "were booked 是被動，用 by 說明是誰訂的。at 常接地點或時間，不接做動作的人；of 表示「……的」，接在 booked 後面不通；into 表示「進入……裡面」，後面通常接地方。"
+    },
+    {
+      "id": "d25-p7",
+      "stem": "Because of the snow, the plane could not ___ in Denver and flew to Dallas.",
+      "options": [
+        "pack",
+        "land",
+        "cancel",
+        "book"
+      ],
+      "answer": 1,
+      "explain": "飛機因為下雪改飛達拉斯，表示不能在丹佛降落 land。pack 是打包、cancel 是取消、book 是預訂，這些都是人做的事，飛機不會做，後面也缺少被打包、取消或預訂的東西。"
+    },
+    {
+      "id": "d25-p8",
+      "stem": "The suitcases ___ on the wrong plane last night, so we are still waiting for them.",
+      "options": [
+        "put",
+        "was put",
+        "were put",
+        "are putting"
+      ],
+      "answer": 2,
+      "explain": "行李箱是被放上飛機的，suitcases 是複數，last night 表示過去，所以用 were put。put 的過去分詞還是 put，但單獨用 put 是主動，會變成行李箱自己放東西；was put 搭配單數；are putting 是現在進行式的主動，時間和意思都不對。"
+    }
+  ]
+}
