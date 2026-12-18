@@ -34,7 +34,8 @@
       },
       "collocations": [
         { "en": "have an effect on sales", "zh": "對銷量有影響" },
-        { "en": "side effects", "zh": "副作用" }
+        { "en": "side effects", "zh": "副作用" },
+        { "en": "take effect", "zh": "開始生效" }
       ],
       "usage": "Part 5 常和動詞 affect 一起出現，考詞性判斷",
       "note": "effect 通常當名詞，affect 通常當動詞。",

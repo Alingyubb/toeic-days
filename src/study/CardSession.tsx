@@ -76,9 +76,9 @@ export function CardSession({ title, words, activity, onReviewed, onExit }: Prop
   return (
     <div className="mx-auto grid w-full max-w-2xl gap-5">
       <header className="flex items-center gap-3">
-        <button className="btn btn-quiet" onClick={onExit}>結束</button>
+        <button className="btn btn-quiet shrink-0" onClick={onExit}>結束</button>
         <h1 className="grow truncate text-lg font-bold">{title}</h1>
-        <span className="font-en tabular-nums text-ink-2">{Math.min(position + 1, deck.length)}／{deck.length}</span>
+        <span className="shrink-0 whitespace-nowrap font-en tabular-nums text-ink-2">{Math.min(position + 1, deck.length)}／{deck.length}</span>
       </header>
       <progress className="study-progress" value={position} max={deck.length} aria-label="本次練習進度" />
 

@@ -16,6 +16,20 @@
           "w-specialize-v", "w-apprehensive-adj", "w-consultant-n", "w-entitle-v", "w-degree-n",
           "w-payroll-n", "w-recruit-v", "w-certification-n", "w-occupation-n", "w-wage-n"
         ]
+      },
+      {
+        "no": 2,
+        "title": "Day 2　規則、法律",
+        "wordIds": [
+          "w-attire-n", "w-code-n", "w-concern-n", "w-policy-n", "w-comply-v",
+          "w-regulation-n", "w-exception-n", "w-adhere-v", "w-severely-adv", "w-refrain-v",
+          "w-permission-n", "w-access-n", "w-thoroughly-adv", "w-revise-v", "w-approach-n",
+          "w-approval-n", "w-form-n", "w-immediately-adv", "w-inspection-n", "w-arrangement-n",
+          "w-procedure-n", "w-negative-adj", "w-mandate-v", "w-effect-n", "w-drastically-adv",
+          "w-according-to-phr", "w-enable-v", "w-standard-n", "w-constant-adj", "w-act-n",
+          "w-compensation-n", "w-ban-n", "w-obligation-n", "w-authorize-v", "w-prohibit-v",
+          "w-abolish-v", "w-enforce-v", "w-habit-n", "w-legislation-n", "w-restrict-v"
+        ]
       }
     ],
     "words": [
@@ -126,6 +140,162 @@
         "example": { "en": "Please write your age and occupation at the top of the form.", "zh": "請在表格最上方填寫年齡和職業。" },
         "collocations": [{ "en": "state your occupation", "zh": "填寫職業" }, { "en": "a dangerous occupation", "zh": "危險的職業" }],
         "usage": "申請表、問卷和統計資料", "note": "occupation 指職業；occupant 指住戶或使用空間的人。", "category": "jobs", "difficulty": 4
+      },
+      {
+        "id": "w-attire-n", "word": "attire", "pos": "n.", "ipa": "/əˈtaɪɚ/", "zh": "服裝、衣著",
+        "example": { "en": "Formal attire is expected at the awards dinner, so bring a suit.", "zh": "頒獎晚宴要穿正式服裝，所以請帶一套西裝。" },
+        "collocations": [{ "en": "business attire", "zh": "商務服裝" }, { "en": "formal attire", "zh": "正式服裝" }, { "en": "casual attire", "zh": "休閒服裝" }],
+        "usage": "活動邀請函、面試說明和公司的服裝規定", "note": "不可數，比 clothes 正式，不加 s。", "category": "business", "difficulty": 4
+      },
+      {
+        "id": "w-code-n", "word": "code", "pos": "n.", "ipa": "/koʊd/", "zh": "規範；代碼、密碼",
+        "example": { "en": "Our dress code does not allow sandals or shorts in the office.", "zh": "我們的服裝規定不允許在辦公室穿涼鞋或短褲。" },
+        "collocations": [{ "en": "a dress code", "zh": "服裝規定" }, { "en": "a code of conduct", "zh": "行為準則" }, { "en": "a discount code", "zh": "折扣碼" }],
+        "usage": "員工手冊的服裝規定、網購折扣碼和門禁密碼", "note": "dress code 的 code 指規範，不是密碼。", "category": "office", "difficulty": 3
+      },
+      {
+        "id": "w-concern-n", "word": "concern", "pos": "n. / v.", "ipa": "/kənˈsɝːn/", "zh": "擔心、關心的事；使擔心、和……有關",
+        "example": { "en": "Safety is our biggest concern when children use the pool.", "zh": "孩子使用泳池時，我們最擔心的是安全。" },
+        "collocations": [{ "en": "express concern about", "zh": "對……表示擔心" }, { "en": "a safety concern", "zh": "安全上的疑慮" }, { "en": "To whom it may concern", "zh": "敬啟者（信件開頭）" }],
+        "usage": "會議討論、顧客來信和正式信件的開頭", "note": "be concerned about 是「擔心」，be concerned with 是「和……有關」。", "category": "business", "difficulty": 3
+      },
+      {
+        "id": "w-exception-n", "word": "exception", "pos": "n.", "ipa": "/ɪkˈsepʃən/", "zh": "例外",
+        "example": { "en": "Dogs cannot enter the store, but guide dogs are an exception.", "zh": "狗不能進店裡，但導盲犬是例外。" },
+        "collocations": [{ "en": "make an exception", "zh": "破例" }, { "en": "with the exception of", "zh": "除了……之外" }, { "en": "without exception", "zh": "毫無例外" }],
+        "usage": "公司規定、退換貨條款和活動辦法", "note": "except 是介系詞「除了」，exception 是名詞「例外」。", "category": "business", "difficulty": 3
+      },
+      {
+        "id": "w-adhere-v", "word": "adhere", "pos": "v.", "ipa": "/ədˈhɪr/", "zh": "遵守、堅持",
+        "example": { "en": "Drivers who do not adhere to the speed limit will be fined.", "zh": "不遵守速限的駕駛會被罰款。" },
+        "collocations": [{ "en": "adhere to the rules", "zh": "遵守規則" }, { "en": "adhere to a schedule", "zh": "按照時間表進行" }],
+        "usage": "員工守則、合約和安全規定", "note": "後面接規定時要加 to；comply 則是加 with。", "category": "business", "difficulty": 5
+      },
+      {
+        "id": "w-severely-adv", "word": "severely", "pos": "adv.", "ipa": "/səˈvɪrli/", "zh": "嚴重地、嚴厲地",
+        "example": { "en": "The storm severely damaged the roof, and rain came into every room.", "zh": "暴風雨嚴重損壞了屋頂，雨水流進每個房間。" },
+        "collocations": [{ "en": "severely damaged", "zh": "嚴重受損的" }, { "en": "severely limited", "zh": "受到嚴重限制的" }, { "en": "severely delayed", "zh": "嚴重延誤的" }],
+        "usage": "天氣新聞、交通延誤公告", "note": "形容詞是 severe，severe weather 是「惡劣的天氣」。", "category": "daily", "difficulty": 4
+      },
+      {
+        "id": "w-refrain-v", "word": "refrain", "pos": "v.", "ipa": "/rɪˈfreɪn/", "zh": "克制、避免做",
+        "example": { "en": "Please refrain from talking during the movie so others can hear.", "zh": "電影播放時請不要說話，讓其他人聽得清楚。" },
+        "collocations": [{ "en": "refrain from smoking", "zh": "不要吸菸" }, { "en": "refrain from using your phone", "zh": "避免使用手機" }],
+        "usage": "劇院、飛機和博物館的廣播與告示", "note": "後面要先加 from，再接 -ing 或名詞，不能直接接受詞。", "category": "daily", "difficulty": 5
+      },
+      {
+        "id": "w-permission-n", "word": "permission", "pos": "n.", "ipa": "/pɚˈmɪʃən/", "zh": "允許、許可",
+        "example": { "en": "Tom asked his boss for permission to leave work early today.", "zh": "Tom 請主管准許他今天提早下班。" },
+        "collocations": [{ "en": "ask for permission", "zh": "請求許可" }, { "en": "written permission", "zh": "書面許可" }, { "en": "without permission", "zh": "未經許可" }],
+        "usage": "請假、借用設備和使用照片的規定", "note": "permission 通常不可數；permit 當名詞時是「許可證」，可數。", "category": "office", "difficulty": 3
+      },
+      {
+        "id": "w-thoroughly-adv", "word": "thoroughly", "pos": "adv.", "ipa": "/ˈθɝːoʊli/", "zh": "徹底地、仔細地",
+        "example": { "en": "Wash the vegetables thoroughly to remove all the dirt.", "zh": "把蔬菜徹底洗乾淨，去掉所有泥土。" },
+        "collocations": [{ "en": "clean thoroughly", "zh": "徹底清潔" }, { "en": "read the contract thoroughly", "zh": "仔細閱讀合約" }, { "en": "thoroughly tested", "zh": "經過完整測試的" }],
+        "usage": "使用說明、產品測試和清潔服務", "note": "拼法和 through（穿過）很像，中間多一個 o。", "category": "daily", "difficulty": 4
+      },
+      {
+        "id": "w-approach-n", "word": "approach", "pos": "n. / v.", "ipa": "/əˈproʊtʃ/", "zh": "方法、處理方式；接近",
+        "example": { "en": "Our old ads failed, so let's try a new approach.", "zh": "我們以前的廣告沒有效果，所以試試新的方法吧。" },
+        "collocations": [{ "en": "a new approach to teaching", "zh": "教學的新方法" }, { "en": "a practical approach", "zh": "務實的做法" }, { "en": "approach the entrance", "zh": "走近入口" }],
+        "usage": "會議討論、企劃提案；動詞常出現在 Part 1 照片描述", "note": "名詞後面接 to；當動詞時直接接受詞，不加 to。", "category": "business", "difficulty": 4
+      },
+      {
+        "id": "w-arrangement-n", "word": "arrangement", "pos": "n.", "ipa": "/əˈreɪndʒmənt/", "zh": "安排、準備",
+        "example": { "en": "Lily is making travel arrangements, so she is comparing hotels and flights.", "zh": "Lily 正在安排旅行，所以她在比較飯店和航班。" },
+        "collocations": [{ "en": "make arrangements for", "zh": "為……做安排" }, { "en": "travel arrangements", "zh": "旅行安排" }, { "en": "a seating arrangement", "zh": "座位安排" }],
+        "usage": "出差、會議和活動的準備工作", "note": "看醫生或見客戶的約定是 appointment；arrangement 指事前的安排和準備。", "category": "travel", "difficulty": 3
+      },
+      {
+        "id": "w-negative-adj", "word": "negative", "pos": "adj.", "ipa": "/ˈneɡətɪv/", "zh": "負面的、否定的",
+        "example": { "en": "The restaurant got negative reviews because the food was cold.", "zh": "這家餐廳的食物是冷的，所以得到負面評價。" },
+        "collocations": [{ "en": "a negative review", "zh": "負面評價" }, { "en": "a negative effect", "zh": "負面影響" }, { "en": "a negative answer", "zh": "否定的回答" }],
+        "usage": "顧客評論、問卷結果和市場報告", "note": "相反的字是 positive（正面的）。", "category": "business", "difficulty": 3
+      },
+      {
+        "id": "w-mandate-v", "word": "mandate", "pos": "v. / n.", "ipa": "/ˈmændeɪt/", "zh": "規定必須做；授權、命令",
+        "example": { "en": "State law mandates seat belts for everyone in the car.", "zh": "州法律規定車上每個人都必須繫安全帶。" },
+        "collocations": [{ "en": "mandate safety training", "zh": "規定必須做安全訓練" }, { "en": "be mandated by law", "zh": "法律規定必須做" }, { "en": "a government mandate", "zh": "政府的命令" }],
+        "usage": "法規新聞、公司政策公告", "note": "形容詞是 mandatory（強制的、必須做的）。", "category": "business", "difficulty": 5
+      },
+      {
+        "id": "w-drastically-adv", "word": "drastically", "pos": "adv.", "ipa": "/ˈdræstɪkli/", "zh": "大幅地、劇烈地",
+        "example": { "en": "Prices dropped drastically, from $200 to only $40.", "zh": "價格大幅下降，從 200 美元降到只剩 40 美元。" },
+        "collocations": [{ "en": "drastically reduce costs", "zh": "大幅降低成本" }, { "en": "change drastically", "zh": "劇烈改變" }],
+        "usage": "營收報告、特價廣告和市場新聞", "note": "常修飾 reduce、increase、change 這類表示變化的動詞。", "category": "finance", "difficulty": 5
+      },
+      {
+        "id": "w-enable-v", "word": "enable", "pos": "v.", "ipa": "/ɪˈneɪbəl/", "zh": "使能夠、讓……可以",
+        "example": { "en": "This app enables you to pay for the bus by phone.", "zh": "這個應用程式讓你可以用手機付公車錢。" },
+        "collocations": [{ "en": "enable users to share files", "zh": "讓使用者可以分享檔案" }, { "en": "enable a feature", "zh": "啟用功能" }],
+        "usage": "軟體說明、產品廣告", "note": "句型是 enable 加上人，再接 to 和原形動詞。", "category": "office", "difficulty": 3
+      },
+      {
+        "id": "w-constant-adj", "word": "constant", "pos": "adj.", "ipa": "/ˈkɑːnstənt/", "zh": "持續的、不斷的",
+        "example": { "en": "Nobody could sleep because of the constant noise from the street.", "zh": "街上的噪音一直不停，大家都睡不著。" },
+        "collocations": [{ "en": "constant change", "zh": "不斷的變化" }, { "en": "a constant supply", "zh": "持續的供應" }, { "en": "a constant temperature", "zh": "固定的溫度" }],
+        "usage": "環境抱怨、設備說明和市場報告", "note": "副詞是 constantly（不斷地）。", "category": "daily", "difficulty": 4
+      },
+      {
+        "id": "w-act-n", "word": "act", "pos": "n. / v.", "ipa": "/ækt/", "zh": "法令、法案；行為、行動",
+        "example": { "en": "Under the new act, shops must charge for plastic bags.", "zh": "依照新法，商店必須對塑膠袋收費。" },
+        "collocations": [{ "en": "pass an act", "zh": "通過法案" }, { "en": "an act of kindness", "zh": "善意的行為" }, { "en": "act quickly", "zh": "迅速行動" }],
+        "usage": "法律新聞、政府公告", "note": "當動詞時 act as 是「擔任」，act on behalf of 是「代表……行事」。", "category": "business", "difficulty": 3
+      },
+      {
+        "id": "w-ban-n", "word": "ban", "pos": "n. / v.", "ipa": "/bæn/", "zh": "禁令；禁止",
+        "example": { "en": "Because of the smoking ban, guests must go outside to smoke.", "zh": "因為有禁菸令，客人必須到外面抽菸。" },
+        "collocations": [{ "en": "a smoking ban", "zh": "禁菸令" }, { "en": "a ban on plastic bags", "zh": "塑膠袋禁令" }, { "en": "lift a ban", "zh": "解除禁令" }],
+        "usage": "新聞、公共場所告示和進出口規定", "note": "名詞後面接 on；動詞的過去式要重複 n：banned。", "category": "business", "difficulty": 4
+      },
+      {
+        "id": "w-obligation-n", "word": "obligation", "pos": "n.", "ipa": "/ˌɑːbləˈɡeɪʃən/", "zh": "義務、責任",
+        "example": { "en": "You can try the class free, with no obligation to join.", "zh": "你可以免費試上這堂課，沒有一定要參加的義務。" },
+        "collocations": [{ "en": "have an obligation to pay", "zh": "有付款的義務" }, { "en": "a legal obligation", "zh": "法律上的義務" }, { "en": "no obligation to buy", "zh": "不一定要購買" }],
+        "usage": "免費試用廣告、合約和員工責任說明", "note": "後面常接 to 和原形動詞。", "category": "business", "difficulty": 4
+      },
+      {
+        "id": "w-authorize-v", "word": "authorize", "pos": "v.", "ipa": "/ˈɔːθəraɪz/", "zh": "授權、批准",
+        "example": { "en": "Only the bank manager can authorize payments over one million dollars.", "zh": "只有銀行經理可以批准超過一百萬美元的付款。" },
+        "collocations": [{ "en": "authorize a payment", "zh": "批准付款" }, { "en": "be authorized to sign", "zh": "獲得簽名的授權" }, { "en": "authorized personnel", "zh": "獲得授權的人員" }],
+        "usage": "付款流程、門禁告示和維修服務", "note": "名詞 authorization 是「授權」，authority 是「權力、當局」。", "category": "finance", "difficulty": 4
+      },
+      {
+        "id": "w-prohibit-v", "word": "prohibit", "pos": "v.", "ipa": "/prəˈhɪbɪt/", "zh": "禁止",
+        "example": { "en": "Airport rules prohibit passengers from carrying knives on the plane.", "zh": "機場規定禁止旅客帶刀子上飛機。" },
+        "collocations": [{ "en": "prohibit people from parking", "zh": "禁止民眾停車" }, { "en": "strictly prohibited", "zh": "嚴格禁止的" }],
+        "usage": "機場、博物館和停車場的告示", "note": "句型是 prohibit 加上人，再接 from 和 -ing。", "category": "transport", "difficulty": 4
+      },
+      {
+        "id": "w-abolish-v", "word": "abolish", "pos": "v.", "ipa": "/əˈbɑːlɪʃ/", "zh": "廢除",
+        "example": { "en": "The museum will abolish its entrance fee, so visits will be free.", "zh": "博物館將廢除入場費，所以以後參觀免費。" },
+        "collocations": [{ "en": "abolish a law", "zh": "廢除法律" }, { "en": "abolish a tax", "zh": "廢除某項稅" }, { "en": "abolish a system", "zh": "廢除制度" }],
+        "usage": "法律新聞、收費和制度改變的公告", "note": "對象是制度、法律或費用；取消會議或訂單用 cancel。", "category": "business", "difficulty": 5
+      },
+      {
+        "id": "w-enforce-v", "word": "enforce", "pos": "v.", "ipa": "/ɪnˈfɔːrs/", "zh": "執行（法規）、強制實施",
+        "example": { "en": "Police enforce the parking rules here, so you may get a ticket.", "zh": "警察在這裡會執行停車規定，所以你可能會被開罰單。" },
+        "collocations": [{ "en": "enforce the law", "zh": "執行法律" }, { "en": "strictly enforced", "zh": "嚴格執行的" }],
+        "usage": "停車、禁菸和安全規定的公告", "note": "受詞通常是 law、rule、policy；執行計畫用 carry out。", "category": "business", "difficulty": 4
+      },
+      {
+        "id": "w-habit-n", "word": "habit", "pos": "n.", "ipa": "/ˈhæbɪt/", "zh": "習慣",
+        "example": { "en": "Drinking coffee after every meal is a hard habit to break.", "zh": "每餐飯後喝咖啡是很難改掉的習慣。" },
+        "collocations": [{ "en": "a bad habit", "zh": "壞習慣" }, { "en": "break a habit", "zh": "改掉習慣" }, { "en": "eating habits", "zh": "飲食習慣" }],
+        "usage": "健康文章、消費者調查", "note": "「養成習慣」可以說 get into the habit of，後面接 -ing。", "category": "daily", "difficulty": 2
+      },
+      {
+        "id": "w-legislation-n", "word": "legislation", "pos": "n.", "ipa": "/ˌledʒɪˈsleɪʃən/", "zh": "法律、法規；立法",
+        "example": { "en": "New legislation will raise the minimum wage for all workers.", "zh": "新的法律將提高所有勞工的最低薪資。" },
+        "collocations": [{ "en": "pass legislation", "zh": "通過法律" }, { "en": "labor legislation", "zh": "勞工法規" }, { "en": "introduce legislation", "zh": "提出法案" }],
+        "usage": "法律新聞、產業報導", "note": "不可數，不加 s；一條法律可以說 a law。", "category": "business", "difficulty": 5
+      },
+      {
+        "id": "w-restrict-v", "word": "restrict", "pos": "v.", "ipa": "/rɪˈstrɪkt/", "zh": "限制、限定",
+        "example": { "en": "To save water, the city restricts how often people wash their cars.", "zh": "為了省水，市政府限制民眾洗車的次數。" },
+        "collocations": [{ "en": "restrict access to", "zh": "限制進入或使用" }, { "en": "restrict the number of visitors", "zh": "限制訪客人數" }, { "en": "a restricted area", "zh": "管制區" }],
+        "usage": "門禁告示、停車和行李規定", "note": "restricted to members 是「僅限會員」，to 後面接可以使用的對象；名詞是 restriction。", "category": "business", "difficulty": 4
       }
     ]
   }

@@ -179,14 +179,15 @@
       "word": "policy",
       "pos": "n.",
       "ipa": "/ˈpɑːləsi/",
-      "zh": "政策、規定",
+      "zh": "政策、規定；保險單",
       "example": {
         "en": "Under the store's policy, you can return clothes within 30 days.",
         "zh": "依照店裡的規定，衣服可以在 30 天內退貨。"
       },
       "collocations": [
         { "en": "a new company policy", "zh": "公司的新規定" },
-        { "en": "return policy", "zh": "退貨規定" }
+        { "en": "return policy", "zh": "退貨規定" },
+        { "en": "an insurance policy", "zh": "保險單" }
       ],
       "usage": "公司內部公告、網路商店的說明頁",
       "category": "business",

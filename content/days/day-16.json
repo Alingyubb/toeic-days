@@ -475,7 +475,8 @@
       },
       "collocations": [
         { "en": "call me immediately", "zh": "立刻打給我" },
-        { "en": "start immediately", "zh": "馬上開始" }
+        { "en": "start immediately", "zh": "馬上開始" },
+        { "en": "immediately after the meeting", "zh": "會議結束後馬上" }
       ],
       "usage": "安全公告、電話留言中要求馬上行動",
       "category": "office",

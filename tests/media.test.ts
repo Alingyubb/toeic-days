@@ -14,7 +14,7 @@ it('60 天教材完整，個人清單和課程單字數量正確', () => {
   expect(content.part1).toHaveLength(75)
   const ids = new Set([...course.days, ...course.books].flatMap(d => d.words).map(w => w.id))
   const yellow = course.books.find(b => b.id === 'yellow')!
-  expect(yellow.sections[0]!.wordIds).toHaveLength(40)
+  expect(yellow.sections.map(s => [s.no, s.wordIds.length])).toEqual([[1, 40], [2, 40]])
   expect(yellow.sections.flatMap(s => s.wordIds).filter(id => !ids.has(id))).toEqual([])
 })
 

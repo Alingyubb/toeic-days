@@ -350,14 +350,14 @@
       "word": "according to",
       "pos": "phr.",
       "ipa": "/əˈkɔːrdɪŋ tə/",
-      "zh": "根據",
+      "zh": "根據、依照",
       "example": { "en": "According to the weather report, it will rain tonight.", "zh": "根據氣象報告，今晚會下雨。" },
       "collocations": [
         { "en": "according to the report", "zh": "根據報告" },
         { "en": "according to the schedule", "zh": "根據時間表" }
       ],
       "usage": "Part 7 題目常以 According to the notice 開頭",
-      "note": "後面接名詞，用來說明消息的來源。",
+      "note": "後面接名詞，用來說明消息的來源，或做事依照的規定和計畫。",
       "category": "business",
       "difficulty": 2
     },
