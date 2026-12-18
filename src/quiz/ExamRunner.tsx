@@ -154,7 +154,7 @@ export function ExamRunner({ quiz, onComplete, onExit }: { quiz: Quiz; onComplet
           {remaining === null ? clock(draft.elapsed) : clock(remaining)}
         </span>
       </header>
-      {stimulus && <StimulusView key={stimulus.id} stimulus={stimulus} group={group} revealed={false} />}
+      {stimulus && <StimulusView key={stimulus.id} stimulus={stimulus} group={group} revealed={false} exam />}
       {group.map((item) => (
         <QuestionView key={item.id} item={item} number={numbers.get(item.id)!} choice={draft.choices[item.id]} right={false} revealed={false}
           onChoose={(choice) => save({ ...draft, choices: { ...draft.choices, [item.id]: choice } })} />

@@ -42,6 +42,7 @@ export const loadContent = (only: number[] = [], { drafts = true } = {}): Requir
   days: readFolder(new URL('days/', ROOT), only, drafts ? DRAFTS : undefined),
   tests: readFolder(new URL('tests/', ROOT), only),
   part1: readOptional('part1.json', []),
+  basics: readOptional('basics.json', []),
   finalReview: readOptional('final-review.json', []),
   confusable: readOptional('confusable.json', []),
 })

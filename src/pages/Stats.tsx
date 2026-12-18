@@ -17,6 +17,7 @@ const PAGE = 10
 
 const TASK_NAMES: Record<string, string> = {
   grammar: '文法練習', listening: '聽力練習', reading: '閱讀練習', practice: 'Part 5 練習', quiz: '每日小測驗',
+  basics: '短句聽力', sentences: '例句聽力', cloze: '例句填空',
   words: '單字測驗', test: '階段測驗', mistakes: '錯題重新測驗', 'mock-listening': '模考聽力', 'mock-reading': '模考閱讀',
 }
 

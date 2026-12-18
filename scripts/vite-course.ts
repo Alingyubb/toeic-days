@@ -1,6 +1,6 @@
 import type { Plugin } from 'vite'
 import type { Course, LessonDay, TestInfo } from '../src/content/catalog.ts'
-import type { DayContent, ListeningSet, Part1Item, ReadingSet, Word } from '../src/content/types.ts'
+import type { BasicItem, DayContent, ListeningSet, Part1Item, ReadingSet, Word } from '../src/content/types.ts'
 import type { AllContent } from '../src/content/validate.ts'
 import { loadContent } from './content-files.ts'
 
@@ -18,25 +18,31 @@ export function withPart1<T extends { day: number; listening: ListeningSet[] }>(
   return own.length === 0 ? content : { ...content, listening: [...own, ...content.listening] }
 }
 
+/** 短句聽力獨立存檔，只有部分日期有 */
+export function withBasics(content: DayContent, basics: BasicItem[]): DayContent {
+  const own = basics.filter((item) => item.day === content.day).map(({ day: _day, ...set }) => set)
+  return own.length === 0 ? content : { ...content, basics: own }
+}
+
 function countQuestions(sets: (ListeningSet | ReadingSet)[]): Record<number, number> {
   const counts: Record<number, number> = {}
   for (const set of sets) counts[set.part] = (counts[set.part] ?? 0) + set.questions.length
   return counts
 }
 
-export function buildIndex({ days, tests = [], part1 = [], testPlan = [], myWords = [], books = [], finalReview = [], confusable = [] }: AllContent): Course {
+export function buildIndex({ days, tests = [], part1 = [], basics = [], testPlan = [], myWords = [], books = [], finalReview = [], confusable = [] }: AllContent): Course {
   const avoid = new Map<string, Set<string>>()
   for (const group of confusable) for (const id of group) avoid.set(id, new Set([...(avoid.get(id) ?? []), ...group.filter((other) => other !== id)]))
   const study = (word: Word, day: number | null) => ({ ...word, note: word.note ?? null, day, ...(avoid.has(word.id) && { avoid: [...avoid.get(word.id)!] }) })
   return {
     days: days
-      .map((raw) => withPart1(raw, part1))
-      .map<LessonDay>(({ day, title, goal, grammar, words, listening, reading, practice }) => ({
+      .map((raw) => withBasics(withPart1(raw, part1), basics))
+      .map<LessonDay>(({ day, title, goal, grammar, words, listening, reading, practice, basics: extra }) => ({
         day,
         title,
         goal,
         grammar: grammar.title,
-        counts: { grammar: grammar.questions.length, practice: practice.length, parts: countQuestions([...listening, ...reading]) },
+        counts: { grammar: grammar.questions.length, practice: practice.length, parts: countQuestions([...listening, ...reading]), ...(extra && { basics: extra.length }) },
         words: words.map((word) => study(word, day)),
       })),
     tests: tests
@@ -77,7 +83,7 @@ export function coursePlugin({ drafts = false } = {}): Plugin {
       }
       const [, kind, day] = PIECE.exec(id)!
       if (kind === 'test') return asModule(withPart1(content.tests.find((t) => t.day === Number(day))!, content.part1))
-      const { words: _words, ...lesson } = withPart1<DayContent>(content.days.find((d) => d.day === Number(day))!, content.part1)
+      const { words: _words, ...lesson } = withBasics(withPart1<DayContent>(content.days.find((d) => d.day === Number(day))!, content.part1), content.basics)
       return asModule(lesson)
     },
     configureServer(server) {

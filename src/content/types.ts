@@ -85,6 +85,8 @@ export interface DayContent {
   reading: ReadingSet[]
   /** Part 5 單句填空 */
   practice: Question[]
+  /** 加強用的短句聽力（Part 2），由 basics.json 併入 */
+  basics?: ListeningSet[]
 }
 
 /** 週測與模考。單字題由程式依學過的單字出題，不寫在教材裡 */
@@ -102,6 +104,12 @@ export interface TestContent {
 export interface Part1Item extends ListeningSet {
   day: number
   part: 1
+}
+
+/** 加強用的短句聽力，依 day 併入當天的課程 */
+export interface BasicItem extends ListeningSet {
+  day: number
+  part: 2
 }
 
 /** 使用者自己的單字清單，保留原本的分組，內容引用課程單字 */

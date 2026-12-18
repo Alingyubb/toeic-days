@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { ExamCountdown } from '@/components/ExamCountdown'
 import { AbilityCard, duration, percent, ScoreCard, StatsNotice, Tile, WeaknessCard } from '@/components/Insights'
 import { StudyHeatmap } from '@/components/StudyHeatmap'
 import { useStats, type Person } from '@/data/StatsProvider'
@@ -58,6 +59,8 @@ export function Today() {
           <progress className="study-progress" value={Math.min(minutes, goal)} max={goal} aria-label="今天的學習時間" />
         </div>
       </section>
+
+      <ExamCountdown userId={userId} today={today} lessonsLeft={TOTAL_DAYS - view.completedDays.size} />
 
       <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         <Tile label="連續打卡" value={stats?.me ? `${stats.me.streak} 天` : '－'} note={stats?.me && `最長 ${stats.me.longest_streak} 天`} />

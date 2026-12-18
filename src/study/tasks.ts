@@ -9,6 +9,7 @@ import { selectSet } from './sets'
 /** 任務代號會存進資料庫，不可任意更改 */
 export type TaskId =
   | 'vocab' | 'review' | 'grammar' | 'listening' | 'reading' | 'quiz' | 'practice'
+  | 'basics' | 'sentences' | 'cloze'
   | 'words' | 'test' | 'mistakes' | 'mock-listening' | 'mock-reading' | 'tips'
 
 export interface Task {
@@ -28,6 +29,9 @@ const TASKS: Record<DayKind, Task[]> = {
     task('listening', '聽力', 8),
     task('reading', '閱讀', 7),
     task('quiz', '每日小測驗', 5),
+    task('basics', '短句聽力', 6, false),
+    task('sentences', '例句聽力', 8, false),
+    task('cloze', '例句填空', 6, false),
     task('practice', 'Part 5 題型練習', 8, false),
   ],
   checkpoint: [
@@ -56,7 +60,9 @@ const TASKS: Record<DayKind, Task[]> = {
   ],
 }
 
-export const tasksFor = (day: number): Task[] => TASKS[dayKind(day)]
+/** 短句聽力只排在前 20 天，之後的聽力以課程題型為主 */
+export const LAST_BASICS_DAY = 20
+export const tasksFor = (day: number): Task[] => TASKS[dayKind(day)].filter((t) => t.id !== 'basics' || day <= LAST_BASICS_DAY)
 const requiredFor = (day: number) => tasksFor(day).filter((t) => t.required)
 
 /** 用來判斷有沒有東西可做：到期單字數和待訂正的錯題數 */

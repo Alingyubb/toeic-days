@@ -26,6 +26,8 @@ export interface QuestionCounts {
   grammar: number
   practice: number
   parts: Record<number, number>
+  /** 加強用的短句聽力，不算在 parts 裡 */
+  basics?: number
 }
 
 export interface LessonDay {

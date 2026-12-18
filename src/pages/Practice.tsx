@@ -7,7 +7,7 @@ import { useStudy } from '@/data/StudyProvider'
 import { dayKind } from '@/lib/curriculum'
 import { taipeiDate } from '@/lib/srs'
 import { useAsync } from '@/lib/useAsync'
-import { openMistakes, PART_NAMES, topicLabel, WORD_MODES } from '@/quiz/items'
+import { openMistakes, partCount, PART_NAMES, topicLabel, WORD_MODES } from '@/quiz/items'
 import { selectSet, SETS, type SetKey } from '@/study/sets'
 import { countOpenMistakes } from '@/study/tasks'
 import { quizLink } from './Quiz'
@@ -21,7 +21,6 @@ export function Practice() {
   const [set, setSet] = useState<SetKey>('learned')
   const available = selectSet(set, words, view, today).length
   const mistakes = countOpenMistakes(view)
-  const partCount = (part: number) => days.reduce((sum, d) => sum + (part === 5 ? d.counts.practice : (d.counts.parts[part] ?? 0)), 0)
 
   const start = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
@@ -68,7 +67,7 @@ export function Practice() {
         <p className="text-ink-2">從每日課程隨機出題，每次約 20 題。</p>
         <ul className="grid gap-2 sm:grid-cols-2">
           {Object.entries(PART_NAMES).map(([part, name]) => {
-            const count = partCount(Number(part))
+            const count = days.reduce((sum, d) => sum + partCount(d, Number(part)), 0)
             const body = <><span><span className="font-en font-semibold">Part {part}</span>　{name}</span><span className="text-sm text-ink-2">{count > 0 ? `${count} 題` : '還沒有題目'}</span></>
             const style = 'card flex items-center justify-between gap-3 p-4'
             return <li key={part}>{count > 0 ? <Link className={`${style} hover:border-brand`} to={quizLink(`part:${part}`, '/practice')}>{body}</Link> : <div className={`${style} text-ink-2`}>{body}</div>}</li>

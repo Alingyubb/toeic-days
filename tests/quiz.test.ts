@@ -2,9 +2,9 @@ import { beforeAll, describe, expect, it } from 'vitest'
 import { loadCourse, type StudyWord } from '../src/content/catalog'
 import type { StudyView } from '../src/data/store'
 import { dayKind } from '../src/lib/curriculum'
-import { buildQuiz, findItems, groupItems, isConfusable, openMistakes, wordItem, WORD_MODES, type Quiz, type QuizContext, type WordMode } from '../src/quiz/items'
+import { buildQuiz, findItems, groupItems, isConfusable, openMistakes, partCount, sentenceItem, wordItem, type Quiz, type QuizContext } from '../src/quiz/items'
 import { isCorrect, toAnswer, toSubmission } from '../src/quiz/submission'
-import { pendingCompletion, dayProgress, remainingTasks, tasksFor } from '../src/study/tasks'
+import { pendingCompletion, dayProgress, LAST_BASICS_DAY, remainingTasks, tasksFor } from '../src/study/tasks'
 
 const emptyView: StudyView = {
   progress: new Map(), favorites: new Set(), custom: [], tasks: new Map(), completedDays: new Set(), mistakes: [],
@@ -33,7 +33,7 @@ function expectValid(quiz: Quiz, label: string) {
 }
 
 describe('單字出題', () => {
-  it.each(Object.keys(WORD_MODES) as WordMode[])('%s：每個單字都能出題，而且只有一個正解', (mode) => {
+  it.each(['en-zh', 'zh-en', 'listen', 'spell'] as const)('%s：每個單字都能出題，而且只有一個正解', (mode) => {
     for (const word of words) {
       const item = wordItem(word, mode, words)
       if (mode === 'spell') expect(item.answer).toBe(word.word)
@@ -42,6 +42,29 @@ describe('單字出題', () => {
         expect(item.options.filter((o) => o === item.answer), word.word).toHaveLength(1)
       }
     }
+  })
+  it('每個單字都能出例句聽力，四個翻譯只有一個正解', () => {
+    for (const word of words) {
+      const item = sentenceItem(word, 'sentence', words)!
+      expect(new Set(item.options).size, word.word).toBe(4)
+      expect(item.options, word.word).toContain(item.answer)
+      expect(item.sentence).toBe(word.example!.en)
+    }
+  })
+  it('例句填空挖空後能還原例句，選項意思不重複，且優先用相同詞性', () => {
+    const made = words.flatMap((word) => sentenceItem(word, 'cloze', words) ?? [])
+    expect(made.length).toBeGreaterThan(words.length * 0.85)
+    for (const item of made) {
+      expect(item.prompt.replace('______', item.answer).toLowerCase(), item.id).toBe(item.sentence!.toLowerCase())
+      expect(new Set(item.options).size, item.id).toBe(4)
+      const others = item.options.filter((o) => o !== item.answer).map((o) => words.filter((w) => w.word === o))
+      for (const found of others) expect(found.some((w) => !isConfusable(item.word!, w)), item.id).toBe(true)
+      if (item.word!.pos === 'n.') for (const found of others) expect(found.some((w) => w.pos === 'n.'), item.id).toBe(true)
+    }
+  })
+  it('沒有例句的自建單字不出例句題', () => {
+    const word = { ...words[0]!, id: 'custom:x', example: null }
+    expect([sentenceItem(word, 'sentence', words), sentenceItem(word, 'cloze', words)]).toEqual([null, null])
   })
   it('意思相近的字不會互為選項', () => {
     const make = (id: string, zh: string, avoid?: string[]) => ({ id, word: id, zh, avoid }) as StudyWord
@@ -61,6 +84,22 @@ describe('每日測驗與模考', () => {
         expect(quiz.task).toEqual({ day, task })
         if (task === 'practice') expect(quiz.items).toHaveLength(counts.practice)
       }
+  })
+  it('每天都有例句練習，前 20 天另有短句聽力', async () => {
+    for (const { day, counts } of context.days) {
+      for (const task of ['sentences', 'cloze'] as const) {
+        const quiz = await build(`day-${day}-${task}`)
+        expectValid(quiz, quiz.key)
+        expect(quiz.items.length, quiz.key).toBeGreaterThanOrEqual(14)
+        expect(quiz.task).toEqual({ day, task })
+      }
+      const basics = await build(`day-${day}-basics`)
+      expect(basics.items).toHaveLength(day <= LAST_BASICS_DAY ? 8 : 0)
+      expect(counts.basics ?? 0).toBe(basics.items.length)
+      expect(tasksFor(day).some((t) => t.id === 'basics')).toBe(basics.items.length > 0)
+      expect(tasksFor(day).filter((t) => ['basics', 'sentences', 'cloze'].includes(t.id)).some((t) => t.required)).toBe(false)
+    }
+    expect(partCount(context.days[0]!, 2)).toBe(context.days[0]!.counts.parts[2]! + 8)
   })
   it('每份測驗都可以出題，模考有時間限制', async () => {
     for (const { day, counts } of context.tests) {
@@ -107,6 +146,15 @@ describe('作答紀錄', () => {
     expect(change.reviews).toHaveLength(quiz.items.filter((i) => i.word).length)
     expect(change.reviews.map((r) => r.rating).sort()).toEqual([...Array(change.reviews.length - 1).fill(1), 3])
   })
+  it('例句練習留下作答紀錄，但不影響複習排程', async () => {
+    for (const task of ['sentences', 'cloze']) {
+      const quiz = await build(`day-1-${task}`)
+      const change = toSubmission(quiz.key, quiz.items, quiz.items.map((item) => toAnswer(item, item.answer, '2026-12-20T00:00:00.000Z')), 60)
+      if (change.kind !== 'quiz') throw new Error('應為測驗紀錄')
+      expect(change.answers.every((a) => a.is_correct)).toBe(true)
+      expect(change.reviews).toEqual([])
+    }
+  })
   it('拼字題忽略大小寫；沒作答算錯', () => {
     const item = wordItem(words.find((w) => w.word === 'email')!, 'spell', words)
     expect([isCorrect(item, ' Email '), isCorrect(item, 'emial'), isCorrect(item, undefined)]).toEqual([true, false, false])
@@ -130,7 +178,7 @@ describe('錯題本', () => {
   })
   it('所有教材題目都能用 ID 找回來', async () => {
     const ids: string[] = []
-    for (const { day } of context.days) for (const task of ['grammar', 'listening', 'reading', 'practice']) ids.push(...(await build(`day-${day}-${task}`)).items.map((i) => i.id))
+    for (const { day } of context.days) for (const task of ['grammar', 'listening', 'reading', 'practice', 'basics', 'sentences', 'cloze']) ids.push(...(await build(`day-${day}-${task}`)).items.map((i) => i.id))
     expect((await findItems(ids, context)).size).toBe(ids.length)
   })
 })

@@ -1,7 +1,8 @@
 import { CATEGORIES } from '@/content/types'
 import type { StudyWord } from '@/content/catalog'
 import { useStudy } from '@/data/StudyProvider'
-import { canSpeak, speak } from '@/lib/speech'
+import { useSyncExternalStore } from 'react'
+import { canSpeak, isSlow, onSlowChange, setSlow, speak } from '@/lib/speech'
 
 export function SpeakButton({ text, label = `播放 ${text} 的發音` }: { text: string; label?: string }) {
   if (!canSpeak) return null
@@ -12,6 +13,13 @@ export function SpeakButton({ text, label = `播放 ${text} 的發音` }: { text
       </svg>
     </button>
   )
+}
+
+/** 切換所有發音的速度，下次開啟也會記得 */
+export function SlowToggle() {
+  const slow = useSyncExternalStore(onSlowChange, isSlow)
+  if (!canSpeak) return null
+  return <button type="button" className="chip chip-filled" aria-pressed={slow} onClick={() => setSlow(!slow)}>慢速播放</button>
 }
 
 export function FavoriteButton({ word }: { word: StudyWord }) {

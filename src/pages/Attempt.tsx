@@ -27,7 +27,10 @@ export function AttemptPage() {
     // 單字題的干擾選項隨機產生，舊紀錄只顯示當時的作答與正解。
     for (const { question_id, choice } of answers) {
       const item = found.get(question_id)
-      if (item?.word && item.input === 'choice') item.options = [...new Set(choice ? [choice, item.answer] : [item.answer])]
+      if (item?.word && item.input === 'choice') {
+        item.options = [...new Set(choice ? [choice, item.answer] : [item.answer])]
+        item.optionNotes = undefined
+      }
     }
     return { attempt, answers, items: [...found.values()] }
   }, id)

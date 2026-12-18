@@ -9,6 +9,7 @@
 | `content/days/day-XX.json` | 每日教材，格式為 `src/content/types.ts` 的 `DayContent` |
 | `content/tests/day-XX.json` | 週測與模考，格式為 `TestContent` |
 | `content/part1.json` | Part 1 照片題，用 `day` 欄位指定放在哪一天 |
+| `content/basics.json` | 前 20 天加強用的短句聽力（Part 2），每天 8 題，編號 `dXX-bN`；問句不得重複 |
 | `content/my-words.json` | 使用者自己的 21 天單字清單分組，引用課程單字的 ID |
 | `content/books.json` | 使用者的單字書（黃本）：每課的單字順序，以及課程沒有的字。只收單字，例句、搭配和說明一律自行編寫，不得抄書 |
 

@@ -1,6 +1,7 @@
 import { dayKind } from '../lib/curriculum.ts'
 import {
   CATEGORIES,
+  type BasicItem,
   type DayContent,
   type FinalReviewDay,
   type ListeningSet,
@@ -21,6 +22,7 @@ export interface AllContent {
   days: DayContent[]
   tests?: TestContent[]
   part1?: Part1Item[]
+  basics?: BasicItem[]
   syllabus?: SyllabusDay[]
   testPlan?: TestPlan[]
   myWords?: WordGroup[]
@@ -209,7 +211,7 @@ export function validateTestPart(file: TestPartFile, plans: TestPlan[]): string[
 export const validateContent = (days: DayContent[]) => validateAll({ days })
 
 /** 檢查全部教材，回傳問題清單；空陣列代表通過。 */
-export function validateAll({ days, tests = [], part1 = [], syllabus = [], testPlan = [], myWords = [], books = [], finalReview = [], confusable = [] }: AllContent): string[] {
+export function validateAll({ days, tests = [], part1 = [], basics = [], syllabus = [], testPlan = [], myWords = [], books = [], finalReview = [], confusable = [] }: AllContent): string[] {
   const check = createChecker()
   const { problems, claim, chinese } = check
   const words = new Map<string, string>()
@@ -303,6 +305,21 @@ export function validateAll({ days, tests = [], part1 = [], syllabus = [], testP
   }
 
   for (const item of part1) check.listening([item], `Day ${item.day}`)
+
+  if (PLACEHOLDER.test(JSON.stringify(basics))) problems.push('短句聽力：含有待補內容')
+  const asked = new Map<string, string>()
+  for (const day of new Set(basics.map((item) => item.day))) {
+    const at = `Day ${day} 短句聽力`
+    if (dayKind(day) !== 'lesson') problems.push(`${at}：這天不是新課程日`)
+    const own = basics.filter((item) => item.day === day)
+    if (own.some((item) => item.part !== 2 || !item.id.startsWith(`d${String(day).padStart(2, '0')}-b`))) problems.push(`${at}：應為 Part 2，編號以 b 開頭`)
+    check.listening(own, at)
+    for (const { id, script } of own) {
+      const text = simplify(script[0]?.text ?? '')
+      if (asked.has(text)) problems.push(`${at} ${id}：和 ${asked.get(text)} 的問句相同`)
+      asked.set(text, id)
+    }
+  }
 
   for (const review of finalReview) {
     const at = `Day ${review.day}`

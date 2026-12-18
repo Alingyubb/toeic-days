@@ -1,14 +1,14 @@
 import { useEffect, type FormEvent } from 'react'
-import { FavoriteButton, SpeakButton } from '@/components/WordParts'
+import { FavoriteButton, SlowToggle, SpeakButton } from '@/components/WordParts'
 import { listeningTrack } from '@/lib/tracks'
 import { canSpeak, speak, speakLines } from '@/lib/speech'
 import { topicLabel, type QuizItem, type Stimulus } from './items'
 
 export const LETTERS = ['A', 'B', 'C', 'D']
 
-const playStimulus = (stimulus: Stimulus, group: readonly QuizItem[]) => {
+const playStimulus = (stimulus: Stimulus, group: readonly QuizItem[], slowly?: boolean) => {
   if (stimulus.type !== 'audio') return
-  speakLines(listeningTrack({ ...stimulus, options: group[0]!.options }))
+  speakLines(listeningTrack({ ...stimulus, options: group[0]!.options }), slowly)
 }
 
 /** 用 | 分隔的文字顯示成表格，其餘照原樣換行 */
@@ -43,15 +43,18 @@ export function DocumentText({ text }: { text: string }) {
   )
 }
 
-export function StimulusView({ stimulus, group, revealed, autoPlay = true }: {
+export function StimulusView({ stimulus, group, revealed, autoPlay = true, exam = false }: {
   stimulus: Stimulus
   group: readonly QuizItem[]
   /** 作答後才顯示逐字稿和翻譯 */
   revealed: boolean
   autoPlay?: boolean
+  /** 考試固定用正常速度 */
+  exam?: boolean
 }) {
+  const play = () => playStimulus(stimulus, group, exam ? false : undefined)
   useEffect(() => {
-    if (autoPlay) playStimulus(stimulus, group)
+    if (autoPlay) play()
     // 只在題組第一次出現時自動播放
   }, [stimulus.id])
 
@@ -69,7 +72,10 @@ export function StimulusView({ stimulus, group, revealed, autoPlay = true }: {
       {stimulus.photo && <img src={stimulus.photo.file} alt={revealed ? stimulus.photo.alt : '題目照片'} className="max-h-96 w-full rounded-xl object-contain" />}
       {stimulus.graphic && <div className="rounded-xl border border-line p-4"><DocumentText text={stimulus.graphic} /></div>}
       {canSpeak ? (
-        <button className="btn btn-primary justify-self-start" onClick={() => playStimulus(stimulus, group)}>{autoPlay ? '再聽一次' : '播放'}</button>
+        <div className="flex flex-wrap items-center gap-2">
+          <button className="btn btn-primary" onClick={play}>{autoPlay ? '再聽一次' : '播放'}</button>
+          {!exam && <SlowToggle />}
+        </div>
       ) : (
         <p className="text-warn">這個瀏覽器不能播放發音，請改用 Chrome、Edge 或 Safari。</p>
       )}
@@ -106,24 +112,30 @@ export function QuestionView({ item, number, choice, right, revealed, onChoose }
   revealed: boolean
   onChoose?: (choice: string) => void
 }) {
-  const listening = item.wordMode === 'listen'
-  const word = item.word?.word
+  // 單字或例句的聽力題：一出現就播放
+  const audio = item.wordMode === 'listen' ? item.word?.word : item.wordMode === 'sentence' ? item.sentence : undefined
   useEffect(() => {
-    if (listening && word && onChoose) speak(word)
-  }, [listening, word])
+    if (audio && onChoose) speak(audio)
+  }, [audio])
   const spell = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
     const input = String(new FormData(event.currentTarget).get('answer')).trim()
     if (input) onChoose?.(input)
   }
   const english = item.wordMode !== 'zh-en' && item.wordMode !== 'spell'
-  const chineseOptions = item.wordMode === 'en-zh' || listening
+  const chineseOptions = item.wordMode === 'en-zh' || audio !== undefined
 
   return (
     <section className="card grid gap-4 p-5" aria-label={number ? `第 ${number} 題` : '題目'}>
-      {listening && !revealed && <button className="btn btn-primary justify-self-start" onClick={() => speak(word!)}>再聽一次</button>}
+      {audio && !revealed && (
+        <div className="flex flex-wrap items-center gap-2">
+          <button className="btn btn-primary" onClick={() => speak(audio)}>再聽一次</button>
+          <SlowToggle />
+        </div>
+      )}
+      {item.hint && <p className="text-ink-2">{item.hint}</p>}
       {item.prompt && (
-        <p className={`${english ? 'font-en' : ''} ${item.word ? 'text-2xl font-bold' : 'text-lg font-medium'}`} lang={english ? 'en' : undefined}>
+        <p className={`${english ? 'font-en' : ''} ${item.word && !item.sentence ? 'text-2xl font-bold' : 'text-lg font-medium'}`} lang={english ? 'en' : undefined}>
           {number && `${number}. `}{item.prompt}
         </p>
       )}
@@ -154,12 +166,13 @@ export function QuestionView({ item, number, choice, right, revealed, onChoose }
         <div className="grid gap-1 border-t border-line pt-3">
           <div className="flex items-center gap-1" role="status">
             <p className={`grow font-bold ${right ? 'text-good' : 'text-bad'}`}>{right ? '答對了' : choice ? '答錯了' : '沒有作答'}</p>
-            {item.word && <><SpeakButton text={item.word.word} /><FavoriteButton word={item.word} /></>}
+            {item.word && <><SpeakButton text={item.sentence ?? item.word.word} label={item.sentence ? '播放例句' : undefined} /><FavoriteButton word={item.word} /></>}
           </div>
           {item.input === 'spelling' && !right && (
             <p>正確拼法是 <span className="font-en font-semibold" lang="en">{item.answer}</span>{choice && <>，你寫的是 <span className="font-en text-bad" lang="en">{choice}</span></>}</p>
           )}
-          <p className="text-ink-2">{item.explain}</p>
+          <p className="whitespace-pre-line text-ink-2">{item.explain}</p>
+          {item.optionNotes && <p className="text-ink-2">{item.optionNotes}</p>}
         </div>
       )}
     </section>

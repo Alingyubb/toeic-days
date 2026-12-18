@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
-import { FavoriteButton, SpeakButton, WordDetails } from '@/components/WordParts'
+import { FavoriteButton, SlowToggle, SpeakButton, WordDetails } from '@/components/WordParts'
 import type { StudyWord } from '@/content/catalog'
 import { useStudy } from '@/data/StudyProvider'
 import { canSpeak, speak } from '@/lib/speech'
@@ -230,7 +230,10 @@ function ListenCard({ word, pool, onAnswer, onNext }: CardProps) {
   if (picked !== null) return <Verdict correct={picked === word.zh} word={word} onNext={onNext} />
   return (
     <div className="card grid gap-5 p-6">
-      <button className="btn btn-primary justify-self-center" onClick={() => speak(word.word)}>再聽一次</button>
+      <div className="flex flex-wrap items-center justify-center gap-2">
+        <button className="btn btn-primary" onClick={() => speak(word.word)}>再聽一次</button>
+        <SlowToggle />
+      </div>
       <div className="grid gap-2 sm:grid-cols-2" role="group" aria-label="選出聽到的單字意思">
         {choices.map((zh) => (
           <button key={zh} className="btn btn-quiet min-h-14 text-lg" onClick={() => pick(zh)}>{zh}</button>
