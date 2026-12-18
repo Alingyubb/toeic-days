@@ -147,7 +147,8 @@ export function earnedBadges(view: StudyView, stats: Stats | null, books: Course
   /** 同一天兩人之中較少的數字，取最好的一天 */
   const bestTogether = (pick: (row: DailyActivity) => number) =>
     Math.max(0, ...mine.map((row) => Math.min(pick(row), theirs.has(row.day) ? pick(theirs.get(row.day)!) : 0)))
-  const perfects = attempts.filter((a) => a.answered >= 10 && a.correct === a.answered).length
+  // 刷題每 20 題存成一筆，不是完整的一次測驗
+  const perfects = attempts.filter((a) => !a.quiz_key.startsWith('drill:') && a.answered >= 10 && a.correct === a.answered).length
   const facts: Facts = {
     days: view.completedDays.size,
     learned: progress.length,

@@ -24,6 +24,8 @@ export interface QuizItem {
   stimulus?: Stimulus
   word?: StudyWord
   wordMode?: WordMode
+  /** 只當練習，作答不寫入單字的複習紀錄 */
+  noReview?: boolean
   /** 例句練習：要播放的英文例句 */
   sentence?: string
   /** 例句填空：題目上方的中文翻譯 */
@@ -88,7 +90,7 @@ const readingItems = ({ reading }: { reading: ReadingSet[] }) =>
     return s.questions.map((q) => fromQuestion(q, 'reading', s.part, stimulus))
   })
 const testItems = (test: TestContent) => [...listeningItems(test), ...practiceItems(test), ...readingItems(test)]
-const lessonItems = (lesson: LessonContent) => [...grammarItems(lesson), ...testItems(lesson), ...basicItems(lesson)]
+export const lessonItems = (lesson: LessonContent) => [...grammarItems(lesson), ...testItems(lesson), ...basicItems(lesson)]
 
 export { isConfusable } from '@/study/sets'
 
@@ -123,6 +125,8 @@ function blankOut(word: string, sentence: string): { text: string; article: stri
   return { text: `${before}______${sentence.slice(before.length + found[0]![0].length)}`, article: /\b(an?)\s$/i.exec(before)?.[1]?.toLowerCase() }
 }
 
+export const canBlank = ({ word, example }: StudyWord): boolean => !!example?.zh && blankOut(word, example.en) !== null
+
 /** 用單字的例句出題。沒有例句或無法挖空時回傳 null */
 export function sentenceItem(word: StudyWord, mode: SentenceMode, pool: readonly StudyWord[]): QuizItem | null {
   const { example } = word
@@ -131,7 +135,7 @@ export function sentenceItem(word: StudyWord, mode: SentenceMode, pool: readonly
   const sameDay = (w: StudyWord) => w.day !== null && w.day === word.day
   const others = shuffle(pool)
   const ordered = [...others.filter(sameDay), ...others.filter((w) => !sameDay(w))]
-  const base = { id: `word:${word.id}:${mode}`, part: null, input: 'choice' as const, word, wordMode: mode, sentence: example.en }
+  const base = { id: `word:${word.id}:${mode}`, part: null, input: 'choice' as const, word, wordMode: mode, sentence: example.en, noReview: true }
   const meaning = `${word.word}${word.pos ? `（${word.pos}）` : ''}：${word.zh}`
 
   if (mode === 'sentence') {
@@ -163,8 +167,12 @@ export function sentenceItem(word: StudyWord, mode: SentenceMode, pool: readonly
   }
 }
 
-const anyItem = (word: StudyWord, mode: WordMode, pool: readonly StudyWord[]): QuizItem | null =>
+export const anyItem = (word: StudyWord, mode: WordMode, pool: readonly StudyWord[]): QuizItem | null =>
   isSentenceMode(mode) ? sentenceItem(word, mode, pool) : wordItem(word, mode, pool)
+/** 還沒學過的單字只當練習，不會因為作答就被算成「學過」 */
+export const practiceUnlessLearned = (item: QuizItem, view: StudyView): QuizItem =>
+  item.word && !view.progress.has(item.word.id) ? { ...item, noReview: true } : item
+
 /** 隨機挑出可以出題的單字，最多 limit 題 */
 function pickItems(words: readonly StudyWord[], mode: WordMode, pool: readonly StudyWord[], limit: number): QuizItem[] {
   const items: QuizItem[] = []
@@ -204,7 +212,7 @@ export interface QuizContext {
 }
 
 /** 依題目 ID 找回題目，只載入需要的教材。找不到的（例如已刪除的自建單字）會略過。 */
-export async function findItems(ids: readonly string[], { days, tests, words }: QuizContext): Promise<Map<string, QuizItem>> {
+export async function findItems(ids: readonly string[], { days, tests, words, view }: QuizContext): Promise<Map<string, QuizItem>> {
   const found = new Map<string, QuizItem>()
   const sources = new Set<string>()
   for (const id of ids) {
@@ -212,7 +220,7 @@ export async function findItems(ids: readonly string[], { days, tests, words }: 
     if (match) {
       const word = words.find((w) => w.id === match[1])
       const item = word && anyItem(word, match[2] as WordMode, words)
-      if (item) found.set(id, item)
+      if (item) found.set(id, practiceUnlessLearned(item, view))
     } else {
       const source = /^([dt]\d+)-/.exec(id)?.[1]
       if (source) sources.add(source)

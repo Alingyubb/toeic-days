@@ -37,6 +37,10 @@ export function Practice() {
   return (
     <div className="grid gap-8">
       <h1 className="text-3xl font-bold">練習與測驗</h1>
+      <Link to="/drill" className="card flex items-center justify-between gap-4 border-brand p-5 hover:bg-surface-2">
+        <span className="grid gap-1"><span className="text-xl font-bold">刷題區</span><span className="text-ink-2">自己選題型，題目一直出，想停就停</span></span>
+        <span aria-hidden className="shrink-0 text-lg font-bold text-brand">開始</span>
+      </Link>
       <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {areas.map(([to, title, note]) => (
           <li key={to}><Link to={to} className="card grid h-full gap-1 p-4 hover:border-brand"><span className="text-lg font-bold">{title}</span><span className="text-sm text-ink-2">{note}</span></Link></li>

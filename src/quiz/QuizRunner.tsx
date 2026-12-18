@@ -13,10 +13,22 @@ interface Props {
   /** 全部作答完畢時呼叫一次 */
   onComplete: () => void
   onExit: () => void
+  /** 刷題模式：題目會一直補，隨時可以結束看結果 */
+  endless?: {
+    unseen: number
+    /** 全部刷過一輪後，重新開始的一輪 */
+    repeat: boolean
+    /** 每答完一組呼叫一次，由外層補上新的題目 */
+    onAnswered: (group: readonly QuizItem[]) => void
+    onRestart: () => void
+  }
 }
 
+/** 刷題可能持續很久，每隔幾題就存一次 */
+const SAVE_EVERY = 20
+
 /** 一般練習：每答完一題（或一個題組）就看解析 */
-export function QuizRunner({ quiz, onComplete, onExit }: Props) {
+export function QuizRunner({ quiz, onComplete, onExit, endless }: Props) {
   const { record } = useStudy()
   const { key, title, items } = quiz
   const groups = useMemo(() => groupItems(items), [items])
@@ -25,6 +37,7 @@ export function QuizRunner({ quiz, onComplete, onExit }: Props) {
   const [checked, setChecked] = useState(false)
   const [seconds, setSeconds] = useState(0)
   const [retrying, setRetrying] = useState(false)
+  const [stopped, setStopped] = useState(false)
   useStudyTimer('quiz', 2, !retrying)
   const answers = useRef<AnswerRow[]>([])
   const startedAt = useRef(Date.now())
@@ -32,8 +45,10 @@ export function QuizRunner({ quiz, onComplete, onExit }: Props) {
 
   const group = groups[index]
   const isRight = (item: QuizItem) => isCorrect(item, choices[item.id])
+  const answered = endless ? groups.slice(0, checked ? index + 1 : index).flat() : items
   const elapsed = () => (Date.now() - startedAt.current) / 1000
   const submittedSeconds = useRef(0)
+  const stoppedAt = useRef(0)
 
   const submit = useRef<() => boolean>(() => true)
   useEffect(() => {
@@ -66,6 +81,10 @@ export function QuizRunner({ quiz, onComplete, onExit }: Props) {
     answers.current.push(...group.map((item) => toAnswer(item, picked[item.id], now)))
     setChoices(picked)
     setChecked(true)
+    if (endless) {
+      if (answers.current.length >= SAVE_EVERY) submit.current()
+      endless.onAnswered(group)
+    }
   }
   const choose = (item: QuizItem, choice: string) => {
     const picked = { ...choices, [item.id]: choice }
@@ -85,30 +104,55 @@ export function QuizRunner({ quiz, onComplete, onExit }: Props) {
     window.scrollTo({ top: 0 })
     return true
   }
+  const finish = () => {
+    if (!endless) {
+      if (checked && index + 1 === groups.length ? advance() : submit.current()) onExit()
+      return
+    }
+    if (!submit.current()) return
+    if (answered.length === 0) return onExit()
+    stopSpeaking()
+    setSeconds(Math.round(elapsed()))
+    stoppedAt.current = Date.now()
+    setStopped(true)
+    window.scrollTo({ top: 0 })
+  }
+  const resume = () => {
+    // 看結果的時間不算作答時間
+    startedAt.current += Date.now() - stoppedAt.current
+    setStopped(false)
+    if (checked) advance()
+  }
   useEffect(() => {
     if (checked) next.current?.focus({ preventScroll: true })
   }, [checked])
 
-  if (!group) {
-    const wrong = items.filter((item) => !isRight(item))
+  if (!group || stopped) {
+    const more = index + (checked ? 1 : 0) < groups.length
+    const wrong = answered.filter((item) => !isRight(item))
     if (retrying) return <QuizRunner quiz={{ key, title: `${title}（錯題）`, items: wrong }} onComplete={() => {}} onExit={onExit} />
     return (
-      <AnswerReview title={title} items={items} choices={choices} isRight={isRight} seconds={seconds}>
-        <button className="btn btn-primary" onClick={onExit}>完成</button>
+      <AnswerReview title={title} items={answered} choices={choices} isRight={isRight} seconds={seconds}
+        note={endless && !more && <p className="font-semibold text-good">這個範圍的題目都刷過一輪了。</p>}>
+        {endless && <button className="btn btn-primary" onClick={more ? resume : endless.onRestart}>{more ? '繼續刷題' : '再刷一輪'}</button>}
+        <button className={`btn ${endless ? 'btn-quiet' : 'btn-primary'}`} onClick={onExit}>{endless ? '換題型' : '完成'}</button>
         {wrong.length > 0 && <button className="btn btn-quiet" onClick={() => setRetrying(true)}>重做錯的 {wrong.length} 題</button>}
       </AnswerReview>
     )
   }
 
   const stimulus = group[0]!.stimulus
+  const streak = endless ? answered.length - 1 - answered.findLastIndex((item) => !isRight(item)) : 0
   return (
     <div className="mx-auto grid w-full max-w-2xl gap-5">
       <header className="flex items-center gap-3">
-        <button className="btn btn-quiet" onClick={() => { if (checked && index + 1 === groups.length ? advance() : submit.current()) onExit() }}>結束</button>
+        <button className="btn btn-quiet" onClick={finish}>結束</button>
         <h1 className="grow truncate text-lg font-bold">{title}</h1>
-        <span className="font-en tabular-nums text-ink-2">{index + 1}／{groups.length}</span>
+        {endless ? <span className="text-ink-2">答對 <span className="font-en tabular-nums">{answered.filter(isRight).length}／{answered.length}</span></span>
+          : <span className="font-en tabular-nums text-ink-2">{index + 1}／{groups.length}</span>}
       </header>
-      <progress className="study-progress" value={index} max={groups.length} aria-label="測驗進度" />
+      {endless ? <p className="text-sm text-ink-2">{streak >= 3 && <span className="font-semibold text-good">連續答對 {streak} 題。</span>}{endless.repeat ? '都刷過了，重新開始。這一輪還有' : '還有'} {(endless.unseen - answered.length).toLocaleString()} 題{!endless.repeat && '沒刷過'}</p>
+        : <progress className="study-progress" value={index} max={groups.length} aria-label="測驗進度" />}
       {stimulus && <StimulusView key={stimulus.id} stimulus={stimulus} group={group} revealed={checked} />}
       {group.map((item, i) => (
         <QuestionView

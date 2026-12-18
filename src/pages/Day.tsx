@@ -58,7 +58,7 @@ function DayTasks({ number }: { number: number }) {
     cloze: { link: quiz('cloze'), detail: '最多 15 題，把單字填回例句' },
     words: { link: quiz('words'), detail: test ? `從 Day ${test.covers[0]}～${test.covers[1]} 的單字出 20 題` : '從不熟的單字出 20 題' },
     test: { link: quiz('test'), detail: `${sum(counts, 1, 2, 3, 4, 6, 7) + counts.practice} 題，交卷後看解析` },
-    mistakes: { link: quiz('mistakes'), detail: load.mistakes > 0 ? `${load.mistakes} 題待訂正` : '目前沒有待訂正的題目' },
+    mistakes: { link: quiz('mistakes'), detail: load.mistakes > 0 ? `${load.mistakes} 題待訂正，做完一輪${load.mistakes > 20 ? '（20 題）' : ''}就算完成` : '目前沒有待訂正的題目' },
     'mock-listening': { link: quiz('mock-listening'), detail: `${sum(counts, 1, 2, 3, 4)} 題，限時 ${minutes['mock-listening']} 分鐘` },
     'mock-reading': { link: quiz('mock-reading'), detail: `${sum(counts, 6, 7) + counts.practice} 題，限時 ${minutes['mock-reading']} 分鐘` },
     tips: { link: `${here}/tips`, detail: '作答策略與注意事項' },

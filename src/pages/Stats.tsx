@@ -9,6 +9,7 @@ import { byWeek, type WeekSummary } from '@/lib/activity'
 import { TOTAL_DAYS } from '@/lib/curriculum'
 import { MASTERED_LEVEL, taipeiDate } from '@/lib/srs'
 import { formatTime } from '@/quiz/AnswerReview'
+import { DRILL_TYPES, parseDrillKey } from '@/quiz/drill'
 import { PART_NAMES, WORD_MODES, type WordMode } from '@/quiz/items'
 
 const WeeklyChart = lazy(() => import('@/components/WeeklyChart'))
@@ -29,6 +30,8 @@ export function quizName(key: string): string {
   if (part) return `Part ${part[1]} ${PART_NAMES[Number(part[1])]}`
   const vocab = /^vocab:([^:]+):/.exec(key)
   if (vocab) return `單字測驗　${WORD_MODES[vocab[1] as WordMode] ?? '綜合'}`
+  const drill = parseDrillKey(key)
+  if (drill) return `刷題　${drill.types.length === 1 ? DRILL_TYPES[drill.types[0]!] : '綜合'}`
   return key === 'mistakes' ? '錯題重新測驗' : '測驗'
 }
 

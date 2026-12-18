@@ -53,6 +53,7 @@ export function Today() {
           {info && <Link className="btn btn-primary" to={`/day/${day}`}>{view.tasks.get(day!)?.size ? '繼續學習' : '開始學習'}</Link>}
           {load.due > 0 && <Link className={`btn ${info ? 'btn-quiet' : 'btn-primary'}`} to="/cards?set=due&from=/today">複習 {load.due} 個單字</Link>}
           {load.mistakes > 0 && <Link className="btn btn-quiet" to="/mistakes">訂正 {load.mistakes} 題</Link>}
+          <Link className="btn btn-quiet" to="/drill">刷題</Link>
         </div>
         <div className="grid gap-1 border-t border-line pt-4">
           <p className="flex justify-between text-sm"><span>今天的學習時間</span><span>{minutes}／{goal} 分鐘{minutes >= goal && '，達標了！'}</span></p>

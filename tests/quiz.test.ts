@@ -176,6 +176,15 @@ describe('錯題本', () => {
     expect((await build('mistakes', view)).items).toHaveLength(2)
     expect((await build('day-7-mistakes', view)).task).toEqual({ day: 7, task: 'mistakes' })
   })
+  it('訂正還沒學過的單字時，不寫入複習紀錄', async () => {
+    const known = { word_id: 'w-name-n', level: 1, last_rating: 1, correct_count: 0, wrong_count: 1, first_learned_on: '2026-12-18', last_reviewed_on: '2026-12-18', due_on: '2026-12-19' } as const
+    const mistakes = [wrong('word:w-name-n:en-zh', '2026-12-19T00:00:00Z'), wrong('word:w-person-n:en-zh', '2026-12-19T00:00:00Z')]
+    const quiz = await build('mistakes', { ...emptyView, mistakes, progress: new Map([['w-name-n', known]]) })
+    const change = toSubmission(quiz.key, quiz.items, quiz.items.map((i) => toAnswer(i, i.answer, '2026-12-20T00:00:00.000Z')), 60)
+    if (change.kind !== 'quiz') throw new Error('應為測驗紀錄')
+    expect(change.answers).toHaveLength(2)
+    expect(change.reviews.map((r) => r.word_id)).toEqual(['w-name-n'])
+  })
   it('所有教材題目都能用 ID 找回來', async () => {
     const ids: string[] = []
     for (const { day } of context.days) for (const task of ['grammar', 'listening', 'reading', 'practice', 'basics', 'sentences', 'cloze']) ids.push(...(await build(`day-${day}-${task}`)).items.map((i) => i.id))

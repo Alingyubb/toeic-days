@@ -106,8 +106,7 @@ export function useCompleteTask() {
         if (done.has(taskId)) return
         if (record({ kind: 'task', row: { day, task: taskId, occurred_at } })) done.add(taskId)
       }
-      // 錯題需等測驗寫入後，再依最新錯題本判斷。
-      if (id === 'mistakes') return
+      // 訂正錯題做完一輪就算完成。錯題會隨練習量增加，要求全部清空會讓測驗日永遠過不去。
       finish(id)
       if (requiredFor(day).some(t => t.id === 'review') && !selectSet('due', words, view, taipeiDate()).length)
         finish('review')

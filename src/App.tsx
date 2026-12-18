@@ -19,6 +19,7 @@ const DayPage = page(() => import('@/pages/Day'), 'DayPage')
 const GrammarLesson = page(() => import('@/pages/Day'), 'GrammarLesson')
 const TipsPage = page(() => import('@/pages/Day'), 'TipsPage')
 const QuizPage = page(() => import('@/pages/Quiz'), 'QuizPage')
+const DrillPage = page(() => import('@/pages/Drill'), 'DrillPage')
 const Practice = page(() => import('@/pages/Practice'), 'Practice')
 const Mistakes = page(() => import('@/pages/Practice'), 'Mistakes')
 const Lessons = lazy(async () => ({ default: (await import('@/pages/Practice')).Lessons }))
@@ -62,6 +63,7 @@ export function App() {
                 <Route path="/day/:day/grammar" element={<GrammarLesson />} />
                 <Route path="/day/:day/tips" element={<TipsPage />} />
                 <Route path="/quiz" element={<QuizPage />} />
+                <Route path="/drill" element={<DrillPage />} />
                 <Route path="/practice" element={<Practice />} />
                 <Route path="/grammar" element={<Lessons kind="grammar" />} />
                 <Route path="/listening" element={<Lessons kind="listening" />} />

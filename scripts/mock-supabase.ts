@@ -86,10 +86,10 @@ export async function createMockServer(): Promise<Server> {
       const columns = (url.searchParams.get('select') ?? '*').replace(/\s/g, '')
       if (!/^[a-z_,*]+$/.test(columns)) throw new Error('不支援的欄位')
       const filter = where(url.searchParams, values)
-      const order = url.searchParams.get('order')?.split('.')[0]
+      const [order, direction] = url.searchParams.get('order')?.split(',')[0]!.split('.') ?? []
       const limit = Number(url.searchParams.get('limit') ?? 1000)
       const offset = Number(url.searchParams.get('offset') ?? 0)
-      const sql = `select ${columns} from ${name}${filter}${order && NAME.test(order) ? ` order by ${order}` : ''} limit ${limit} offset ${offset}`
+      const sql = `select ${columns} from ${name}${filter}${order && NAME.test(order) ? ` order by ${order}${direction === 'desc' ? ' desc' : ''}` : ''} limit ${limit} offset ${offset}`
       return (await as<{ rows: unknown }>(user, `select coalesce(json_agg(t), '[]') as rows from (${sql}) t`, values))[0]!.rows
     }
 

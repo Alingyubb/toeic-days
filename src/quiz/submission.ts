@@ -14,12 +14,9 @@ export const toAnswer = (item: QuizItem, choice: string | undefined, occurred_at
   occurred_at,
 })
 
-/** 例句練習可以自由多做，不影響單字的複習排程 */
-const countsAsReview = ({ wordMode }: QuizItem) => wordMode !== 'sentence' && wordMode !== 'cloze'
-
 /** 一次測驗的完整紀錄；單字題會同時更新該單字的複習進度 */
 export function toSubmission(quizKey: string, items: readonly QuizItem[], answers: AnswerRow[], seconds: number): Change {
-  const wordOf = new Map(items.filter(countsAsReview).map((item) => [item.id, item.word?.id]))
+  const wordOf = new Map(items.filter((item) => !item.noReview).map((item) => [item.id, item.word?.id]))
   return {
     kind: 'quiz',
     attempt: {
